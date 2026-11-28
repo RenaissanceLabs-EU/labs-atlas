@@ -1,0 +1,37 @@
+{
+ "id": "nikolaj-meineche",
+ "name": "Nikolaj Meineche",
+ "display": "Nikolaj Meineche",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": "NikolajMeineche",
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": null,
+  "linkedin": "https://www.linkedin.com/in/nikolaj-meineche-3753a2215/"
+ },
+ "affiliations": [
+  {
+   "lab": "syv-ai",
+   "org": "syv.ai",
+   "role": "AI Engineer",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Nikolaj Meineche is an AI engineer at syv.ai who builds and deploys custom AI solutions close to customers.",
+ "known_for": [
+  "AI Engineer at syv.ai"
+ ],
+ "bio_sources": [
+  "https://syv.ai/team",
+  "https://www.linkedin.com/in/nikolaj-meineche-3753a2215/"
+ ],
+ "confidence": "medium",
+ "auto": false
+}

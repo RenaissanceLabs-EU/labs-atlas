@@ -1,0 +1,37 @@
+{
+ "id": "peter-bang",
+ "name": "Peter Bang",
+ "display": "Peter Bang",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": "PeterBang",
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": null,
+  "linkedin": "https://www.linkedin.com/in/peter-bang-petterson-779531298/"
+ },
+ "affiliations": [
+  {
+   "lab": "syv-ai",
+   "org": "syv.ai",
+   "role": "AI Engineer",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Peter Bang is an AI engineer at syv.ai who works on the company's own products and helps teams get started with them.",
+ "known_for": [
+  "AI Engineer at syv.ai"
+ ],
+ "bio_sources": [
+  "https://syv.ai/team",
+  "https://www.linkedin.com/in/peter-bang-petterson-779531298/"
+ ],
+ "confidence": "medium",
+ "auto": false
+}

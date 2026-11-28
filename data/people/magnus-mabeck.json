@@ -1,0 +1,38 @@
+{
+ "id": "magnus-mabeck",
+ "name": "Magnus Mabeck",
+ "display": "Magnus Mabeck",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": "Mabeck",
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": null,
+  "linkedin": "https://www.linkedin.com/in/magnus-mabeck-530279289/"
+ },
+ "affiliations": [
+  {
+   "lab": "syv-ai",
+   "org": "syv.ai",
+   "role": "AI Engineer",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Magnus Mabeck is an AI engineer at syv.ai who turns AI technology into usable solutions.",
+ "known_for": [
+  "AI Engineer at syv.ai"
+ ],
+ "bio_sources": [
+  "https://syv.ai/team",
+  "https://www.linkedin.com/in/magnus-mabeck-530279289/",
+  "https://huggingface.co/Mabeck"
+ ],
+ "confidence": "medium",
+ "auto": false
+}

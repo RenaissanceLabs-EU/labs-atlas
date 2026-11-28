@@ -1,0 +1,37 @@
+{
+ "id": "simon-nauroe",
+ "name": "Simon Naurøe",
+ "display": "Simon Naurøe",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": null,
+  "linkedin": "https://www.linkedin.com/in/simon-naur%C3%B8e/"
+ },
+ "affiliations": [
+  {
+   "lab": "syv-ai",
+   "org": "syv.ai",
+   "role": "AI Engineer",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Simon Naurøe is an AI engineer at syv.ai who develops the company's internal products and helped build Ailex.dk.",
+ "known_for": [
+  "Ailex.dk"
+ ],
+ "bio_sources": [
+  "https://syv.ai/team",
+  "https://www.linkedin.com/in/simon-naur%C3%B8e/"
+ ],
+ "confidence": "medium",
+ "auto": false
+}

@@ -1,0 +1,40 @@
+{
+ "id": "dan-saattrup-smart",
+ "name": "Dan Saattrup Smart",
+ "display": "Dan Saattrup Smart",
+ "kind": "person",
+ "handles": {
+  "github": "saattrupdan",
+  "huggingface": "saattrupdan",
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://saattrupdan.com",
+  "linkedin": "https://www.linkedin.com/in/saattrupdan/"
+ },
+ "affiliations": [
+  {
+   "lab": "syv-ai",
+   "org": "syv.ai",
+   "role": "Senior AI Engineer",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Dan Saattrup Smart is a senior AI engineer at syv.ai in Copenhagen. He is behind EuroEval, the European LLM benchmark, and builds custom AI solutions for customers. On GitHub he maintains NLPDedup for near-duplicate removal in text corpora and the uncertainty library doubt, and on Hugging Face he has released Scandinavian NER and Danish speech recognition models.",
+ "known_for": [
+  "EuroEval, the European LLM benchmark",
+  "NLPDedup and doubt, open Python libraries",
+  "Scandinavian NER and Danish wav2vec2 models"
+ ],
+ "bio_sources": [
+  "https://syv.ai/team",
+  "https://www.linkedin.com/in/saattrupdan/",
+  "https://github.com/saattrupdan"
+ ],
+ "confidence": "medium",
+ "auto": false
+}

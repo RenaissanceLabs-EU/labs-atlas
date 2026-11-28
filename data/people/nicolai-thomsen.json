@@ -1,0 +1,40 @@
+{
+ "id": "nicolai-thomsen",
+ "name": "Nicolai Thomsen",
+ "display": "Nicolai Thomsen",
+ "kind": "person",
+ "handles": {
+  "github": "nthomsencph",
+  "huggingface": "nthomsencph",
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": null,
+  "linkedin": "https://www.linkedin.com/in/nicolai-thomsen-cph/"
+ },
+ "affiliations": [
+  {
+   "lab": "syv-ai",
+   "org": "syv.ai",
+   "role": "Senior AI Engineer",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Nicolai Thomsen is a senior AI engineer at syv.ai working on AI development and strategy. He teaches the course AI and Machine Learning at CBS, and publishes open tools on GitHub such as pyopenalex, a Python client for the OpenAlex scholarly API.",
+ "known_for": [
+  "Senior AI Engineer at syv.ai",
+  "pyopenalex",
+  "Teaches AI and Machine Learning at CBS"
+ ],
+ "bio_sources": [
+  "https://syv.ai/team",
+  "https://www.linkedin.com/in/nicolai-thomsen-cph/",
+  "https://github.com/nthomsencph"
+ ],
+ "confidence": "medium",
+ "auto": false
+}

@@ -6086,5 +6086,84 @@
   ],
   "discord_note": null,
   "contact_note": "Contact via site."
+ },
+ {
+  "id": "syv-ai",
+  "name": "syv.ai",
+  "type": "startup",
+  "founded": null,
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "lat": 55.7,
+  "lon": 12.58,
+  "website": "https://syv.ai",
+  "huggingface": "https://huggingface.co/syvai",
+  "github": "https://github.com/syv-ai",
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "Copenhagen AI consultancy that publishes open Danish speech and language models: the Hviske speech recognition series, Plapre text to speech and DanskGPT, plus datasets and developer tools.",
+  "focus": [
+   "Danish speech recognition",
+   "text to speech",
+   "language models",
+   "datasets",
+   "agent tooling"
+  ],
+  "notable_releases": [
+   {
+    "name": "hviske-v5.3",
+    "url": "https://huggingface.co/syvai/hviske-v5.3",
+    "note": "Danish speech recognition model trained on CoRal"
+   },
+   {
+    "name": "plapre-3",
+    "url": "https://huggingface.co/syvai/plapre-3",
+    "note": "Danish text to speech model"
+   },
+   {
+    "name": "Qwen3.8-27B-DFlash2-W4A16",
+    "url": "https://huggingface.co/syvai/Qwen3.8-27B-DFlash2-W4A16",
+    "note": "4-bit quantised draft model for fast Qwen3.8-27B serving"
+   },
+   {
+    "name": "HyperQwen",
+    "url": "https://github.com/syv-ai/HyperQwen",
+    "note": "Serve large Qwen models on a single consumer GPU"
+   },
+   {
+    "name": "dash",
+    "url": "https://github.com/syv-ai/dash",
+    "note": "Desktop app for running Claude Code across projects"
+   }
+  ],
+  "openness": "Models, datasets and code are public on Hugging Face and GitHub; some speech models are non-commercial.",
+  "people_public": [],
+  "sources": [
+   "https://syv.ai",
+   "https://huggingface.co/syvai",
+   "https://github.com/syv-ai"
+  ],
+  "confidence": "medium",
+  "contributions": [
+   {
+    "title": "Hviske",
+    "note": "A series of open Danish speech recognition models, the most downloaded of the lab's releases."
+   },
+   {
+    "title": "Plapre",
+    "note": "Small open Danish text to speech models."
+   },
+   {
+    "title": "Datasets",
+    "note": "About 34 public datasets, including PII, reasoning and Danish voice data."
+   }
+  ],
+  "github_highlights": [],
+  "hf_highlights": [],
+  "papers": [],
+  "discord_note": null,
+  "contact_note": "Contact via site."
  }
 ]

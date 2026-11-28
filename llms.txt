@@ -202,6 +202,7 @@
 - [Swallow LLM](https://labs.renaissancelabs.eu/labs/swallow-llm/): Swallow is a Japanese LLM project at the Institute of Science Tokyo that continually pretrains open models to give them strong Japanese abil
 - [SWAP Research Group](https://labs.renaissancelabs.eu/labs/swap-research-group/): Bari's SWAP group, creators of the LLaMAntino family of open Italian language models.
 - [Swiss AI Initiative](https://labs.renaissancelabs.eu/labs/swiss-ai-initiative/): The Swiss AI Initiative is a national ETH Zurich and EPFL effort that trained the fully open Apertus language models on the Alps supercomput
+- [syv.ai](https://labs.renaissancelabs.eu/labs/syv-ai/): Copenhagen AI consultancy that publishes open Danish speech and language models: the Hviske speech recognition series, Plapre text to speech
 - [TAIDE](https://labs.renaissancelabs.eu/labs/taide/): TAIDE is a Taiwanese government-backed project releasing open Traditional Chinese language models for trustworthy local use.
 - [TakeLab](https://labs.renaissancelabs.eu/labs/takelab/): Zagreb's text analysis and knowledge engineering lab, a leading Croatian NLP group.
 - [TalTech Language Technology](https://labs.renaissancelabs.eu/labs/taltech-language-technology/): The TalTech language technology lab publishing open Estonian speech recognition and translation models.

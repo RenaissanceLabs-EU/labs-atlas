@@ -1,0 +1,37 @@
+{
+ "id": "soren-poulsen",
+ "name": "Søren S. Poulsen",
+ "display": "Søren S. Poulsen",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": null,
+  "linkedin": "https://www.linkedin.com/in/s%C3%B8ren-christian-s%C3%B8ndergaard-poulsen/"
+ },
+ "affiliations": [
+  {
+   "lab": "syv-ai",
+   "org": "syv.ai",
+   "role": "Partner",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Søren S. Poulsen is a partner at syv.ai, where he sets the direction of the company and is usually the first contact for new AI projects.",
+ "known_for": [
+  "Partner at syv.ai"
+ ],
+ "bio_sources": [
+  "https://syv.ai/team",
+  "https://www.linkedin.com/in/s%C3%B8ren-christian-s%C3%B8ndergaard-poulsen/"
+ ],
+ "confidence": "medium",
+ "auto": false
+}

@@ -1,0 +1,40 @@
+{
+ "id": "mads-henrichsen",
+ "name": "Mads Henrichsen",
+ "display": "Mads Henrichsen",
+ "kind": "person",
+ "handles": {
+  "github": "mhenrichsen",
+  "huggingface": "mhenrichsen",
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": null,
+  "linkedin": "https://www.linkedin.com/in/mhenrichsen/"
+ },
+ "affiliations": [
+  {
+   "lab": "syv-ai",
+   "org": "syv.ai",
+   "role": "Founder and Partner",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Mads Henrichsen is the founder and a partner at syv.ai in Copenhagen. He is behind DanskGPT and leads the technical delivery of syv.ai's customer projects. Under his own Hugging Face account he has released early Danish models such as danskgpt-tiny and its chat variant.",
+ "known_for": [
+  "Founder of syv.ai",
+  "DanskGPT",
+  "danskgpt-tiny, an early open Danish model"
+ ],
+ "bio_sources": [
+  "https://syv.ai/team",
+  "https://www.linkedin.com/in/mhenrichsen/",
+  "https://github.com/mhenrichsen"
+ ],
+ "confidence": "medium",
+ "auto": false
+}

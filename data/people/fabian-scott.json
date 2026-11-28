@@ -1,0 +1,37 @@
+{
+ "id": "fabian-scott",
+ "name": "Fabian Scott",
+ "display": "Fabian Scott",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": null,
+  "linkedin": "https://www.linkedin.com/in/fabian-scott-0b9151241"
+ },
+ "affiliations": [
+  {
+   "lab": "syv-ai",
+   "org": "syv.ai",
+   "role": "AI Engineer",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Fabian Scott is an AI engineer at syv.ai working on developing and deploying AI solutions.",
+ "known_for": [
+  "AI Engineer at syv.ai"
+ ],
+ "bio_sources": [
+  "https://syv.ai/team",
+  "https://www.linkedin.com/in/fabian-scott-0b9151241"
+ ],
+ "confidence": "medium",
+ "auto": false
+}
