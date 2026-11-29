@@ -205,6 +205,20 @@ def load():
             "discord_note": s_or_none(r.get("discord_note"), 240),
             "contact_note": s_or_none(r.get("contact_note"), 240),
             "sources": [u for u in (clean_url(s) for s in (r.get("sources") or [])) if u][:8],
+            "featured": bool(r.get("featured")),
+            "showcase_title": s_or_none(r.get("showcase_title"), 80),
+            "showcase": [
+                {
+                    "name": s_or_none(it.get("name"), 80),
+                    "url": clean_url(it.get("url")),
+                    "image": it.get("image") if isinstance(it.get("image"), str) and it.get("image").startswith("/assets/") else None,
+                    "badge": s_or_none(it.get("badge"), 40),
+                    "domain": s_or_none(it.get("domain"), 60),
+                    "note": s_or_none(it.get("note"), 240),
+                }
+                for it in (r.get("showcase") or [])[:6]
+                if isinstance(it, dict) and it.get("name") and clean_url(it.get("url"))
+            ],
             "confidence": r.get("confidence") if r.get("confidence") in ("high", "medium") else "medium",
         }
         lab["region"] = region_of(lab["country"])
@@ -536,6 +550,17 @@ def lab_page(l, labs):
             body += f'<blockquote class="mission"><span class="eyebrow">Mission and ambitions</span><p>{esc(l["mission"])}</p></blockquote>'
         add("about", "About", f'<div class="prose-lg">{body}</div>')
 
+    if l["showcase"]:
+        scards = ""
+        for sc in l["showcase"]:
+            img_html = (f'<div class="scard-media"><img src="{esc(sc["image"])}" alt="{esc(sc["name"])} preview" width="1280" height="800" loading="lazy">'
+                        + (f'<span class="scard-badge">{esc(sc["badge"])}</span>' if sc.get("badge") else "")
+                        + '</div>') if sc.get("image") else ""
+            dom_html = f'<span class="scard-dom">{esc(sc["domain"] or short(sc["url"]))}</span>'
+            note_html = f'<p>{esc(sc["note"])}</p>' if sc.get("note") else ""
+            scards += ext(sc["url"], f'{img_html}<div class="scard-body">{dom_html}<h3>{esc(sc["name"])}</h3>{note_html}<span class="scard-cta">Explore {icon("arrow", 14)}</span></div>', "scard")
+        add("platforms", l["showcase_title"] or "Featured platforms", f'<div class="showcase-grid">{scards}</div>')
+
     if l["known_for"]:
         add("known-for", "Known for", '<ol class="famous">' + "".join(f'<li><span class="n">{i:02d}</span><p>{esc(k)}</p></li>' for i, k in enumerate(l["known_for"], 1)) + "</ol>")
 
@@ -642,13 +667,15 @@ def lab_page(l, labs):
     alias = f'<span class="alias">{esc(l["alias"])}</span>' if l["alias"] else ""
     notice_html = f'<div class="wrap"><p class="notice"><b>Update</b> {esc(l["notice"])}</p></div>' if l["notice"] else ""
 
+    feat_pill = '<span class="feat-pill">★ Featured Lab</span>' if l.get("featured") else ""
+    hero_cls = "lab-hero featured" if l.get("featured") else "lab-hero"
     social_img = l["id"] if os.path.exists(f"assets/og/{l['id']}.jpg") else "home"
     return head(f"{l['name']} · Open Labs Atlas", (tagline or "")[:200], f"/labs/{l['id']}/", extra, social_img,
                 f"{l['name']}: {tagline}"[:300]) + f"""<main id="main" data-lab-page="{esc(l['id'])}">
-  <section class="lab-hero">
+  <section class="{hero_cls}">
     <div class="wrap hero-grid">
       <div class="hero-main">
-        <p class="crumbs"><a href="/">Atlas</a> <span>/</span> <a href="/#{esc(l['id'])}">{esc(l['region'])}</a></p>
+        <p class="crumbs"><a href="/">Atlas</a> <span>/</span> <a href="/#{esc(l['id'])}">{esc(l['region'])}</a>{feat_pill}</p>
         <div class="id-row">{logo_html(l)}<p class="eyebrow"><span class="dot" style="background:{TYPE_COLOR[l['type']]}"></span>{esc(TYPES[l['type']])} · {esc(loc)}</p></div>
         <h1>{esc(l['name'])}{alias}</h1>
         <p class="lede">{esc(tagline)}</p>

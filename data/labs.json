@@ -146,6 +146,9 @@
     "https://github.com/aalto-speech",
     "https://github.com/aalto-speech"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "aalto-speech-recognition",
@@ -369,6 +372,9 @@
     "https://github.com/adapter-hub",
     "https://arxiv.org/abs/2007.07779"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "adapterhub",
@@ -585,6 +591,9 @@
     "https://agentica-project.com",
     "https://huggingface.co/agentica-org"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "agentica",
@@ -811,6 +820,9 @@
     "https://huggingface.co/aisingapore",
     "https://www.aisingapore.org"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "ai-singapore",
@@ -1058,6 +1070,9 @@
     "https://www.ai.se",
     "https://huggingface.co/AI-Sweden-Models"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "ai-sweden",
@@ -1298,6 +1313,9 @@
     "https://huggingface.co/ai21labs",
     "https://ai21.com"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Middle East",
    "id": "ai21-labs",
@@ -1539,6 +1557,9 @@
     "https://huggingface.co/ai4bharat",
     "https://ai4bharat.iitm.ac.in/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "ai4bharat",
@@ -1794,6 +1815,9 @@
     "https://ailab.lv",
     "https://github.com/LUMII-AILab"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "ailab",
@@ -2039,6 +2063,9 @@
     "https://github.com/ml-research",
     "https://arxiv.org/abs/2406.05113"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "aiml-lab",
@@ -2355,6 +2382,9 @@
     "https://github.com/Aleph-Alpha",
     "https://arxiv.org/abs/2406.19223"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "aleph-alpha",
@@ -2626,6 +2656,9 @@
     "https://github.com/alexandrainst",
     "https://arxiv.org/abs/2304.00906"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "alexandra-institute",
@@ -2929,6 +2962,9 @@
     "https://huggingface.co/allenai",
     "https://github.com/allenai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "ai2",
@@ -3195,6 +3231,9 @@
     "https://huggingface.co/almanach",
     "https://arxiv.org/abs/1911.03894"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "almanach",
@@ -3436,6 +3475,9 @@
     "https://github.com/AnswerDotAI",
     "https://huggingface.co/answerdotai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "answer-ai",
@@ -3712,6 +3754,9 @@
     "https://github.com/apolloresearch",
     "https://arxiv.org/abs/2412.04984"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "apollo-research",
@@ -3943,6 +3988,9 @@
     "https://arcinstitute.org",
     "https://huggingface.co/arcinstitute"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "arc-institute",
@@ -4186,6 +4234,9 @@
     "https://arcprize.org",
     "https://huggingface.co/arcprize"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "arc-prize-foundation",
@@ -4419,6 +4470,9 @@
     "https://huggingface.co/arcee-ai",
     "https://github.com/arcee-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "arcee-ai",
@@ -4709,6 +4763,9 @@
     "https://github.com/audeering",
     "https://arxiv.org/abs/2203.07378"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "audeering",
@@ -4929,6 +4986,9 @@
     "https://github.com/automl",
     "https://arxiv.org/abs/2109.09831"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "automl-groups",
@@ -5137,6 +5197,9 @@
     "https://huggingface.co/BAAI",
     "https://www.baai.ac.cn/english.html"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Asia",
    "id": "baai",
@@ -5415,6 +5478,9 @@
     "https://github.com/bespokelabsai",
     "https://huggingface.co/bespokelabs"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "bespoke-labs",
@@ -5696,6 +5762,9 @@
     "https://github.com/bethgelab",
     "https://arxiv.org/abs/1707.04131"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "bethge-lab",
@@ -5932,6 +6001,9 @@
     "https://huggingface.co/bharatgenai",
     "https://bharatgen.com/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Asia",
    "id": "bharatgen",
@@ -6211,6 +6283,9 @@
     "https://huggingface.co/bigcode",
     "https://github.com/bigcode-project"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "bigcode",
@@ -6489,6 +6564,9 @@
     "https://github.com/bigscience-workshop",
     "https://arxiv.org/abs/2211.05100"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "bigscience",
@@ -6747,6 +6825,9 @@
     "https://huggingface.co/bioptimus",
     "https://github.com/bioptimus"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "bioptimus",
@@ -6959,6 +7040,9 @@
     "https://github.com/black-forest-labs",
     "https://arxiv.org/abs/2506.15742"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "black-forest-labs",
@@ -7157,6 +7241,9 @@
     "https://github.com/jwohlwend/boltz",
     "https://huggingface.co/boltz-community"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "boltz",
@@ -7316,6 +7403,9 @@
     "https://github.com/browser-use",
     "https://huggingface.co/browser-use"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "browser-use",
@@ -7532,6 +7622,9 @@
     "https://github.com/langtech-bsc",
     "https://arxiv.org/abs/2502.08489"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "bsc-language-technologies-lab",
@@ -7825,6 +7918,9 @@
     "https://huggingface.co/csebuetnlp",
     "https://csebuetnlp.github.io/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "buet-cse-nlp-group",
@@ -8070,6 +8166,9 @@
     "https://github.com/BUTSpeechFIT",
     "https://arxiv.org/abs/2409.09408"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "but-speech-fit",
@@ -8257,6 +8356,9 @@
     "https://github.com/canopyai/Orpheus-TTS",
     "https://huggingface.co/canopylabs"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "canopy-labs",
@@ -8505,6 +8607,9 @@
     "https://github.com/cardiffnlp",
     "https://arxiv.org/abs/2010.12421"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "cardiff-nlp",
@@ -8754,6 +8859,9 @@
     "https://huggingface.co/cartesia-ai",
     "https://github.com/cartesia-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "cartesia",
@@ -8989,6 +9097,9 @@
     "https://safe.ai",
     "https://huggingface.co/cais"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "center-for-ai-safety",
@@ -9265,6 +9376,9 @@
     "https://github.com/centre-for-humanities-computing",
     "https://arxiv.org/abs/2107.05295"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "center-for-humanities-computing",
@@ -9481,6 +9595,9 @@
     "https://www.chaidiscovery.com",
     "https://huggingface.co/chaidiscovery"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "chai-discovery",
@@ -9726,6 +9843,9 @@
     "https://github.com/cisnlp",
     "https://arxiv.org/abs/2305.12182"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "cis-lmu-munich",
@@ -10016,6 +10136,9 @@
     "https://huggingface.co/cjvt",
     "https://github.com/clarinsi"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "cjvt",
@@ -10239,6 +10362,9 @@
     "https://huggingface.co/ckiplab",
     "https://ckip.iis.sinica.edu.tw/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "ckip-lab",
@@ -10476,6 +10602,9 @@
     "https://github.com/CLARIN-PL",
     "https://arxiv.org/abs/2211.13112"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "clarin-pl",
@@ -10759,6 +10888,9 @@
     "https://github.com/clarinsi",
     "https://arxiv.org/abs/2104.09243"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "classla",
@@ -11030,6 +11162,9 @@
     "https://github.com/clips",
     "https://arxiv.org/abs/2109.12870"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "clips",
@@ -11310,6 +11445,9 @@
     "https://huggingface.co/CLTL",
     "https://github.com/cltl"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "cltl",
@@ -11539,6 +11677,9 @@
     "https://commoncrawl.org/contact-us",
     "https://github.com/commoncrawl"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "common-crawl-foundation",
@@ -11801,6 +11942,9 @@
     "https://github.com/CompVis",
     "https://arxiv.org/abs/2112.10752"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "compvis",
@@ -12057,6 +12201,9 @@
     "https://github.com/ContextualAI",
     "https://huggingface.co/ContextualAI"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "contextual-ai",
@@ -12282,6 +12429,9 @@
     "https://huggingface.co/CraneAILabs",
     "https://labscommunity.cohere.com/blog/2026/from-reviewing-words-to-building-africas-ai/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Africa",
    "id": "crane-ai-labs",
@@ -12541,6 +12691,9 @@
     "https://github.com/centre-for-humanities-computing",
     "https://arxiv.org/abs/2311.07264"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "danish-foundation-models",
@@ -12771,6 +12924,9 @@
     "https://huggingface.co/deepcogito",
     "https://github.com/DeepCogito"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "deep-cogito",
@@ -12965,6 +13121,9 @@
     "https://deeplearningindaba.com/about",
     "https://github.com/deep-learning-indaba"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "deep-learning-indaba",
@@ -13173,6 +13332,9 @@
     "https://www.deepseek.com",
     "https://huggingface.co/api/organizations/deepseek-ai/overview"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "deepseek",
@@ -13419,6 +13581,9 @@
     "https://huggingface.co/deepset",
     "https://github.com/deepset-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "deepset",
@@ -13675,6 +13840,9 @@
     "https://huggingface.co/DFKI",
     "https://github.com/DFKI"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "dfki",
@@ -13930,6 +14098,9 @@
     "https://huggingface.co/dicta-il",
     "https://dicta.org.il/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Middle East",
    "id": "dicta-israel-center-for-text-analysis",
@@ -14136,6 +14307,9 @@
    "sources": [
     "https://huggingface.co/DigitalUmuganda"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Africa",
    "id": "digital-umuganda",
@@ -14369,6 +14543,9 @@
     "https://huggingface.co/DTAI-KULeuven",
     "https://arxiv.org/abs/2001.06286"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "dtai",
@@ -14594,6 +14771,9 @@
     "https://github.com/EdinburghNLP",
     "https://arxiv.org/abs/1703.04357"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "edinburghnlp",
@@ -14899,6 +15079,9 @@
     "https://huggingface.co/EleutherAI",
     "https://github.com/EleutherAI"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "eleutherai",
@@ -15119,6 +15302,9 @@
     "https://huggingface.co/ellamind",
     "https://github.com/ellamind"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "ellamind",
@@ -15353,6 +15539,9 @@
     "https://ellisalicante.org",
     "https://github.com/ellisalicante"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "ellis-alicante",
@@ -15559,6 +15748,9 @@
     "https://github.com/epfLLM",
     "https://arxiv.org/abs/2311.16079"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "epfl-llm-team",
@@ -15784,6 +15976,9 @@
     "https://epoch.ai/about",
     "https://github.com/epoch-research"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "epoch-ai",
@@ -15961,6 +16156,9 @@
     "https://www.essential.ai",
     "https://huggingface.co/EssentialAI"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "essential-ai",
@@ -16200,6 +16398,9 @@
     "https://github.com/utter-project",
     "https://arxiv.org/abs/2506.04079"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "eurollm",
@@ -16455,6 +16656,9 @@
     "https://huggingface.co/explosion",
     "https://github.com/explosion"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "explosion",
@@ -16677,6 +16881,9 @@
     "https://www.far.ai/",
     "https://github.com/AlignmentResearch"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "far-ai",
@@ -16853,6 +17060,9 @@
     "https://www.fast.ai",
     "https://github.com/fastai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "fast-ai",
@@ -17072,6 +17282,9 @@
     "https://huggingface.co/FBK-MT",
     "https://github.com/hlt-mt"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "fbk-machine-translation-unit",
@@ -17309,6 +17522,9 @@
     "https://flowers.inria.fr",
     "https://github.com/flowersteam"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "flowers",
@@ -17510,6 +17726,9 @@
     "https://github.com/Future-House",
     "https://huggingface.co/futurehouse"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "futurehouse",
@@ -17698,6 +17917,9 @@
     "https://www.genmo.ai",
     "https://huggingface.co/genmo"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "genmo",
@@ -17881,6 +18103,9 @@
     "https://www.gensyn.ai",
     "https://github.com/gensyn-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "gensyn",
@@ -18072,6 +18297,9 @@
     "https://huggingface.co/Ghana-NLP",
     "https://github.com/GhanaNLP"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Africa",
    "id": "ghana-nlp",
@@ -18292,6 +18520,9 @@
     "https://huggingface.co/giskardai",
     "https://github.com/Giskard-AI"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "giskard",
@@ -18493,6 +18724,9 @@
     "https://www.goodfire.ai",
     "https://huggingface.co/Goodfire"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "goodfire",
@@ -18711,6 +18945,9 @@
     "https://github.com/ShishirPatil/gorilla",
     "https://huggingface.co/gorilla-llm"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "gorilla",
@@ -18899,6 +19136,9 @@
     "https://gpt-nl.nl",
     "https://huggingface.co/GPT-NL"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "gpt-nl",
@@ -19090,6 +19330,9 @@
     "https://huggingface.co/GroNLP",
     "https://arxiv.org/abs/1912.09582"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "gronlp",
@@ -19310,6 +19553,9 @@
     "https://huggingface.co/Hcompany",
     "https://arxiv.org/abs/2506.02865"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "h-company",
@@ -19525,6 +19771,9 @@
     "https://hazyresearch.stanford.edu",
     "https://github.com/HazyResearch"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "hazy-research",
@@ -19776,6 +20025,9 @@
     "https://github.com/Heidelberg-NLP",
     "https://arxiv.org/abs/2112.07566"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "heidelberg-nlp",
@@ -19985,6 +20237,9 @@
     "https://huggingface.co/Helsinki-NLP",
     "https://github.com/Helsinki-NLP"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "helsinki-nlp",
@@ -20267,6 +20522,9 @@
     "https://github.com/hitz-zentroa",
     "https://arxiv.org/abs/2403.20266"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "hitz-basque-center-for-language-technology",
@@ -20552,6 +20810,9 @@
     "https://huggingface.co/HooshvareLab",
     "https://github.com/hooshvare/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Middle East",
    "id": "hooshvare-research-lab",
@@ -20792,6 +21053,9 @@
     "https://huggingface.co/hpcai-tech",
     "https://hpcaitech.com/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "hpc-ai-tech",
@@ -21045,6 +21309,9 @@
     "https://github.com/hplt-project",
     "https://arxiv.org/abs/2503.10267"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "hplt",
@@ -21335,6 +21602,9 @@
     "https://github.com/huggingface",
     "https://arxiv.org/abs/1910.03771"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "hugging-face",
@@ -21607,6 +21877,9 @@
     "https://huggingface.co/NYTK",
     "https://github.com/nytud"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "hungarian-research-centre-for-linguistics",
@@ -21925,6 +22198,9 @@
     "https://github.com/idiap",
     "https://arxiv.org/abs/2006.16236"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "idiap-research-institute",
@@ -22191,6 +22467,9 @@
     "https://github.com/illuin-tech",
     "https://arxiv.org/abs/2407.01449"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "illuin-technology",
@@ -22434,6 +22713,9 @@
     "https://huggingface.co/ilsp",
     "https://arxiv.org/abs/2407.20743"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "ilsp-athena-research-center",
@@ -22707,6 +22989,9 @@
     "https://huggingface.co/INSAIT-Institute",
     "https://github.com/insait-institute"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "insait",
@@ -23001,6 +23286,9 @@
     "https://github.com/ml-jku",
     "https://arxiv.org/abs/2008.02217"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "institute-for-machine-learning-jku-linz",
@@ -23237,6 +23525,9 @@
     "https://huggingface.co/ipipan",
     "https://arxiv.org/abs/2309.08469"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "institute-of-computer-science-pas",
@@ -23423,6 +23714,9 @@
    "sources": [
     "https://www.llm360.ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Middle East",
    "id": "institute-of-foundation-models",
@@ -23626,6 +23920,9 @@
     "https://huggingface.co/issai",
     "http://issai.nu.edu.kz"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "issai",
@@ -23905,6 +24202,9 @@
     "https://huggingface.co/jerteh",
     "https://github.com/jerteh"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "jerteh",
@@ -24135,6 +24435,9 @@
     "https://www.kb.se/in-english/research-collaboration/kblab.html",
     "https://huggingface.co/KBLab"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "kblab",
@@ -24373,6 +24676,9 @@
     "https://github.com/kinit-sk",
     "https://arxiv.org/abs/2109.15254"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "kempelen-institute-of-intelligent-technologies",
@@ -24626,6 +24932,9 @@
     "https://huggingface.co/kotoba-tech",
     "https://kotoba.tech"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "kotoba-technologies",
@@ -24904,6 +25213,9 @@
     "https://github.com/kyutai-labs",
     "https://arxiv.org/abs/2410.00037"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "kyutai",
@@ -25220,6 +25532,9 @@
     "https://github.com/LAION-AI",
     "https://arxiv.org/abs/2304.07327"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "laion",
@@ -25486,6 +25801,9 @@
     "https://huggingface.co/lang-uk",
     "https://github.com/lang-uk"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "lang-uk",
@@ -25701,6 +26019,9 @@
     "https://lvl.ru.is",
     "https://huggingface.co/language-and-voice-lab"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "language-and-voice-lab",
@@ -25927,6 +26248,9 @@
     "https://huggingface.co/techiaith",
     "https://github.com/techiaith"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "language-technologies-unit",
@@ -26242,6 +26566,9 @@
     "https://github.com/ltgoslo",
     "https://arxiv.org/abs/2305.03880"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "language-technology-group-university-of-oslo",
@@ -26512,6 +26839,9 @@
     "https://huggingface.co/latam-gpt",
     "https://github.com/latam-gpt"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Latin America",
    "id": "latam-gpt",
@@ -26767,6 +27097,9 @@
     "https://github.com/Lelapa-AI",
     "https://arxiv.org/abs/2408.17024"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Africa",
    "id": "lelapa-ai",
@@ -26986,6 +27319,9 @@
     "https://www.letta.com/about-us",
     "https://github.com/letta-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "letta",
@@ -27189,6 +27525,9 @@
     "https://huggingface.co/lightblue",
     "https://www.lightblue-tech.com/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Asia",
    "id": "lightblue",
@@ -27453,6 +27792,9 @@
     "https://huggingface.co/lightly-ai",
     "https://github.com/lightly-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "lightly",
@@ -27684,6 +28026,9 @@
     "https://lightning.ai",
     "https://github.com/Lightning-AI"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "lightning-ai",
@@ -27905,6 +28250,9 @@
     "https://github.com/lightonai",
     "https://arxiv.org/abs/2508.03555"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "lighton",
@@ -28183,6 +28531,9 @@
     "https://github.com/linagora",
     "https://arxiv.org/abs/2503.12294"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "linagora",
@@ -28461,6 +28812,9 @@
     "https://huggingface.co/LiquidAI",
     "https://github.com/Liquid4All"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "liquid-ai",
@@ -28691,6 +29045,9 @@
     "https://huggingface.co/llm-jp",
     "https://llm-jp.nii.ac.jp/en/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "llm-jp",
@@ -28935,6 +29292,9 @@
     "https://lmarena.ai",
     "https://huggingface.co/lmarena-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "lmarena",
@@ -29142,6 +29502,9 @@
     "https://www.maincode.com",
     "https://huggingface.co/Maincode"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Oceania",
    "id": "maincode",
@@ -29327,6 +29690,9 @@
     "https://mainlp.github.io",
     "https://github.com/mainlp"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "mainlp",
@@ -29526,6 +29892,9 @@
     "https://marin.community",
     "https://huggingface.co/marin-community"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "marin",
@@ -29808,6 +30177,9 @@
     "https://huggingface.co/MBZUAI",
     "https://mbzuai.ac.ae/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Middle East",
    "id": "mbzuai",
@@ -30094,6 +30466,9 @@
     "https://huggingface.co/dbmdz",
     "https://github.com/dbmdz"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "mdz-digital-library-team",
@@ -30303,6 +30678,9 @@
     "https://huggingface.co/mesolitica",
     "https://mesolitica.com/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Asia",
    "id": "mesolitica",
@@ -30548,6 +30926,9 @@
     "https://metr.org",
     "https://github.com/METR"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "metr",
@@ -30744,6 +31125,9 @@
     "https://mila.quebec",
     "https://github.com/mila-iqia"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "mila-quebec-ai-institute",
@@ -30967,6 +31351,9 @@
     "https://huggingface.co/MiniMaxAI",
     "https://www.minimax.io"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "minimax",
@@ -31258,6 +31645,9 @@
     "https://github.com/mistralai",
     "https://arxiv.org/abs/2310.06825"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "mistral-ai",
@@ -31491,6 +31881,9 @@
     "https://huggingface.co/mixedbread-ai",
     "https://github.com/mixedbread-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "mixedbread",
@@ -31747,6 +32140,9 @@
     "https://huggingface.co/mideind",
     "https://github.com/mideind"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "mi-eind",
@@ -32041,6 +32437,9 @@
     "https://github.com/mlcommons",
     "https://huggingface.co/MLCommons"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "mlcommons",
@@ -32251,6 +32650,9 @@
     "https://huggingface.co/MLRS",
     "https://arxiv.org/abs/2205.10517"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "mlrs",
@@ -32439,6 +32841,9 @@
     "https://github.com/m87-labs/moondream",
     "https://huggingface.co/moondream"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "moondream",
@@ -32724,6 +33129,9 @@
     "https://huggingface.co/moonshotai",
     "https://www.moonshot.ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "moonshot-ai",
@@ -32933,6 +33341,9 @@
     "https://huggingface.co/Motif-Technologies",
     "https://motiftech.io/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Asia",
    "id": "motif-technologies",
@@ -33156,6 +33567,9 @@
     "https://huggingface.co/mozilla-ai",
     "https://github.com/mozilla-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "mozilla-ai",
@@ -33404,6 +33818,9 @@
     "https://www.upf.edu/web/mtg",
     "https://github.com/MTG"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "music-technology-group",
@@ -33630,6 +34047,9 @@
     "https://huggingface.co/NbAiLab",
     "https://github.com/NbAiLab"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "nb-ai-lab",
@@ -33884,6 +34304,9 @@
     "https://huggingface.co/neuphonic",
     "https://github.com/neuphonic"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "neuphonic",
@@ -34089,6 +34512,9 @@
     "https://github.com/hijohnnylin/neuronpedia",
     "https://huggingface.co/neuronpedia"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "neuronpedia",
@@ -34328,6 +34754,9 @@
     "https://huggingface.co/PORTULAN",
     "https://arxiv.org/abs/2305.06721"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "nlx-group",
@@ -34561,6 +34990,9 @@
     "https://huggingface.co/nomic-ai",
     "https://github.com/nomic-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "nomic-ai",
@@ -34799,6 +35231,9 @@
     "https://www.ntnu.edu/norwai",
     "https://huggingface.co/NorwAI"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "norwai",
@@ -35014,6 +35449,9 @@
     "https://github.com/NousResearch",
     "https://arxiv.org/abs/2408.11857"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "nous-research",
@@ -35283,6 +35721,9 @@
     "https://huggingface.co/NovaSky-AI",
     "https://github.com/NovaSky-AI"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "novasky",
@@ -35576,6 +36017,9 @@
     "https://github.com/NVIDIA-NeMo/NeMo",
     "https://arxiv.org/abs/2406.11704"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "nvidia",
@@ -35885,6 +36329,9 @@
     "https://github.com/NX-AI",
     "https://arxiv.org/abs/2405.04517"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "nxai",
@@ -36117,6 +36564,9 @@
     "https://github.com/OATML",
     "https://arxiv.org/abs/2106.02584"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "oatml",
@@ -36327,6 +36777,9 @@
     "https://huggingface.co/occiglot",
     "https://github.com/occiglot"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "occiglot",
@@ -36568,6 +37021,9 @@
     "https://huggingface.co/openclimatefix",
     "https://github.com/openclimatefix"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "open-climate-fix",
@@ -36838,6 +37294,9 @@
     "https://huggingface.co/openbmb",
     "https://www.openbmb.cn"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "openbmb-modelbest",
@@ -37066,6 +37525,9 @@
     "https://huggingface.co/opencsg",
     "https://www.opencsg.com"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "opencsg",
@@ -37308,6 +37770,9 @@
     "https://openeurollm.eu",
     "https://huggingface.co/openeurollm"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "openeurollm",
@@ -37563,6 +38028,9 @@
     "https://github.com/OpenGPTX",
     "https://arxiv.org/abs/2410.03730"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "opengpt-x",
@@ -37774,6 +38242,9 @@
     "https://github.com/OpenHands/OpenHands",
     "https://huggingface.co/OpenHands"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "openhands",
@@ -38027,6 +38498,9 @@
     "https://github.com/OpenLLM-France",
     "https://arxiv.org/abs/2503.12294"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "openllm-france",
@@ -38297,6 +38771,9 @@
     "https://github.com/OpenLLM-Ro",
     "https://arxiv.org/abs/2406.18266"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "openllm-ro",
@@ -38547,6 +39024,9 @@
     "https://huggingface.co/OpenMOSS-Team",
     "http://openmoss.sii.edu.cn/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "openmoss",
@@ -38824,6 +39304,9 @@
     "https://huggingface.co/open-thoughts",
     "https://bespokelabs.ai/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "openthoughts",
@@ -39044,6 +39527,9 @@
     "https://github.com/oumi-ai/oumi",
     "https://huggingface.co/oumi-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "oumi",
@@ -39292,6 +39778,9 @@
     "https://huggingface.co/PartAI",
     "https://partdp.ai/en"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Middle East",
    "id": "part-ai",
@@ -39550,6 +40039,9 @@
     "https://huggingface.co/Photoroom",
     "https://github.com/photoroom"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "photoroom",
@@ -39805,6 +40297,9 @@
     "https://huggingface.co/physical-intelligence",
     "https://en.wikipedia.org/wiki/Physical_Intelligence_Inc."
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "physical-intelligence",
@@ -40041,6 +40536,9 @@
     "https://github.com/Pleias",
     "https://arxiv.org/abs/2506.01732"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "pleias",
@@ -40278,6 +40776,9 @@
     "https://github.com/PluralisResearch",
     "https://arxiv.org/abs/2505.01099"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "pluralis-research",
@@ -40490,6 +40991,9 @@
     "https://github.com/Polygl0t",
     "https://arxiv.org/abs/2411.07854"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "polygl0t",
@@ -40776,6 +41280,9 @@
     "https://huggingface.co/polymathic-ai",
     "https://www.simonsfoundation.org/2024/12/02/new-datasets-will-train-ai-models-to-think-like-scientists/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "polymathic-ai",
@@ -41033,6 +41540,9 @@
     "https://huggingface.co/pfnet",
     "https://www.preferred.jp/en/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Asia",
    "id": "preferred-networks",
@@ -41302,6 +41812,9 @@
     "https://github.com/PrimeIntellect-ai",
     "https://arxiv.org/abs/2412.01152"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "prime-intellect",
@@ -41582,6 +42095,9 @@
     "https://github.com/princeton-nlp",
     "https://huggingface.co/princeton-nlp"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "princeton-nlp-group",
@@ -41855,6 +42371,9 @@
     "https://github.com/PriorLabs",
     "https://arxiv.org/abs/2207.01848"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "prior-labs",
@@ -42049,6 +42568,9 @@
     "https://huggingface.co/probabl-ai",
     "https://github.com/probabl-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "probabl",
@@ -42293,6 +42815,9 @@
     "https://huggingface.co/projecte-aina",
     "https://github.com/projecte-aina"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "projecte-aina",
@@ -42590,6 +43115,9 @@
     "https://huggingface.co/proxectonos",
     "https://github.com/proxectonos"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "proxecto-nos",
@@ -42858,6 +43386,9 @@
     "https://huggingface.co/PrunaAI",
     "https://github.com/PrunaAI"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "pruna-ai",
@@ -43113,6 +43644,9 @@
     "https://github.com/pyannote",
     "https://arxiv.org/abs/1911.01255"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "pyannoteai",
@@ -43344,6 +43878,9 @@
     "https://huggingface.co/QCRI",
     "https://www.hbku.edu.qa/en/qcri"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Middle East",
    "id": "qatar-computing-research-institute",
@@ -43603,6 +44140,9 @@
     "https://huggingface.co/RekaAI",
     "https://github.com/reka-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "reka",
@@ -43708,19 +44248,18 @@
    "discord": "https://discord.gg/6JUezWZbAm",
    "linkedin": null,
    "contact_email": null,
-   "summary": "Renaissance Labs is an independent European AI lab based in Sälja, Sweden, founded by Birger Moëll. It trains sovereign European models and builds open-source datasets, reinforcement-learning environments, interactive educational sites, and animated films in the open.",
-   "tagline": "An independent European AI lab in Sälja, Sweden building sovereign open models, practice environments, educational sites, and films.",
+   "summary": "Renaissance Labs is an independent European AI lab based in Sälja, Sweden, founded by Birger Moëll. It trains sovereign European models and builds open-source datasets, reinforcement-learning environments, interactive educational platforms, and animated films in the open.",
+   "tagline": "An independent European AI lab in Sälja, Sweden building sovereign open models, RL environments, open datasets, educational platforms, and films.",
    "about": [
-    "Renaissance Labs is an independent European AI research lab based in Sälja, Sweden, founded by Birger Moëll. Its work pairs technical infrastructure for sovereign European AI—models trained on European data, languages, and compute—with public education and culture making the case that Europe can build again.",
-    "The lab maintains six public interactive web platforms: the Open Labs Atlas (labs.renaissancelabs.eu) mapping independent open-source AI labs worldwide; Learn (learn.renaissancelabs.eu), a free course and film series on how frontier language models are trained; Mathematics (math.renaissancelabs.eu), a map of mathematics paired with Lean formalization environments; Code (code.renaissancelabs.eu), an interactive guide from transistors up to code-understanding models; Practice (practice.renaissancelabs.eu), an index of open training environments across fields of human work; and Self (self.renaissancelabs.eu), an interactive model of human psychology.",
-    "Alongside its public sites, Renaissance Labs curates open dataset catalogues for Swedish and agentic post-training, develops Swedish open-data resources such as Swedish Personas, and publishes code, documentation, and animated technical films openly on GitHub, Hugging Face, and YouTube."
+    "Renaissance Labs is an independent European AI research lab based in Sälja, Sweden, founded by Birger Moëll. Its work pairs technical infrastructure for sovereign European AI—models, datasets, and reinforcement-learning environments built on European data and compute—with public education and films making the case that Europe can build again.",
+    "Everything is built in the open: six interactive web platforms spanning open-source AI labs, LLM training, Lean mathematics, code, practice environments, and human psychology; open datasets on Hugging Face for mathematical reasoning, RL environments, and Swedish personas; and permissive open-source repositories on GitHub."
    ],
    "mission": "Renaissance is a state of mind: helping people overcome the barriers within themselves through the transformative act of building, while developing sovereign open AI models and public knowledge in Europe.",
    "notice": null,
    "known_for": [
     "Open Labs Atlas — interactive world map and directory of independent open-source AI labs and researchers",
-    "Six open educational and environment platforms: Labs, Learn, Mathematics (Lean), Code, Practice, and Self",
-    "Open Swedish and European post-training dataset catalogues and synthetic persona resources",
+    "Six open interactive platforms: Labs, Learn, Mathematics (Lean), Code, Practice, and Self",
+    "Open Hugging Face datasets for mathematical RL, practice environments, and Swedish personas",
     "Code-drawn animated films explaining frontier model training, open models, silicon, agents, and European builders"
    ],
    "focus": [
@@ -43743,8 +44282,8 @@
      "year": "2026"
     },
     {
-     "title": "Mathematics (Lean) and Practice environments",
-     "note": "Built math.renaissancelabs.eu mapping formalization in Lean and practice.renaissancelabs.eu indexing open environments across fields of human work.",
+     "title": "Mathematics (Lean) and Practice RL environments",
+     "note": "Built math.renaissancelabs.eu, practice.renaissancelabs.eu, and companion Hugging Face RL environment datasets (RenaissanceLabsEU/math and RenaissanceLabsEU/practice).",
      "year": "2026"
     },
     {
@@ -43753,8 +44292,8 @@
      "year": "2026"
     },
     {
-     "title": "European and Swedish post-training dataset catalogues",
-     "note": "Published open metadata catalogues covering 1,577 Swedish Hugging Face datasets and 18,765 agentic-trace datasets, alongside Swedish Personas (100,000 synthetic personas).",
+     "title": "Swedish Personas and post-training dataset catalogues",
+     "note": "Published Swedish Personas v2 and v3 on Hugging Face (100,000 synthetic personas grounded in open statistics) alongside open catalogues of 1,577 Swedish and 18,765 agentic-trace datasets.",
      "year": "2026"
     }
    ],
@@ -43782,42 +44321,54 @@
    ],
    "hf_highlights": [
     {
-     "name": "RenaissanceLabsEU",
-     "url": "https://huggingface.co/RenaissanceLabsEU",
-     "kind": "org",
-     "note": "Renaissance Labs Hugging Face organisation for European open models and datasets."
+     "name": "RenaissanceLabsEU/math",
+     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/math",
+     "kind": "dataset",
+     "note": "Reinforcement-learning environment dataset focused on mathematical reasoning."
     },
     {
-     "name": "birgermoell/swedish-personas",
-     "url": "https://huggingface.co/datasets/birgermoell/swedish-personas",
+     "name": "RenaissanceLabsEU/practice",
+     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/practice",
      "kind": "dataset",
-     "note": "100,000 synthetic Swedish personas grounded in open statistics (CC BY 4.0)."
+     "note": "Open reinforcement-learning environment dataset spanning fields of human work."
+    },
+    {
+     "name": "RenaissanceLabsEU/swedish-personas-v3",
+     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v3",
+     "kind": "dataset",
+     "note": "100,000 synthetic Swedish personas with model-written text, work profiles, and local names."
+    },
+    {
+     "name": "RenaissanceLabsEU/swedish-personas-v2",
+     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v2",
+     "kind": "dataset",
+     "note": "Structured Swedish personas grounded in open statistics (SCB) for Swedish language models."
     }
    ],
    "papers": [],
    "notable_releases": [
     {
-     "name": "Open Labs Atlas",
-     "url": "https://labs.renaissancelabs.eu/",
-     "note": "World map and directory of independent open-source AI labs, licences, and people."
+     "name": "RenaissanceLabsEU/math",
+     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/math",
+     "note": "Open RL environment dataset for mathematical reasoning on Hugging Face."
     },
     {
-     "name": "Learn",
-     "url": "https://learn.renaissancelabs.eu/",
-     "note": "Free lessons and animated films on frontier LLM training and open models."
+     "name": "RenaissanceLabsEU/practice",
+     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/practice",
+     "note": "Open RL environment dataset backing practice.renaissancelabs.eu."
     },
     {
-     "name": "Mathematics",
-     "url": "https://math.renaissancelabs.eu/",
-     "note": "Interactive map of mathematics with Lean environments for formal theorem proving."
+     "name": "RenaissanceLabsEU/swedish-personas-v3",
+     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v3",
+     "note": "100,000 synthetic Swedish personas for Swedish post-training and evaluation."
     },
     {
-     "name": "Practice",
-     "url": "https://practice.renaissancelabs.eu/",
-     "note": "Directory of open environments across fields of human work for training models."
+     "name": "Renaissance 2.0 (Film series)",
+     "url": "https://learn.renaissancelabs.eu/films/",
+     "note": "12+ code-drawn animated films on frontier AI training, silicon, and European builders."
     }
    ],
-   "openness": "Code is published under permissive open-source licences (MIT) on GitHub, and atlas and dataset resources are released under CC BY 4.0. All six web platforms and educational films are freely accessible without paywalls.",
+   "openness": "Code is published under permissive open-source licences (MIT) on GitHub, and datasets and atlas records are released under open licences (CC BY 4.0) on Hugging Face. All six interactive platforms and educational films are freely accessible without paywalls.",
    "key_people": [
     {
      "name": "Birger Moëll",
@@ -43830,13 +44381,65 @@
    "contact_note": null,
    "sources": [
     "https://renaissancelabs.eu/",
+    "https://huggingface.co/RenaissanceLabsEU",
+    "https://github.com/RenaissanceLabs-EU",
     "https://labs.renaissancelabs.eu/",
     "https://learn.renaissancelabs.eu/",
     "https://math.renaissancelabs.eu/",
     "https://code.renaissancelabs.eu/",
-    "https://practice.renaissancelabs.eu/",
-    "https://self.renaissancelabs.eu/",
-    "https://github.com/RenaissanceLabs-EU"
+    "https://practice.renaissancelabs.eu/"
+   ],
+   "featured": true,
+   "showcase_title": "Six public platforms",
+   "showcase": [
+    {
+     "name": "Open Labs Atlas",
+     "url": "https://labs.renaissancelabs.eu/",
+     "image": "/assets/showcase/renaissance-labs/site-labs.jpg",
+     "badge": "Map & Directory",
+     "domain": "labs.renaissancelabs.eu",
+     "note": "World map and directory of independent AI labs releasing open weights, open code, and open data, with a profile for each."
+    },
+    {
+     "name": "Learn",
+     "url": "https://learn.renaissancelabs.eu/",
+     "image": "/assets/showcase/renaissance-labs/site-learn.jpg",
+     "badge": "Course & Films",
+     "domain": "learn.renaissancelabs.eu",
+     "note": "Free interactive lessons and code-drawn animated films on how frontier language models are trained."
+    },
+    {
+     "name": "Mathematics",
+     "url": "https://math.renaissancelabs.eu/",
+     "image": "/assets/showcase/renaissance-labs/site-math.jpg",
+     "badge": "Lean & Proofs",
+     "domain": "math.renaissancelabs.eu",
+     "note": "All of mathematics on one tile map, shaded by formalization progress and paired with Lean proving environments."
+    },
+    {
+     "name": "Code",
+     "url": "https://code.renaissancelabs.eu/",
+     "image": "/assets/showcase/renaissance-labs/site-code.jpg",
+     "badge": "Interactive Guide",
+     "domain": "code.renaissancelabs.eu",
+     "note": "What code is, from transistors up to runnable programs, and how to train models to understand and write it."
+    },
+    {
+     "name": "Practice",
+     "url": "https://practice.renaissancelabs.eu/",
+     "image": "/assets/showcase/renaissance-labs/site-practice.jpg",
+     "badge": "RL Environments",
+     "domain": "practice.renaissancelabs.eu",
+     "note": "Every field of human work mapped as a directory of open training and evaluation environments for AI models."
+    },
+    {
+     "name": "Self",
+     "url": "https://self.renaissancelabs.eu/",
+     "image": "/assets/showcase/renaissance-labs/site-self.jpg",
+     "badge": "Psychology",
+     "domain": "self.renaissancelabs.eu",
+     "note": "What a person is made of: 22 parts in six layers around seven core needs, with an interactive portrait."
+    }
    ],
    "confidence": "high",
    "region": "Europe",
@@ -43855,13 +44458,31 @@
      "n": 7,
      "sample": 7
     },
+    "data": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "CC BY 4.0",
+       "count": 4,
+       "cls": "permissive"
+      }
+     ],
+     "n": 4,
+     "sample": 4
+    },
     "as_of": "2026-11-29"
    },
    "fresh": {
     "last_activity": "2026-11-29",
     "days": 0,
     "status": "active",
-    "latest": null,
+    "latest": {
+     "name": "RenaissanceLabsEU/swedish-personas-v3",
+     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v3",
+     "date": "2026-11-28",
+     "kind": "dataset",
+     "days": 0
+    },
     "recent_repos_90d": 7,
     "latest_repo": {
      "name": "RenaissanceLabs-EU/labs-atlas",
@@ -43984,6 +44605,9 @@
     "https://huggingface.co/rinna",
     "https://rinna.co.jp/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Asia",
    "id": "rinna",
@@ -44191,6 +44815,9 @@
     "https://github.com/roboflow",
     "https://huggingface.co/Roboflow"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "roboflow",
@@ -44398,6 +45025,9 @@
     "https://huggingface.co/RWKV",
     "https://www.rwkv.com/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "rwkv",
@@ -44655,6 +45285,9 @@
     "https://huggingface.co/SakanaAI",
     "https://sakana.ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "sakana-ai",
@@ -44946,6 +45579,9 @@
     "https://github.com/SapienzaNLP",
     "https://arxiv.org/abs/2408.00103"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "sapienza-nlp",
@@ -45210,6 +45846,9 @@
     "https://huggingface.co/sarvamai",
     "https://www.sarvam.ai/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "sarvam-ai",
@@ -45456,6 +46095,9 @@
     "https://www.sesame.com",
     "https://huggingface.co/sesame"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "sesame",
@@ -45666,6 +46308,9 @@
     "https://huggingface.co/internlm",
     "https://chat.intern-ai.org.cn/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "shanghai-ai-laboratory",
@@ -45926,6 +46571,9 @@
     "https://huggingface.co/softcatala",
     "https://github.com/Softcatala"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "softcatala",
@@ -46206,6 +46854,9 @@
     "https://github.com/speakleash",
     "https://arxiv.org/abs/2410.18565"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "speakleash",
@@ -46422,6 +47073,9 @@
     "https://spraakbanken.gu.se",
     "https://github.com/spraakbanken"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "sprakbanken-text",
@@ -46598,6 +47252,9 @@
     "https://github.com/eth-sri",
     "https://arxiv.org/abs/2212.06094"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "sri-lab",
@@ -46829,6 +47486,9 @@
     "https://github.com/Stability-AI",
     "https://arxiv.org/abs/2403.03206"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "stability-ai",
@@ -47079,6 +47739,9 @@
     "https://crfm.stanford.edu",
     "https://github.com/stanford-crfm"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "stanford-crfm",
@@ -47375,6 +48038,9 @@
     "https://github.com/stanfordnlp",
     "https://huggingface.co/stanfordnlp"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "stanford-nlp-group",
@@ -47657,6 +48323,9 @@
     "https://huggingface.co/stepfun-ai",
     "https://www.stepfun.com/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "stepfun",
@@ -47887,6 +48556,9 @@
     "https://huggingface.co/stockmark",
     "https://stockmark.co.jp"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Asia",
    "id": "stockmark",
@@ -48160,6 +48832,9 @@
     "https://huggingface.co/tokyotech-llm",
     "https://swallow-llm.github.io/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "swallow-llm",
@@ -48437,6 +49112,9 @@
     "https://github.com/swapUniba",
     "https://arxiv.org/abs/2405.07101"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "swap-research-group",
@@ -48715,6 +49393,9 @@
     "https://github.com/swiss-ai",
     "https://arxiv.org/abs/2509.14233"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "swiss-ai-initiative",
@@ -48906,6 +49587,9 @@
     "https://huggingface.co/syvai",
     "https://github.com/syv-ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "syv-ai",
@@ -49035,6 +49719,9 @@
     "https://huggingface.co/taide",
     "https://taide.tw/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "taide",
@@ -49230,6 +49917,9 @@
     "http://takelab.fer.hr",
     "https://github.com/takelab"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "takelab",
@@ -49385,6 +50075,9 @@
     "https://taltech.ee",
     "https://huggingface.co/TalTechNLP"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "taltech-language-technology",
@@ -49641,6 +50334,9 @@
     "https://huggingface.co/tartuNLP",
     "https://github.com/TartuNLP"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "tartunlp",
@@ -49889,6 +50585,9 @@
     "https://tehiku.nz",
     "https://github.com/TeHikuMedia"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Oceania",
    "id": "te-hiku-media",
@@ -50109,6 +50808,9 @@
     "https://huggingface.co/tiiuae",
     "https://www.tii.ae/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Middle East",
    "id": "technology-innovation-institute",
@@ -50359,6 +51061,9 @@
     "https://huggingface.co/alan-turing-institute",
     "https://github.com/alan-turing-institute"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "the-alan-turing-institute",
@@ -50603,6 +51308,9 @@
     "https://huggingface.co/TildeAI",
     "https://github.com/tilde-nlp"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "tilde",
@@ -50827,6 +51535,9 @@
     "https://tngtech.com",
     "https://huggingface.co/tngtech"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "tng-technology-consulting",
@@ -51049,6 +51760,9 @@
     "https://huggingface.co/togethercomputer",
     "https://github.com/togethercomputer"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "together-ai",
@@ -51317,6 +52031,9 @@
     "https://github.com/TransluceAI",
     "https://huggingface.co/Transluce"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "transluce",
@@ -51568,6 +52285,9 @@
     "https://huggingface.co/trillionlabs",
     "https://trillionlabs.co"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "trillion-labs",
@@ -51817,6 +52537,9 @@
     "https://huggingface.co/turing-motors",
     "https://tur.ing/en"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Asia",
    "id": "turing-inc",
@@ -52122,6 +52845,9 @@
     "https://github.com/TurkuNLP",
     "https://arxiv.org/abs/1912.07076"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "turkunlp",
@@ -52382,6 +53108,9 @@
     "https://huggingface.co/ufal",
     "https://github.com/ufal"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Europe",
    "id": "fal",
@@ -52678,6 +53407,9 @@
     "https://github.com/UKPLab",
     "https://arxiv.org/abs/1908.10084"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "ukp-lab",
@@ -52920,6 +53652,9 @@
     "https://github.com/ultralytics",
     "https://huggingface.co/Ultralytics"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "ultralytics",
@@ -53117,6 +53852,9 @@
     "https://huggingface.co/unsloth",
     "https://github.com/unslothai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "unsloth",
@@ -53376,6 +54114,9 @@
     "https://huggingface.co/upstage",
     "https://upstage.ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "upstage",
@@ -53587,6 +54328,9 @@
     "https://vectorinstitute.ai",
     "https://github.com/VectorInstitute"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "vector-institute",
@@ -53769,6 +54513,9 @@
     "https://huggingface.co/airesearch",
     "https://airesearch.in.th/"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "vistec-depa-ai-research-institute-of-thailand",
@@ -54032,6 +54779,9 @@
     "https://github.com/ox-vgg",
     "https://arxiv.org/abs/1710.08092"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "visual-geometry-group",
@@ -54205,6 +54955,9 @@
     "https://github.com/vita-epfl",
     "https://arxiv.org/abs/2103.02440"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "vita",
@@ -54393,6 +55146,9 @@
     "https://github.com/voxel51",
     "https://huggingface.co/Voxel51"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "North America",
    "id": "voxel51",
@@ -54601,6 +55357,9 @@
     "https://huggingface.co/ytu-ce-cosmos",
     "https://huggingface.co/ytu-ce-cosmos"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "medium",
    "region": "Europe",
    "id": "ytu-cosmos-ai-research-group",
@@ -54854,6 +55613,9 @@
     "https://huggingface.co/zai-org",
     "https://z.ai"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "Asia",
    "id": "z-ai",
@@ -55111,6 +55873,9 @@
     "https://huggingface.co/Zyphra",
     "https://github.com/Zyphra"
    ],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
    "confidence": "high",
    "region": "North America",
    "id": "zyphra",

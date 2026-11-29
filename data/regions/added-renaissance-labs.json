@@ -3,6 +3,7 @@
   "id": "renaissance-labs",
   "name": "Renaissance Labs",
   "type": "startup",
+  "featured": true,
   "founded": 2026,
   "country": "Sweden",
   "city": "Sälja",
@@ -15,18 +16,68 @@
   "discord": "https://discord.gg/6JUezWZbAm",
   "linkedin": null,
   "contact_email": null,
-  "summary": "Renaissance Labs is an independent European AI lab based in Sälja, Sweden, founded by Birger Moëll. It trains sovereign European models and builds open-source datasets, reinforcement-learning environments, interactive educational sites, and animated films in the open.",
-  "tagline": "An independent European AI lab in Sälja, Sweden building sovereign open models, practice environments, educational sites, and films.",
+  "summary": "Renaissance Labs is an independent European AI lab based in Sälja, Sweden, founded by Birger Moëll. It trains sovereign European models and builds open-source datasets, reinforcement-learning environments, interactive educational platforms, and animated films in the open.",
+  "tagline": "An independent European AI lab in Sälja, Sweden building sovereign open models, RL environments, open datasets, educational platforms, and films.",
   "about": [
-   "Renaissance Labs is an independent European AI research lab based in Sälja, Sweden, founded by Birger Moëll. Its work pairs technical infrastructure for sovereign European AI—models trained on European data, languages, and compute—with public education and culture making the case that Europe can build again.",
-   "The lab maintains six public interactive web platforms: the Open Labs Atlas (labs.renaissancelabs.eu) mapping independent open-source AI labs worldwide; Learn (learn.renaissancelabs.eu), a free course and film series on how frontier language models are trained; Mathematics (math.renaissancelabs.eu), a map of mathematics paired with Lean formalization environments; Code (code.renaissancelabs.eu), an interactive guide from transistors up to code-understanding models; Practice (practice.renaissancelabs.eu), an index of open training environments across fields of human work; and Self (self.renaissancelabs.eu), an interactive model of human psychology.",
-   "Alongside its public sites, Renaissance Labs curates open dataset catalogues for Swedish and agentic post-training, develops Swedish open-data resources such as Swedish Personas, and publishes code, documentation, and animated technical films openly on GitHub, Hugging Face, and YouTube."
+   "Renaissance Labs is an independent European AI research lab based in Sälja, Sweden, founded by Birger Moëll. Its work pairs technical infrastructure for sovereign European AI—models, datasets, and reinforcement-learning environments built on European data and compute—with public education and films making the case that Europe can build again.",
+   "Everything is built in the open: six interactive web platforms spanning open-source AI labs, LLM training, Lean mathematics, code, practice environments, and human psychology; open datasets on Hugging Face for mathematical reasoning, RL environments, and Swedish personas; and permissive open-source repositories on GitHub."
   ],
   "mission": "Renaissance is a state of mind: helping people overcome the barriers within themselves through the transformative act of building, while developing sovereign open AI models and public knowledge in Europe.",
+  "showcase_title": "Six public platforms",
+  "showcase": [
+   {
+    "name": "Open Labs Atlas",
+    "url": "https://labs.renaissancelabs.eu/",
+    "image": "/assets/showcase/renaissance-labs/site-labs.jpg",
+    "badge": "Map & Directory",
+    "domain": "labs.renaissancelabs.eu",
+    "note": "World map and directory of independent AI labs releasing open weights, open code, and open data, with a profile for each."
+   },
+   {
+    "name": "Learn",
+    "url": "https://learn.renaissancelabs.eu/",
+    "image": "/assets/showcase/renaissance-labs/site-learn.jpg",
+    "badge": "Course & Films",
+    "domain": "learn.renaissancelabs.eu",
+    "note": "Free interactive lessons and code-drawn animated films on how frontier language models are trained."
+   },
+   {
+    "name": "Mathematics",
+    "url": "https://math.renaissancelabs.eu/",
+    "image": "/assets/showcase/renaissance-labs/site-math.jpg",
+    "badge": "Lean & Proofs",
+    "domain": "math.renaissancelabs.eu",
+    "note": "All of mathematics on one tile map, shaded by formalization progress and paired with Lean proving environments."
+   },
+   {
+    "name": "Code",
+    "url": "https://code.renaissancelabs.eu/",
+    "image": "/assets/showcase/renaissance-labs/site-code.jpg",
+    "badge": "Interactive Guide",
+    "domain": "code.renaissancelabs.eu",
+    "note": "What code is, from transistors up to runnable programs, and how to train models to understand and write it."
+   },
+   {
+    "name": "Practice",
+    "url": "https://practice.renaissancelabs.eu/",
+    "image": "/assets/showcase/renaissance-labs/site-practice.jpg",
+    "badge": "RL Environments",
+    "domain": "practice.renaissancelabs.eu",
+    "note": "Every field of human work mapped as a directory of open training and evaluation environments for AI models."
+   },
+   {
+    "name": "Self",
+    "url": "https://self.renaissancelabs.eu/",
+    "image": "/assets/showcase/renaissance-labs/site-self.jpg",
+    "badge": "Psychology",
+    "domain": "self.renaissancelabs.eu",
+    "note": "What a person is made of: 22 parts in six layers around seven core needs, with an interactive portrait."
+   }
+  ],
   "known_for": [
    "Open Labs Atlas — interactive world map and directory of independent open-source AI labs and researchers",
-   "Six open educational and environment platforms: Labs, Learn, Mathematics (Lean), Code, Practice, and Self",
-   "Open Swedish and European post-training dataset catalogues and synthetic persona resources",
+   "Six open interactive platforms: Labs, Learn, Mathematics (Lean), Code, Practice, and Self",
+   "Open Hugging Face datasets for mathematical RL, practice environments, and Swedish personas",
    "Code-drawn animated films explaining frontier model training, open models, silicon, agents, and European builders"
   ],
   "focus": [
@@ -49,8 +100,8 @@
     "year": 2026
    },
    {
-    "title": "Mathematics (Lean) and Practice environments",
-    "note": "Built math.renaissancelabs.eu mapping formalization in Lean and practice.renaissancelabs.eu indexing open environments across fields of human work.",
+    "title": "Mathematics (Lean) and Practice RL environments",
+    "note": "Built math.renaissancelabs.eu, practice.renaissancelabs.eu, and companion Hugging Face RL environment datasets (RenaissanceLabsEU/math and RenaissanceLabsEU/practice).",
     "year": 2026
    },
    {
@@ -59,8 +110,8 @@
     "year": 2026
    },
    {
-    "title": "European and Swedish post-training dataset catalogues",
-    "note": "Published open metadata catalogues covering 1,577 Swedish Hugging Face datasets and 18,765 agentic-trace datasets, alongside Swedish Personas (100,000 synthetic personas).",
+    "title": "Swedish Personas and post-training dataset catalogues",
+    "note": "Published Swedish Personas v2 and v3 on Hugging Face (100,000 synthetic personas grounded in open statistics) alongside open catalogues of 1,577 Swedish and 18,765 agentic-trace datasets.",
     "year": 2026
    }
   ],
@@ -88,41 +139,53 @@
   ],
   "hf_highlights": [
    {
-    "name": "RenaissanceLabsEU",
-    "url": "https://huggingface.co/RenaissanceLabsEU",
-    "kind": "org",
-    "note": "Renaissance Labs Hugging Face organisation for European open models and datasets."
+    "name": "RenaissanceLabsEU/math",
+    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/math",
+    "kind": "dataset",
+    "note": "Reinforcement-learning environment dataset focused on mathematical reasoning."
    },
    {
-    "name": "birgermoell/swedish-personas",
-    "url": "https://huggingface.co/datasets/birgermoell/swedish-personas",
+    "name": "RenaissanceLabsEU/practice",
+    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/practice",
     "kind": "dataset",
-    "note": "100,000 synthetic Swedish personas grounded in open statistics (CC BY 4.0)."
+    "note": "Open reinforcement-learning environment dataset spanning fields of human work."
+   },
+   {
+    "name": "RenaissanceLabsEU/swedish-personas-v3",
+    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v3",
+    "kind": "dataset",
+    "note": "100,000 synthetic Swedish personas with model-written text, work profiles, and local names."
+   },
+   {
+    "name": "RenaissanceLabsEU/swedish-personas-v2",
+    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v2",
+    "kind": "dataset",
+    "note": "Structured Swedish personas grounded in open statistics (SCB) for Swedish language models."
    }
   ],
   "notable_releases": [
    {
-    "name": "Open Labs Atlas",
-    "url": "https://labs.renaissancelabs.eu/",
-    "note": "World map and directory of independent open-source AI labs, licences, and people."
+    "name": "RenaissanceLabsEU/math",
+    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/math",
+    "note": "Open RL environment dataset for mathematical reasoning on Hugging Face."
    },
    {
-    "name": "Learn",
-    "url": "https://learn.renaissancelabs.eu/",
-    "note": "Free lessons and animated films on frontier LLM training and open models."
+    "name": "RenaissanceLabsEU/practice",
+    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/practice",
+    "note": "Open RL environment dataset backing practice.renaissancelabs.eu."
    },
    {
-    "name": "Mathematics",
-    "url": "https://math.renaissancelabs.eu/",
-    "note": "Interactive map of mathematics with Lean environments for formal theorem proving."
+    "name": "RenaissanceLabsEU/swedish-personas-v3",
+    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v3",
+    "note": "100,000 synthetic Swedish personas for Swedish post-training and evaluation."
    },
    {
-    "name": "Practice",
-    "url": "https://practice.renaissancelabs.eu/",
-    "note": "Directory of open environments across fields of human work for training models."
+    "name": "Renaissance 2.0 (Film series)",
+    "url": "https://learn.renaissancelabs.eu/films/",
+    "note": "12+ code-drawn animated films on frontier AI training, silicon, and European builders."
    }
   ],
-  "openness": "Code is published under permissive open-source licences (MIT) on GitHub, and atlas and dataset resources are released under CC BY 4.0. All six web platforms and educational films are freely accessible without paywalls.",
+  "openness": "Code is published under permissive open-source licences (MIT) on GitHub, and datasets and atlas records are released under open licences (CC BY 4.0) on Hugging Face. All six interactive platforms and educational films are freely accessible without paywalls.",
   "key_people": [
    {
     "name": "Birger Moëll",
@@ -134,13 +197,13 @@
   "discord_note": "Open community for researchers, engineers, artists, and builders contributing to Renaissance Labs.",
   "sources": [
    "https://renaissancelabs.eu/",
+   "https://huggingface.co/RenaissanceLabsEU",
+   "https://github.com/RenaissanceLabs-EU",
    "https://labs.renaissancelabs.eu/",
    "https://learn.renaissancelabs.eu/",
    "https://math.renaissancelabs.eu/",
    "https://code.renaissancelabs.eu/",
-   "https://practice.renaissancelabs.eu/",
-   "https://self.renaissancelabs.eu/",
-   "https://github.com/RenaissanceLabs-EU"
+   "https://practice.renaissancelabs.eu/"
   ],
   "confidence": "high"
  }
