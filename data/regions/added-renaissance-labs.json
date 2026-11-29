@@ -5,7 +5,7 @@
   "type": "startup",
   "founded": 2026,
   "country": "Sweden",
-  "city": "Tärnsjö",
+  "city": "Sälja",
   "lat": 60.2699,
   "lon": 16.9723,
   "website": "https://renaissancelabs.eu",
@@ -15,10 +15,10 @@
   "discord": "https://discord.gg/6JUezWZbAm",
   "linkedin": null,
   "contact_email": null,
-  "summary": "Renaissance Labs is an independent European AI lab based in Tärnsjö, Sweden, founded by Birger Moëll. It trains sovereign European models and builds open-source datasets, reinforcement-learning environments, interactive educational sites, and animated films in the open.",
-  "tagline": "An independent European AI lab in Tärnsjö, Sweden building sovereign open models, practice environments, educational sites, and films.",
+  "summary": "Renaissance Labs is an independent European AI lab based in Sälja, Sweden, founded by Birger Moëll. It trains sovereign European models and builds open-source datasets, reinforcement-learning environments, interactive educational sites, and animated films in the open.",
+  "tagline": "An independent European AI lab in Sälja, Sweden building sovereign open models, practice environments, educational sites, and films.",
   "about": [
-   "Renaissance Labs is an independent European AI research lab based at Sälja in Tärnsjö, Sweden, founded by Birger Moëll. Its work pairs technical infrastructure for sovereign European AI—models trained on European data, languages, and compute—with public education and culture making the case that Europe can build again.",
+   "Renaissance Labs is an independent European AI research lab based in Sälja, Sweden, founded by Birger Moëll. Its work pairs technical infrastructure for sovereign European AI—models trained on European data, languages, and compute—with public education and culture making the case that Europe can build again.",
    "The lab maintains six public interactive web platforms: the Open Labs Atlas (labs.renaissancelabs.eu) mapping independent open-source AI labs worldwide; Learn (learn.renaissancelabs.eu), a free course and film series on how frontier language models are trained; Mathematics (math.renaissancelabs.eu), a map of mathematics paired with Lean formalization environments; Code (code.renaissancelabs.eu), an interactive guide from transistors up to code-understanding models; Practice (practice.renaissancelabs.eu), an index of open training environments across fields of human work; and Self (self.renaissancelabs.eu), an interactive model of human psychology.",
    "Alongside its public sites, Renaissance Labs curates open dataset catalogues for Swedish and agentic post-training, develops Swedish open-data resources such as Swedish Personas, and publishes code, documentation, and animated technical films openly on GitHub, Hugging Face, and YouTube."
   ],
