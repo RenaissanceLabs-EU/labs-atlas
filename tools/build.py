@@ -6,13 +6,16 @@ Writes: data/labs.json, labs.csv, index.html, labs/<slug>/index.html, about/inde
         sitemap.xml, robots.txt, llms.txt, CNAME, _headers
 Everything user-visible is HTML-escaped; only http(s) URLs are emitted as links.
 """
-import csv, glob, html, json, math, os, re, sys, datetime, shutil
+import csv, glob, html, json, math, os, re, sys, datetime, shutil, unicodedata
 from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 DOMAIN = "labs.renaissancelabs.eu"
 SITE = "https://" + DOMAIN
+REPO_URL = "https://github.com/RenaissanceLabs-EU/labs-atlas"
+SUGGEST_URL = REPO_URL + "/issues/new?template=suggest-lab.yml"
+CORRECT_URL = REPO_URL + "/issues/new?template=correct-lab.yml"
 def _data_date():
     import collections as _c
     dates = _c.Counter()
@@ -72,6 +75,12 @@ def clean_email(e):
     if not e or not isinstance(e, str): return None
     e = e.strip()
     return e if re.fullmatch(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}", e) else None
+
+
+def sort_name_key(name):
+    s = unicodedata.normalize("NFKD", str(name or ""))
+    ascii_s = "".join(ch for ch in s if not unicodedata.combining(ch)).lower()
+    return (ascii_s, str(name or "").lower())
 
 
 def slug(s):
@@ -213,7 +222,7 @@ def load():
             s = f"{base}-{i}"; i += 1
         used.add(s)
         l["id"] = s
-    labs.sort(key=lambda l: l["name"].lower())
+    labs.sort(key=lambda l: sort_name_key(l["name"]))
     return labs, skipped
 
 
@@ -450,7 +459,7 @@ def head(title, desc, path, extra="", image_id="home", image_alt=None, body_clas
 <body{(' class="' + body_class + '"') if body_class else ""}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
-  <a class="brand" href="https://renaissancelabs.eu/"><img src="/assets/mark.png" alt="" width="28" height="28"><span>Renaissance Labs</span></a>
+  <a class="brand" href="https://renaissancelabs.eu/" aria-label="Renaissance Labs"><img src="/assets/mark.png" alt="" width="28" height="28"><span>Renaissance Labs</span></a>
   <nav aria-label="Main">
     <a href="/">Atlas</a>
     <a href="/map/">Full map</a>
@@ -472,9 +481,9 @@ def scripts():
 
 
 def foot():
-    return """<footer class="foot wrap">
+    return f"""<footer class="foot wrap">
   <p class="brand"><img src="/assets/mark.png" alt="" width="22" height="22"> Renaissance Labs · Open Labs Atlas · Made in Europe</p>
-  <p class="foot-links"><a href="/privacy/">Privacy policy</a><a href="/labs.csv">Download data (CSV)</a><a href="https://discord.gg/6JUezWZbAm">Suggest a lab on Discord</a><a href="https://huggingface.co/RenaissanceLabsEU">Hugging Face</a><a href="https://github.com/BirgerMoell/renaissancelabs.eu">GitHub</a></p>
+  <p class="foot-links"><a href="/privacy/">Privacy policy</a><a href="/labs.csv">Download data (CSV)</a><a href="{SUGGEST_URL}" target="_blank" rel="noopener">Suggest a lab</a><a href="https://discord.gg/6JUezWZbAm" target="_blank" rel="noopener">Discord</a><a href="https://huggingface.co/RenaissanceLabsEU" target="_blank" rel="noopener">Hugging Face</a><a href="{REPO_URL}" target="_blank" rel="noopener">GitHub</a></p>
 </footer>
 <script src="/assets/vendor/d3.min.js"></script>
 <script src="/assets/vendor/topojson-client.min.js"></script>
@@ -620,7 +629,7 @@ def lab_page(l, labs):
         add("contact", "Contact and community", f'<div class="notes">{notes}</div><div class="tiles">{"".join(tiles)}</div>')
 
     srcs = "".join(ext(s, esc(s)) for s in l["sources"])
-    add("sources", "Sources", f'<div class="srcs">{srcs}</div><p class="fine">Compiled from the lab\'s public pages, Hugging Face and GitHub. Last checked {TODAY}. Something wrong or out of date? Tell us on <a href="https://discord.gg/6JUezWZbAm">Discord</a>.</p>')
+    add("sources", "Sources", f'<div class="srcs">{srcs}</div><p class="fine">Compiled from the lab\'s public pages, Hugging Face and GitHub. Last checked {TODAY}. Something wrong or out of date? <a href="{CORRECT_URL}" target="_blank" rel="noopener">Open a GitHub issue</a> or tell us on <a href="https://discord.gg/6JUezWZbAm" target="_blank" rel="noopener">Discord</a>.</p>')
 
     toc_html = "".join(f'<a href="#{i}">{esc(t)}</a>' for i, t in toc)
     nearby = "".join(f'<a class="nb" href="/labs/{esc(o["id"])}/">{logo_html(o, "logo sm")}<span><b>{esc(o["name"])}</b><small>{esc(o["city"])}, {esc(o["country"])} · {int(hav(l, o)):,} km away</small></span></a>' for o in near)
@@ -711,7 +720,8 @@ def ago_span(iso, days=None):
 def fresh_dot(l):
     f = l.get("fresh")
     if not f: return ""
-    return f'<span class="fdot f-{f["status"]}" title="{FRESH_LABEL[f["status"]]}: last activity {esc(ago(f["days"]))}"></span>'
+    lbl = FRESH_LABEL[f["status"]]
+    return f'<span class="fbadge f-{f["status"]}" title="{lbl}: last public activity {esc(ago(f["days"]))}"><span class="fdot f-{f["status"]}" aria-hidden="true"></span>{lbl}</span>'
 
 
 def card(l):
@@ -735,18 +745,35 @@ def index_page(labs):
             foc[f.lower()] = foc.get(f.lower(), 0) + 1
     top_focus = [f for f, _ in sorted(foc.items(), key=lambda kv: (-kv[1], kv[0])) if foc[f] >= 3][:40]
     type_counts = {t: sum(1 for l in labs if l["type"] == t) for t in TYPES}
-    chips = '<button class="chip" data-type="all" aria-pressed="true">All</button>' + "".join(
-        f'<button class="chip" data-type="{t}" aria-pressed="false">{esc(TYPES[t])}</button>' for t in TYPES if type_counts[t])
+    chips = '<button type="button" class="chip" data-type="all" aria-pressed="true">All</button>' + "".join(
+        f'<button type="button" class="chip" data-type="{t}" aria-pressed="false">{esc(TYPES[t])}</button>' for t in TYPES if type_counts[t])
     ropts = '<option value="all">All regions</option>' + "".join(f'<option value="{esc(r)}">{esc(r)} ({sum(1 for l in labs if l["region"] == r)})</option>' for r in regions)
     fopts = '<option value="all">All focus areas</option>' + "".join(f'<option value="{esc(f)}">{esc(f)}</option>' for f in top_focus)
-    legend = "".join(f'<span><i style="background:{TYPE_COLOR[t]}"></i>{esc(TYPES[t])}</span>' for t in TYPES if type_counts[t])
-    cards = "".join(card(l) for l in labs)
+    legend = "".join(
+        f'<button type="button" class="leg-btn" data-type="{t}" aria-pressed="false"><i style="background:{TYPE_COLOR[t]}"></i>{esc(TYPES[t])}</button>'
+        for t in TYPES if type_counts[t])
+    region_pills = '<button type="button" class="rpill" data-region="all" aria-pressed="true">World</button>' + "".join(
+        f'<button type="button" class="rpill" data-region="{esc(r)}" aria-pressed="false">{esc(r)}</button>' for r in regions)
+    ordered_labs = sorted(labs, key=lambda l: (
+        l["fresh"]["days"] if (l.get("fresh") and l["fresh"].get("days") is not None) else 99999,
+        sort_name_key(l["name"]),
+    ))
+    cards = "".join(card(l) for l in ordered_labs)
     recent = sorted([l for l in labs if (l.get("fresh") or {}).get("latest") and (l["fresh"]["latest"].get("days") if l["fresh"]["latest"].get("days") is not None else 999) <= 60],
                     key=lambda l: l["fresh"]["latest"]["days"])[:10]
     rail = "".join(
         f'<div class="rcard"><a class="rhead" href="/labs/{esc(l["id"])}/">{logo_html(l, "logo sm")}<span><b>{esc(l["name"])}</b><small>{ago_span(l["fresh"]["latest"]["date"], l["fresh"]["latest"]["days"])}</small></span></a>'
-        f'{ext(l["fresh"]["latest"]["url"], esc(l["fresh"]["latest"]["name"].split("/")[-1]), "rname")}<small>{esc(l["fresh"]["latest"]["kind"].title())} on Hugging Face</small></div>' for l in recent)
-    recent_html = (f'<section class="wrap recent"><div class="rtitle"><h2>New from the labs</h2><p>Models and datasets published in the last 60 days.</p></div><div class="rail">{rail}</div></section>' if recent else "")
+        f'{ext(l["fresh"]["latest"]["url"], esc(l["fresh"]["latest"]["name"].split("/")[-1]), "rname")}'
+        f'<div class="rmeta"><span class="rkind rkind-{esc(l["fresh"]["latest"]["kind"])}">{esc(l["fresh"]["latest"]["kind"].title())}</span>'
+        f'{ext(l["fresh"]["latest"]["url"], "Hugging Face " + icon("arrow", 12), "rhf")}</div></div>' for l in recent)
+    recent_html = (
+        f'<section class="wrap recent" id="recent-section">'
+        f'<div class="rtitle"><div><h2>New from the labs</h2><p>Models and datasets published in the last 60 days.</p></div>'
+        f'<div class="rail-nav"><button type="button" class="rnav" id="rail-prev" aria-label="Scroll left" disabled>‹</button>'
+        f'<button type="button" class="rnav" id="rail-next" aria-label="Scroll right">›</button></div></div>'
+        f'<div class="rail-wrap"><div class="rail" id="rail">{rail}</div></div></section>'
+        if recent else ""
+    )
     n_active = sum(1 for l in labs if (l.get("fresh") or {}).get("status") == "active")
     title = "Open Labs Atlas · AI research around the world"
     desc = f"Explore {len(labs)} AI research teams in {countries} countries and the model weights, code, and datasets they publish."
@@ -763,30 +790,46 @@ def index_page(labs):
   </section>
   <div class="mapwrap">
     <div class="map" id="map">
+      <div class="map-regions" role="group" aria-label="Jump to region">{region_pills}</div>
       <div class="map-ui"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Reset view">⟲</button><a class="mbtn" href="/map/" title="Full-page map" aria-label="Open full-page map">⤢</a></div>
-      <div class="legend" aria-hidden="true">{legend}</div>
       <div class="hint" id="hint" aria-hidden="true">Hold Ctrl or ⌘ and scroll to zoom</div>
       <a class="tip" id="tip" href="#" role="tooltip" tabindex="-1"></a>
-      <div class="peek" id="peek" aria-live="polite"></div>
+    </div>
+    <div class="legend" role="group" aria-label="Filter by organisation type">{legend}</div>
+    <div class="peek" id="peek" aria-live="polite"></div>
+  </div>
+  <div class="toolbar">
+    <div class="wrap">
+      <div class="tb-main">
+        <div class="search"><input id="q" type="search" placeholder="Search labs, places, topics" aria-label="Search labs"></div>
+        <select class="sel" id="region" aria-label="Region">{ropts}</select>
+        <select class="sel" id="focus" aria-label="Focus area">{fopts}</select>
+        <details class="more-filters" id="more-filters">
+          <summary class="chip">Filters<span class="fcount" id="fcount" hidden>0</span></summary>
+          <div class="mf-pop">
+            <label><span>Activity</span><select class="sel" id="activity" aria-label="Activity"><option value="all">Any activity</option><option value="active">Active, last 90 days ({n_active})</option><option value="quiet">Quiet, under a year</option><option value="dormant">Dormant, over a year</option></select></label>
+            <label><span>Weights licence</span><select class="sel" id="weights" aria-label="Weights licence"><option value="all">Any weights licence</option><option value="open">Open weights</option><option value="mixed">Mixed licences</option><option value="restricted">Restricted licences</option></select></label>
+            <label><span>Sort by</span><select class="sel" id="sort" aria-label="Sort"><option value="recent" selected>Recently active</option><option value="name">A to Z</option></select></label>
+          </div>
+        </details>
+        <button class="chip" id="shuffle" type="button">Surprise me</button>
+        <button class="chip clear-btn" id="clear-filters" type="button" hidden>Clear filters</button>
+        <span class="count" id="count" aria-live="polite">{len(labs)} labs</span>
+      </div>
+      <div class="chips" role="group" aria-label="Type">{chips}</div>
     </div>
   </div>
   {recent_html}
-  <div class="toolbar">
-    <div class="wrap">
-      <div class="search"><input id="q" type="search" placeholder="Search labs, places, topics" aria-label="Search labs"></div>
-      <div class="chips" role="group" aria-label="Type">{chips}</div>
-      <select class="sel" id="region" aria-label="Region">{ropts}</select>
-      <select class="sel" id="focus" aria-label="Focus area">{fopts}</select>
-      <select class="sel" id="activity" aria-label="Activity"><option value="all">Any activity</option><option value="active">Active, last 90 days ({n_active})</option><option value="quiet">Quiet, under a year</option><option value="dormant">Dormant, over a year</option></select>
-      <select class="sel" id="weights" aria-label="Weights licence"><option value="all">Any weights licence</option><option value="open">Open weights</option><option value="mixed">Mixed licences</option><option value="restricted">Restricted licences</option></select>
-      <select class="sel" id="sort" aria-label="Sort"><option value="name">Sort: A to Z</option><option value="recent">Sort: recently active</option></select>
-      <button class="chip" id="shuffle" type="button">Surprise me</button>
-      <span class="count" id="count" aria-live="polite">{len(labs)} labs</span>
-    </div>
-  </div>
   <section class="list wrap">
     <div class="grid" id="grid">{cards}</div>
-    <p class="empty" id="empty" hidden>No labs match. Try fewer filters.</p>
+    <div class="empty" id="empty" hidden>
+      <p>No labs match your current filters.</p>
+      <div class="empty-actions">
+        <button class="btn small" id="empty-clear" type="button">Clear filters</button>
+        <a class="btn small ghost" href="{SUGGEST_URL}" target="_blank" rel="noopener">Suggest a lab on GitHub →</a>
+      </div>
+    </div>
+    <p class="suggest-bar">Missing an open-source AI lab? <a href="{SUGGEST_URL}" target="_blank" rel="noopener">Suggest a lab on GitHub →</a></p>
   </section>
 </main>
 """ + foot()
@@ -802,11 +845,13 @@ def map_page(labs):
             foc[f.lower()] = foc.get(f.lower(), 0) + 1
     top_focus = [f for f, _ in sorted(foc.items(), key=lambda kv: (-kv[1], kv[0])) if foc[f] >= 3][:40]
     type_counts = {t: sum(1 for l in labs if l["type"] == t) for t in TYPES}
-    chips = '<button class="chip" data-type="all" aria-pressed="true">All</button>' + "".join(
-        f'<button class="chip" data-type="{t}" aria-pressed="false">{esc(TYPES[t])}</button>' for t in TYPES if type_counts[t])
+    chips = '<button type="button" class="chip" data-type="all" aria-pressed="true">All</button>' + "".join(
+        f'<button type="button" class="chip" data-type="{t}" aria-pressed="false">{esc(TYPES[t])}</button>' for t in TYPES if type_counts[t])
     ropts = '<option value="all">All regions</option>' + "".join(f'<option value="{esc(r)}">{esc(r)} ({sum(1 for l in labs if l["region"] == r)})</option>' for r in regions)
     fopts = '<option value="all">All focus areas</option>' + "".join(f'<option value="{esc(f)}">{esc(f)}</option>' for f in top_focus)
-    legend = "".join(f'<span><i style="background:{TYPE_COLOR[t]}"></i>{esc(TYPES[t])}</span>' for t in TYPES if type_counts[t])
+    legend = "".join(
+        f'<button type="button" class="leg-btn" data-type="{t}" aria-pressed="false"><i style="background:{TYPE_COLOR[t]}"></i>{esc(TYPES[t])}</button>'
+        for t in TYPES if type_counts[t])
     desc = f"Full-page world map of {len(labs)} independent AI labs committed to open source. Search, filter and zoom to find labs near you."
     return head("Full map · Open Labs Atlas", desc, "/map/", body_class="fullmap") + f"""<main id="main">
   <div class="map full" id="map" data-full data-free-zoom>
@@ -816,11 +861,11 @@ def map_page(labs):
         <input id="q" type="search" placeholder="Search labs, places, topics" aria-label="Search labs">
         <div class="chips" role="group" aria-label="Type">{chips}</div>
         <div class="fm-row"><select class="sel" id="region" aria-label="Region">{ropts}</select><select class="sel" id="focus" aria-label="Focus area">{fopts}</select></div>
-        <div class="fm-row"><button class="chip" id="shuffle" type="button">Surprise me</button><a class="chip" href="/">List view</a></div>
+        <div class="fm-row"><button class="chip" id="shuffle" type="button">Surprise me</button><button class="chip clear-btn" id="clear-filters" type="button" hidden>Clear filters</button><a class="chip" href="/">List view</a></div>
       </div>
     </details>
     <div class="map-ui"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Reset view">⟲</button><a class="mbtn" href="/" title="Back to list" aria-label="Back to the list view">×</a></div>
-    <div class="legend" aria-hidden="true">{legend}</div>
+    <div class="legend" role="group" aria-label="Filter by organisation type">{legend}</div>
     <a class="tip" id="tip" href="#" role="tooltip" tabindex="-1"></a>
     <div class="peek" id="peek" aria-live="polite"></div>
   </div>
@@ -840,7 +885,7 @@ def about_page(labs):
     <h2>Contact details and people</h2>
     <p>We only show channels the lab publishes itself: its website, Hugging Face and GitHub organisations, social accounts, and an organisation email address when the lab prints one on its own site. People are listed by name and role only when the lab or their own public profile makes that information public. We do not list personal email addresses or phone numbers.</p>
     <h2>Corrections and additions</h2>
-    <p>Information changes quickly. If a lab is missing, wrong or out of date, tell us on <a href="https://discord.gg/6JUezWZbAm">Discord</a> or open an issue on <a href="https://github.com/BirgerMoell/renaissancelabs.eu">GitHub</a>. Labs and people can also ask to be removed. The full dataset is available as <a href="/labs.csv">CSV</a> and <a href="/data/labs.json">JSON</a>.</p>
+    <p>Information changes quickly. If a lab is missing, <a href="{SUGGEST_URL}" target="_blank" rel="noopener">suggest it on GitHub</a>; if something is wrong or out of date, <a href="{CORRECT_URL}" target="_blank" rel="noopener">report a correction</a> or tell us on <a href="https://discord.gg/6JUezWZbAm" target="_blank" rel="noopener">Discord</a>. Labs and people can also ask to be removed. The full dataset is available as <a href="/labs.csv">CSV</a> and <a href="/data/labs.json">JSON</a>.</p>
   </div>
 </main>
 """ + foot()

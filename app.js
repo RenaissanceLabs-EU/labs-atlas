@@ -131,7 +131,7 @@
     var full = host.hasAttribute('data-full'), free = host.hasAttribute('data-free-zoom');
     var width = 1000, height = 540;
     if (full) height = Math.max(300, Math.round(1000 * host.clientHeight / Math.max(1, host.clientWidth)));
-    var svg = el('svg', { viewBox: '0 0 ' + width + ' ' + height, role: 'img', 'aria-label': 'World map of independent open source AI labs' }, host);
+    var svg = el('svg', { viewBox: '0 0 ' + width + ' ' + height, preserveAspectRatio: 'xMidYMid meet', role: 'img', 'aria-label': 'World map of independent open source AI labs' }, host);
     var g = el('g', {}, svg);
     var proj = d3.geoNaturalEarth1().fitExtent([[8, 8], [width - 8, height - 8]], { type: 'Sphere' });
     var path = d3.geoPath(proj);
@@ -272,11 +272,78 @@
     var cardById = {}; cards.forEach(function (c) { cardById[c.dataset.id] = c; });
     var hay = {};
     labs.forEach(function (l) { hay[l.id] = [l.name, l.alias || '', l.city, l.country, l.region, l.summary, (l.focus || []).join(' '), TYPES[l.type] || ''].join(' ').toLowerCase(); });
-    var q = document.getElementById('q'), typeBtns = document.querySelectorAll('[data-type]'),
-      regionSel = document.getElementById('region'), focusSel = document.getElementById('focus'), countEl = document.getElementById('count');
-    var activitySel = document.getElementById('activity'), weightsSel = document.getElementById('weights'), sortSel = document.getElementById('sort');
-    var state = { q: '', type: 'all', region: 'all', focus: 'all', activity: 'all', weights: 'all' }, visible = {};
-    function apply() {
+    var q = document.getElementById('q'),
+      typeBtns = document.querySelectorAll('.chips [data-type]'),
+      legBtns = document.querySelectorAll('.legend [data-type]'),
+      regionPills = document.querySelectorAll('.map-regions [data-region]'),
+      regionSel = document.getElementById('region'),
+      focusSel = document.getElementById('focus'),
+      countEl = document.getElementById('count'),
+      activitySel = document.getElementById('activity'),
+      weightsSel = document.getElementById('weights'),
+      sortSel = document.getElementById('sort'),
+      clearBtn = document.getElementById('clear-filters'),
+      emptyClearBtn = document.getElementById('empty-clear'),
+      fcountEl = document.getElementById('fcount'),
+      moreFilters = document.getElementById('more-filters'),
+      recentSec = document.getElementById('recent-section');
+
+    var state = { q: '', type: 'all', region: 'all', focus: 'all', activity: 'all', weights: 'all', sort: sortSel ? sortSel.value : 'recent' };
+    var visible = {};
+
+    function setSelectIfValid(sel, val) {
+      if (!sel || !val) return false;
+      for (var i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].value === val) { sel.value = val; return true; }
+      }
+      return false;
+    }
+
+    function syncUI() {
+      if (q && q.value !== state.q) q.value = state.q;
+      typeBtns.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.type === state.type ? 'true' : 'false'); });
+      legBtns.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.type === state.type ? 'true' : 'false'); });
+      regionPills.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.region === state.region ? 'true' : 'false'); });
+      if (regionSel) regionSel.value = state.region;
+      if (focusSel) focusSel.value = state.focus;
+      if (activitySel) activitySel.value = state.activity;
+      if (weightsSel) weightsSel.value = state.weights;
+      if (sortSel) sortSel.value = state.sort;
+    }
+
+    function syncURL() {
+      if (!window.history || !window.history.replaceState) return;
+      var p = new URLSearchParams();
+      if (state.q.trim()) p.set('q', state.q.trim());
+      if (state.type !== 'all') p.set('type', state.type);
+      if (state.region !== 'all') p.set('region', state.region);
+      if (state.focus !== 'all') p.set('focus', state.focus);
+      if (state.activity !== 'all') p.set('activity', state.activity);
+      if (state.weights !== 'all') p.set('weights', state.weights);
+      if (state.sort && state.sort !== 'recent') p.set('sort', state.sort);
+      var qs = p.toString();
+      var next = location.pathname + (qs ? '?' + qs : '') + location.hash;
+      if (next !== location.pathname + location.search + location.hash) {
+        history.replaceState(null, '', next);
+      }
+    }
+
+    function applySort() {
+      var gridEl = document.getElementById('grid'); if (!gridEl) return;
+      var order = labs.slice();
+      if (state.sort === 'recent') {
+        order.sort(function (a, b) {
+          var x = a.fresh && a.fresh.days != null ? a.fresh.days : 99999;
+          var y = b.fresh && b.fresh.days != null ? b.fresh.days : 99999;
+          return x !== y ? x - y : a.name.localeCompare(b.name, undefined, { sensitivity: 'base' });
+        });
+      } else {
+        order.sort(function (a, b) { return a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }); });
+      }
+      order.forEach(function (l) { var c = cardById[l.id]; if (c) gridEl.appendChild(c); });
+    }
+
+    function apply(skipUrl) {
       var n = 0, term = state.q.trim().toLowerCase();
       labs.forEach(function (l) {
         var ok = (state.type === 'all' || l.type === state.type) &&
@@ -292,25 +359,63 @@
       });
       if (countEl) countEl.textContent = n + (n === 1 ? ' lab' : ' labs');
       var em = document.getElementById('empty'); if (em) em.hidden = n !== 0;
+      var hasActive = !!(term || state.type !== 'all' || state.region !== 'all' || state.focus !== 'all' || state.activity !== 'all' || state.weights !== 'all');
+      if (clearBtn) clearBtn.hidden = !hasActive;
+      if (recentSec) recentSec.hidden = hasActive;
+      if (fcountEl) {
+        var extra = (state.activity !== 'all' ? 1 : 0) + (state.weights !== 'all' ? 1 : 0) + (state.sort !== 'recent' ? 1 : 0);
+        fcountEl.textContent = String(extra);
+        fcountEl.hidden = extra === 0;
+      }
+      syncUI();
+      if (!skipUrl) syncURL();
     }
+
+    function clearAll() {
+      state.q = ''; state.type = 'all'; state.region = 'all'; state.focus = 'all';
+      state.activity = 'all'; state.weights = 'all'; state.sort = 'recent';
+      applySort();
+      apply();
+      reset();
+    }
+
+    function setType(t) {
+      state.type = t;
+      apply();
+    }
+
+    function setRegion(r) {
+      state.region = r;
+      apply();
+      focusRegion(r === 'all' ? null : r);
+    }
+
     if (q) q.addEventListener('input', function () { state.q = q.value; apply(); });
-    typeBtns.forEach(function (b) {
+    typeBtns.forEach(function (b) { b.addEventListener('click', function () { setType(b.dataset.type); }); });
+    legBtns.forEach(function (b) {
       b.addEventListener('click', function () {
-        state.type = b.dataset.type;
-        typeBtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-        apply();
+        setType(state.type === b.dataset.type ? 'all' : b.dataset.type);
       });
     });
-    if (regionSel) regionSel.addEventListener('change', function () { state.region = regionSel.value; apply(); focusRegion(state.region === 'all' ? null : state.region); });
+    regionPills.forEach(function (b) { b.addEventListener('click', function () { setRegion(b.dataset.region); }); });
+    if (regionSel) regionSel.addEventListener('change', function () { setRegion(regionSel.value); });
     if (focusSel) focusSel.addEventListener('change', function () { state.focus = focusSel.value; apply(); });
     if (activitySel) activitySel.addEventListener('change', function () { state.activity = activitySel.value; apply(); });
     if (weightsSel) weightsSel.addEventListener('change', function () { state.weights = weightsSel.value; apply(); });
-    if (sortSel) sortSel.addEventListener('change', function () {
-      var gridEl = document.getElementById('grid'); if (!gridEl) return;
-      var order = labs.slice();
-      if (sortSel.value === 'recent') order.sort(function (a, b) { var x = a.fresh ? a.fresh.days : 99999, y = b.fresh ? b.fresh.days : 99999; return x - y; });
-      order.forEach(function (l) { var c = cardById[l.id]; if (c) gridEl.appendChild(c); });
+    if (sortSel) sortSel.addEventListener('change', function () { state.sort = sortSel.value; applySort(); apply(); });
+    if (clearBtn) clearBtn.addEventListener('click', clearAll);
+    if (emptyClearBtn) emptyClearBtn.addEventListener('click', clearAll);
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        if (peek.classList.contains('show')) closePeek();
+        if (moreFilters && moreFilters.open) moreFilters.open = false;
+      }
     });
+    document.addEventListener('click', function (e) {
+      if (moreFilters && moreFilters.open && !moreFilters.contains(e.target)) moreFilters.open = false;
+    });
+
     cards.forEach(function (c) {
       c.addEventListener('mouseenter', function () { var o = pins[c.dataset.id]; if (o) o.node.classList.add('on'); });
       c.addEventListener('mouseleave', function () { var o = pins[c.dataset.id]; if (o && !peek.classList.contains('show')) o.node.classList.remove('on'); });
@@ -324,8 +429,38 @@
       select(l.id, true);
     });
     var fp = document.querySelector('.fm-panel'); if (fp && window.innerWidth < 760) fp.removeAttribute('open');
+
+    /* hydrate from URL query params */
+    var params = new URLSearchParams(location.search);
+    if (params.get('q')) state.q = params.get('q');
+    if (params.get('type') && TYPES[params.get('type')]) state.type = params.get('type');
+    if (params.get('region') && setSelectIfValid(regionSel, params.get('region'))) state.region = params.get('region');
+    if (params.get('focus') && setSelectIfValid(focusSel, params.get('focus'))) state.focus = params.get('focus');
+    if (params.get('activity') && setSelectIfValid(activitySel, params.get('activity'))) state.activity = params.get('activity');
+    if (params.get('weights') && setSelectIfValid(weightsSel, params.get('weights'))) state.weights = params.get('weights');
+    if (params.get('sort') && setSelectIfValid(sortSel, params.get('sort'))) state.sort = params.get('sort');
+
+    applySort();
+    apply(true);
     var hash = location.hash.replace('#', '');
     if (hash && pins[hash]) setTimeout(function () { select(hash, true); }, 300);
-    apply();
+    else if (state.region !== 'all') setTimeout(function () { focusRegion(state.region); }, 250);
   }
+
+  /* ---------- horizontal rail scroll controls ---------- */
+  (function () {
+    var rail = document.getElementById('rail');
+    var prev = document.getElementById('rail-prev');
+    var next = document.getElementById('rail-next');
+    if (!rail || !prev || !next) return;
+    function update() {
+      prev.disabled = rail.scrollLeft <= 4;
+      next.disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4;
+    }
+    prev.addEventListener('click', function () { rail.scrollBy({ left: -Math.max(280, rail.clientWidth * 0.8), behavior: 'smooth' }); });
+    next.addEventListener('click', function () { rail.scrollBy({ left: Math.max(280, rail.clientWidth * 0.8), behavior: 'smooth' }); });
+    rail.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
 })();

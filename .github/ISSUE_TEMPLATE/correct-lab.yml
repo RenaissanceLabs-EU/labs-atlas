@@ -1,0 +1,26 @@
+name: Correction or update
+description: Report outdated, incorrect, or missing details on an existing lab page, or request removal.
+title: "[Update] "
+labels: ["correction"]
+body:
+  - type: input
+    id: lab-url
+    attributes:
+      label: Lab name or Atlas page URL
+      placeholder: https://labs.renaissancelabs.eu/labs/...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be updated?
+      description: Describe the correction, updated link, or removal request.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source URL (optional)
+      description: Link to an official page confirming the update.
+    validations:
+      required: false

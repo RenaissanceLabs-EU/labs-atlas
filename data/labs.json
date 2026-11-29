@@ -2718,7 +2718,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-20",
-    "days": 7,
+    "days": 8,
     "status": "active",
     "latest": {
      "name": "alexandrainst/mmBERT-small-multi-wiki-qa-synthetic-hallucinations-with-ragtruth-uk",
@@ -4033,7 +4033,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-19",
-    "days": 8,
+    "days": 9,
     "status": "active",
     "latest": {
      "name": "arcinstitute/PIE_splits",
@@ -6288,7 +6288,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-16",
-    "days": 11,
+    "days": 12,
     "status": "active",
     "latest": {
      "name": "bigcode/autocodearena-v0",
@@ -7361,7 +7361,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 5,
+    "days": 6,
     "status": "active",
     "latest": {
      "name": "browser-use/bu-30b-a3b-preview",
@@ -9056,7 +9056,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 5,
+    "days": 6,
     "status": "active",
     "latest": {
      "name": "cais/hle-diamond",
@@ -9521,14 +9521,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-19",
-    "days": 8,
+    "days": 9,
     "status": "active",
     "latest": {
      "name": "chaidiscovery/chai-1",
      "url": "https://huggingface.co/chaidiscovery/chai-1",
      "date": "2024-11-27",
      "kind": "model",
-     "days": 730
+     "days": 731
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -12998,7 +12998,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-15",
-    "days": 12,
+    "days": 13,
     "status": "active",
     "latest": null,
     "recent_repos_90d": 1,
@@ -15822,7 +15822,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-19",
-    "days": 8,
+    "days": 9,
     "status": "active",
     "latest": null,
     "recent_repos_90d": 14,
@@ -17733,7 +17733,7 @@
    },
    "fresh": {
     "last_activity": "2026-10-22",
-    "days": 36,
+    "days": 37,
     "status": "active",
     "latest": {
      "name": "genmo/mochi-1-preview",
@@ -20626,7 +20626,7 @@
      "url": "https://huggingface.co/datasets/HooshvareLab/pn_summary",
      "date": "2022-03-02",
      "kind": "dataset",
-     "days": 1731
+     "days": 1732
     },
     "recent_repos_90d": 0,
     "latest_repo": {
@@ -25568,7 +25568,7 @@
      "url": "https://huggingface.co/datasets/lang-uk/perestoroha-ocr",
      "date": "2026-04-26",
      "kind": "dataset",
-     "days": 215
+     "days": 216
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -25746,14 +25746,14 @@
    },
    "fresh": {
     "last_activity": "2025-04-25",
-    "days": 582,
+    "days": 583,
     "status": "dormant",
     "latest": {
      "name": "language-and-voice-lab/talromur_e_loudnorm_xvector_finetune_fastspeech2",
      "url": "https://huggingface.co/language-and-voice-lab/talromur_e_loudnorm_xvector_finetune_fastspeech2",
      "date": "2024-03-22",
      "kind": "model",
-     "days": 980
+     "days": 981
     },
     "recent_repos_90d": null,
     "latest_repo": null
@@ -28533,7 +28533,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 5,
+    "days": 6,
     "status": "active",
     "latest": {
      "name": "LiquidAI/d1-Omni-2B-GGUF",
@@ -32531,7 +32531,7 @@
    },
    "fresh": {
     "last_activity": "2026-10-25",
-    "days": 33,
+    "days": 34,
     "status": "active",
     "latest": {
      "name": "moondream/clef-lora",
@@ -39867,7 +39867,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-01",
-    "days": 26,
+    "days": 27,
     "status": "active",
     "latest": {
      "name": "physical-intelligence/aloha_pen_uncap_diverse",
@@ -41401,7 +41401,7 @@
      "url": "https://huggingface.co/PrimeIntellect/DeepSeek-V4.1-Flash-bf16",
      "date": "2026-10-15",
      "kind": "model",
-     "days": 44
+     "days": 45
     },
     "recent_repos_90d": 14,
     "latest_repo": {
@@ -42930,7 +42930,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-21",
-    "days": 7,
+    "days": 8,
     "status": "active",
     "latest": {
      "name": "PrunaAI/P-Q-Image-2.1-Remove-Object-Comfy",
@@ -43680,7 +43680,7 @@
      "url": "https://huggingface.co/RekaAI/Reka-Inverse-Dynamics-Model",
      "date": "2026-10-01",
      "kind": "model",
-     "days": 58
+     "days": 59
     },
     "recent_repos_90d": 5,
     "latest_repo": {
@@ -46993,7 +46993,7 @@
      "url": "https://huggingface.co/datasets/stanford-crfm/arabic-enterprise",
      "date": "2026-04-20",
      "kind": "dataset",
-     "days": 221
+     "days": 222
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -50968,7 +50968,7 @@
      "url": "https://huggingface.co/togethercomputer/HybridAgent-14B-Agentic",
      "date": "2026-10-09",
      "kind": "model",
-     "days": 49
+     "days": 50
     },
     "recent_repos_90d": 26,
     "latest_repo": {
@@ -52046,6 +52046,293 @@
      "name": "htr-hiski-alignment",
      "url": "https://github.com/TurkuNLP/htr-hiski-alignment",
      "pushed": "2026-11-23T12:26:11Z"
+    }
+   }
+  },
+  {
+   "orig_id": "ufal",
+   "name": "ÚFAL",
+   "alias": "Charles University",
+   "full_name": "ÚFAL (Charles University)",
+   "type": "academic",
+   "founded": 1990,
+   "country": "Czechia",
+   "city": "Prague",
+   "lat": 50.0755,
+   "lon": 14.4378,
+   "website": "https://ufal.mff.cuni.cz",
+   "huggingface": "https://huggingface.co/ufal",
+   "github": "https://github.com/ufal",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": "ufal@ufal.mff.cuni.cz",
+   "summary": "Institute of Formal and Applied Linguistics at Charles University, a long-standing NLP lab behind UDPipe, MorphoDiTa and Czech language models.",
+   "tagline": "ÚFAL is Charles University's Institute of Formal and Applied Linguistics, behind UDPipe and Czech treebanks.",
+   "about": [
+    "ÚFAL was established in 1990 at the Faculty of Mathematics and Physics, continuing the Laboratory of Algebraic Linguistics active since the early 1960s.",
+    "It develops UDPipe, a trainable pipeline for tokenization, tagging, lemmatization and parsing under MPL 2.0, and the Prague Dependency Treebank family."
+   ],
+   "mission": "The institute advances computational linguistics and language resources.",
+   "notice": null,
+   "known_for": [
+    "UDPipe",
+    "Prague Dependency Treebank",
+    "Czech NLP"
+   ],
+   "focus": [
+    "NLP",
+    "Czech",
+    "parsing",
+    "machine translation"
+   ],
+   "contributions": [
+    {
+     "title": "Institute established",
+     "note": "ÚFAL founded.",
+     "year": "1990"
+    },
+    {
+     "title": "UDPipe",
+     "note": "Pipeline released.",
+     "year": "2016"
+    },
+    {
+     "title": "whisper_streaming",
+     "note": "Real-time streaming wrapper for Whisper transcription.",
+     "year": "2023"
+    }
+   ],
+   "github_highlights": [
+    {
+     "name": "whisper_streaming",
+     "url": "https://github.com/ufal/whisper_streaming",
+     "note": "Whisper realtime streaming for long speech-to-text transcription and translation (3,679 stars)"
+    },
+    {
+     "name": "SimulStreaming",
+     "url": "https://github.com/ufal/SimulStreaming",
+     "note": "Simultaneous streaming speech system (697 stars)"
+    },
+    {
+     "name": "udpipe",
+     "url": "https://github.com/ufal/udpipe",
+     "note": "Trainable pipeline for tokenising, tagging, lemmatising and parsing (426 stars)"
+    },
+    {
+     "name": "neuralmonkey",
+     "url": "https://github.com/ufal/neuralmonkey",
+     "note": "Sequence learning tool for NLP on TensorFlow (417 stars)"
+    }
+   ],
+   "hf_highlights": [
+    {
+     "name": "ufal/vit-historical-page",
+     "url": "https://huggingface.co/ufal/vit-historical-page",
+     "kind": "model",
+     "note": "Vision transformer for historical page classification."
+    },
+    {
+     "name": "ufal/robeczech-base",
+     "url": "https://huggingface.co/ufal/robeczech-base",
+     "kind": "model",
+     "note": "Czech RoBERTa model."
+    },
+    {
+     "name": "ufal/parczech4speech-segmented",
+     "url": "https://huggingface.co/datasets/ufal/parczech4speech-segmented",
+     "kind": "dataset",
+     "note": "Segmented Czech parliamentary speech data."
+    },
+    {
+     "name": "ufal/eleczech-lc-small",
+     "url": "https://huggingface.co/ufal/eleczech-lc-small",
+     "kind": "model",
+     "note": "Small Czech ELECTRA model."
+    }
+   ],
+   "papers": [
+    {
+     "title": "Turning Whisper into Real-Time Transcription System",
+     "url": "https://arxiv.org/abs/2307.14743",
+     "year": "2023"
+    },
+    {
+     "title": "RobeCzech: Czech RoBERTa, a monolingual contextualized language representation model",
+     "url": "https://arxiv.org/abs/2105.11314",
+     "year": "2021"
+    }
+   ],
+   "notable_releases": [
+    {
+     "name": "UDPipe",
+     "url": "https://github.com/ufal/udpipe",
+     "note": "Trainable pipeline for Universal Dependencies"
+    },
+    {
+     "name": "MorphoDiTa",
+     "url": "https://github.com/ufal/morphodita",
+     "note": "Morphological dictionary and tagger"
+    },
+    {
+     "name": "RobeCzech",
+     "url": "https://huggingface.co/ufal/robeczech-base",
+     "note": "Czech RoBERTa model"
+    }
+   ],
+   "openness": "Tools and models are public on GitHub and Hugging Face, mostly under MPL or MIT-style licences.",
+   "key_people": [
+    {
+     "name": "Jan Hajič",
+     "role": "Professor, Editor-in-Chief of the Prague Bulletin of Mathematical Linguistics",
+     "url": "https://ufal.mff.cuni.cz/~hajic",
+     "note": "Leads Charles University's group in Humane-AI-Net."
+    },
+    {
+     "name": "Ondřej Bojar",
+     "role": "Researcher in machine translation",
+     "url": "https://ufal.mff.cuni.cz/~bojar/publications",
+     "note": "Machine translation research."
+    }
+   ],
+   "discord_note": null,
+   "contact_note": "The institute's home page prints a general contact address and postal details.",
+   "sources": [
+    "https://ufal.mff.cuni.cz",
+    "https://huggingface.co/ufal",
+    "https://github.com/ufal"
+   ],
+   "confidence": "high",
+   "region": "Europe",
+   "id": "fal",
+   "mlat": 50.00622,
+   "mlon": 14.4378,
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Apache-2.0",
+       "count": 12,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-NC-SA 4.0",
+       "count": 7,
+       "cls": "restricted"
+      },
+      {
+       "name": "CC BY-NC 4.0",
+       "count": 2,
+       "cls": "restricted"
+      },
+      {
+       "name": "MIT",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "Llama 2",
+       "count": 2,
+       "cls": "restricted"
+      }
+     ],
+     "n": 40,
+     "sample": 25
+    },
+    "code": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "MIT",
+       "count": 4,
+       "cls": "permissive"
+      },
+      {
+       "name": "MPL-2.0",
+       "count": 4,
+       "cls": "copyleft"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 3,
+       "cls": "copyleft"
+      },
+      {
+       "name": "BSD-2-Clause",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "Custom licence",
+       "count": 1,
+       "cls": "restricted"
+      },
+      {
+       "name": "Not stated",
+       "count": 1,
+       "cls": "unstated"
+      }
+     ],
+     "n": 90,
+     "sample": 15
+    },
+    "data": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "MIT",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 2,
+       "cls": "copyleft"
+      },
+      {
+       "name": "CC BY 2.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-NC 4.0",
+       "count": 1,
+       "cls": "restricted"
+      },
+      {
+       "name": "CC",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 10,
+     "sample": 10
+    },
+    "as_of": "2026-11-23"
+   },
+   "fresh": {
+    "last_activity": "2026-11-23",
+    "days": 5,
+    "status": "active",
+    "latest": {
+     "name": "ufal/corpipe26-onestage-corefud1.4-xl-260702",
+     "url": "https://huggingface.co/ufal/corpipe26-onestage-corefud1.4-xl-260702",
+     "date": "2026-07-03",
+     "kind": "model",
+     "days": 148
+    },
+    "recent_repos_90d": 53,
+    "latest_repo": {
+     "name": "udpipe",
+     "url": "https://github.com/ufal/udpipe",
+     "pushed": "2026-11-23T14:35:13Z"
     }
    }
   },
@@ -54740,293 +55027,6 @@
      "name": "ZTTS2-Eval",
      "url": "https://github.com/Zyphra/ZTTS2-Eval",
      "pushed": "2026-11-21T08:57:49Z"
-    }
-   }
-  },
-  {
-   "orig_id": "ufal",
-   "name": "ÚFAL",
-   "alias": "Charles University",
-   "full_name": "ÚFAL (Charles University)",
-   "type": "academic",
-   "founded": 1990,
-   "country": "Czechia",
-   "city": "Prague",
-   "lat": 50.0755,
-   "lon": 14.4378,
-   "website": "https://ufal.mff.cuni.cz",
-   "huggingface": "https://huggingface.co/ufal",
-   "github": "https://github.com/ufal",
-   "x": null,
-   "discord": null,
-   "linkedin": null,
-   "contact_email": "ufal@ufal.mff.cuni.cz",
-   "summary": "Institute of Formal and Applied Linguistics at Charles University, a long-standing NLP lab behind UDPipe, MorphoDiTa and Czech language models.",
-   "tagline": "ÚFAL is Charles University's Institute of Formal and Applied Linguistics, behind UDPipe and Czech treebanks.",
-   "about": [
-    "ÚFAL was established in 1990 at the Faculty of Mathematics and Physics, continuing the Laboratory of Algebraic Linguistics active since the early 1960s.",
-    "It develops UDPipe, a trainable pipeline for tokenization, tagging, lemmatization and parsing under MPL 2.0, and the Prague Dependency Treebank family."
-   ],
-   "mission": "The institute advances computational linguistics and language resources.",
-   "notice": null,
-   "known_for": [
-    "UDPipe",
-    "Prague Dependency Treebank",
-    "Czech NLP"
-   ],
-   "focus": [
-    "NLP",
-    "Czech",
-    "parsing",
-    "machine translation"
-   ],
-   "contributions": [
-    {
-     "title": "Institute established",
-     "note": "ÚFAL founded.",
-     "year": "1990"
-    },
-    {
-     "title": "UDPipe",
-     "note": "Pipeline released.",
-     "year": "2016"
-    },
-    {
-     "title": "whisper_streaming",
-     "note": "Real-time streaming wrapper for Whisper transcription.",
-     "year": "2023"
-    }
-   ],
-   "github_highlights": [
-    {
-     "name": "whisper_streaming",
-     "url": "https://github.com/ufal/whisper_streaming",
-     "note": "Whisper realtime streaming for long speech-to-text transcription and translation (3,679 stars)"
-    },
-    {
-     "name": "SimulStreaming",
-     "url": "https://github.com/ufal/SimulStreaming",
-     "note": "Simultaneous streaming speech system (697 stars)"
-    },
-    {
-     "name": "udpipe",
-     "url": "https://github.com/ufal/udpipe",
-     "note": "Trainable pipeline for tokenising, tagging, lemmatising and parsing (426 stars)"
-    },
-    {
-     "name": "neuralmonkey",
-     "url": "https://github.com/ufal/neuralmonkey",
-     "note": "Sequence learning tool for NLP on TensorFlow (417 stars)"
-    }
-   ],
-   "hf_highlights": [
-    {
-     "name": "ufal/vit-historical-page",
-     "url": "https://huggingface.co/ufal/vit-historical-page",
-     "kind": "model",
-     "note": "Vision transformer for historical page classification."
-    },
-    {
-     "name": "ufal/robeczech-base",
-     "url": "https://huggingface.co/ufal/robeczech-base",
-     "kind": "model",
-     "note": "Czech RoBERTa model."
-    },
-    {
-     "name": "ufal/parczech4speech-segmented",
-     "url": "https://huggingface.co/datasets/ufal/parczech4speech-segmented",
-     "kind": "dataset",
-     "note": "Segmented Czech parliamentary speech data."
-    },
-    {
-     "name": "ufal/eleczech-lc-small",
-     "url": "https://huggingface.co/ufal/eleczech-lc-small",
-     "kind": "model",
-     "note": "Small Czech ELECTRA model."
-    }
-   ],
-   "papers": [
-    {
-     "title": "Turning Whisper into Real-Time Transcription System",
-     "url": "https://arxiv.org/abs/2307.14743",
-     "year": "2023"
-    },
-    {
-     "title": "RobeCzech: Czech RoBERTa, a monolingual contextualized language representation model",
-     "url": "https://arxiv.org/abs/2105.11314",
-     "year": "2021"
-    }
-   ],
-   "notable_releases": [
-    {
-     "name": "UDPipe",
-     "url": "https://github.com/ufal/udpipe",
-     "note": "Trainable pipeline for Universal Dependencies"
-    },
-    {
-     "name": "MorphoDiTa",
-     "url": "https://github.com/ufal/morphodita",
-     "note": "Morphological dictionary and tagger"
-    },
-    {
-     "name": "RobeCzech",
-     "url": "https://huggingface.co/ufal/robeczech-base",
-     "note": "Czech RoBERTa model"
-    }
-   ],
-   "openness": "Tools and models are public on GitHub and Hugging Face, mostly under MPL or MIT-style licences.",
-   "key_people": [
-    {
-     "name": "Jan Hajič",
-     "role": "Professor, Editor-in-Chief of the Prague Bulletin of Mathematical Linguistics",
-     "url": "https://ufal.mff.cuni.cz/~hajic",
-     "note": "Leads Charles University's group in Humane-AI-Net."
-    },
-    {
-     "name": "Ondřej Bojar",
-     "role": "Researcher in machine translation",
-     "url": "https://ufal.mff.cuni.cz/~bojar/publications",
-     "note": "Machine translation research."
-    }
-   ],
-   "discord_note": null,
-   "contact_note": "The institute's home page prints a general contact address and postal details.",
-   "sources": [
-    "https://ufal.mff.cuni.cz",
-    "https://huggingface.co/ufal",
-    "https://github.com/ufal"
-   ],
-   "confidence": "high",
-   "region": "Europe",
-   "id": "fal",
-   "mlat": 50.00622,
-   "mlon": 14.4378,
-   "logo": true,
-   "lic": {
-    "weights": {
-     "status": "mixed",
-     "chips": [
-      {
-       "name": "Apache-2.0",
-       "count": 12,
-       "cls": "permissive"
-      },
-      {
-       "name": "CC BY-NC-SA 4.0",
-       "count": 7,
-       "cls": "restricted"
-      },
-      {
-       "name": "CC BY-NC 4.0",
-       "count": 2,
-       "cls": "restricted"
-      },
-      {
-       "name": "MIT",
-       "count": 2,
-       "cls": "permissive"
-      },
-      {
-       "name": "Llama 2",
-       "count": 2,
-       "cls": "restricted"
-      }
-     ],
-     "n": 40,
-     "sample": 25
-    },
-    "code": {
-     "status": "open",
-     "chips": [
-      {
-       "name": "MIT",
-       "count": 4,
-       "cls": "permissive"
-      },
-      {
-       "name": "MPL-2.0",
-       "count": 4,
-       "cls": "copyleft"
-      },
-      {
-       "name": "CC BY-SA 4.0",
-       "count": 3,
-       "cls": "copyleft"
-      },
-      {
-       "name": "BSD-2-Clause",
-       "count": 2,
-       "cls": "permissive"
-      },
-      {
-       "name": "Custom licence",
-       "count": 1,
-       "cls": "restricted"
-      },
-      {
-       "name": "Not stated",
-       "count": 1,
-       "cls": "unstated"
-      }
-     ],
-     "n": 90,
-     "sample": 15
-    },
-    "data": {
-     "status": "open",
-     "chips": [
-      {
-       "name": "MIT",
-       "count": 2,
-       "cls": "permissive"
-      },
-      {
-       "name": "CC BY 4.0",
-       "count": 2,
-       "cls": "permissive"
-      },
-      {
-       "name": "CC BY-SA 4.0",
-       "count": 2,
-       "cls": "copyleft"
-      },
-      {
-       "name": "CC BY 2.0",
-       "count": 2,
-       "cls": "permissive"
-      },
-      {
-       "name": "CC BY-NC 4.0",
-       "count": 1,
-       "cls": "restricted"
-      },
-      {
-       "name": "CC",
-       "count": 1,
-       "cls": "restricted"
-      }
-     ],
-     "n": 10,
-     "sample": 10
-    },
-    "as_of": "2026-11-23"
-   },
-   "fresh": {
-    "last_activity": "2026-11-23",
-    "days": 5,
-    "status": "active",
-    "latest": {
-     "name": "ufal/corpipe26-onestage-corefud1.4-xl-260702",
-     "url": "https://huggingface.co/ufal/corpipe26-onestage-corefud1.4-xl-260702",
-     "date": "2026-07-03",
-     "kind": "model",
-     "days": 148
-    },
-    "recent_repos_90d": 53,
-    "latest_repo": {
-     "name": "udpipe",
-     "url": "https://github.com/ufal/udpipe",
-     "pushed": "2026-11-23T14:35:13Z"
     }
    }
   }

@@ -217,6 +217,7 @@
 - [Trillion Labs](https://labs.renaissancelabs.eu/labs/trillion-labs/): Trillion Labs is a Seoul startup that trains Korean and English foundation models from scratch and releases open weights.
 - [Turing Inc.](https://labs.renaissancelabs.eu/labs/turing-inc/): Turing is a Tokyo autonomous-driving company that releases the Heron vision-language models and datasets.
 - [TurkuNLP](https://labs.renaissancelabs.eu/labs/turkunlp/): TurkuNLP is the University of Turku's language technology group, known for FinBERT and, with Silo AI, the Poro and Viking models.
+- [ÚFAL](https://labs.renaissancelabs.eu/labs/fal/): ÚFAL is Charles University's Institute of Formal and Applied Linguistics, behind UDPipe and Czech treebanks.
 - [UKP Lab](https://labs.renaissancelabs.eu/labs/ukp-lab/): The Ubiquitous Knowledge Processing Lab at TU Darmstadt created Sentence-BERT and publishes open NLP tools.
 - [Ultralytics](https://labs.renaissancelabs.eu/labs/ultralytics/): Ultralytics develops the YOLO model family and ultralytics library, released under AGPL-3.0 with enterprise licensing.
 - [Unsloth](https://labs.renaissancelabs.eu/labs/unsloth/): Unsloth is an open-source project and company making LLM fine-tuning and reinforcement learning faster and lighter.
@@ -229,4 +230,3 @@
 - [YTU COSMOS AI Research Group](https://labs.renaissancelabs.eu/labs/ytu-cosmos-ai-research-group/): Yildiz Technical University's COSMOS group, publishing open Turkish language models.
 - [Z.ai](https://labs.renaissancelabs.eu/labs/z-ai/): Z.ai, formerly Zhipu AI, is a Tsinghua spinoff that releases the GLM models, including MIT-licensed open weights.
 - [Zyphra](https://labs.renaissancelabs.eu/labs/zyphra/): Zyphra is an AI lab in Palo Alto releasing open-weight models, including the ZAYA1-8B reasoning mixture-of-experts model.
-- [ÚFAL](https://labs.renaissancelabs.eu/labs/fal/): ÚFAL is Charles University's Institute of Formal and Applied Linguistics, behind UDPipe and Czech treebanks.

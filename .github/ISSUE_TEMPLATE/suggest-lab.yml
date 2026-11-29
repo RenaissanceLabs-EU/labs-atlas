@@ -1,0 +1,75 @@
+name: Suggest a lab
+description: Propose an independent AI research lab to add to the Open Labs Atlas.
+title: "[Lab] "
+labels: ["lab-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping expand the **Open Labs Atlas**!
+        A lab qualifies when it works on AI models, data, tooling, or infrastructure and has a public record of releasing open weights, open code, or open datasets.
+  - type: input
+    id: lab-name
+    attributes:
+      label: Lab name
+      placeholder: e.g. Kyutai, EleutherAI, Softcatala
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official website
+      placeholder: https://example.org
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: City and country
+      placeholder: e.g. Stockholm, Sweden
+    validations:
+      required: true
+  - type: dropdown
+    id: org-type
+    attributes:
+      label: Organisation type
+      options:
+        - Independent company
+        - Nonprofit
+        - Community collective
+        - Institute
+        - Academic lab
+        - Large company (open-release exception)
+    validations:
+      required: true
+  - type: textarea
+    id: open-links
+    attributes:
+      label: Hugging Face / GitHub links
+      description: Links to the lab's public Hugging Face organisation, GitHub organisation, or key open-source repositories.
+      placeholder: |
+        - Hugging Face: https://huggingface.co/...
+        - GitHub: https://github.com/...
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Short summary and focus areas
+      description: 1–3 sentences on what the lab builds, plus key focus areas (e.g. language models, speech, vision, datasets, evaluation).
+    validations:
+      required: true
+  - type: textarea
+    id: releases
+    attributes:
+      label: Notable open releases or papers (optional)
+      description: Flagship open-weight models, datasets, tools, or papers with links.
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional notes (optional)
+      description: Key people, founding year, or anything else helpful for verification.
+    validations:
+      required: false
