@@ -6,7 +6,7 @@ Writes: data/labs.json, labs.csv, index.html, labs/<slug>/index.html, about/inde
         sitemap.xml, robots.txt, llms.txt, CNAME, _headers
 Everything user-visible is HTML-escaped; only http(s) URLs are emitted as links.
 """
-import csv, glob, html, json, math, os, re, sys, datetime, shutil, unicodedata
+import csv, glob, hashlib, html, json, math, os, re, sys, datetime, shutil, unicodedata
 from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -437,6 +437,17 @@ def logo_html(l, cls="logo"):
     return f'<span class="{cls} mono" style="--h:{hue}" aria-hidden="true">{esc(monogram(l["name"]))}</span>'
 
 
+def asset_ver(relpath):
+    try:
+        return hashlib.sha1(open(os.path.join(ROOT, relpath), "rb").read()).hexdigest()[:8]
+    except Exception:
+        return "1"
+
+
+CSS_VER = asset_ver("styles.css")
+JS_VER = asset_ver("app.js")
+
+
 def head(title, desc, path, extra="", image_id="home", image_alt=None, body_class=""):
     url = SITE + path
     img = f"{SITE}/assets/og/{image_id}.jpg"
@@ -468,7 +479,7 @@ def head(title, desc, path, extra="", image_id="home", image_alt=None, body_clas
 <meta name="theme-color" content="#fdfaf3">
 <link rel="icon" href="/assets/favicon.png">
 <link rel="preload" href="/assets/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v={CSS_VER}">
 {extra}</head>
 <body{(' class="' + body_class + '"') if body_class else ""}>
 <a class="skip" href="#main">Skip to content</a>
@@ -486,9 +497,9 @@ def head(title, desc, path, extra="", image_id="home", image_alt=None, body_clas
 
 
 def scripts():
-    return """<script src="/assets/vendor/d3.min.js"></script>
+    return f"""<script src="/assets/vendor/d3.min.js"></script>
 <script src="/assets/vendor/topojson-client.min.js"></script>
-<script src="/app.js" defer></script>
+<script src="/app.js?v={JS_VER}" defer></script>
 </body>
 </html>
 """
@@ -501,7 +512,7 @@ def foot():
 </footer>
 <script src="/assets/vendor/d3.min.js"></script>
 <script src="/assets/vendor/topojson-client.min.js"></script>
-<script src="/app.js" defer></script>
+<script src="/app.js?v={JS_VER}" defer></script>
 </body>
 </html>
 """

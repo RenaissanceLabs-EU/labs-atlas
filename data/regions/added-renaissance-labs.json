@@ -16,11 +16,11 @@
   "discord": "https://discord.gg/6JUezWZbAm",
   "linkedin": null,
   "contact_email": null,
-  "summary": "Renaissance Labs is an independent European AI lab based in Sälja, Sweden, founded by Birger Moëll. It trains sovereign European models and builds open-source datasets, reinforcement-learning environments, interactive educational platforms, and animated films in the open.",
+  "summary": "Renaissance Labs is an independent European AI lab based in Sälja, Sweden, founded by Birger Moëll. It trains sovereign European models and builds open-source RL environments, Hugging Face Hub metadatasets, interactive educational platforms, and animated films in the open.",
   "tagline": "An independent European AI lab in Sälja, Sweden building sovereign open models, RL environments, open datasets, educational platforms, and films.",
   "about": [
-   "Renaissance Labs is an independent European AI research lab based in Sälja, Sweden, founded by Birger Moëll. Its work pairs technical infrastructure for sovereign European AI—models, datasets, and reinforcement-learning environments built on European data and compute—with public education and films making the case that Europe can build again.",
-   "Everything is built in the open: six interactive web platforms spanning open-source AI labs, LLM training, Lean mathematics, code, practice environments, and human psychology; open datasets on Hugging Face for mathematical reasoning, RL environments, and Swedish personas; and permissive open-source repositories on GitHub."
+   "Renaissance Labs is an independent European AI research lab based in Sälja, Sweden, founded by Birger Moëll. Its work pairs technical infrastructure for sovereign European AI—models, datasets, and verifiable reinforcement-learning environments—with public education and films making the case that Europe can build again.",
+   "Everything is built in the open: six interactive web platforms spanning open-source AI labs, LLM training, Lean mathematics, code, practice environments, and human psychology; four public datasets on Hugging Face covering Lean 4 theorem proving (972 tasks), multi-domain agent RL environments (2,376 tasks in English and Swedish), and complete metadata snapshots of over 3.2M Hugging Face models and 1.1M datasets; and permissive open-source repositories on GitHub."
   ],
   "mission": "Renaissance is a state of mind: helping people overcome the barriers within themselves through the transformative act of building, while developing sovereign open AI models and public knowledge in Europe.",
   "showcase_title": "Six public platforms",
@@ -77,8 +77,8 @@
   "known_for": [
    "Open Labs Atlas — interactive world map and directory of independent open-source AI labs and researchers",
    "Six open interactive platforms: Labs, Learn, Mathematics (Lean), Code, Practice, and Self",
-   "Open Hugging Face datasets for mathematical RL, practice environments, and Swedish personas",
-   "Code-drawn animated films explaining frontier model training, open models, silicon, agents, and European builders"
+   "Deterministic RL environment datasets on Hugging Face: Practice (22 environments, 2,376 tasks) and Lean Arena Math (9 environments, 972 Lean 4 tasks)",
+   "Full Hugging Face Hub metadatasets covering 3.27M public models and 1.15M public datasets under CC0 1.0"
   ],
   "focus": [
    "language models",
@@ -90,6 +90,16 @@
   ],
   "contributions": [
    {
+    "title": "Hugging Face Hub Metadatasets",
+    "note": "Published CC0-1.0 metadata tables covering 3,278,257 public models (hf-models-metadataset) and 1,151,565 public datasets (hf-metadataset) on the Hugging Face Hub.",
+    "year": 2026
+   },
+   {
+    "title": "Practice and Lean Arena RL environments",
+    "note": "Released RenaissanceLabsEU/practice (22 RL environments, 2,376 tasks in English and Swedish, MIT) and RenaissanceLabsEU/math (9 Lean 4 + Mathlib environments, 972 tasks, CC BY 4.0).",
+    "year": 2026
+   },
+   {
     "title": "Open Labs Atlas",
     "note": "Launched the interactive world map, per-lab openness/activity profiles, and researcher directory at labs.renaissancelabs.eu.",
     "year": 2026
@@ -100,18 +110,8 @@
     "year": 2026
    },
    {
-    "title": "Mathematics (Lean) and Practice RL environments",
-    "note": "Built math.renaissancelabs.eu, practice.renaissancelabs.eu, and companion Hugging Face RL environment datasets (RenaissanceLabsEU/math and RenaissanceLabsEU/practice).",
-    "year": 2026
-   },
-   {
     "title": "Code and Self interactive guides",
     "note": "Released code.renaissancelabs.eu (interactive code from transistors to LLMs) and self.renaissancelabs.eu (22-part human psychology model).",
-    "year": 2026
-   },
-   {
-    "title": "Swedish Personas and post-training dataset catalogues",
-    "note": "Published Swedish Personas v2 and v3 on Hugging Face (100,000 synthetic personas grounded in open statistics) alongside open catalogues of 1,577 Swedish and 18,765 agentic-trace datasets.",
     "year": 2026
    }
   ],
@@ -139,53 +139,53 @@
   ],
   "hf_highlights": [
    {
+    "name": "RenaissanceLabsEU/hf-models-metadataset",
+    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/hf-models-metadataset",
+    "kind": "dataset",
+    "note": "CC0-1.0 metadata for 3,278,257 public models across 661,215 users and organisations on the Hugging Face Hub."
+   },
+   {
+    "name": "RenaissanceLabsEU/hf-metadataset",
+    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/hf-metadataset",
+    "kind": "dataset",
+    "note": "CC0-1.0 metadata for 1,151,565 public datasets across 241,260 users and organisations on the Hugging Face Hub."
+   },
+   {
     "name": "RenaissanceLabsEU/math",
     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/math",
     "kind": "dataset",
-    "note": "Reinforcement-learning environment dataset focused on mathematical reasoning."
+    "note": "Lean Arena: 972 tasks across 9 RL environments for proving theorems in Lean 4 with Mathlib and deterministic verification (CC BY 4.0)."
    },
    {
     "name": "RenaissanceLabsEU/practice",
     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/practice",
     "kind": "dataset",
-    "note": "Open reinforcement-learning environment dataset spanning fields of human work."
-   },
-   {
-    "name": "RenaissanceLabsEU/swedish-personas-v3",
-    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v3",
-    "kind": "dataset",
-    "note": "100,000 synthetic Swedish personas with model-written text, work profiles, and local names."
-   },
-   {
-    "name": "RenaissanceLabsEU/swedish-personas-v2",
-    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v2",
-    "kind": "dataset",
-    "note": "Structured Swedish personas grounded in open statistics (SCB) for Swedish language models."
+    "note": "22 RL environments and 2,376 tasks (English & Swedish) across ISCED-F 2013 fields of human work with deterministic verification (MIT)."
    }
   ],
   "notable_releases": [
    {
+    "name": "hf-models-metadataset",
+    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/hf-models-metadataset",
+    "note": "CC0-1.0 metadata for 3.27M public models on the Hugging Face Hub."
+   },
+   {
+    "name": "hf-metadataset",
+    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/hf-metadataset",
+    "note": "CC0-1.0 metadata for 1.15M public datasets on the Hugging Face Hub."
+   },
+   {
     "name": "RenaissanceLabsEU/math",
     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/math",
-    "note": "Open RL environment dataset for mathematical reasoning on Hugging Face."
+    "note": "Lean Arena: 972 Lean 4 + Mathlib RL tasks across 9 environments (CC BY 4.0)."
    },
    {
     "name": "RenaissanceLabsEU/practice",
     "url": "https://huggingface.co/datasets/RenaissanceLabsEU/practice",
-    "note": "Open RL environment dataset backing practice.renaissancelabs.eu."
-   },
-   {
-    "name": "RenaissanceLabsEU/swedish-personas-v3",
-    "url": "https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v3",
-    "note": "100,000 synthetic Swedish personas for Swedish post-training and evaluation."
-   },
-   {
-    "name": "Renaissance 2.0 (Film series)",
-    "url": "https://learn.renaissancelabs.eu/films/",
-    "note": "12+ code-drawn animated films on frontier AI training, silicon, and European builders."
+    "note": "22 deterministic RL environments and 2,376 tasks in English and Swedish (MIT)."
    }
   ],
-  "openness": "Code is published under permissive open-source licences (MIT) on GitHub, and datasets and atlas records are released under open licences (CC BY 4.0) on Hugging Face. All six interactive platforms and educational films are freely accessible without paywalls.",
+  "openness": "Code is published under MIT on GitHub, and Hugging Face datasets are released under permissive licences (CC0 1.0, CC BY 4.0, and MIT). All six interactive platforms and educational films are freely accessible without paywalls.",
   "key_people": [
    {
     "name": "Birger Moëll",
