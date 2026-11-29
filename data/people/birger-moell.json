@@ -23,20 +23,6 @@
    "role": "Founder",
    "current": true,
    "since": 2026
-  },
-  {
-   "lab": "ai-sweden",
-   "org": "AI Sweden",
-   "role": "Senior Research Scientist (OpenEuroLLM)",
-   "current": true,
-   "since": 2026
-  },
-  {
-   "lab": null,
-   "org": "Eir Space",
-   "role": "Co-Founder",
-   "current": true,
-   "since": 2025
   }
  ],
  "independent": false,
