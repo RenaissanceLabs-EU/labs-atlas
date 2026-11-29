@@ -23,6 +23,20 @@
    "role": "Founder",
    "current": true,
    "since": 2026
+  },
+  {
+   "lab": null,
+   "org": "Eir Space",
+   "role": "Co-founder",
+   "current": true,
+   "since": 2025
+  },
+  {
+   "lab": null,
+   "org": "OpenEuroLLM",
+   "role": "Advisor",
+   "current": true,
+   "since": 2026
   }
  ],
  "independent": false,
