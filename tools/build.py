@@ -286,6 +286,10 @@ def load_people(labs):
             if used is not None and any((used.get(k) or "").lower() != (handles.get(k) or "").lower() for k in ("github", "huggingface", "openalex")):
                 act = {}  # handles changed since the data was fetched: do not show another account's activity
         p = {"id": pid, "name": s_or_none(r.get("name"), 80), "display": display, "kind": "handle" if r.get("kind") == "handle" else "person",
+             "founder": bool(r.get("founder")), "cv": clean_url(r.get("cv")), "quote": s_or_none(r.get("quote"), 300),
+             "journey": [j for j in (r.get("journey") or []) if isinstance(j, dict) and j.get("title")][:20],
+             "publications": [pub for pub in (r.get("publications") or []) if isinstance(pub, dict) and pub.get("title")][:20],
+             "films": [fm for fm in (r.get("films") or []) if isinstance(fm, dict) and fm.get("id") and fm.get("title")][:8],
              "handles": handles, "affiliations": aff, "independent": bool(r.get("independent")), "fame_basis": s_or_none(r.get("fame_basis"), 300),
              "bio": str(r["bio"]).strip()[:900], "known_for": [str(x).strip()[:140] for x in (r.get("known_for") or []) if str(x).strip()][:5],
              "sources": [u for u in (clean_url(s) for s in (r.get("bio_sources") or [])) if u][:8], "activity": act,
@@ -1015,12 +1019,64 @@ def person_page(p, labs_by_id):
     if h.get("scholar"): lk("paper", "Scholar", h["scholar"])
     if h.get("x"): lk("x", "X", f'https://x.com/{h["x"]}')
     lk("globe", "Website", h.get("website")); lk("linkedin", "LinkedIn", h.get("linkedin"))
+    if p.get("cv"): lk("paper", "CV (PDF)", p["cv"])
     sections = []
+    toc = []
     sents = p["bio"].split(". ")
     about_text = ". ".join(sents[1:]) if len(sents) > 1 else p["bio"]
-    sections.append(f'<section class="blk" id="about"><h2>About</h2><div class="prose-lg"><p>{esc(about_text)}</p></div>' + (f'<p class="fine" style="margin-top:14px">{esc(p["fame_basis"])}</p>' if p["independent"] and p["fame_basis"] else "") + '</section>')
+    quote_html = f'<blockquote class="mission"><span class="eyebrow">Guiding note</span><p>“{esc(p["quote"])}”</p></blockquote>' if p.get("quote") else ""
+    sections.append(f'<section class="blk" id="about"><h2>About</h2><div class="prose-lg"><p>{esc(about_text)}</p>{quote_html}</div>' + (f'<p class="fine" style="margin-top:14px">{esc(p["fame_basis"])}</p>' if p["independent"] and p["fame_basis"] else "") + '</section>')
+    toc.append(("about", "About"))
     if p["known_for"]:
         sections.append('<section class="blk" id="known-for"><h2>Known for</h2><ol class="famous">' + "".join(f'<li><span class="n">{i:02d}</span><p>{esc(k)}</p></li>' for i, k in enumerate(p["known_for"], 1)) + "</ol></section>")
+        toc.append(("known-for", "Known for"))
+    if p.get("journey"):
+        tlabels = {"ai": "AI & Engineering", "psych": "Psychology & Neuroscience", "lead": "Leadership & Awards"}
+        j_chips = '<button type="button" class="chip" data-jtrack="all" aria-pressed="true">All (' + str(len(p["journey"])) + ')</button>' + "".join(
+            f'<button type="button" class="chip" data-jtrack="{k}" aria-pressed="false">{esc(v)}</button>' for k, v in tlabels.items() if any(j.get("track") == k for j in p["journey"]))
+        j_items = ""
+        for j in p["journey"]:
+            tr = j.get("track") or "ai"
+            j_items += (f'<li data-track="{esc(tr)}"><span class="yr">{esc(j.get("year") or "")}</span>'
+                        f'<div><div class="j-top"><h3>{esc(j["title"])}</h3><span class="jtag j-{esc(tr)}">{esc(tlabels.get(tr, tr))}</span></div>'
+                        + (f'<small class="j-org">{esc(j["org"])}</small>' if j.get("org") else "")
+                        + (f'<p>{esc(j["note"])}</p>' if j.get("note") else "") + '</div></li>')
+        sections.append(f'<section class="blk" id="journey"><h2>Journey across two worlds</h2><div class="fbar" data-journey-bar><div class="chips" role="group" aria-label="Filter career track">{j_chips}</div><span class="count" id="jcount">{len(p["journey"])} milestones</span></div><ol class="timeline j-timeline" id="jlist">{j_items}</ol></section>')
+        toc.append(("journey", "Journey"))
+    if p.get("films"):
+        f0 = p["films"][0]
+        ftiles = "".join(
+            f'<button type="button" class="ftile" data-yt="{esc(fm["id"])}" data-title="{esc(fm["title"])}" data-dur="{esc(fm.get("duration") or "")}" data-note="{esc(fm.get("note") or "")}" aria-pressed="{"true" if i == 0 else "false"}">'
+            f'<img src="https://i.ytimg.com/vi/{esc(fm["id"])}/hqdefault.jpg" alt="" width="320" height="180" loading="lazy">'
+            f'<span><b>{esc(fm["title"])}</b><small>{esc(fm.get("duration") or "")}</small></span></button>'
+            for i, fm in enumerate(p["films"]))
+        sections.append(
+            f'<section class="blk" id="films"><h2>Films</h2>'
+            f'<div class="fstage" id="fstage" data-yt="{esc(f0["id"])}">'
+            f'<button type="button" class="fplay-wrap" id="fplay" aria-label="Play {esc(f0["title"])}">'
+            f'<img id="fthumb" src="https://i.ytimg.com/vi/{esc(f0["id"])}/hqdefault.jpg" alt="{esc(f0["title"])}" width="640" height="360">'
+            f'<span class="fplay-btn" aria-hidden="true">▶</span></button>'
+            f'<div class="fcap"><b id="ftitle">{esc(f0["title"])}</b> <span id="fdur">{esc(f0.get("duration") or "")}</span><p id="fnote">{esc(f0.get("note") or "")}</p></div>'
+            f'</div><div class="ftiles">{ftiles}</div></section>'
+        )
+        toc.append(("films", "Films"))
+    if p.get("publications"):
+        plabels = {"medical": "Medical LLMs", "speech": "Speech & Diagnostics", "psych": "Psychology & CBT"}
+        p_chips = '<button type="button" class="chip" data-ptopic="all" aria-pressed="true">All (' + str(len(p["publications"])) + ')</button>' + "".join(
+            f'<button type="button" class="chip" data-ptopic="{k}" aria-pressed="false">{esc(v)}</button>' for k, v in plabels.items() if any(pub.get("topic") == k for pub in p["publications"]))
+        p_lis = ""
+        for pub in p["publications"]:
+            tp = pub.get("topic") or "medical"
+            t_el = ext(pub["url"], esc(pub["title"]), "paper-title") if clean_url(pub.get("url")) else f'<span class="paper-title">{esc(pub["title"])}</span>'
+            hay_p = f'{pub["title"]} {pub.get("venue") or ""} {pub.get("year") or ""}'.lower()
+            p_lis += f'<li data-topic="{esc(tp)}" data-search="{esc(hay_p)}">{icon("paper", 20)}<div>{t_el}<small>{esc(pub.get("venue") or "")} · {esc(pub.get("year") or "")}</small></div></li>'
+        sections.append(
+            f'<section class="blk" id="publications"><h2>Selected publications</h2>'
+            f'<div class="fbar"><div class="chips" role="group" aria-label="Filter publications">{p_chips}</div>'
+            f'<input class="pfilter-in" id="pubq" type="search" placeholder="Filter papers..." aria-label="Filter publications"></div>'
+            f'<ul class="papers" id="publist">{p_lis}</ul></section>'
+        )
+        toc.append(("publications", "Publications"))
     act_html = ""
     if gh and gh.get("calendar") and gh["calendar"].get("weeks"):
         c = gh["calendar"]
@@ -1028,38 +1084,60 @@ def person_page(p, labs_by_id):
         langs = "".join(f'<span class="tag">{esc(x)}</span>' for x in gh.get("languages", []))
         act_html += f'<div class="act-card"><div class="act-head">{icon("github", 22)}<div><b>GitHub</b><small>{fmt(c["total"])} public contributions in the past year · {fmt(gh["followers"])} followers</small></div></div>{heatmap(c)}' + (f'<div class="tags" style="margin-top:14px">{langs}</div>' if langs else "") + (f'<ul class="mini-list">{repos}</ul>' if repos else "") + "</div>"
     if hf:
-        top = "".join(f'<li><div class="row-top">{ext(t["url"], esc(t["name"]), "row-name")}<span class="kind">{esc(t["kind"])}</span></div><p>{fmt(t.get("downloads"))} downloads · {fmt(t.get("likes"))} likes</p></li>' for t in hf.get("top", [])[:4])
+        top = "".join(f'<li><div class="row-top">{ext(t["url"], esc(t["name"]), "row-name")}<span class="kind">{esc(t["kind"])}</span></div><p>{fmt(t.get("downloads"))} downloads · {fmt(t.get("likes"))} likes</p></li>' for t in hf.get("top", [])[:5])
         act_html += f'<div class="act-card"><div class="act-head">{icon("hf", 22)}<div><b>Hugging Face</b><small>{fmt(hf.get("models"))} models · {fmt(hf.get("datasets"))} datasets · {fmt(hf.get("spaces"))} spaces · {fmt(hf.get("followers"))} followers</small></div></div>{bars(hf.get("created_by_year"), "Repositories created per year")}<p class="fine" style="margin-top:6px">Repositories created per year</p>' + (f'<ul class="mini-list">{top}</ul>' if top else "") + "</div>"
     if pp and pp.get("works"):
         tw = "".join(f'<li><div class="row-top">' + (ext(t["url"], esc(t["title"]), "row-name") if t.get("url") else f'<span class="row-name">{esc(t["title"])}</span>') + f'<span class="kind">{esc(t.get("year") or "")}</span></div><p>{fmt(t.get("cited_by"))} citations</p></li>' for t in pp.get("top_works", [])[:4] if t.get("title"))
         act_html += f'<div class="act-card"><div class="act-head">{icon("paper", 22)}<div><b>Research</b><small>{fmt(pp["works"])} works · {fmt(pp["cited_by"])} citations · h-index {pp.get("h_index") or "n/a"} (OpenAlex)</small></div></div>{bars(pp.get("works_by_year"), "Works per year")}<p class="fine" style="margin-top:6px">Works per year</p>' + (f'<ul class="mini-list">{tw}</ul>' if tw else "") + "</div>"
     if act_html:
         sections.append(f'<section class="blk" id="activity"><h2>Activity</h2><div class="acts">{act_html}</div><p class="fine">Public data only, fetched {esc(a.get("fetched") or "")}. GitHub counts cover public contributions; Hugging Face counts are repositories created; research data comes from OpenAlex.</p></section>')
+        toc.append(("activity", "Activity"))
     labs_html = ""
     rel = [x for x in p["affiliations"] if x["lab"] and x["lab"] in labs_by_id]
     if rel:
         labs_html = '<section class="blk" id="labs"><h2>Labs</h2><div class="nb-grid">' + "".join(
             f'<a class="nb" href="/labs/{esc(x["lab"])}/">{logo_html(labs_by_id[x["lab"]], "logo sm")}<span><b>{esc(labs_by_id[x["lab"]]["name"])}</b><small>{esc(x.get("role") or "")}{(" · since " + str(x["since"])) if x.get("since") else ""}</small></span></a>' for x in rel) + "</div></section>"
         sections.append(labs_html)
+        toc.append(("labs", "Labs"))
     srcs = "".join(ext(s, esc(s)) for s in p["sources"])
     sections.append(f'<section class="blk" id="sources"><h2>Sources</h2><div class="srcs">{srcs}</div><p class="fine">Compiled from public sources. Something wrong, or would you like this page changed or removed? Tell us on <a href="https://discord.gg/6JUezWZbAm">Discord</a> or open an issue on <a href="https://github.com/RenaissanceLabs-EU/labs-atlas/issues">GitHub</a> and we will act promptly.</p></section>')
-    toc = [("about", "About")] + ([("known-for", "Known for")] if p["known_for"] else []) + ([("activity", "Activity")] if act_html else []) + ([("labs", "Labs")] if rel else []) + [("sources", "Sources")]
+    toc.append(("sources", "Sources"))
     toc_html = "".join(f'<a href="#{i}">{esc(t)}</a>' for i, t in toc)
     ld = {"@context": "https://schema.org", "@type": "Person", "name": p["name"] or p["display"], "description": p["bio"][:300],
           "sameAs": [u for u in ([f'https://github.com/{h["github"]}'] if h.get("github") else []) + ([f'https://huggingface.co/{h["huggingface"]}'] if h.get("huggingface") else []) + [h.get("scholar"), h.get("website"), h.get("linkedin")] if u]}
     if primary and primary.get("org"): ld["jobTitle"] = primary.get("role") or None
     extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c") + "</script>\n"
     handle_line = f'<span class="handle">@{esc(h.get("github") or h.get("huggingface"))}</span>' if p["kind"] == "handle" and (h.get("github") or h.get("huggingface")) else ""
+    is_founder = bool(p.get("founder"))
+    hero_cls = "lab-hero person-hero founder-hero" if is_founder else "lab-hero person-hero"
+    founder_pill = '<span class="feat-pill">★ Founder · Renaissance Labs</span>' if is_founder else ""
+    orrery_svg = (
+        '<svg class="founder-orrery" viewBox="-260 -260 520 520" aria-hidden="true">'
+        '<circle class="or-r" r="120"/><circle class="or-r dash" r="170"/><circle class="or-r faint" r="220"/>'
+        '<g class="or-spin"><circle class="or-dot" cx="0" cy="-170" r="4"/><circle class="or-dot" cx="170" cy="0" r="3"/></g>'
+        '</svg>'
+    ) if is_founder else ""
+    fstats = ""
+    if is_founder:
+        st = []
+        if gh and gh.get("calendar"): st.append(("GitHub (12m)", f'{gh["calendar"]["total"]:,}'))
+        if hf and hf.get("models"): st.append(("HF models", str(hf["models"])))
+        if hf and hf.get("datasets"): st.append(("HF datasets", str(hf["datasets"])))
+        st.append(("Doctorate", "PhD AI · KTH"))
+        st.append(("Clinical", "Licensed Psychologist"))
+        fstats = '<div class="wrap"><dl class="stats-strip">' + "".join(f'<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>' for k, v in st) + '</dl></div>'
     return head(f'{p["display"]} · Open Labs Atlas', p["bio"][:200], f'/people/{p["id"]}/', extra) + f"""<main id="main">
-  <section class="lab-hero person-hero">
-    <div class="wrap" style="padding-top:clamp(28px,5vh,56px);padding-bottom:clamp(28px,5vh,48px)">
-      <p class="crumbs"><a href="/people/">People</a></p>
+  <section class="{hero_cls}">
+    {orrery_svg}
+    <div class="wrap" style="padding-top:clamp(28px,5vh,56px);padding-bottom:clamp(24px,4vh,40px);position:relative;z-index:1">
+      <p class="crumbs"><a href="/people/">People</a>{founder_pill}</p>
       <div class="id-row">{av}<p class="eyebrow">{" · ".join(sub) if sub else "Independent"}</p></div>
       <h1>{esc(p["display"])} {kind_badge}</h1>
       {handle_line}
       <p class="lede">{esc(p["bio"].split(". ")[0].rstrip(".") + ".")}</p>
       <div class="actions">{"".join(links)}</div>
     </div>
+    {fstats}
   </section>
   <div class="wrap lab-layout">
     <nav class="toc" aria-label="On this page"><span class="eyebrow">On this page</span>{toc_html}</nav>

@@ -463,4 +463,97 @@
     window.addEventListener('resize', update);
     update();
   })();
+
+  /* ---------- founder profile: interactive journey, publications, and film cinema ---------- */
+  (function () {
+    /* dual-track career timeline filter */
+    var jlist = document.getElementById('jlist');
+    var jbtns = document.querySelectorAll('[data-jtrack]');
+    var jcount = document.getElementById('jcount');
+    if (jlist && jbtns.length) {
+      var jitems = Array.prototype.slice.call(jlist.querySelectorAll('li'));
+      jbtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var tr = b.dataset.jtrack, n = 0;
+          jbtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+          jitems.forEach(function (li) {
+            var ok = tr === 'all' || li.dataset.track === tr;
+            li.hidden = !ok;
+            if (ok) n++;
+          });
+          if (jcount) jcount.textContent = n + (n === 1 ? ' milestone' : ' milestones');
+        });
+      });
+    }
+
+    /* publications topic + text filter */
+    var publist = document.getElementById('publist');
+    var pbtns = document.querySelectorAll('[data-ptopic]');
+    var pubq = document.getElementById('pubq');
+    if (publist && pbtns.length) {
+      var pitems = Array.prototype.slice.call(publist.querySelectorAll('li'));
+      var ptopic = 'all';
+      function applyPubs() {
+        var term = (pubq ? pubq.value : '').trim().toLowerCase();
+        pitems.forEach(function (li) {
+          var ok = (ptopic === 'all' || li.dataset.topic === ptopic) && (!term || (li.dataset.search || '').indexOf(term) > -1);
+          li.hidden = !ok;
+        });
+      }
+      pbtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          ptopic = b.dataset.ptopic;
+          pbtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+          applyPubs();
+        });
+      });
+      if (pubq) pubq.addEventListener('input', applyPubs);
+    }
+
+    /* interactive inline YouTube film stage */
+    var fstage = document.getElementById('fstage');
+    var fplay = document.getElementById('fplay');
+    var ftiles = document.querySelectorAll('.ftile');
+    if (fstage && fplay && ftiles.length) {
+      var ftitle = document.getElementById('ftitle');
+      var fdur = document.getElementById('fdur');
+      var fnote = document.getElementById('fnote');
+      function loadEmbed(yt, title) {
+        fplay.textContent = '';
+        var ifr = document.createElement('iframe');
+        ifr.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(yt) + '?autoplay=1&rel=0';
+        ifr.title = title || 'Renaissance Labs film';
+        ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        ifr.allowFullscreen = true;
+        fplay.appendChild(ifr);
+      }
+      function showPoster(yt, title) {
+        fplay.textContent = '';
+        var im = new Image();
+        im.id = 'fthumb';
+        im.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(yt) + '/hqdefault.jpg';
+        im.alt = title || '';
+        im.width = 640; im.height = 360;
+        var btn = h('span', 'fplay-btn', '▶');
+        btn.setAttribute('aria-hidden', 'true');
+        fplay.appendChild(im);
+        fplay.appendChild(btn);
+        fplay.setAttribute('aria-label', 'Play ' + (title || 'film'));
+      }
+      fplay.addEventListener('click', function () {
+        if (fplay.querySelector('iframe')) return;
+        loadEmbed(fstage.dataset.yt, ftitle ? ftitle.textContent : '');
+      });
+      ftiles.forEach(function (t) {
+        t.addEventListener('click', function () {
+          ftiles.forEach(function (x) { x.setAttribute('aria-pressed', x === t ? 'true' : 'false'); });
+          fstage.dataset.yt = t.dataset.yt;
+          if (ftitle) ftitle.textContent = t.dataset.title || '';
+          if (fdur) fdur.textContent = t.dataset.dur || '';
+          if (fnote) fnote.textContent = t.dataset.note || '';
+          showPoster(t.dataset.yt, t.dataset.title);
+        });
+      });
+    }
+  })();
 })();

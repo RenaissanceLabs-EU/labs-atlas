@@ -3,15 +3,18 @@
  "name": "Birger Moëll",
  "display": "Birger Moëll",
  "kind": "person",
+ "founder": true,
+ "cv": "https://birgermoell.com/cv%20birger%20moell%202026-03-16.pdf",
+ "quote": "Ignore everyone's attempts to teach you AI. AI is not the most important thing. Love is.",
  "handles": {
   "github": "BirgerMoell",
   "huggingface": "birgermoell",
-  "x": null,
+  "x": "moell_birger",
   "openalex": null,
   "orcid": null,
-  "scholar": null,
+  "scholar": "https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en",
   "website": "https://birgermoell.com",
-  "linkedin": null
+  "linkedin": "https://www.linkedin.com/in/birgermoell"
  },
  "affiliations": [
   {
@@ -20,22 +23,78 @@
    "role": "Founder",
    "current": true,
    "since": 2026
+  },
+  {
+   "lab": "ai-sweden",
+   "org": "AI Sweden",
+   "role": "Senior Research Scientist (OpenEuroLLM)",
+   "current": true,
+   "since": 2026
+  },
+  {
+   "lab": null,
+   "org": "Uppsala University",
+   "role": "Senior Lecturer in Computational Linguistics",
+   "current": true,
+   "since": 2026
+  },
+  {
+   "lab": null,
+   "org": "Eir Space",
+   "role": "Co-Founder",
+   "current": true,
+   "since": 2025
   }
  ],
  "independent": false,
  "fame_basis": null,
- "bio": "Birger Moëll is the founder of Renaissance Labs, a Swedish AI researcher, and a licensed psychologist. He completed his PhD at KTH Royal Institute of Technology (Division of Speech, Music and Hearing) on evaluating AI in the medical domain across speech and language, and worked as a Senior Research Scientist at AI Sweden on open European language models including OpenEuroLLM. At Renaissance Labs in Sälja, Sweden, he builds sovereign European open-source AI tools, datasets such as Swedish Personas, six public learning and environment platforms (Labs, Learn, Mathematics, Code, Practice, and Self), and animated films on frontier AI.",
+ "bio": "Birger Moëll is the founder of Renaissance Labs, a PhD in Artificial Intelligence from KTH Royal Institute of Technology, and a licensed clinical psychologist. His career bridges sovereign open-source AI, clinical psychology, speech diagnostics, and interactive education: he is a Senior Research Scientist at AI Sweden working on OpenEuroLLM, Senior Lecturer in Computational Linguistics at Uppsala University, and co-founder of Eir Space. Across GitHub (235+ repositories) and Hugging Face (110 models, 44 datasets), he has released Swedish and Nordic language models, deterministic RL environments, medical AI benchmarks, and six public learning platforms at Renaissance Labs in Sälja, Sweden.",
  "known_for": [
-  "Founder of Renaissance Labs and creator of the Open Labs Atlas",
-  "Open Swedish and European AI datasets and models (Swedish Personas, OpenEuroLLM)",
-  "Interactive AI education platforms (Learn, Mathematics/Lean, Code, Practice, Self) and animated films",
-  "PhD at KTH Royal Institute of Technology on clinical speech, language, and AI evaluation in medicine"
+  "Founder of Renaissance Labs (Sälja, Sweden) — six public platforms (Labs, Learn, Mathematics, Code, Practice, Self), RL environment datasets, and code-drawn animated films",
+  "PhD in AI from KTH (2025) on evaluating speech and language AI in the medical domain, plus the Swedish Medical LLM Benchmark (SMLB)",
+  "110 open models and 44 datasets on Hugging Face — from OpenEuroLLM, Ting-9B, and Sven-0.6B to Swedish Personas and MedQA reasoning traces",
+  "Licensed clinical psychologist (Socialstyrelsen) and co-founder of Eir Space, building privacy-first health AI and online CBT platforms"
+ ],
+ "journey": [
+  {"year": "2026", "track": "ai", "title": "Founder, Renaissance Labs", "org": "Sälja, Sweden", "note": "Independent European AI lab building sovereign open models, verifiable RL environments (Practice, Lean Arena), Hugging Face Hub metadatasets, six interactive web platforms, and animated films."},
+  {"year": "2026", "track": "ai", "title": "Senior Research Scientist", "org": "AI Sweden · OpenEuroLLM", "note": "Training sovereign open European large language models in the OpenEuroLLM initiative."},
+  {"year": "2026", "track": "ai", "title": "Senior Lecturer in Computational Linguistics", "org": "Uppsala University", "note": "Teaching Information Retrieval (5LN712) and Language Technology R&D; supervising MSc theses on LLMs, hallucinations, and medical/mathematical reasoning."},
+  {"year": "2025", "track": "psych", "title": "Co-Founder, Eir Space", "org": "Stockholm", "note": "Privacy-first health AI platform with 1177/BankID integration, 100% client-side GDPR-compliant processing, Health.md open standard, and evidence-based CBT modules."},
+  {"year": "2020–2025", "track": "ai", "title": "PhD in Artificial Intelligence", "org": "KTH Royal Institute of Technology (TMH)", "note": "Thesis: Evaluation of Artificial Intelligence in the Medical Domain: Speech, Language and Applications. Built multimodal dementia classifiers with Karolinska University Hospital, Nordic GPT/Whisper models, and medical LLM benchmarks; supervised 17 BSc/MSc theses."},
+  {"year": "2018–2025", "track": "lead", "title": "Board Member", "org": "Swedish AI Society", "note": "Served seven years on the board advancing AI research and community across Sweden; also Co-Chair of Volunteers for IJCAI-ECAI 2018 (~3,000 participants)."},
+  {"year": "2018–2020", "track": "ai", "title": "Senior Full-Stack Consultant & AI Research Engineer", "org": "Bankgirot · KTH · Ayond AB", "note": "Built production React/AWS systems and chatbots, led AI strategy, and bridged industry and academia at KTH."},
+  {"year": "2018", "track": "lead", "title": "Winner, Hack for Sweden & Founder, AI Week", "org": "Momentum-AI", "note": "Won Hack for Sweden 2018 with NLP + personality-test job matching; founded the 8-day AI Week seminar series and Castle AI talks (2017–2023)."},
+  {"year": "2017", "track": "psych", "title": "Brain-Computer Interface Researcher", "org": "Tufts University", "note": "Built portable fNIRS brain-sensor hardware and neural networks to detect default mode network activation."},
+  {"year": "2014–2016", "track": "psych", "title": "Licensed Clinical Psychologist", "org": "BUP Traumaenhet · Telefonplan Health Center · Moëll et al AB", "note": "Licensed by Socialstyrelsen (2015). Pediatric trauma therapy, adult CBT, and internet-administered CBT platforms with Karolinska Institutet."},
+  {"year": "2014–2018", "track": "lead", "title": "Elected Politician & Board of Innovation", "org": "Stockholm County Council", "note": "Served on the Board of Innovation for Stockholm County Council; previously Board of Directors at Folkuniversitetet (2008–2014) and Stockholm University Student Union (2007–2010)."},
+  {"year": "2011–2015", "track": "psych", "title": "Clinical Research Assistant", "org": "Karolinska Institutet · Stockholm University", "note": "Ran the world's first RCT of online CBT for adults with ADHD (published in Internet Interventions, 2015) and oversaw the world's largest online CBT depression trial."},
+  {"year": "2006–2013", "track": "psych", "title": "MSc in Psychology & Computer Science", "org": "Stockholm University", "note": "Studied Computer Science (2006–2007) followed by a Master of Science in Psychology (2008–2013) with CBT clinical certification."}
+ ],
+ "publications": [
+  {"year": 2025, "topic": "medical", "title": "Evaluation of Artificial Intelligence in the Medical Domain: Speech, Language and Applications", "venue": "PhD Thesis · KTH Royal Institute of Technology", "url": "https://www.kth.se/profile/bmoell/"},
+  {"year": 2025, "topic": "medical", "title": "Medical reasoning in LLMs: an in-depth analysis of DeepSeek R1", "venue": "Frontiers in Artificial Intelligence, 8", "url": "https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en"},
+  {"year": 2025, "topic": "medical", "title": "Swedish Medical LLM Benchmark (SMLB)", "venue": "Frontiers in Artificial Intelligence, 8", "url": "https://github.com/BirgerMoell/swedish-medical-benchmark"},
+  {"year": 2025, "topic": "psych", "title": "Journaling with large language models: a novel UX paradigm for AI-driven personal health management", "venue": "Frontiers in Artificial Intelligence, 8", "url": "https://github.com/BirgerMoell/health-journal"},
+  {"year": 2025, "topic": "medical", "title": "Harm reduction strategies for thoughtful use of large language models in the medical domain", "venue": "Journal of Medical Internet Research (JMIR), 27", "url": "https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en"},
+  {"year": 2025, "topic": "speech", "title": "Automatic Evaluation of the Pataka Test Using Machine Learning and Audio Signal Processing", "venue": "Acta Logopaedica, 2", "url": "https://github.com/BirgerMoell/pataka-test"},
+  {"year": 2025, "topic": "psych", "title": "High-Accuracy Prediction of Mental Health Scores Using BERT Embeddings Trained Solely on LLM-Generated Synthetic Clinical Descriptions", "venue": "Frontiers in Artificial Intelligence / Digital Health", "url": "https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en"},
+  {"year": 2024, "topic": "speech", "title": "CVPR 2024 — Mehta et al. (co-author)", "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)", "url": "https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en"},
+  {"year": 2022, "topic": "speech", "title": "Speech & Language Resources for Clinical Evaluation (Moëll et al.)", "venue": "LREC 2022", "url": "https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en"},
+  {"year": 2021, "topic": "speech", "title": "Multimodal capture of patient behaviour for improved detection of early dementia", "venue": "Frontiers in Computer Science, 3", "url": "https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en"},
+  {"year": 2015, "topic": "psych", "title": "Living SMART — randomized controlled trial of a guided online course for adults with ADHD", "venue": "Internet Interventions, 2(1), 24–31", "url": "https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en"}
+ ],
+ "films": [
+  {"id": "ULEemP3N8mQ", "title": "Renaissance 2.0", "duration": "4:06", "note": "A dome, a printing press, a lens, a cookie banner, and a kid in a workshop — every frame drawn by code."},
+  {"id": "mV6QO9TgeHg", "title": "What it takes to train a frontier model", "duration": "15:19", "note": "Data, scaling, hardware, failures, post-training, and cost in modern frontier runs."},
+  {"id": "YtMvZGddQXs", "title": "Inside the strongest open models", "duration": "13:46", "note": "Architectures and breakthroughs across the leading open-weight language models."},
+  {"id": "wRlQHi8fDAE", "title": "Where the silicon ends", "duration": "18:18", "note": "GPUs, memory bandwidth, interconnects, and the physical limits of AI compute."}
  ],
  "bio_sources": [
   "https://renaissancelabs.eu/",
-  "https://birgermoell.com",
+  "https://birgermoell.com/cv%20birger%20moell%202026-03-16.pdf",
   "https://github.com/BirgerMoell",
   "https://huggingface.co/birgermoell",
+  "https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en",
   "https://www.youtube.com/@birgermoell"
  ],
  "confidence": "high",
