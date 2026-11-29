@@ -33,13 +33,6 @@
   },
   {
    "lab": null,
-   "org": "Uppsala University",
-   "role": "Senior Lecturer in Computational Linguistics",
-   "current": true,
-   "since": 2026
-  },
-  {
-   "lab": null,
    "org": "Eir Space",
    "role": "Co-Founder",
    "current": true,
@@ -48,7 +41,7 @@
  ],
  "independent": false,
  "fame_basis": null,
- "bio": "Birger Moëll is the founder of Renaissance Labs, a PhD in Artificial Intelligence from KTH Royal Institute of Technology, and a licensed clinical psychologist. His career bridges sovereign open-source AI, clinical psychology, speech diagnostics, and interactive education: he is a Senior Research Scientist at AI Sweden working on OpenEuroLLM, Senior Lecturer in Computational Linguistics at Uppsala University, and co-founder of Eir Space. Across GitHub (235+ repositories) and Hugging Face (110 models, 44 datasets), he has released Swedish and Nordic language models, deterministic RL environments, medical AI benchmarks, and six public learning platforms at Renaissance Labs in Sälja, Sweden.",
+ "bio": "Birger Moëll is the founder of Renaissance Labs, a PhD in Artificial Intelligence from KTH Royal Institute of Technology, and a licensed clinical psychologist. His career bridges sovereign open-source AI, clinical psychology, speech diagnostics, and interactive education: he is a Senior Research Scientist at AI Sweden working on OpenEuroLLM, co-founder of Eir Space, and has taught Computational Linguistics as a Senior Lecturer at Uppsala University. Across GitHub (235+ repositories) and Hugging Face (110 models, 44 datasets), he has released Swedish and Nordic language models, deterministic RL environments, medical AI benchmarks, and six public learning platforms at Renaissance Labs in Sälja, Sweden.",
  "known_for": [
   "Founder of Renaissance Labs (Sälja, Sweden) — six public platforms (Labs, Learn, Mathematics, Code, Practice, Self), RL environment datasets, and code-drawn animated films",
   "PhD in AI from KTH (2025) on evaluating speech and language AI in the medical domain, plus the Swedish Medical LLM Benchmark (SMLB)",
@@ -58,7 +51,7 @@
  "journey": [
   {"year": "2026", "track": "ai", "title": "Founder, Renaissance Labs", "org": "Sälja, Sweden", "note": "Independent European AI lab building sovereign open models, verifiable RL environments (Practice, Lean Arena), Hugging Face Hub metadatasets, six interactive web platforms, and animated films."},
   {"year": "2026", "track": "ai", "title": "Senior Research Scientist", "org": "AI Sweden · OpenEuroLLM", "note": "Training sovereign open European large language models in the OpenEuroLLM initiative."},
-  {"year": "2026", "track": "ai", "title": "Senior Lecturer in Computational Linguistics", "org": "Uppsala University", "note": "Teaching Information Retrieval (5LN712) and Language Technology R&D; supervising MSc theses on LLMs, hallucinations, and medical/mathematical reasoning."},
+  {"year": "2026", "track": "ai", "title": "Senior Lecturer in Computational Linguistics", "org": "Uppsala University", "note": "Taught Information Retrieval (5LN712) and Language Technology R&D; supervised MSc theses on LLMs, hallucinations, and medical/mathematical reasoning."},
   {"year": "2025", "track": "psych", "title": "Co-Founder, Eir Space", "org": "Stockholm", "note": "Privacy-first health AI platform with 1177/BankID integration, 100% client-side GDPR-compliant processing, Health.md open standard, and evidence-based CBT modules."},
   {"year": "2020–2025", "track": "ai", "title": "PhD in Artificial Intelligence", "org": "KTH Royal Institute of Technology (TMH)", "note": "Thesis: Evaluation of Artificial Intelligence in the Medical Domain: Speech, Language and Applications. Built multimodal dementia classifiers with Karolinska University Hospital, Nordic GPT/Whisper models, and medical LLM benchmarks; supervised 17 BSc/MSc theses."},
   {"year": "2018–2025", "track": "lead", "title": "Board Member", "org": "Swedish AI Society", "note": "Served seven years on the board advancing AI research and community across Sweden; also Co-Chair of Volunteers for IJCAI-ECAI 2018 (~3,000 participants)."},
