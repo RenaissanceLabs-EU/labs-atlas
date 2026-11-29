@@ -70,6 +70,7 @@
 - [Essential AI](https://labs.renaissancelabs.eu/labs/essential-ai/): A San Francisco lab led by Ashish Vaswani that builds an open platform for AI and has released the Rnj-1 model and the Essential-Web dataset
 - [EuroLLM](https://labs.renaissancelabs.eu/labs/eurollm/): A series of open multilingual language models covering the 24 official EU languages, built by a European research and industry consortium.
 - [Explosion](https://labs.renaissancelabs.eu/labs/explosion/): A Berlin software company, founded by Matthew Honnibal and Ines Montani, that created the spaCy open-source NLP library and the Prodigy anno
+- [Fabryka AI](https://labs.renaissancelabs.eu/labs/fabryka-ai/): Independent Polish AI research lab in Warsaw building open-weight small language models, Polish datasets, and specialized decision models.
 - [FAR.AI](https://labs.renaissancelabs.eu/labs/far-ai/): A nonprofit AI security research organization that builds safety solutions, tests frontier models and convenes the field.
 - [fast.ai](https://labs.renaissancelabs.eu/labs/fast-ai/): A nonprofit research and education group, founded by Jeremy Howard and Rachel Thomas, behind the fastai library and free deep learning cours
 - [FBK Machine Translation Unit](https://labs.renaissancelabs.eu/labs/fbk-machine-translation-unit/): The machine translation group at Fondazione Bruno Kessler, publishing open speech and text translation datasets and software.

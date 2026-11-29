@@ -1,0 +1,106 @@
+[
+ {
+  "id": "fabryka-ai",
+  "name": "Fabryka AI",
+  "type": "startup",
+  "founded": 2025,
+  "country": "Poland",
+  "city": "Warsaw",
+  "lat": 52.237,
+  "lon": 21.0175,
+  "website": "https://fabryka.ai",
+  "huggingface": "https://huggingface.co/SlayerLab",
+  "github": null,
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "Independent Polish AI research lab in Warsaw training open-weight small language models from scratch, specialized decision models (Basal), and Polish pretraining corpora such as polish-dynaword.",
+  "tagline": "Independent Polish AI research lab in Warsaw building open-weight small language models, Polish datasets, and specialized decision models.",
+  "focus": [
+   "language models",
+   "Polish",
+   "small language models",
+   "decision models",
+   "datasets",
+   "evaluation"
+  ],
+  "notable_releases": [
+   {
+    "name": "polish-dynaword",
+    "url": "https://huggingface.co/datasets/SlayerLab/polish-dynaword",
+    "note": "Curated Polish pretraining corpus (29 likes, 3,356 downloads on Hugging Face)"
+   },
+   {
+    "name": "Slayer1B-1.09",
+    "url": "https://huggingface.co/SlayerLab/Slayer1B-1.09",
+    "note": "1B small language model trained from scratch with public training checkpoints"
+   },
+   {
+    "name": "Basal 2.0 Max",
+    "url": "https://fabryka.ai",
+    "note": "Specialized Polish decision model for classification, routing, scoring, and extraction"
+   }
+  ],
+  "openness": "Publishes open-weight small language models, intermediate checkpoints, Polish corpora (polish-dynaword, fabryka-track-polish-mix), and experiment notes openly on Hugging Face under SlayerLab and at fabryka.ai.",
+  "people_public": [
+   {
+    "name": "Kacper Wikieł",
+    "role": "Founder & Researcher"
+   },
+   {
+    "name": "Arkadiusz Słota",
+    "role": "Co-founder & Researcher"
+   }
+  ],
+  "sources": [
+   "https://fabryka.ai",
+   "https://huggingface.co/SlayerLab"
+  ],
+  "confidence": "high",
+  "contributions": [
+   {
+    "title": "From-scratch Polish small LLMs",
+    "note": "Trains 125M–1B Polish and bilingual models from scratch (Slayer1B, GoLLeM, Pollock) with intermediate checkpoints released openly."
+   },
+   {
+    "title": "Polish training corpora",
+    "note": "Curates and releases open Polish pretraining mixtures including polish-dynaword and hplt-v3-pl-cleaned."
+   },
+   {
+    "title": "Decision models & sovereign inference",
+    "note": "Builds specialized decision models (Basal series) for classification, routing, and extraction alongside localized OpenAI-compatible inference."
+   },
+   {
+    "title": "Open education & evaluation",
+    "note": "Runs the Polish 'LLM od zera' (LLM from scratch) educational initiative and evaluation benchmarks such as CodeSOTA."
+   }
+  ],
+  "hf_highlights": [
+   {
+    "name": "SlayerLab/polish-dynaword",
+    "url": "https://huggingface.co/datasets/SlayerLab/polish-dynaword",
+    "kind": "dataset",
+    "note": "Curated Polish corpus (29 likes, 3,356 downloads on the Hub)."
+   },
+   {
+    "name": "SlayerLab/Slayer1B-1.09",
+    "url": "https://huggingface.co/SlayerLab/Slayer1B-1.09",
+    "kind": "model",
+    "note": "1B small language model trained from scratch (6 likes on the Hub)."
+   },
+   {
+    "name": "SlayerLab/gollem-v4-250m-pl",
+    "url": "https://huggingface.co/SlayerLab/gollem-v4-250m-pl",
+    "kind": "model",
+    "note": "250M Polish small language model (4 likes on the Hub)."
+   },
+   {
+    "name": "SlayerLab/fabryka-track-polish-mix",
+    "url": "https://huggingface.co/datasets/SlayerLab/fabryka-track-polish-mix",
+    "kind": "dataset",
+    "note": "Polish training mixture published by the Fabryka AI team."
+   }
+  ]
+ }
+]
