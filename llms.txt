@@ -182,6 +182,7 @@
 - [pyannoteAI](https://labs.renaissancelabs.eu/labs/pyannoteai/): The creators of pyannote.audio, the open-source speaker diarization toolkit, now also offering hosted models through pyannoteAI.
 - [Qatar Computing Research Institute](https://labs.renaissancelabs.eu/labs/qatar-computing-research-institute/): Qatar's national computing research institute at HBKU, developer of Arabic language technology including the Fanar generative AI platform.
 - [Reka](https://labs.renaissancelabs.eu/labs/reka/): A multimodal AI company that releases selected open-weight models such as Reka Flash 3 and Reka Flash 3.1.
+- [Renaissance Labs](https://labs.renaissancelabs.eu/labs/renaissance-labs/): An independent European AI lab in Tärnsjö, Sweden building sovereign open models, practice environments, educational sites, and films.
 - [rinna](https://labs.renaissancelabs.eu/labs/rinna/): A Japanese generative AI company known for releasing pretrained Japanese GPT, BERT and speech models, including the Youri and Nekomata LLMs.
 - [Roboflow](https://labs.renaissancelabs.eu/labs/roboflow/): A computer vision platform company that open-sources Supervision, Inference, RF-DETR and the Universe dataset hub.
 - [RWKV](https://labs.renaissancelabs.eu/labs/rwkv/): An open-source community behind the RWKV recurrent language model architecture, hosted as a Linux Foundation AI & Data project.
