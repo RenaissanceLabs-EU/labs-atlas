@@ -43,7 +43,7 @@
    }
   ],
   "openness": "Publishes open-weight small language models, intermediate checkpoints, Polish corpora (polish-dynaword, fabryka-track-polish-mix), and experiment notes openly on Hugging Face under SlayerLab and at fabryka.ai.",
-  "people_public": [
+  "key_people": [
    {
     "name": "Kacper Wikieł",
     "role": "Founder & Researcher"
@@ -52,6 +52,10 @@
     "name": "Arkadiusz Słota",
     "role": "Co-founder & Researcher"
    }
+  ],
+  "people_public": [
+   "Kacper Wikieł",
+   "Arkadiusz Słota"
   ],
   "sources": [
    "https://fabryka.ai",

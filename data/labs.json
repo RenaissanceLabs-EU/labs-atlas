@@ -16850,14 +16850,14 @@
    "openness": "Publishes open-weight small language models, intermediate checkpoints, Polish corpora (polish-dynaword, fabryka-track-polish-mix), and experiment notes openly on Hugging Face under SlayerLab and at fabryka.ai.",
    "key_people": [
     {
-     "name": "{'name': 'Kacper Wikieł', 'role': 'Founder & Researcher'}",
-     "role": null,
+     "name": "Kacper Wikieł",
+     "role": "Founder & Researcher",
      "url": null,
      "note": null
     },
     {
-     "name": "{'name': 'Arkadiusz Słota', 'role': 'Co-founder & Researcher'}",
-     "role": null,
+     "name": "Arkadiusz Słota",
+     "role": "Co-founder & Researcher",
      "url": null,
      "note": null
     }
@@ -17686,7 +17686,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-19",
-    "days": 9,
+    "days": 10,
     "status": "active",
     "latest": null,
     "recent_repos_90d": 7,
@@ -44801,7 +44801,7 @@
      "url": "https://huggingface.co/rinna/qwen2.5-bakeneko-32b-instruct-v2-gptq-int4",
      "date": "2025-03-16",
      "kind": "model",
-     "days": 622
+     "days": 623
     },
     "recent_repos_90d": null,
     "latest_repo": null
