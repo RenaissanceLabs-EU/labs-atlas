@@ -493,6 +493,7 @@ def head(title, desc, path, extra="", image_id="home", image_alt=None, body_clas
     <a href="/">Atlas</a>
     <a href="/map/">Full map</a>
     <a href="/people/">People</a>
+    <a href="/community/">Community</a>
     <a href="/about/">About</a>
     <a href="https://renaissancelabs.eu/">Main site</a>
   </nav>
@@ -915,6 +916,153 @@ def map_page(labs):
 """ + scripts()
 
 
+def community_page(labs):
+    discord_labs = sorted(
+        [l for l in labs if l.get("discord")],
+        key=lambda l: (0 if l["id"] == "renaissance-labs" else 1, l["name"].lower()),
+    )
+    other_comm = sorted(
+        [
+            l for l in labs
+            if not l.get("discord")
+            and (
+                any(
+                    w in (l.get("contact_note") or "").lower()
+                    for w in ("slack", "matrix", "zulip", "forum", "discourse", "telegram", "mailing", "element", "discussions", "github issues", "hugging face")
+                )
+            )
+        ],
+        key=lambda l: l["name"].lower(),
+    )
+    with_gh_or_hf = sum(1 for l in labs if l.get("github") or l.get("huggingface"))
+
+    def discord_card(l):
+        loc = ", ".join(x for x in (l.get("city"), l.get("country")) if x)
+        note = l.get("discord_note") or l.get("tagline") or l.get("summary") or ""
+        extras = []
+        if l.get("huggingface"):
+            extras.append(f'<a class="comm-mini" href="{esc(l["huggingface"])}" target="_blank" rel="noopener">Hugging Face ↗</a>')
+        if l.get("github"):
+            extras.append(f'<a class="comm-mini" href="{esc(l["github"])}" target="_blank" rel="noopener">GitHub ↗</a>')
+        extra_html = "".join(extras)
+        return (
+            f'<article class="comm-card">'
+            f'<div class="comm-head">'
+            f'<a class="comm-lab" href="/labs/{l["id"]}/">{logo_html(l, "sm")}'
+            f'<div><h3>{esc(l["name"])}</h3><small>{esc(loc)} · {esc(str(l.get("type") or "").replace("_", " ").replace("-", " ").title())}</small></div></a>'
+            f'</div>'
+            f'<p class="comm-note">{esc(note[:220])}</p>'
+            f'<div class="comm-actions">'
+            f'<a class="comm-join" href="{esc(l["discord"])}" target="_blank" rel="noopener">Join Discord ↗</a>'
+            f'{extra_html}'
+            f'</div>'
+            f'</article>'
+        )
+
+    def other_row(l):
+        loc = ", ".join(x for x in (l.get("city"), l.get("country")) if x)
+        note = l.get("contact_note") or l.get("summary") or ""
+        links = []
+        if l.get("github"):
+            links.append(f'<a href="{esc(l["github"])}" target="_blank" rel="noopener">GitHub ↗</a>')
+        if l.get("huggingface"):
+            links.append(f'<a href="{esc(l["huggingface"])}" target="_blank" rel="noopener">Hugging Face ↗</a>')
+        if l.get("website"):
+            links.append(f'<a href="{esc(l["website"])}" target="_blank" rel="noopener">Website ↗</a>')
+        return (
+            f'<tr>'
+            f'<td><a href="/labs/{l["id"]}/"><b>{esc(l["name"])}</b></a><br><small>{esc(loc)}</small></td>'
+            f'<td>{esc(note[:200])}</td>'
+            f'<td class="comm-links">{" · ".join(links)}</td>'
+            f'</tr>'
+        )
+
+    style = """<style>
+.comm-wrap{padding:32px 0 64px}
+.comm-stats{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0 28px}
+.comm-stat{background:rgba(154,122,72,.08);border:1px solid rgba(28,26,23,.12);border-radius:10px;padding:12px 18px;min-width:170px}
+.comm-stat b{display:block;font-family:var(--serif,Fraunces,Georgia,serif);font-size:1.65rem;line-height:1.1}
+.comm-stat small{color:var(--muted,#6b6357);font-size:.84rem}
+.comm-how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:16px 0 38px}
+.comm-how-card{background:rgba(255,255,255,.55);border:1px solid rgba(28,26,23,.11);border-radius:12px;padding:18px 20px}
+.comm-how-card h3{margin:0 0 8px;font-size:1.05rem}
+.comm-how-card p{margin:0;color:var(--muted,#575046);font-size:.92rem;line-height:1.55}
+.comm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin:18px 0 42px}
+.comm-card{background:rgba(255,255,255,.65);border:1px solid rgba(28,26,23,.12);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:12px}
+.comm-lab{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.comm-lab h3{margin:0;font-size:1.05rem;line-height:1.25}
+.comm-lab small{color:var(--muted,#6b6357);font-size:.82rem}
+.comm-note{margin:0;font-size:.9rem;line-height:1.5;color:#3d372f;flex:1}
+.comm-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:4px}
+.comm-join{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:#1f6f43;color:#fdfaf3;text-decoration:none;font-size:.84rem;font-weight:600}
+.comm-join:hover{background:#185835}
+.comm-mini{display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;border:1px solid rgba(28,26,23,.18);color:inherit;text-decoration:none;font-size:.8rem}
+.comm-mini:hover{border-color:#9a7a48}
+.comm-table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.92rem}
+.comm-table th,.comm-table td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(28,26,23,.1);vertical-align:top}
+.comm-table th{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted,#6b6357)}
+.comm-links a{white-space:nowrap}
+</style>"""
+
+    return (
+        head(
+            "Open AI Lab Communities & Discord Directory · Renaissance Labs",
+            f"Directory of {len(discord_labs)} independent open AI labs with public Discord servers and open community platforms, plus how each community works.",
+            "/community/",
+            extra=style,
+        )
+        + f"""<main id="main" class="wrap comm-wrap">
+  <p class="eyebrow">Community directory</p>
+  <h1>Where open AI labs gather.</h1>
+  <p class="lede" style="max-width:68ch;margin-top:10px">Independent open-source AI research happens in public chat servers, issue trackers, and model hubs. Below are all <strong>{len(discord_labs)}</strong> labs in the Open Labs Atlas with a verified public Discord server, alongside how open AI lab communities operate.</p>
+
+  <div class="comm-stats">
+    <div class="comm-stat"><b>{len(discord_labs)}</b><small>Labs with public Discord servers</small></div>
+    <div class="comm-stat"><b>{with_gh_or_hf}</b><small>Labs on GitHub or Hugging Face</small></div>
+    <div class="comm-stat"><b>{len(labs)}</b><small>Total independent labs in Atlas</small></div>
+  </div>
+
+  <section>
+    <h2>How open AI lab communities work</h2>
+    <div class="comm-how">
+      <div class="comm-how-card">
+        <h3>Discord research servers</h3>
+        <p>Used for live coordination across time zones: active training-run channels, dataset curation working groups, evaluation debugging, and weekly voice office hours. Most labs welcome newcomers who read pinned notes and bring concrete experiments or PRs.</p>
+      </div>
+      <div class="comm-how-card">
+        <h3>GitHub Issues, PRs &amp; Discussions</h3>
+        <p>The asynchronous system of record for code, training recipes, and architecture proposals. Reproducible minimal bug reports, benchmark scripts, and documentation fixes are the fastest way to earn trust with maintainers.</p>
+      </div>
+      <div class="comm-how-card">
+        <h3>Hugging Face Orgs &amp; Community tabs</h3>
+        <p>Every model and dataset repo has a public Community tab for license questions, quantization PRs, evaluation results, and data-quality reports tied directly to a specific revision.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="discord">
+    <h2>Labs with public Discord servers ({len(discord_labs)})</h2>
+    <div class="comm-grid">
+      {"".join(discord_card(l) for l in discord_labs)}
+    </div>
+  </section>
+
+  <section id="other-platforms">
+    <h2>Open GitHub, Hugging Face &amp; forum communities ({len(other_comm)})</h2>
+    <p style="color:var(--muted,#6b6357);max-width:68ch">Labs that do not run a public Discord server and instead coordinate publicly through GitHub issues, Hugging Face discussions, or open forums.</p>
+    <table class="comm-table">
+      <thead><tr><th>Lab</th><th>How the community works</th><th>Channels</th></tr></thead>
+      <tbody>{"".join(other_row(l) for l in other_comm)}</tbody>
+    </table>
+  </section>
+
+  <p class="fine" style="margin-top:32px">Know an open AI lab with a public Discord, Slack, Matrix, or Zulip community missing from this list? <a href="{SUGGEST_URL}" target="_blank" rel="noopener">Suggest it on GitHub</a> or share it in the <a href="https://discord.gg/6JUezWZbAm" target="_blank" rel="noopener">Renaissance Labs Discord</a>.</p>
+</main>
+"""
+        + foot()
+    )
+
+
 def about_page(labs):
     countries = len({l["country"] for l in labs})
     return head("About the Open Labs Atlas · Renaissance Labs", "How the Open Labs Atlas is compiled, what counts as an independent open source lab, and how to get listed.", "/about/") + f"""<main id="main" class="about wrap">
@@ -1228,6 +1376,7 @@ def main():
             w.writerow([("; ".join(l[c]) if c == "focus" else (dv[c] if c in dv else l[c])) for c in cols])
     write("index.html", index_page(labs))
     write("about/index.html", about_page(labs))
+    write("community/index.html", community_page(labs))
     write("map/index.html", map_page(labs))
     labs_by_id = {l["id"]: l for l in labs}
     if PEOPLE:
@@ -1236,7 +1385,7 @@ def main():
             write(f"people/{p['id']}/index.html", person_page(p, labs_by_id))
     for l in labs:
         write(f"labs/{l['id']}/index.html", lab_page(l, labs))
-    urls = ["/", "/map/", "/about/", "/privacy/"] + (["/people/"] + [f"/people/{i}/" for i in PEOPLE] if PEOPLE else []) + [f"/labs/{l['id']}/" for l in labs]
+    urls = ["/", "/map/", "/community/", "/about/", "/privacy/"] + (["/people/"] + [f"/people/{i}/" for i in PEOPLE] if PEOPLE else []) + [f"/labs/{l['id']}/" for l in labs]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
