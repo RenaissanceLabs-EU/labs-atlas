@@ -133,6 +133,8 @@
 - [Mila - Quebec AI Institute](https://labs.renaissancelabs.eu/labs/mila-quebec-ai-institute/): Montreal's AI research institute, founded around Yoshua Bengio's lab, whose members built Theano, SpeechBrain and other widely used open-sou
 - [MiniMax](https://labs.renaissancelabs.eu/labs/minimax/): A Shanghai AI company building multimodal foundation models, with the MiniMax-M series of language models released as open weights on Huggin
 - [Mistral AI](https://labs.renaissancelabs.eu/labs/mistral-ai/): A Paris AI company that pairs open-weight models under permissive licenses with a commercial platform, positioning itself as Europe's fronti
+- [MIT Media Lab](https://labs.renaissancelabs.eu/labs/mit-media-lab/): Interdisciplinary MIT research lab advancing social robotics, multisensory AI, human-AI augmentation, and open multimodal datasets.
+- [MIT OASYS Lab](https://labs.renaissancelabs.eu/labs/mit-oasys-lab/): Open Source AI Systems lab at MIT CSAIL pioneering weight-space programming, recursive language models, and declarative AI systems.
 - [Mixedbread](https://labs.renaissancelabs.eu/labs/mixedbread/): Applied research lab building retrieval and reranking models, with open embeddings downloaded more than 50 million times.
 - [Miðeind](https://labs.renaissancelabs.eu/labs/mi-eind/): Reykjavik language-technology company building open-source tools, models and benchmarks so that Icelandic is supported in modern AI.
 - [MLCommons](https://labs.renaissancelabs.eu/labs/mlcommons/): A vendor-neutral consortium that builds and publishes the MLPerf benchmarks, open datasets and AI safety measurements used across the indust

@@ -1,0 +1,39 @@
+{
+ "id": "ramesh-raskar",
+ "name": "Ramesh Raskar",
+ "display": "Ramesh Raskar",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://www.media.mit.edu/people/raskar/overview/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "mit-media-lab",
+   "org": "MIT Media Lab",
+   "role": "Associate Professor & Director, Camera Culture Group",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Ramesh Raskar is an Associate Professor at the MIT Media Lab and Director of the Camera Culture research group. His work bridges computational imaging, machine learning, health technology, and decentralized AI—most notably pioneering Split Learning for privacy-preserving distributed training and networked AI agent protocols.",
+ "known_for": [
+  "Director of the Camera Culture Group at MIT Media Lab",
+  "Co-creator of Split Learning for privacy-preserving distributed machine learning",
+  "Computational photography, femto-photography, and decentralized AI systems"
+ ],
+ "bio_sources": [
+  "https://www.media.mit.edu/people/raskar/overview/"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

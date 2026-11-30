@@ -1,0 +1,50 @@
+{
+ "id": "omar-khattab",
+ "name": "Omar Khattab",
+ "display": "Omar Khattab",
+ "kind": "person",
+ "handles": {
+  "github": "okhat",
+  "huggingface": null,
+  "x": "lateinteraction",
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://omarkhattab.com/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "mit-oasys-lab",
+   "org": "MIT OASYS Lab",
+   "role": "Director, Assistant Professor at MIT EECS & CSAIL",
+   "current": true,
+   "since": 2025
+  },
+  {
+   "lab": "stanford-nlp-group",
+   "org": "Stanford NLP Group",
+   "role": "PhD Researcher",
+   "current": false,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Omar Khattab is an Assistant Professor in MIT EECS, a member of CSAIL, and Director of the MIT OASYS (Open Source AI Systems) lab. He created DSPy, the open-source framework for declaratively programming language models, and ColBERT, the late-interaction neural retrieval architecture. At MIT OASYS, his group researches AI at the last mile—including weight-space programming, recursive language models (RLMs), and GEPA reflective optimization.",
+ "known_for": [
+  "Director of MIT OASYS Lab at MIT CSAIL",
+  "Co-author of 'Sparks of Weight-Space Programming' (Nov 2026), showing LLMs directly reading and editing neural network weights",
+  "Creator of DSPy and ColBERT, foundational open-source frameworks for LM programming and neural retrieval",
+  "Recursive Language Models (RLMs) and GEPA reflective prompt optimization"
+ ],
+ "bio_sources": [
+  "https://omarkhattab.com/",
+  "https://oasys-lab.org",
+  "https://github.com/okhat",
+  "https://rikiyat.github.io/blog/weight-space-programming/"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

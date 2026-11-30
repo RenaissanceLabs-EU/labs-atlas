@@ -1,0 +1,49 @@
+{
+ "id": "sarah-gillet",
+ "name": "Sarah Gillet",
+ "display": "Sarah Gillet",
+ "kind": "person",
+ "handles": {
+  "github": "sarahgillet",
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": "tbRSHkIAAAAJ",
+  "website": "https://www.media.mit.edu/people/sgillet/overview/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "mit-media-lab",
+   "org": "MIT Media Lab",
+   "role": "SERC Wallenberg Postdoctoral Fellow, Personal Robots Group",
+   "current": true,
+   "since": null
+  },
+  {
+   "lab": null,
+   "org": "KTH Royal Institute of Technology",
+   "role": "PhD & Postdoctoral Researcher, Robotics, Perception and Learning",
+   "current": false,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Sarah Gillet (Sarah Gillet Schlegel) is a SERC Wallenberg Postdoctoral Fellow in the Personal Robots Group at the MIT Media Lab. Her research centers on interaction-shaping robotics—designing algorithms and autonomous social robots that act as facilitators of human-to-human interaction rather than purely one-on-one human-robot exchanges. Before joining MIT, she completed her PhD and postdoctoral research at KTH Royal Institute of Technology in Stockholm, studying how social robots and gaze behaviors can balance participation and support inclusion in human groups.",
+ "known_for": [
+  "Interaction-shaping robotics: autonomous social robots that facilitate human-to-human group interaction",
+  "SERC Wallenberg Postdoctoral Fellow in the Personal Robots Group at MIT Media Lab",
+  "Human-robot interaction (HRI) research on group dynamics, participation balance, and social gaze (KTH & MIT)"
+ ],
+ "bio_sources": [
+  "https://www.media.mit.edu/people/sgillet/overview/",
+  "https://sarahgillet.com",
+  "https://github.com/sarahgillet",
+  "https://scholar.google.com/citations?user=tbRSHkIAAAAJ"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

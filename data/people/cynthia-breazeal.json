@@ -1,0 +1,40 @@
+{
+ "id": "cynthia-breazeal",
+ "name": "Cynthia Breazeal",
+ "display": "Cynthia Breazeal",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://www.media.mit.edu/people/cynthiab/overview/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "mit-media-lab",
+   "org": "MIT Media Lab",
+   "role": "Professor of Media Arts and Sciences & Director, Personal Robots Group",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Cynthia Breazeal is Professor of Media Arts and Sciences at MIT, Director of the Personal Robots Group at the MIT Media Lab, and Founding Director of MIT RAISE (Responsible AI for Social Empowerment and Education). A pioneer of social robotics and human-robot interaction, her research builds embodied AI companions and social robots applied to education, pediatric care, eldercare, and AI literacy.",
+ "known_for": [
+  "Pioneer of social robotics and human-robot interaction (Kismet, Jibo, Personal Robots Group)",
+  "Director of the Personal Robots Group at MIT Media Lab",
+  "Founding Director of MIT RAISE (Responsible AI for Social Empowerment and Education)"
+ ],
+ "bio_sources": [
+  "https://www.media.mit.edu/people/cynthiab/overview/",
+  "https://github.com/mitmedialab"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

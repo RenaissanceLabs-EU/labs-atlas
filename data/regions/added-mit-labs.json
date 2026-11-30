@@ -1,0 +1,253 @@
+[
+ {
+  "id": "mit-oasys-lab",
+  "name": "MIT OASYS Lab",
+  "type": "academic",
+  "founded": 2025,
+  "country": "United States",
+  "city": "Cambridge",
+  "lat": 42.3616,
+  "lon": -71.0906,
+  "website": "https://oasys-lab.org",
+  "huggingface": "https://huggingface.co/mit-oasys",
+  "github": "https://github.com/mit-oasys",
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "Open Source AI Systems (OASYS) lab at MIT CSAIL, led by Omar Khattab, researching AI systems at the last mile—including weight-space programming, recursive language models (RLMs), GEPA, and DSPy.",
+  "tagline": "Open Source AI Systems lab at MIT CSAIL pioneering weight-space programming, recursive language models, and declarative AI systems.",
+  "about": [
+   "The Open Source AI Systems (OASYS) lab at MIT CSAIL is directed by Omar Khattab, Assistant Professor in MIT EECS and creator of DSPy and ColBERT. The lab focuses on AI at the last mile: building open-source algorithms, models, and programming abstractions that adapt foundation models to downstream tasks, qualitative feedback, and complex reasoning.",
+   "In November 2026, OASYS researchers Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab introduced weight-space programming ('Sparks of Weight-Space Programming'), showing that frontier LLMs can natively read, debug, and edit raw neural network weights without gradient descent—including fixing reasoning loops in Qwen3.5-0.8B by modifying just 0.016% of parameters to lift MATH-500 from 7.9% to 48.1%. The lab also develops Recursive Language Models (RLMs) and GEPA reflective prompt optimization, publishing open models and code on GitHub and Hugging Face."
+  ],
+  "mission": "Build open-source AI systems, models, and abstractions that make adapting and programming neural networks reliable, inspectable, and accessible at the last mile.",
+  "known_for": [
+   "Weight-Space Programming — frontier LLMs natively reading, debugging, and editing neural network weights without gradient descent",
+   "Recursive Language Models (RLMs) and open RLM-Qwen3 checkpoints on Hugging Face",
+   "GEPA reflective prompt optimization and declarative AI programming abstractions",
+   "Foundational open-source AI systems lineage including DSPy and ColBERT"
+  ],
+  "focus": [
+   "weight-space programming",
+   "AI systems",
+   "language models",
+   "reasoning",
+   "program synthesis",
+   "retrieval"
+  ],
+  "notable_releases": [
+   {
+    "name": "Sparks of Weight-Space Programming",
+    "url": "https://rikiyat.github.io/blog/weight-space-programming/",
+    "note": "Research release showing frontier LLMs reading, writing, and surgically editing raw neural network weights without gradient descent (lifting Qwen3.5-0.8B MATH-500 from 7.9% to 48.1% by editing 0.016% of weights)."
+   },
+   {
+    "name": "RLM (Recursive Language Models)",
+    "url": "https://huggingface.co/mit-oasys",
+    "note": "Open-weight recursive language model checkpoints and harnesses released under mit-oasys on Hugging Face."
+   },
+   {
+    "name": "DSPy",
+    "url": "https://github.com/stanfordnlp/dspy",
+    "note": "Declarative framework for programming—rather than hand-prompting—language models, created by lab director Omar Khattab."
+   },
+   {
+    "name": "ColBERT",
+    "url": "https://github.com/stanford-futuredata/ColBERT",
+    "note": "Late-interaction neural passage retrieval architecture created by Omar Khattab."
+   }
+  ],
+  "contributions": [
+   {
+    "title": "Weight-Space Programming",
+    "note": "Introduced weight-space programming (Takehi, Teoh, Zhang, Khattab, Nov 2026), demonstrating LLMs inferring tasks from raw weights, writing small task networks from scratch, and surgically repairing reasoning loops in Qwen3.5-0.8B without backpropagation.",
+    "year": 2026
+   },
+   {
+    "title": "Recursive Language Models (RLMs)",
+    "note": "Developed recursive language model inference and training frameworks with open-weight models released on Hugging Face under mit-oasys.",
+    "year": 2026
+   },
+   {
+    "title": "GEPA & Reflective Prompt Optimization",
+    "note": "Built evolutionary and reflective optimization methods for adapting compound AI systems from qualitative feedback.",
+    "year": 2025
+   },
+   {
+    "title": "DSPy & ColBERT Ecosystem",
+    "note": "Continues advancing open-source declarative LM programming (DSPy) and late-interaction neural retrieval (ColBERT).",
+    "year": 2025
+   }
+  ],
+  "openness": "Publishes open-source code, open-weight checkpoints, and research harnesses on GitHub (mit-oasys) and Hugging Face (mit-oasys).",
+  "key_people": [
+   {
+    "name": "Omar Khattab",
+    "role": "Director, Assistant Professor at MIT EECS & CSAIL"
+   },
+   {
+    "name": "Rikiya Takehi",
+    "role": "Researcher (Weight-Space Programming)"
+   },
+   {
+    "name": "Jayden Teoh",
+    "role": "Researcher (Weight-Space Programming)"
+   },
+   {
+    "name": "Alex Zhang",
+    "role": "Researcher (Weight-Space Programming, RLMs)"
+   }
+  ],
+  "people_public": [
+   "Omar Khattab",
+   "Rikiya Takehi",
+   "Jayden Teoh",
+   "Alex Zhang"
+  ],
+  "related_labs": [
+   "mit-media-lab",
+   "stanford-nlp-group",
+   "liquid-ai",
+   "boltz"
+  ],
+  "sources": [
+   "https://oasys-lab.org",
+   "https://mit-oasys.github.io/",
+   "https://github.com/mit-oasys",
+   "https://huggingface.co/mit-oasys",
+   "https://rikiyat.github.io/blog/weight-space-programming/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "mit-media-lab",
+  "name": "MIT Media Lab",
+  "type": "academic",
+  "founded": 1985,
+  "country": "United States",
+  "city": "Cambridge",
+  "lat": 42.3604,
+  "lon": -71.0873,
+  "website": "https://www.media.mit.edu",
+  "huggingface": "https://huggingface.co/MIT-Media-Lab",
+  "github": "https://github.com/mitmedialab",
+  "x": "https://x.com/medialab",
+  "discord": null,
+  "linkedin": "https://www.linkedin.com/school/mit-media-lab/",
+  "contact_email": null,
+  "summary": "Interdisciplinary research laboratory at MIT working across AI, social robotics, human-AI interaction, multisensory machine learning, affective computing, and decentralized AI, releasing open-source repositories on GitHub and multimodal/robotics models and datasets on Hugging Face.",
+  "tagline": "Interdisciplinary MIT research lab advancing social robotics, multisensory AI, human-AI augmentation, and open multimodal datasets.",
+  "about": [
+   "Founded in 1985 at the Massachusetts Institute of Technology, the MIT Media Lab is an antidisciplinary research laboratory spanning artificial intelligence, social robotics, human-computer interaction, affective computing, computational imaging, and health technology. Its AI and robotics groups include Personal Robots (Cynthia Breazeal), Fluid Interfaces (Pattie Maes), Multisensory Intelligence (Paul Pu Liang), Camera Culture (Ramesh Raskar), and Affective Computing (Rosalind Picard).",
+   "Across its research groups, the Media Lab publishes hundreds of open-source software repositories under github.com/mitmedialab—including Health-LLM, SHREC (Social Human Robot Embodied Conversation Dataset), LLM-MedQA, and Sherlock—alongside robotics, vision-language-action (VLA), and tactile-sensing models and datasets on Hugging Face under MIT-Media-Lab."
+  ],
+  "mission": "Create transformative technologies, experiences, and open research at the intersection of AI, robotics, design, and human flourishing.",
+  "known_for": [
+   "Personal Robots Group & interaction-shaping social robotics for education, health, and group facilitation",
+   "Multisensory & multimodal machine learning benchmarks and open frameworks (MultiBench, MEM1)",
+   "Open health and medical AI evaluation suites (Health-LLM, LLM-MedQA) and embodied conversation datasets (SHREC)",
+   "Tactile sensing encoders, vision-language-action (VLA) robotics models, and egocentric touch datasets on Hugging Face",
+   "Split Learning for privacy-preserving distributed ML and Fluid Interfaces human-AI augmentation"
+  ],
+  "focus": [
+   "robotics",
+   "multimodal AI",
+   "human-AI interaction",
+   "affective computing",
+   "health AI",
+   "datasets"
+  ],
+  "notable_releases": [
+   {
+    "name": "Health-LLM",
+    "url": "https://github.com/mitmedialab/Health-LLM",
+    "note": "Open evaluation and fine-tuning framework for LLMs on consumer health and wearable sensor datasets."
+   },
+   {
+    "name": "SHREC",
+    "url": "https://github.com/mitmedialab/SHREC",
+    "note": "Social Human Robot Embodied Conversation Dataset for benchmarking social intelligence in AI agents."
+   },
+   {
+    "name": "EgoTouch & Tactile VLA Models",
+    "url": "https://huggingface.co/MIT-Media-Lab",
+    "note": "Tactile encoders, multimodal retrieval models, and egocentric manipulation datasets on Hugging Face."
+   },
+   {
+    "name": "Sherlock Project",
+    "url": "https://github.com/mitmedialab/sherlock-project",
+    "note": "Deep learning models and datasets for semantic data type detection."
+   }
+  ],
+  "contributions": [
+   {
+    "title": "Social & Interaction-Shaping Robotics",
+    "note": "Pioneered social robotics and human-robot interaction algorithms through the Personal Robots Group, including autonomous robots that facilitate human-to-human group interaction.",
+    "year": 2025
+   },
+   {
+    "title": "Tactile & Multimodal VLA Datasets",
+    "note": "Published open tactile encoders, multimodal retrieval checkpoints, and egocentric vision-touch manipulation datasets under MIT-Media-Lab on Hugging Face.",
+    "year": 2026
+   },
+   {
+    "title": "Health-LLM & Clinical AI Benchmarks",
+    "note": "Released open benchmarks and fine-tuning code for wearable health prediction (Health-LLM) and medical QA evaluation (LLM-MedQA).",
+    "year": 2024
+   },
+   {
+    "title": "Multisensory Intelligence & Split Learning",
+    "note": "Advances multimodal foundation models and benchmarks (MultiBench, MEM1) alongside privacy-preserving distributed learning (Split Learning).",
+    "year": 2025
+   }
+  ],
+  "openness": "Publishes hundreds of open-source research repositories on GitHub (mitmedialab) and open robotics, tactile, and multimodal models and datasets on Hugging Face (MIT-Media-Lab).",
+  "key_people": [
+   {
+    "name": "Cynthia Breazeal",
+    "role": "Professor & Director, Personal Robots Group"
+   },
+   {
+    "name": "Pattie Maes",
+    "role": "Germeshausen Professor & Director, Fluid Interfaces Group"
+   },
+   {
+    "name": "Paul Pu Liang",
+    "role": "Assistant Professor & Director, Multisensory Intelligence Group"
+   },
+   {
+    "name": "Ramesh Raskar",
+    "role": "Associate Professor & Director, Camera Culture Group"
+   },
+   {
+    "name": "Rosalind Picard",
+    "role": "Professor & Director, Affective Computing Group"
+   },
+   {
+    "name": "Sarah Gillet",
+    "role": "SERC Wallenberg Postdoctoral Fellow, Personal Robots Group"
+   }
+  ],
+  "people_public": [
+   "Cynthia Breazeal",
+   "Pattie Maes",
+   "Paul Pu Liang",
+   "Ramesh Raskar",
+   "Rosalind Picard",
+   "Sarah Gillet"
+  ],
+  "related_labs": [
+   "mit-oasys-lab",
+   "liquid-ai",
+   "boltz"
+  ],
+  "sources": [
+   "https://www.media.mit.edu",
+   "https://github.com/mitmedialab",
+   "https://huggingface.co/MIT-Media-Lab",
+   "https://www.media.mit.edu/people/sgillet/overview/"
+  ],
+  "confidence": "high"
+ }
+]

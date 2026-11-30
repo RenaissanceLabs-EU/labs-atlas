@@ -1,0 +1,39 @@
+{
+ "id": "rikiya-takehi",
+ "name": "Rikiya Takehi",
+ "display": "Rikiya Takehi",
+ "kind": "person",
+ "handles": {
+  "github": "rikiyat",
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://rikiyat.github.io/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "mit-oasys-lab",
+   "org": "MIT OASYS Lab",
+   "role": "Researcher",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Rikiya Takehi is a researcher in Omar Khattab's OASYS (Open Source AI Systems) lab at MIT CSAIL. He is the lead author of 'Sparks of Weight-Space Programming' (November 2026), demonstrating that frontier large language models can natively read, debug, and surgically edit raw neural network weights without gradient descent.",
+ "known_for": [
+  "Lead author of 'Sparks of Weight-Space Programming' (MIT CSAIL / OASYS, Nov 2026)",
+  "Demonstrated gradient-free surgical weight editing of Qwen3.5-0.8B (editing 0.016% of weights to lift MATH-500 from 7.9% to 48.1%)"
+ ],
+ "bio_sources": [
+  "https://rikiyat.github.io/blog/weight-space-programming/",
+  "https://github.com/rikiyat"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

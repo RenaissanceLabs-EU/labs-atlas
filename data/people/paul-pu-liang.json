@@ -1,0 +1,41 @@
+{
+ "id": "paul-pu-liang",
+ "name": "Paul Pu Liang",
+ "display": "Paul Pu Liang",
+ "kind": "person",
+ "handles": {
+  "github": "pliang279",
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": "zY2i8acAAAAJ",
+  "website": "https://www.media.mit.edu/people/paul-liang/overview/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "mit-media-lab",
+   "org": "MIT Media Lab",
+   "role": "Assistant Professor & Director, Multisensory Intelligence Group",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Paul Pu Liang is an Assistant Professor at the MIT Media Lab and MIT EECS, where he directs the Multisensory Intelligence group. His research spans the theoretical foundations, architectures, and benchmarks of multimodal and multisensory machine learning, releasing widely used open-source benchmarks and resources such as MultiBench, awesome-multimodal-ml, and MEM1.",
+ "known_for": [
+  "Director of the Multisensory Intelligence Group at MIT Media Lab & EECS",
+  "Open-source multimodal ML benchmarks and resources including MultiBench and awesome-multimodal-ml",
+  "Multisensory foundation models and long-horizon agent memory (MEM1)"
+ ],
+ "bio_sources": [
+  "https://www.media.mit.edu/people/paul-liang/overview/",
+  "https://github.com/pliang279",
+  "https://scholar.google.com/citations?user=zY2i8acAAAAJ"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

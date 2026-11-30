@@ -1,0 +1,38 @@
+{
+ "id": "rosalind-picard",
+ "name": "Rosalind Picard",
+ "display": "Rosalind Picard",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://www.media.mit.edu/people/picard/overview/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "mit-media-lab",
+   "org": "MIT Media Lab",
+   "role": "Professor & Director, Affective Computing Group",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Rosalind Picard is Professor of Media Arts and Sciences at MIT and founder and director of the Affective Computing Research Group at the MIT Media Lab. She founded the field of affective computing, developing machine learning systems and wearable sensing methods to recognize, model, and respond to human emotion and physiological health signals.",
+ "known_for": [
+  "Founder of the field of Affective Computing and Director of the Affective Computing Group at MIT Media Lab",
+  "Machine learning for wearable health, neurological monitoring, and emotion recognition"
+ ],
+ "bio_sources": [
+  "https://www.media.mit.edu/people/picard/overview/"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

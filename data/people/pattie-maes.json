@@ -1,0 +1,39 @@
+{
+ "id": "pattie-maes",
+ "name": "Pattie Maes",
+ "display": "Pattie Maes",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://www.media.mit.edu/people/pattie/overview/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "mit-media-lab",
+   "org": "MIT Media Lab",
+   "role": "Germeshausen Professor & Director, Fluid Interfaces Group",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Pattie Maes is Germeshausen Professor of Media Arts and Sciences at MIT, founder and director of the Fluid Interfaces research group at the MIT Media Lab, and co-director of MIT's Advancing Humans with AI (AHA) initiative. Her work focuses on human-computer interaction, wearable intelligence, and AI systems designed to augment human memory, learning, attention, and wellbeing while preserving human agency.",
+ "known_for": [
+  "Founder and Director of the Fluid Interfaces Group at MIT Media Lab",
+  "Co-director of MIT's Advancing Humans with AI (AHA) initiative",
+  "Pioneering work on intelligent agents, wearable cognitive augmentation, and human-AI interfaces"
+ ],
+ "bio_sources": [
+  "https://www.media.mit.edu/people/pattie/overview/"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}
