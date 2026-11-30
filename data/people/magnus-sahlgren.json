@@ -17,8 +17,8 @@
   {
    "lab": "ai-sweden",
    "org": "AI Sweden",
-   "role": "Researcher, GPT-SW3 co-author",
-   "current": true,
+   "role": "Researcher, GPT-SW3 co-author (on leave)",
+   "current": false,
    "since": null
   }
  ],

@@ -1,0 +1,58 @@
+{
+ "id": "jonas-lind",
+ "name": "Jonas Lind",
+ "display": "Jonas Lind",
+ "kind": "person",
+ "handles": {
+  "github": "joenaess",
+  "huggingface": "jonasaise",
+  "x": "phonetico",
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://spraakbanken.gu.se/om/personal/jonas",
+  "linkedin": "https://www.linkedin.com/in/jonas-lindh-0b0459292/"
+ },
+ "affiliations": [
+  {
+   "lab": "ai-sweden",
+   "org": "AI Sweden",
+   "role": "Head of research, NLU, PhD",
+   "current": true,
+   "since": null
+  },
+  {
+   "lab": null,
+   "org": "Airon AI",
+   "role": "Head of R&D (part-time)",
+   "current": true,
+   "since": null
+  },
+  {
+   "lab": null,
+   "org": "hejAI AB",
+   "role": "Co-founder & Head of R&D",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Jonas Lind, PhD, is Head of Research for the Natural Language Understanding (NLU) team at AI Sweden, where he leads research on OpenEuroLLM and Sweden's shared public-sector digital assistant initiative (Svea). His work spans machine learning, language technology, phonetics, audio, speech recognition, and large language models—including OpenEuroLLM tokenizer benchmarking, Scandinavian multilingual encoders (scandmmBERT), real-time Swedish Whisper transcription and speaker diarization, and DPO alignment experiments. Alongside AI Sweden, he serves as part-time Head of R&D at Airon AI and Co-founder & Head of R&D at hejAI AB, following earlier roles as Founder & CEO of Voxalys AB, Tech Lead at Göteborgsregionen's AI innovation arena, R&D at Språkbanken, and lecturer and researcher at Sahlgrenska Academy.",
+ "known_for": [
+  "Head of Research for NLU at AI Sweden, leading OpenEuroLLM and Svea public-sector LLM work",
+  "Swedish and Nordic speech, audio, and diarization tooling (swe-trans-dia, whisper-turbo-fastapi, Voxalys Praat plugin)",
+  "OpenEuroLLM tokenizer benchmarking (gigatoken-eurollm-poc), Scandinavian mmBERT (scandmmBERT), and TrustLLM",
+  "Bridging academic phonetics and applied AI across Språkbanken, Sahlgrenska Academy, Göteborgsregionen, Airon AI, and hejAI"
+ ],
+ "bio_sources": [
+  "https://www.ai.se/en/research-innovation/language-technologies-nlu",
+  "https://github.com/joenaess",
+  "https://huggingface.co/jonasaise",
+  "https://spraakbanken.gu.se/om/personal/jonas",
+  "https://www.researchgate.net/profile/Jonas-Lindh"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

@@ -6,7 +6,7 @@
 - [AdapterHub](https://labs.renaissancelabs.eu/labs/adapterhub/): AdapterHub maintains the open Adapters library, a modular, parameter-efficient fine-tuning toolkit built on Hugging Face Transformers.
 - [Agentica](https://labs.renaissancelabs.eu/labs/agentica/): A Berkeley Sky Computing Lab initiative that publishes open reinforcement learning recipes, models and the rLLM framework for training langu
 - [AI Singapore](https://labs.renaissancelabs.eu/labs/ai-singapore/): Singapore's national AI programme, which builds applied AI capability and the open SEA-LION language models for Southeast Asia.
-- [AI Sweden](https://labs.renaissancelabs.eu/labs/ai-sweden/): Sweden's national centre for applied AI, a public and private partnership that also published the GPT-SW3 Nordic language models.
+- [AI Sweden](https://labs.renaissancelabs.eu/labs/ai-sweden/): Sweden's national centre for applied AI, advancing open European and Nordic language models through OpenEuroLLM, TrustLLM, Svea, and GPT-SW3
 - [AI21 Labs](https://labs.renaissancelabs.eu/labs/ai21-labs/): An Israeli enterprise AI company that publishes the hybrid SSM-Transformer Jamba models as open weights alongside commercial products.
 - [AI4Bharat](https://labs.renaissancelabs.eu/labs/ai4bharat/): An IIT Madras research lab building open datasets, models and tools for Indian languages in translation, speech and language modelling.
 - [AiLab](https://labs.renaissancelabs.eu/labs/ailab/): The AI Laboratory at the University of Latvia builds open Latvian language resources, from the Tezaurs lexicon to a multilayer corpus and La

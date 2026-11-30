@@ -1,0 +1,104 @@
+[
+ {
+  "id": "ai-sweden",
+  "website": "https://www.ai.se/en/research-innovation/language-technologies-nlu",
+  "summary": "AI Sweden is Sweden's national centre for applied AI, home to one of Europe's leading NLU and LLM R&D teams. It built the GPT-SW3 Nordic language models and now co-leads European open-model initiatives including OpenEuroLLM, TrustLLM, and Svea for the Swedish public sector.",
+  "tagline": "Sweden's national centre for applied AI, advancing open European and Nordic language models through OpenEuroLLM, TrustLLM, Svea, and GPT-SW3.",
+  "about": [
+   "AI Sweden is Sweden's national centre for applied AI, a non-profit partnership spanning companies, public-sector bodies, and universities. Its Natural Language Understanding (NLU) team is one of Europe's leading R&D environments for large language models and their practical application.",
+   "The NLU group focuses on strengthening Swedish and European digital sovereignty by democratizing open language models and ensuring coverage of Swedish and minority languages spoken in Sweden. Since 2021 it has played a central role in Nordic and EU-funded collaborations, beginning with GPT-SW3 alongside RISE and WASP WARA Media & Language.",
+   "Its active portfolio includes OpenEuroLLM (a 20-partner European open-source LLM consortium granted 10 million GPU hours on European supercomputers), TrustLLM (large-scale European LLMs covering underrepresented languages), Svea (a shared digital assistant for Swedish authorities, municipalities, and regions), DeployAI, and FormAI."
+  ],
+  "mission": "Advance language technology in Sweden and Europe, strengthen digital sovereignty, and democratize resource-intensive AI through open models trained on Swedish and European languages.",
+  "known_for": [
+   "OpenEuroLLM — 20-partner European open-source LLM consortium (10M GPU hours on European supercomputers)",
+   "GPT-SW3 — first large-scale generative language model family for the Nordic languages",
+   "TrustLLM — large-scale European LLMs covering underrepresented languages",
+   "Svea — shared digital assistant for Swedish public authorities, municipalities, and regions"
+  ],
+  "contributions": [
+   {
+    "title": "GPT-SW3 Nordic language models",
+    "note": "Developed the first large-scale autoregressive language model family for Swedish and the Nordic languages with RISE and WASP, released openly on Hugging Face (126M–40B).",
+    "year": "2023"
+   },
+   {
+    "title": "TrustLLM & EuroLingua-GPT",
+    "note": "European collaborations building large-scale trustworthy LLMs for underrepresented and European languages alongside Fraunhofer IAIS and European research partners.",
+    "year": "2024"
+   },
+   {
+    "title": "OpenEuroLLM",
+    "note": "Core partner in the 20-organisation EU initiative training next-generation open-source European foundation models, granted 10 million GPU hours on European supercomputers.",
+    "year": "2025"
+   },
+   {
+    "title": "Svea, DeployAI & FormAI",
+    "note": "Ongoing applied initiatives building a shared Swedish public-sector AI assistant (Svea), Europe's AI-on-demand platform (DeployAI), and formal-verification generative AI for automotive software (FormAI).",
+    "year": "2026"
+   }
+  ],
+  "notable_releases": [
+   {
+    "name": "OpenEuroLLM",
+    "url": "https://www.ai.se/en/project/openeurollm",
+    "note": "Next-generation open-source European language models across 20 European partners."
+   },
+   {
+    "name": "TrustLLM",
+    "url": "https://www.ai.se/en/project/trustllm",
+    "note": "Large-scale European LLMs with strong coverage of underrepresented languages."
+   },
+   {
+    "name": "Svea Public-Sector Assistant",
+    "url": "https://www.ai.se/en/project/svea-shared-digital-assistant-public-sector",
+    "note": "Shared digital assistant built with Swedish authorities, municipalities, and regions."
+   },
+   {
+    "name": "GPT-SW3",
+    "url": "https://www.ai.se/en/project/gpt-sw3",
+    "note": "Open Nordic generative language models (126M–40B) on Hugging Face."
+   }
+  ],
+  "key_people": [
+   {
+    "name": "Jonas Lind",
+    "role": "Head of research, NLU, PhD",
+    "url": "https://github.com/joenaess",
+    "note": "Leads AI Sweden's NLU research group across OpenEuroLLM, TrustLLM, and Svea."
+   },
+   {
+    "name": "Danila Petrelli",
+    "role": "Senior Data Lead"
+   },
+   {
+    "name": "Amaru Cuba Gyllensten",
+    "role": "Senior Research Scientist, PhD"
+   },
+   {
+    "name": "Magnus Runesson",
+    "role": "Senior Software Engineer"
+   },
+   {
+    "name": "Tim Isbister",
+    "role": "Senior AI Engineer"
+   },
+   {
+    "name": "Anna Lokrantz",
+    "role": "AI Engineer"
+   },
+   {
+    "name": "Niclas Hertzberg",
+    "role": "AI Engineer"
+   }
+  ],
+  "sources": [
+   "https://www.ai.se/en/research-innovation/language-technologies-nlu",
+   "https://www.ai.se/en/project/openeurollm",
+   "https://www.ai.se/en/project/trustllm",
+   "https://www.ai.se/en/project/svea-shared-digital-assistant-public-sector",
+   "https://huggingface.co/AI-Sweden-Models",
+   "https://github.com/AI-Sweden-Models"
+  ]
+ }
+]
