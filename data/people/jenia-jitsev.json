@@ -4,43 +4,61 @@
  "display": "Jenia Jitsev",
  "kind": "person",
  "handles": {
-  "github": null,
-  "huggingface": null,
+  "github": "JeniaJitsev",
+  "huggingface": "JJitsev",
   "x": null,
   "openalex": "A5085870953",
   "orcid": null,
   "scholar": null,
-  "website": null,
+  "website": "https://www.fz-juelich.de",
   "linkedin": null
  },
  "affiliations": [
   {
    "lab": "laion",
    "org": "LAION",
-   "role": "Co-founder",
+   "role": "Co-founder & Scientific Lead",
    "current": true,
-   "since": null
+   "since": 2021
+  },
+  {
+   "lab": "openeurollm",
+   "org": "OpenEuroLLM",
+   "role": "Research Lead (Jülich Supercomputing Centre / EuroHPC Scaling)",
+   "current": true,
+   "since": 2025
+  },
+  {
+   "lab": "openthoughts",
+   "org": "OpenThoughts",
+   "role": "Researcher & Co-author",
+   "current": true,
+   "since": 2025
   },
   {
    "lab": null,
    "org": "Jülich Supercomputing Centre, Forschungszentrum Jülich",
-   "role": "Researcher",
+   "role": "Senior Scientist & Head, Scalable Learning & Multi-Purpose AI (SLAMPAI) Lab",
    "current": true,
    "since": null
   }
  ],
  "independent": false,
  "fame_basis": null,
- "bio": "Jenia Jitsev is a co-founder of LAION and a researcher at the Jülich Supercomputing Centre in Germany. Jitsev is a co-author of LAION-5B, an open image-text dataset of more than five billion pairs, and of the reproducible scaling laws study for contrastive language-image learning (CVPR 2023). Jitsev's work focuses on open foundation models and scaling on supercomputers.",
+ "bio": "Dr. Jenia Jitsev is a Senior Scientist at the Jülich Supercomputing Centre (JSC), Forschungszentrum Jülich in Germany—where he heads the Scalable Learning and Multi-Purpose AI (SLAMPAI) Lab—and Co-founder & Scientific Lead of LAION. His research bridges European exascale supercomputing (including EuroHPC and JUPITER) with open-science foundation models, scaling laws, and public datasets. He co-authored LAION-400M, LAION-5B, DataComp, and OpenCLIP's reproducible scaling laws study (CVPR 2023), and plays a central role in OpenEuroLLM, OpenSciLM / Open-Sci, and OpenThoughts open reasoning data recipes.",
  "known_for": [
-  "Co-founder of LAION",
-  "Co-author of LAION-5B dataset",
-  "Scaling laws for open CLIP models"
+  "Co-founder and Scientific Lead of LAION (LAION-400M, LAION-5B, OpenCLIP)",
+  "Head of the Scalable Learning & Multi-Purpose AI (SLAMPAI) Lab at Jülich Supercomputing Centre (JSC)",
+  "Large-scale open foundation model training and scaling laws on EuroHPC supercomputers (JUWELS, JUPITER)",
+  "OpenEuroLLM, OpenSciLM / Open-Sci, DataComp, and OpenThoughts open reasoning data recipes",
+  "Reproducible scaling laws for contrastive language-image learning (CVPR 2023)"
  ],
  "bio_sources": [
+  "https://huggingface.co/JJitsev",
+  "https://github.com/JeniaJitsev",
   "https://arxiv.org/abs/2212.07143",
-  "https://www.alphaxiv.org/@jenia-jitsev",
-  "https://en.wikipedia.org/wiki/LAION",
+  "https://openeurollm.eu/",
+  "https://laion.ai/",
   "https://blogs.helmholtz.de/research-field-information/en/2023/04/06/artificial-intelligence-for-all/"
  ],
  "confidence": "high",

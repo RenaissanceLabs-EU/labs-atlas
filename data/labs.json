@@ -7532,7 +7532,7 @@
      "url": "https://huggingface.co/boltz-community/boltz-2",
      "date": "2025-06-06",
      "kind": "model",
-     "days": 541
+     "days": 542
     },
     "recent_repos_90d": 0,
     "latest_repo": {
@@ -7965,14 +7965,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "BSC-LT/salamandra-7b-fc-private-test",
      "url": "https://huggingface.co/BSC-LT/salamandra-7b-fc-private-test",
      "date": "2026-11-05",
      "kind": "model",
-     "days": 24
+     "days": 25
     },
     "recent_repos_90d": 10,
     "latest_repo": {
@@ -16490,7 +16490,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-17",
-    "days": 12,
+    "days": 13,
     "status": "active",
     "latest": null,
     "recent_repos_90d": 2,
@@ -33006,7 +33006,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "dbmdz/detectron2-v2-model",
@@ -49731,7 +49731,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "sarvamai/samvaad-bench-v2.1",
@@ -58140,7 +58140,7 @@
      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
      "date": "2026-11-20",
      "kind": "model",
-     "days": 9
+     "days": 10
     },
     "recent_repos_90d": 2,
     "latest_repo": {

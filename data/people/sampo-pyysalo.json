@@ -4,8 +4,8 @@
  "display": "Sampo Pyysalo",
  "kind": "person",
  "handles": {
-  "github": null,
-  "huggingface": null,
+  "github": "spyysalo",
+  "huggingface": "spyysalo",
   "x": null,
   "openalex": "A5066925770",
   "orcid": null,
@@ -15,25 +15,44 @@
  },
  "affiliations": [
   {
+   "lab": "openeurollm",
+   "org": "OpenEuroLLM",
+   "role": "Technical Lead & LLM Training Work Package Lead",
+   "current": true,
+   "since": 2025
+  },
+  {
    "lab": "turkunlp",
    "org": "TurkuNLP",
-   "role": "Senior Research Fellow",
+   "role": "University Research Fellow & Co-lead, University of Turku",
    "current": true,
    "since": null
+  },
+  {
+   "lab": "hplt",
+   "org": "HPLT",
+   "role": "Principal Researcher",
+   "current": true,
+   "since": 2022
   }
  ],
  "independent": false,
  "fame_basis": null,
- "bio": "Sampo Pyysalo is a University Research Fellow in Data Analytics at the University of Turku in the TurkuNLP group. Pyysalo works on machine learning for natural language processing, scientific text mining and Finnish and multilingual language models. Publications include Poro 34B and the HPLT multilingual dataset.",
+ "bio": "Sampo Pyysalo is a University Research Fellow at the University of Turku's TurkuNLP group and serves as Technical Lead for OpenEuroLLM, where he leads the work package focused on training open-source large language models for all European languages. Leveraging EuroHPC supercomputing infrastructure—including OpenEuroLLM's 1.5 million GPU-hour LUMI Extreme Scale Access 2025 allocation—his team conducts empirical scaling, data-filtering, and pretraining research on LUMI. Previously and alongside OpenEuroLLM, Pyysalo co-led open Nordic and European LLM efforts including Poro 34B, Viking, and the HPLT petabyte-scale multilingual corpora, with foundational earlier contributions to BigScience/BLOOM, Scaling Data-Constrained Language Models, Universal Dependencies, and biomedical text mining.",
  "known_for": [
-  "Biomedical and scientific text mining",
-  "Poro 34B Finnish-English LLM",
-  "HPLT multilingual datasets"
+  "Technical Lead for OpenEuroLLM and lead of its LLM training work package on EuroHPC/LUMI",
+  "LUMI Extreme Scale Access 2025 (1.5M GPU hours) for open European LLM scaling and data-mixture experiments",
+  "Poro 34B and Viking open multilingual LLMs trained on the LUMI supercomputer (TurkuNLP & Silo AI)",
+  "HPLT multilingual datasets, BigScience/BLOOM, Scaling Data-Constrained Language Models, and Universal Dependencies",
+  "Biomedical and scientific text mining at the University of Turku"
  ],
  "bio_sources": [
   "https://www.utu.fi/en/people/sampo-pyysalo",
-  "https://arxiv.org/abs/2404.01856",
-  "https://fginter.github.io/"
+  "https://openeurollm.eu/blog/LUMI-Extreme-Scale-Access-2025",
+  "https://openeurollm.eu/blog/strategic-access-EuroHPC-OpenEuroLLM",
+  "https://github.com/spyysalo",
+  "https://huggingface.co/spyysalo",
+  "https://arxiv.org/abs/2404.01856"
  ],
  "confidence": "high",
  "auto": false,
