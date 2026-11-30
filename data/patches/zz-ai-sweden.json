@@ -88,6 +88,9 @@
     "role": "AI Engineer"
    }
   ],
+  "related_labs": [
+   "openeurollm"
+  ],
   "sources": [
    "https://www.ai.se/en/research-innovation/language-technologies-nlu",
    "https://www.ai.se/en/project/openeurollm",

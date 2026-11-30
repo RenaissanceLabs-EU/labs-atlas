@@ -205,6 +205,7 @@ def load():
             "discord_note": s_or_none(r.get("discord_note"), 240),
             "contact_note": s_or_none(r.get("contact_note"), 240),
             "sources": [u for u in (clean_url(s) for s in (r.get("sources") or [])) if u][:8],
+            "related_labs": [slug(x) for x in (r.get("related_labs") or []) if isinstance(x, str) and x.strip()][:8],
             "featured": bool(r.get("featured")),
             "showcase_title": s_or_none(r.get("showcase_title"), 80),
             "showcase": [
@@ -668,6 +669,13 @@ def lab_page(l, labs):
     notes = "".join(f"<p>{esc(n)}</p>" for n in (l["contact_note"], l["discord_note"]) if n)
     if tiles:
         add("contact", "Contact and community", f'<div class="notes">{notes}</div><div class="tiles">{"".join(tiles)}</div>')
+
+    rel_labs = [o for o in labs if o["id"] in (l.get("related_labs") or []) and o["id"] != l["id"]]
+    if rel_labs:
+        rel_cards = "".join(
+            f'<a class="nb" href="/labs/{esc(o["id"])}/">{logo_html(o, "logo sm")}<span><b>{esc(o["name"])}</b><small>{esc(TYPES[o["type"]])} · {esc(o["city"])}, {esc(o["country"])}</small></span></a>'
+            for o in rel_labs)
+        add("consortia", "Part of", f'<div class="nb-grid">{rel_cards}</div>')
 
     srcs = "".join(ext(s, esc(s)) for s in l["sources"])
     add("sources", "Sources", f'<div class="srcs">{srcs}</div><p class="fine">Compiled from the lab\'s public pages, Hugging Face and GitHub. Last checked {TODAY}. Something wrong or out of date? <a href="{CORRECT_URL}" target="_blank" rel="noopener">Open a GitHub issue</a> or tell us on <a href="https://discord.gg/6JUezWZbAm" target="_blank" rel="noopener">Discord</a>.</p>')

@@ -146,6 +146,7 @@
     "https://github.com/aalto-speech",
     "https://github.com/aalto-speech"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -372,6 +373,7 @@
     "https://github.com/adapter-hub",
     "https://arxiv.org/abs/2007.07779"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -591,6 +593,7 @@
     "https://agentica-project.com",
     "https://huggingface.co/agentica-org"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -820,6 +823,7 @@
     "https://huggingface.co/aisingapore",
     "https://www.aisingapore.org"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -1103,6 +1107,9 @@
     "https://huggingface.co/AI-Sweden-Models",
     "https://github.com/AI-Sweden-Models"
    ],
+   "related_labs": [
+    "openeurollm"
+   ],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -1346,6 +1353,7 @@
     "https://huggingface.co/ai21labs",
     "https://ai21.com"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -1590,6 +1598,7 @@
     "https://huggingface.co/ai4bharat",
     "https://ai4bharat.iitm.ac.in/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -1848,6 +1857,7 @@
     "https://ailab.lv",
     "https://github.com/LUMII-AILab"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -2096,6 +2106,7 @@
     "https://github.com/ml-research",
     "https://arxiv.org/abs/2406.05113"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -2415,6 +2426,7 @@
     "https://github.com/Aleph-Alpha",
     "https://arxiv.org/abs/2406.19223"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -2689,6 +2701,7 @@
     "https://github.com/alexandrainst",
     "https://arxiv.org/abs/2304.00906"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -2995,6 +3008,7 @@
     "https://huggingface.co/allenai",
     "https://github.com/allenai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -3264,6 +3278,7 @@
     "https://huggingface.co/almanach",
     "https://arxiv.org/abs/1911.03894"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -3508,6 +3523,7 @@
     "https://github.com/AnswerDotAI",
     "https://huggingface.co/answerdotai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -3787,6 +3803,7 @@
     "https://github.com/apolloresearch",
     "https://arxiv.org/abs/2412.04984"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -4021,6 +4038,7 @@
     "https://arcinstitute.org",
     "https://huggingface.co/arcinstitute"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -4267,6 +4285,7 @@
     "https://arcprize.org",
     "https://huggingface.co/arcprize"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -4503,6 +4522,7 @@
     "https://huggingface.co/arcee-ai",
     "https://github.com/arcee-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -4796,6 +4816,7 @@
     "https://github.com/audeering",
     "https://arxiv.org/abs/2203.07378"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -5019,6 +5040,7 @@
     "https://github.com/automl",
     "https://arxiv.org/abs/2109.09831"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -5230,6 +5252,7 @@
     "https://huggingface.co/BAAI",
     "https://www.baai.ac.cn/english.html"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -5511,6 +5534,7 @@
     "https://github.com/bespokelabsai",
     "https://huggingface.co/bespokelabs"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -5795,6 +5819,7 @@
     "https://github.com/bethgelab",
     "https://arxiv.org/abs/1707.04131"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -6034,6 +6059,7 @@
     "https://huggingface.co/bharatgenai",
     "https://bharatgen.com/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -6316,6 +6342,7 @@
     "https://huggingface.co/bigcode",
     "https://github.com/bigcode-project"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -6597,6 +6624,7 @@
     "https://github.com/bigscience-workshop",
     "https://arxiv.org/abs/2211.05100"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -6858,6 +6886,7 @@
     "https://huggingface.co/bioptimus",
     "https://github.com/bioptimus"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -7073,6 +7102,7 @@
     "https://github.com/black-forest-labs",
     "https://arxiv.org/abs/2506.15742"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -7274,6 +7304,7 @@
     "https://github.com/jwohlwend/boltz",
     "https://huggingface.co/boltz-community"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -7436,6 +7467,7 @@
     "https://github.com/browser-use",
     "https://huggingface.co/browser-use"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -7655,6 +7687,7 @@
     "https://github.com/langtech-bsc",
     "https://arxiv.org/abs/2502.08489"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -7951,6 +7984,7 @@
     "https://huggingface.co/csebuetnlp",
     "https://csebuetnlp.github.io/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -8199,6 +8233,7 @@
     "https://github.com/BUTSpeechFIT",
     "https://arxiv.org/abs/2409.09408"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -8389,6 +8424,7 @@
     "https://github.com/canopyai/Orpheus-TTS",
     "https://huggingface.co/canopylabs"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -8640,6 +8676,7 @@
     "https://github.com/cardiffnlp",
     "https://arxiv.org/abs/2010.12421"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -8892,6 +8929,7 @@
     "https://huggingface.co/cartesia-ai",
     "https://github.com/cartesia-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -9130,6 +9168,7 @@
     "https://safe.ai",
     "https://huggingface.co/cais"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -9409,6 +9448,7 @@
     "https://github.com/centre-for-humanities-computing",
     "https://arxiv.org/abs/2107.05295"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -9628,6 +9668,7 @@
     "https://www.chaidiscovery.com",
     "https://huggingface.co/chaidiscovery"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -9876,6 +9917,7 @@
     "https://github.com/cisnlp",
     "https://arxiv.org/abs/2305.12182"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -10169,6 +10211,7 @@
     "https://huggingface.co/cjvt",
     "https://github.com/clarinsi"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -10395,6 +10438,7 @@
     "https://huggingface.co/ckiplab",
     "https://ckip.iis.sinica.edu.tw/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -10635,6 +10679,7 @@
     "https://github.com/CLARIN-PL",
     "https://arxiv.org/abs/2211.13112"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -10921,6 +10966,7 @@
     "https://github.com/clarinsi",
     "https://arxiv.org/abs/2104.09243"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -11195,6 +11241,7 @@
     "https://github.com/clips",
     "https://arxiv.org/abs/2109.12870"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -11478,6 +11525,7 @@
     "https://huggingface.co/CLTL",
     "https://github.com/cltl"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -11710,6 +11758,7 @@
     "https://commoncrawl.org/contact-us",
     "https://github.com/commoncrawl"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -11975,6 +12024,7 @@
     "https://github.com/CompVis",
     "https://arxiv.org/abs/2112.10752"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -12234,6 +12284,7 @@
     "https://github.com/ContextualAI",
     "https://huggingface.co/ContextualAI"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -12462,6 +12513,7 @@
     "https://huggingface.co/CraneAILabs",
     "https://labscommunity.cohere.com/blog/2026/from-reviewing-words-to-building-africas-ai/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -12724,6 +12776,7 @@
     "https://github.com/centre-for-humanities-computing",
     "https://arxiv.org/abs/2311.07264"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -12957,6 +13010,7 @@
     "https://huggingface.co/deepcogito",
     "https://github.com/DeepCogito"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -13154,6 +13208,7 @@
     "https://deeplearningindaba.com/about",
     "https://github.com/deep-learning-indaba"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -13365,6 +13420,7 @@
     "https://www.deepseek.com",
     "https://huggingface.co/api/organizations/deepseek-ai/overview"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -13614,6 +13670,7 @@
     "https://huggingface.co/deepset",
     "https://github.com/deepset-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -13873,6 +13930,7 @@
     "https://huggingface.co/DFKI",
     "https://github.com/DFKI"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -14131,6 +14189,7 @@
     "https://huggingface.co/dicta-il",
     "https://dicta.org.il/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -14340,6 +14399,7 @@
    "sources": [
     "https://huggingface.co/DigitalUmuganda"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -14576,6 +14636,7 @@
     "https://huggingface.co/DTAI-KULeuven",
     "https://arxiv.org/abs/2001.06286"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -14804,6 +14865,7 @@
     "https://github.com/EdinburghNLP",
     "https://arxiv.org/abs/1703.04357"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -15112,6 +15174,7 @@
     "https://huggingface.co/EleutherAI",
     "https://github.com/EleutherAI"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -15335,6 +15398,7 @@
     "https://huggingface.co/ellamind",
     "https://github.com/ellamind"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -15572,6 +15636,7 @@
     "https://ellisalicante.org",
     "https://github.com/ellisalicante"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -15781,6 +15846,7 @@
     "https://github.com/epfLLM",
     "https://arxiv.org/abs/2311.16079"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -16009,6 +16075,7 @@
     "https://epoch.ai/about",
     "https://github.com/epoch-research"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -16189,6 +16256,7 @@
     "https://www.essential.ai",
     "https://huggingface.co/EssentialAI"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -16431,6 +16499,7 @@
     "https://github.com/utter-project",
     "https://arxiv.org/abs/2506.04079"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -16689,6 +16758,7 @@
     "https://huggingface.co/explosion",
     "https://github.com/explosion"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -16901,6 +16971,7 @@
     "https://fabryka.ai",
     "https://huggingface.co/SlayerLab"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -17044,6 +17115,7 @@
     "https://www.far.ai/",
     "https://github.com/AlignmentResearch"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -17223,6 +17295,7 @@
     "https://www.fast.ai",
     "https://github.com/fastai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -17445,6 +17518,7 @@
     "https://huggingface.co/FBK-MT",
     "https://github.com/hlt-mt"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -17685,6 +17759,7 @@
     "https://flowers.inria.fr",
     "https://github.com/flowersteam"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -17889,6 +17964,7 @@
     "https://github.com/Future-House",
     "https://huggingface.co/futurehouse"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -18080,6 +18156,7 @@
     "https://www.genmo.ai",
     "https://huggingface.co/genmo"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -18266,6 +18343,7 @@
     "https://www.gensyn.ai",
     "https://github.com/gensyn-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -18460,6 +18538,7 @@
     "https://huggingface.co/Ghana-NLP",
     "https://github.com/GhanaNLP"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -18683,6 +18762,7 @@
     "https://huggingface.co/giskardai",
     "https://github.com/Giskard-AI"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -18887,6 +18967,7 @@
     "https://www.goodfire.ai",
     "https://huggingface.co/Goodfire"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -19108,6 +19189,7 @@
     "https://github.com/ShishirPatil/gorilla",
     "https://huggingface.co/gorilla-llm"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -19299,6 +19381,7 @@
     "https://gpt-nl.nl",
     "https://huggingface.co/GPT-NL"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -19493,6 +19576,7 @@
     "https://huggingface.co/GroNLP",
     "https://arxiv.org/abs/1912.09582"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -19716,6 +19800,7 @@
     "https://huggingface.co/Hcompany",
     "https://arxiv.org/abs/2506.02865"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -19934,6 +20019,7 @@
     "https://hazyresearch.stanford.edu",
     "https://github.com/HazyResearch"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -20188,6 +20274,7 @@
     "https://github.com/Heidelberg-NLP",
     "https://arxiv.org/abs/2112.07566"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -20400,6 +20487,7 @@
     "https://huggingface.co/Helsinki-NLP",
     "https://github.com/Helsinki-NLP"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -20685,6 +20773,7 @@
     "https://github.com/hitz-zentroa",
     "https://arxiv.org/abs/2403.20266"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -20973,6 +21062,7 @@
     "https://huggingface.co/HooshvareLab",
     "https://github.com/hooshvare/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -21216,6 +21306,7 @@
     "https://huggingface.co/hpcai-tech",
     "https://hpcaitech.com/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -21472,6 +21563,7 @@
     "https://github.com/hplt-project",
     "https://arxiv.org/abs/2503.10267"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -21765,6 +21857,7 @@
     "https://github.com/huggingface",
     "https://arxiv.org/abs/1910.03771"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -22040,6 +22133,7 @@
     "https://huggingface.co/NYTK",
     "https://github.com/nytud"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -22361,6 +22455,7 @@
     "https://github.com/idiap",
     "https://arxiv.org/abs/2006.16236"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -22630,6 +22725,7 @@
     "https://github.com/illuin-tech",
     "https://arxiv.org/abs/2407.01449"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -22876,6 +22972,7 @@
     "https://huggingface.co/ilsp",
     "https://arxiv.org/abs/2407.20743"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -23152,6 +23249,7 @@
     "https://huggingface.co/INSAIT-Institute",
     "https://github.com/insait-institute"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -23449,6 +23547,7 @@
     "https://github.com/ml-jku",
     "https://arxiv.org/abs/2008.02217"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -23688,6 +23787,7 @@
     "https://huggingface.co/ipipan",
     "https://arxiv.org/abs/2309.08469"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -23877,6 +23977,7 @@
    "sources": [
     "https://www.llm360.ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -24083,6 +24184,7 @@
     "https://huggingface.co/issai",
     "http://issai.nu.edu.kz"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -24365,6 +24467,7 @@
     "https://huggingface.co/jerteh",
     "https://github.com/jerteh"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -24598,6 +24701,7 @@
     "https://www.kb.se/in-english/research-collaboration/kblab.html",
     "https://huggingface.co/KBLab"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -24839,6 +24943,7 @@
     "https://github.com/kinit-sk",
     "https://arxiv.org/abs/2109.15254"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -25095,6 +25200,7 @@
     "https://huggingface.co/kotoba-tech",
     "https://kotoba.tech"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -25376,6 +25482,7 @@
     "https://github.com/kyutai-labs",
     "https://arxiv.org/abs/2410.00037"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -25695,6 +25802,7 @@
     "https://github.com/LAION-AI",
     "https://arxiv.org/abs/2304.07327"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -25964,6 +26072,7 @@
     "https://huggingface.co/lang-uk",
     "https://github.com/lang-uk"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -26182,6 +26291,7 @@
     "https://lvl.ru.is",
     "https://huggingface.co/language-and-voice-lab"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -26411,6 +26521,7 @@
     "https://huggingface.co/techiaith",
     "https://github.com/techiaith"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -26729,6 +26840,7 @@
     "https://github.com/ltgoslo",
     "https://arxiv.org/abs/2305.03880"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -27002,6 +27114,7 @@
     "https://huggingface.co/latam-gpt",
     "https://github.com/latam-gpt"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -27260,6 +27373,7 @@
     "https://github.com/Lelapa-AI",
     "https://arxiv.org/abs/2408.17024"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -27482,6 +27596,7 @@
     "https://www.letta.com/about-us",
     "https://github.com/letta-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -27688,6 +27803,7 @@
     "https://huggingface.co/lightblue",
     "https://www.lightblue-tech.com/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -27955,6 +28071,7 @@
     "https://huggingface.co/lightly-ai",
     "https://github.com/lightly-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -28189,6 +28306,7 @@
     "https://lightning.ai",
     "https://github.com/Lightning-AI"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -28413,6 +28531,7 @@
     "https://github.com/lightonai",
     "https://arxiv.org/abs/2508.03555"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -28694,6 +28813,7 @@
     "https://github.com/linagora",
     "https://arxiv.org/abs/2503.12294"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -28975,6 +29095,7 @@
     "https://huggingface.co/LiquidAI",
     "https://github.com/Liquid4All"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -29208,6 +29329,7 @@
     "https://huggingface.co/llm-jp",
     "https://llm-jp.nii.ac.jp/en/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -29455,6 +29577,7 @@
     "https://lmarena.ai",
     "https://huggingface.co/lmarena-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -29665,6 +29788,7 @@
     "https://www.maincode.com",
     "https://huggingface.co/Maincode"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -29853,6 +29977,7 @@
     "https://mainlp.github.io",
     "https://github.com/mainlp"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -30055,6 +30180,7 @@
     "https://marin.community",
     "https://huggingface.co/marin-community"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -30340,6 +30466,7 @@
     "https://huggingface.co/MBZUAI",
     "https://mbzuai.ac.ae/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -30629,6 +30756,7 @@
     "https://huggingface.co/dbmdz",
     "https://github.com/dbmdz"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -30841,6 +30969,7 @@
     "https://huggingface.co/mesolitica",
     "https://mesolitica.com/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -31089,6 +31218,7 @@
     "https://metr.org",
     "https://github.com/METR"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -31288,6 +31418,7 @@
     "https://mila.quebec",
     "https://github.com/mila-iqia"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -31514,6 +31645,7 @@
     "https://huggingface.co/MiniMaxAI",
     "https://www.minimax.io"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -31808,6 +31940,7 @@
     "https://github.com/mistralai",
     "https://arxiv.org/abs/2310.06825"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -32044,6 +32177,7 @@
     "https://huggingface.co/mixedbread-ai",
     "https://github.com/mixedbread-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -32303,6 +32437,7 @@
     "https://huggingface.co/mideind",
     "https://github.com/mideind"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -32600,6 +32735,7 @@
     "https://github.com/mlcommons",
     "https://huggingface.co/MLCommons"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -32648,7 +32784,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "MLCommons/unsupervised_peoples_speech",
@@ -32813,6 +32949,7 @@
     "https://huggingface.co/MLRS",
     "https://arxiv.org/abs/2205.10517"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -33004,6 +33141,7 @@
     "https://github.com/m87-labs/moondream",
     "https://huggingface.co/moondream"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -33292,6 +33430,7 @@
     "https://huggingface.co/moonshotai",
     "https://www.moonshot.ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -33504,6 +33643,7 @@
     "https://huggingface.co/Motif-Technologies",
     "https://motiftech.io/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -33730,6 +33870,7 @@
     "https://huggingface.co/mozilla-ai",
     "https://github.com/mozilla-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -33981,6 +34122,7 @@
     "https://www.upf.edu/web/mtg",
     "https://github.com/MTG"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -34210,6 +34352,7 @@
     "https://huggingface.co/NbAiLab",
     "https://github.com/NbAiLab"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -34467,6 +34610,7 @@
     "https://huggingface.co/neuphonic",
     "https://github.com/neuphonic"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -34675,6 +34819,7 @@
     "https://github.com/hijohnnylin/neuronpedia",
     "https://huggingface.co/neuronpedia"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -34917,6 +35062,7 @@
     "https://huggingface.co/PORTULAN",
     "https://arxiv.org/abs/2305.06721"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -35153,6 +35299,7 @@
     "https://huggingface.co/nomic-ai",
     "https://github.com/nomic-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -35394,6 +35541,7 @@
     "https://www.ntnu.edu/norwai",
     "https://huggingface.co/NorwAI"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -35612,6 +35760,7 @@
     "https://github.com/NousResearch",
     "https://arxiv.org/abs/2408.11857"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -35884,6 +36033,7 @@
     "https://huggingface.co/NovaSky-AI",
     "https://github.com/NovaSky-AI"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -36180,6 +36330,7 @@
     "https://github.com/NVIDIA-NeMo/NeMo",
     "https://arxiv.org/abs/2406.11704"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -36492,6 +36643,7 @@
     "https://github.com/NX-AI",
     "https://arxiv.org/abs/2405.04517"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -36562,7 +36714,7 @@
      "url": "https://huggingface.co/NX-AI/KronLSTM-SWA-1.5B-100B-32k",
      "date": "2026-10-16",
      "kind": "model",
-     "days": 44
+     "days": 45
     },
     "recent_repos_90d": 12,
     "latest_repo": {
@@ -36727,6 +36879,7 @@
     "https://github.com/OATML",
     "https://arxiv.org/abs/2106.02584"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -36940,6 +37093,7 @@
     "https://huggingface.co/occiglot",
     "https://github.com/occiglot"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -37184,6 +37338,7 @@
     "https://huggingface.co/openclimatefix",
     "https://github.com/openclimatefix"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -37457,6 +37612,7 @@
     "https://huggingface.co/openbmb",
     "https://www.openbmb.cn"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -37688,6 +37844,7 @@
     "https://huggingface.co/opencsg",
     "https://www.opencsg.com"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -37933,6 +38090,7 @@
     "https://openeurollm.eu",
     "https://huggingface.co/openeurollm"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -38191,6 +38349,7 @@
     "https://github.com/OpenGPTX",
     "https://arxiv.org/abs/2410.03730"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -38405,6 +38564,7 @@
     "https://github.com/OpenHands/OpenHands",
     "https://huggingface.co/OpenHands"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -38661,6 +38821,7 @@
     "https://github.com/OpenLLM-France",
     "https://arxiv.org/abs/2503.12294"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -38736,7 +38897,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1-FP8",
@@ -38934,6 +39095,7 @@
     "https://github.com/OpenLLM-Ro",
     "https://arxiv.org/abs/2406.18266"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -39187,6 +39349,7 @@
     "https://huggingface.co/OpenMOSS-Team",
     "http://openmoss.sii.edu.cn/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -39467,6 +39630,7 @@
     "https://huggingface.co/open-thoughts",
     "https://bespokelabs.ai/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -39690,6 +39854,7 @@
     "https://github.com/oumi-ai/oumi",
     "https://huggingface.co/oumi-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -39941,6 +40106,7 @@
     "https://huggingface.co/PartAI",
     "https://partdp.ai/en"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -40202,6 +40368,7 @@
     "https://huggingface.co/Photoroom",
     "https://github.com/photoroom"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -40460,6 +40627,7 @@
     "https://huggingface.co/physical-intelligence",
     "https://en.wikipedia.org/wiki/Physical_Intelligence_Inc."
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -40699,6 +40867,7 @@
     "https://github.com/Pleias",
     "https://arxiv.org/abs/2506.01732"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -40939,6 +41108,7 @@
     "https://github.com/PluralisResearch",
     "https://arxiv.org/abs/2505.01099"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -41154,6 +41324,7 @@
     "https://github.com/Polygl0t",
     "https://arxiv.org/abs/2411.07854"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -41443,6 +41614,7 @@
     "https://huggingface.co/polymathic-ai",
     "https://www.simonsfoundation.org/2024/12/02/new-datasets-will-train-ai-models-to-think-like-scientists/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -41703,6 +41875,7 @@
     "https://huggingface.co/pfnet",
     "https://www.preferred.jp/en/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -41975,6 +42148,7 @@
     "https://github.com/PrimeIntellect-ai",
     "https://arxiv.org/abs/2412.01152"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -42258,6 +42432,7 @@
     "https://github.com/princeton-nlp",
     "https://huggingface.co/princeton-nlp"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -42534,6 +42709,7 @@
     "https://github.com/PriorLabs",
     "https://arxiv.org/abs/2207.01848"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -42731,6 +42907,7 @@
     "https://huggingface.co/probabl-ai",
     "https://github.com/probabl-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -42978,6 +43155,7 @@
     "https://huggingface.co/projecte-aina",
     "https://github.com/projecte-aina"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -43278,6 +43456,7 @@
     "https://huggingface.co/proxectonos",
     "https://github.com/proxectonos"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -43549,6 +43728,7 @@
     "https://huggingface.co/PrunaAI",
     "https://github.com/PrunaAI"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -43807,6 +43987,7 @@
     "https://github.com/pyannote",
     "https://arxiv.org/abs/1911.01255"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -44041,6 +44222,7 @@
     "https://huggingface.co/QCRI",
     "https://www.hbku.edu.qa/en/qcri"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -44303,6 +44485,7 @@
     "https://huggingface.co/RekaAI",
     "https://github.com/reka-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -44552,6 +44735,7 @@
     "https://code.renaissancelabs.eu/",
     "https://practice.renaissancelabs.eu/"
    ],
+   "related_labs": [],
    "featured": true,
    "showcase_title": "Six public platforms",
    "showcase": [
@@ -44778,6 +44962,7 @@
     "https://huggingface.co/rinna",
     "https://rinna.co.jp/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -44988,6 +45173,7 @@
     "https://github.com/roboflow",
     "https://huggingface.co/Roboflow"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -45198,6 +45384,7 @@
     "https://huggingface.co/RWKV",
     "https://www.rwkv.com/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -45458,6 +45645,7 @@
     "https://huggingface.co/SakanaAI",
     "https://sakana.ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -45752,6 +45940,7 @@
     "https://github.com/SapienzaNLP",
     "https://arxiv.org/abs/2408.00103"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -46019,6 +46208,7 @@
     "https://huggingface.co/sarvamai",
     "https://www.sarvam.ai/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -46268,6 +46458,7 @@
     "https://www.sesame.com",
     "https://huggingface.co/sesame"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -46481,6 +46672,7 @@
     "https://huggingface.co/internlm",
     "https://chat.intern-ai.org.cn/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -46744,6 +46936,7 @@
     "https://huggingface.co/softcatala",
     "https://github.com/Softcatala"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -47027,6 +47220,7 @@
     "https://github.com/speakleash",
     "https://arxiv.org/abs/2410.18565"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -47246,6 +47440,7 @@
     "https://spraakbanken.gu.se",
     "https://github.com/spraakbanken"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -47425,6 +47620,7 @@
     "https://github.com/eth-sri",
     "https://arxiv.org/abs/2212.06094"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -47659,6 +47855,7 @@
     "https://github.com/Stability-AI",
     "https://arxiv.org/abs/2403.03206"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -47912,6 +48109,7 @@
     "https://crfm.stanford.edu",
     "https://github.com/stanford-crfm"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -48211,6 +48409,7 @@
     "https://github.com/stanfordnlp",
     "https://huggingface.co/stanfordnlp"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -48496,6 +48695,7 @@
     "https://huggingface.co/stepfun-ai",
     "https://www.stepfun.com/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -48729,6 +48929,7 @@
     "https://huggingface.co/stockmark",
     "https://stockmark.co.jp"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -49005,6 +49206,7 @@
     "https://huggingface.co/tokyotech-llm",
     "https://swallow-llm.github.io/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -49285,6 +49487,7 @@
     "https://github.com/swapUniba",
     "https://arxiv.org/abs/2405.07101"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -49566,6 +49769,7 @@
     "https://github.com/swiss-ai",
     "https://arxiv.org/abs/2509.14233"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -49760,6 +49964,7 @@
     "https://huggingface.co/syvai",
     "https://github.com/syv-ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -49892,6 +50097,7 @@
     "https://huggingface.co/taide",
     "https://taide.tw/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -50090,6 +50296,7 @@
     "http://takelab.fer.hr",
     "https://github.com/takelab"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -50248,6 +50455,7 @@
     "https://taltech.ee",
     "https://huggingface.co/TalTechNLP"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -50507,6 +50715,7 @@
     "https://huggingface.co/tartuNLP",
     "https://github.com/TartuNLP"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -50758,6 +50967,7 @@
     "https://tehiku.nz",
     "https://github.com/TeHikuMedia"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -50981,6 +51191,7 @@
     "https://huggingface.co/tiiuae",
     "https://www.tii.ae/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -51234,6 +51445,7 @@
     "https://huggingface.co/alan-turing-institute",
     "https://github.com/alan-turing-institute"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -51481,6 +51693,7 @@
     "https://huggingface.co/TildeAI",
     "https://github.com/tilde-nlp"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -51708,6 +51921,7 @@
     "https://tngtech.com",
     "https://huggingface.co/tngtech"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -51933,6 +52147,7 @@
     "https://huggingface.co/togethercomputer",
     "https://github.com/togethercomputer"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -52204,6 +52419,7 @@
     "https://github.com/TransluceAI",
     "https://huggingface.co/Transluce"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -52458,6 +52674,7 @@
     "https://huggingface.co/trillionlabs",
     "https://trillionlabs.co"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -52710,6 +52927,7 @@
     "https://huggingface.co/turing-motors",
     "https://tur.ing/en"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -53018,6 +53236,7 @@
     "https://github.com/TurkuNLP",
     "https://arxiv.org/abs/1912.07076"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -53281,6 +53500,7 @@
     "https://huggingface.co/ufal",
     "https://github.com/ufal"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -53580,6 +53800,7 @@
     "https://github.com/UKPLab",
     "https://arxiv.org/abs/1908.10084"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -53825,6 +54046,7 @@
     "https://github.com/ultralytics",
     "https://huggingface.co/Ultralytics"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -54025,6 +54247,7 @@
     "https://huggingface.co/unsloth",
     "https://github.com/unslothai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -54287,6 +54510,7 @@
     "https://huggingface.co/upstage",
     "https://upstage.ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -54501,6 +54725,7 @@
     "https://vectorinstitute.ai",
     "https://github.com/VectorInstitute"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -54686,6 +54911,7 @@
     "https://huggingface.co/airesearch",
     "https://airesearch.in.th/"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -54952,6 +55178,7 @@
     "https://github.com/ox-vgg",
     "https://arxiv.org/abs/1710.08092"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -55128,6 +55355,7 @@
     "https://github.com/vita-epfl",
     "https://arxiv.org/abs/2103.02440"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -55319,6 +55547,7 @@
     "https://github.com/voxel51",
     "https://huggingface.co/Voxel51"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -55530,6 +55759,7 @@
     "https://huggingface.co/ytu-ce-cosmos",
     "https://huggingface.co/ytu-ce-cosmos"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -55786,6 +56016,7 @@
     "https://huggingface.co/zai-org",
     "https://z.ai"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
@@ -56046,6 +56277,7 @@
     "https://huggingface.co/Zyphra",
     "https://github.com/Zyphra"
    ],
+   "related_labs": [],
    "featured": false,
    "showcase_title": null,
    "showcase": [],
