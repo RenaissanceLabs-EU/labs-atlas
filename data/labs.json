@@ -1081,12 +1081,6 @@
      "note": null
     },
     {
-     "name": "Tim Isbister",
-     "role": "Senior AI Engineer",
-     "url": null,
-     "note": null
-    },
-    {
      "name": "Anna Lokrantz",
      "role": "AI Engineer",
      "url": null,
@@ -47472,7 +47466,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-21",
-    "days": 8,
+    "days": 9,
     "status": "active",
     "latest": null,
     "recent_repos_90d": 22,
@@ -50803,7 +50797,7 @@
    },
    "fresh": {
     "last_activity": "2026-08-29",
-    "days": 92,
+    "days": 93,
     "status": "quiet",
     "latest": null,
     "recent_repos_90d": 1,
