@@ -73,12 +73,14 @@
 - [EPFL LLM Team](https://labs.renaissancelabs.eu/labs/epfl-llm-team/): The EPFL LLM team built Meditron, an open suite of medical language models, and the Megatron-LLM trainer used to produce them.
 - [Epoch AI](https://labs.renaissancelabs.eu/labs/epoch-ai/): A research organization that publishes open datasets and analysis on AI compute, hardware, investment and data centers.
 - [Essential AI](https://labs.renaissancelabs.eu/labs/essential-ai/): A San Francisco lab led by Ashish Vaswani that builds an open platform for AI and has released the Rnj-1 model and the Essential-Web dataset
+- [EthioNLP](https://labs.renaissancelabs.eu/labs/ethionlp/): Ethiopian NLP research collective building open models, corpora, and benchmarks for Amharic, Oromo, and Tigrinya.
 - [EuroLLM](https://labs.renaissancelabs.eu/labs/eurollm/): A series of open multilingual language models covering the 24 official EU languages, built by a European research and industry consortium.
 - [Explosion](https://labs.renaissancelabs.eu/labs/explosion/): A Berlin software company, founded by Matthew Honnibal and Ines Montani, that created the spaCy open-source NLP library and the Prodigy anno
 - [Fabryka AI](https://labs.renaissancelabs.eu/labs/fabryka-ai/): Independent Polish AI research lab in Warsaw building open-weight small language models, Polish datasets, and specialized decision models.
 - [FAR.AI](https://labs.renaissancelabs.eu/labs/far-ai/): A nonprofit AI security research organization that builds safety solutions, tests frontier models and convenes the field.
 - [fast.ai](https://labs.renaissancelabs.eu/labs/fast-ai/): A nonprofit research and education group, founded by Jeremy Howard and Rachel Thomas, behind the fastai library and free deep learning cours
 - [FBK Machine Translation Unit](https://labs.renaissancelabs.eu/labs/fbk-machine-translation-unit/): The machine translation group at Fondazione Bruno Kessler, publishing open speech and text translation datasets and software.
+- [FLAG Lab Uniandes](https://labs.renaissancelabs.eu/labs/flag-lab-uniandes/): Universidad de los Andes AI and NLP research lab in Bogotá publishing open Spanish models, datasets, and agent frameworks.
 - [Flowers](https://labs.renaissancelabs.eu/labs/flowers/): Flowers is an Inria team in Bordeaux studying curiosity-driven learning in humans and machines, led by Pierre-Yves Oudeyer.
 - [FutureHouse](https://labs.renaissancelabs.eu/labs/futurehouse/): A nonprofit AI-for-science lab, founded by Sam Rodriques and Andrew White, building language agents to automate scientific discovery.
 - [GalsenAI Lab](https://labs.renaissancelabs.eu/labs/galsenai-lab/): Dakar AI research collective building open Wolof and West African speech, translation, and vision models.
@@ -91,6 +93,7 @@
 - [GPT-NL](https://labs.renaissancelabs.eu/labs/gpt-nl/): GPT-NL is a Dutch non-profit effort by TNO, NFI and SURF to build a lawful, sovereign Dutch language model trained on licensed data.
 - [GroNLP](https://labs.renaissancelabs.eu/labs/gronlp/): GroNLP is the computational linguistics group at the University of Groningen, known for BERTje, HateBERT and Dutch GPT-2 models.
 - [H Company](https://labs.renaissancelabs.eu/labs/h-company/): A Paris AI company building computer-use and web agents and releasing its Holo vision-language models as open weights.
+- [HausaNLP](https://labs.renaissancelabs.eu/labs/hausanlp/): Nigerian NLP research group building open datasets, benchmarks, and language models for Hausa.
 - [Hazy Research](https://labs.renaissancelabs.eu/labs/hazy-research/): A Stanford research group led by Chris Re, known for efficient architectures and GPU kernels such as ThunderKittens, Hyena, Based and Monarc
 - [Heidelberg NLP](https://labs.renaissancelabs.eu/labs/heidelberg-nlp/): Heidelberg NLP is the computational linguistics group at Heidelberg University, producing benchmarks such as VALSE and graph-based language 
 - [Helsinki-NLP](https://labs.renaissancelabs.eu/labs/helsinki-nlp/): The language technology group at the University of Helsinki, creators of the OPUS-MT open translation models and OPUS parallel corpora.
@@ -103,6 +106,7 @@
 - [Idiap Research Institute](https://labs.renaissancelabs.eu/labs/idiap-research-institute/): Independent Swiss non-profit research institute in Martigny working on speech, vision and machine learning, and the home of the original Tor
 - [Illuin Technology](https://labs.renaissancelabs.eu/labs/illuin-technology/): Illuin Technology is a Paris AI company whose research team co-created ColPali visual document retrieval and the ViDoRe benchmark.
 - [ILSP / Athena Research Center](https://labs.renaissancelabs.eu/labs/ilsp-athena-research-center/): Greek language technology institute at Athena Research Center that released Meltemi, the first open large language model for Greek, and Llam
+- [Inria Chile](https://labs.renaissancelabs.eu/labs/inria-chile/): Inria's Santiago research center building open scientific AI, ocean/climate models (OcéanIA), and datasets.
 - [INSAIT](https://labs.renaissancelabs.eu/labs/insait/): Bulgarian AI and computer science institute at Sofia University, in partnership with ETH Zurich and EPFL, behind the BgGPT and MamayLM open 
 - [Institute for Machine Learning, JKU Linz](https://labs.renaissancelabs.eu/labs/institute-for-machine-learning-jku-linz/): Johannes Kepler University's machine learning institute, led by Sepp Hochreiter, the inventor of LSTM and a driver of modern Hopfield networ
 - [Institute of Computer Science PAS](https://labs.renaissancelabs.eu/labs/institute-of-computer-science-pas/): IPI PAN, the Institute of Computer Science of the Polish Academy of Sciences, publishes open Polish retrieval models and question answering 
@@ -154,8 +158,10 @@
 - [Mozilla.ai](https://labs.renaissancelabs.eu/labs/mozilla-ai/): Mozilla-backed company building open-source tools that give people and organizations choice, transparency and control over how AI is used.
 - [Music Technology Group](https://labs.renaissancelabs.eu/labs/music-technology-group/): The Barcelona research group behind Essentia and Freesound-linked work, building open audio and music analysis software since 1994.
 - [NB AI-Lab](https://labs.renaissancelabs.eu/labs/nb-ai-lab/): The National Library of Norway's AI lab, which releases Norwegian language models, speech models and datasets built from the library's colle
+- [NCAIR](https://labs.renaissancelabs.eu/labs/ncair/): Nigeria's national AI research centre behind the open N-ATLaS multilingual LLM and speech initiative.
 - [Neuphonic](https://labs.renaissancelabs.eu/labs/neuphonic/): London voice-AI company building low-latency text-to-speech and publishing open on-device NeuTTS models and the NeuCodec audio codec.
 - [Neuronpedia](https://labs.renaissancelabs.eu/labs/neuronpedia/): An open-source interpretability platform for exploring, visualizing and steering model internals such as sparse autoencoder features.
+- [NILC USP](https://labs.renaissancelabs.eu/labs/nilc-usp/): Brazil's pioneering computational linguistics lab at ICMC-USP (founded 1993) with 50+ open Portuguese NLP models and datasets.
 - [NLX Group](https://labs.renaissancelabs.eu/labs/nlx-group/): The University of Lisbon language technology group that released the Albertina and Gervasio open models for Portuguese.
 - [Nomic AI](https://labs.renaissancelabs.eu/labs/nomic-ai/): New York company that began with open embeddings and the GPT4All local-LLM app and now builds AI agents for architecture, engineering and co
 - [NorwAI](https://labs.renaissancelabs.eu/labs/norwai/): NTNU's national AI innovation centre, publishing Norwegian large language models for research and experimentation.
@@ -180,6 +186,7 @@
 - [Photoroom](https://labs.renaissancelabs.eu/labs/photoroom/): The Paris image-editing company that trains its own text-to-image models and releases them as open source under Apache 2.0.
 - [Physical Intelligence](https://labs.renaissancelabs.eu/labs/physical-intelligence/): A robotics foundation-model company whose pi0 family of vision-language-action models and openpi code give robot learning a shared open base
 - [Pleias](https://labs.renaissancelabs.eu/labs/pleias/): A Paris research company building language models and the Common Corpus dataset on openly licensed and rights-cleared data.
+- [PLN CMM](https://labs.renaissancelabs.eu/labs/pln-cmm/): University of Chile Center for Mathematical Modeling NLP group specializing in open Spanish clinical and biomedical AI.
 - [Pluralis Research](https://labs.renaissancelabs.eu/labs/pluralis-research/): A research lab developing Protocol Learning, where large models are trained across many untrusted participants without any one holding the f
 - [Polygl0t](https://labs.renaissancelabs.eu/labs/polygl0t/): A University of Bonn project building open foundation models for low-resource languages, best known for the Tucano Portuguese models and the
 - [Polymathic AI](https://labs.renaissancelabs.eu/labs/polymathic-ai/): A Simons Foundation and Flatiron Institute backed collaboration building open foundation models and datasets for scientific data.
@@ -192,11 +199,13 @@
 - [Proxecto Nos](https://labs.renaissancelabs.eu/labs/proxecto-nos/): The Xunta de Galicia project, run by USC, that creates open Galician language models, corpora and speech tools.
 - [Pruna AI](https://labs.renaissancelabs.eu/labs/pruna-ai/): A model efficiency company that open-sources the pruna framework for compressing and accelerating AI models.
 - [pyannoteAI](https://labs.renaissancelabs.eu/labs/pyannoteai/): The creators of pyannote.audio, the open-source speaker diarization toolkit, now also offering hosted models through pyannoteAI.
+- [pysentimiento](https://labs.renaissancelabs.eu/labs/pysentimiento/): Buenos Aires open-source Spanish NLP project behind RoBERTuito and pysentimiento (785k+ HF downloads).
 - [Qatar Computing Research Institute](https://labs.renaissancelabs.eu/labs/qatar-computing-research-institute/): Qatar's national computing research institute at HBKU, developer of Arabic language technology including the Fanar generative AI platform.
 - [Reka](https://labs.renaissancelabs.eu/labs/reka/): A multimodal AI company that releases selected open-weight models such as Reka Flash 3 and Reka Flash 3.1.
 - [Renaissance Labs](https://labs.renaissancelabs.eu/labs/renaissance-labs/): An independent European AI lab in Sälja, Sweden building sovereign open models, RL environments, open datasets, educational platforms, and f
 - [rinna](https://labs.renaissancelabs.eu/labs/rinna/): A Japanese generative AI company known for releasing pretrained Japanese GPT, BERT and speech models, including the Youri and Nekomata LLMs.
 - [Roboflow](https://labs.renaissancelabs.eu/labs/roboflow/): A computer vision platform company that open-sources Supervision, Inference, RF-DETR and the Universe dataset hub.
+- [RobotsMali AI4D Lab](https://labs.renaissancelabs.eu/labs/robotsmali-ai4d-lab/): Bamako AI4D research lab building open speech and NLP models and corpora for Bambara and Malian languages.
 - [RWKV](https://labs.renaissancelabs.eu/labs/rwkv/): An open-source community behind the RWKV recurrent language model architecture, hosted as a Linux Foundation AI & Data project.
 - [Sakana AI](https://labs.renaissancelabs.eu/labs/sakana-ai/): A Tokyo research company founded by former Google researchers, known for evolutionary model merging and The AI Scientist.
 - [Sapienza NLP](https://labs.renaissancelabs.eu/labs/sapienza-nlp/): The Sapienza University of Rome NLP group led by Roberto Navigli, creator of BabelNet and the Minerva Italian language models.

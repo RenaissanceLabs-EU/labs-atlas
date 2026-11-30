@@ -1,0 +1,40 @@
+{
+ "id": "ruben-manrique",
+ "name": "Rubén Manrique",
+ "display": "Rubén Manrique",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://flaglab.github.io/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "flag-lab-uniandes",
+   "org": "FLAG Lab Uniandes",
+   "role": "Professor & Principal Investigator, Universidad de los Andes",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Rubén Manrique is a Professor in the Department of Systems and Computing Engineering (DISC) at the Universidad de los Andes in Bogotá, Colombia, and Principal Investigator leading NLP and multi-agent systems research at FLAG Lab.",
+ "known_for": [
+  "Principal Investigator at FLAG Lab (Universidad de los Andes, Bogotá)",
+  "Open Spanish NLP models, datasets, and multi-agent AI research in Colombia"
+ ],
+ "bio_sources": [
+  "https://flaglab.github.io/",
+  "https://github.com/FLAGlab",
+  "https://huggingface.co/Flaglab"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

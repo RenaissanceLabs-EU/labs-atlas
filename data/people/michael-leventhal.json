@@ -1,0 +1,40 @@
+{
+ "id": "michael-leventhal",
+ "name": "Michael Leventhal",
+ "display": "Michael Leventhal",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://robotsmali.org/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "robotsmali-ai4d-lab",
+   "org": "RobotsMali AI4D Lab",
+   "role": "Principal Investigator & Head of Lab",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Michael Leventhal is Principal Investigator and Head of Laboratory and Incubation at the RobotsMali AI4D Lab in Bamako, Mali. His work focuses on open-source automatic speech recognition, text-to-speech, and low-resource NLP for Bambara and Malian national languages.",
+ "known_for": [
+  "Head of RobotsMali AI4D Lab in Bamako, Mali",
+  "Open-source Bambara speech recognition (ASR), VITS synthesis, and Malian language corpora"
+ ],
+ "bio_sources": [
+  "https://robotsmali.org/",
+  "https://github.com/RobotsMali-AI",
+  "https://huggingface.co/RobotsMali"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

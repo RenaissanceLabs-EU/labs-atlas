@@ -1,0 +1,47 @@
+{
+ "id": "shamsuddeen-hassan-muhammad",
+ "name": "Shamsuddeen Hassan Muhammad",
+ "display": "Shamsuddeen Hassan Muhammad",
+ "kind": "person",
+ "handles": {
+  "github": "shmuhammadd",
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://shmuhammadd.github.io",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "hausanlp",
+   "org": "HausaNLP",
+   "role": "Co-founder & NLP Researcher",
+   "current": true,
+   "since": 2021
+  },
+  {
+   "lab": "masakhane",
+   "org": "Masakhane",
+   "role": "Researcher & Contributor",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Shamsuddeen Hassan Muhammad is an NLP researcher and co-founder of HausaNLP, advancing open datasets, sentiment/emotion benchmarks, and language models for Hausa and low-resource African languages. He collaborates widely across Masakhane, EthioNLP, and Arewa Data Science Academy.",
+ "known_for": [
+  "Co-founder of HausaNLP and pioneer of open Hausa NLP datasets and benchmarks",
+  "AfriSenti and BRIGHTER multilingual sentiment and emotion benchmarks for African languages"
+ ],
+ "bio_sources": [
+  "https://shmuhammadd.github.io",
+  "https://github.com/shmuhammadd",
+  "https://github.com/hausanlp"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

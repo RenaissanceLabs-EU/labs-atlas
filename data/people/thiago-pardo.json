@@ -1,0 +1,40 @@
+{
+ "id": "thiago-pardo",
+ "name": "Thiago Pardo",
+ "display": "Thiago Pardo",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://sites2.icmc.usp.br/taspardo/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "nilc-usp",
+   "org": "NILC USP",
+   "role": "Professor & Researcher, ICMC-USP",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Thiago Alexandre Salgueiro Pardo is a Professor at ICMC-USP in São Carlos, Brazil, and a leader of NILC (Interinstitutional Center for Computational Linguistics). His research spans Brazilian Portuguese NLP, text summarization, discourse parsing, sentiment analysis, and open linguistic resources.",
+ "known_for": [
+  "Research leader at NILC (ICMC-USP), Brazil's pioneering computational linguistics lab",
+  "Open Brazilian Portuguese NLP corpora, summarization datasets, and discourse parsing tools"
+ ],
+ "bio_sources": [
+  "https://sites2.icmc.usp.br/taspardo/sucinto/nilc.html",
+  "https://github.com/nilc-nlp",
+  "https://huggingface.co/nilc-nlp"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

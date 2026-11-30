@@ -1,0 +1,39 @@
+{
+ "id": "juan-manuel-perez",
+ "name": "Juan Manuel Pérez",
+ "display": "Juan Manuel Pérez",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://github.com/pysentimiento",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "pysentimiento",
+   "org": "pysentimiento",
+   "role": "Creator & Researcher, University of Buenos Aires / CONICET",
+   "current": true,
+   "since": 2021
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Juan Manuel Pérez is an Argentine NLP researcher affiliated with the University of Buenos Aires (UBA) and CONICET. He created pysentimiento and RoBERTuito, among the most widely adopted open-source Spanish social-media language models and classification toolkits on Hugging Face.",
+ "known_for": [
+  "Creator of pysentimiento and RoBERTuito (785k+ downloads on Hugging Face)",
+  "Open-source Spanish NLP benchmarks and models for sentiment, hate speech, and social text"
+ ],
+ "bio_sources": [
+  "https://github.com/pysentimiento",
+  "https://huggingface.co/pysentimiento"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-23",
- "count": 243,
+ "count": 252,
  "labs": [
   {
    "orig_id": "aalto-speech",
@@ -7107,7 +7107,7 @@
    },
    "fresh": {
     "last_activity": "2026-10-22",
-    "days": 38,
+    "days": 39,
     "status": "active",
     "latest": {
      "name": "bioptimus/H0-mini",
@@ -8504,7 +8504,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-20",
-    "days": 9,
+    "days": 10,
     "status": "active",
     "latest": {
      "name": "BUT-FIT/Pandemonium",
@@ -11821,7 +11821,7 @@
      "url": "https://huggingface.co/datasets/clips/SynEmbedNL",
      "date": "2026-04-07",
      "kind": "dataset",
-     "days": 236
+     "days": 237
     },
     "recent_repos_90d": 3,
     "latest_repo": {
@@ -13639,6 +13639,8 @@
    "confidence": "high",
    "region": "Latin America",
    "id": "dcc-uchile",
+   "mlat": -33.51437,
+   "mlon": -70.6646,
    "logo": true,
    "lic": {
     "weights": {
@@ -15483,7 +15485,7 @@
    },
    "fresh": {
     "last_activity": "2025-12-30",
-    "days": 334,
+    "days": 335,
     "status": "quiet",
     "latest": {
      "name": "DTAI-KULeuven/mbert-corona-tweets-belgium-relevance",
@@ -17167,6 +17169,159 @@
    }
   },
   {
+   "orig_id": "ethionlp",
+   "name": "EthioNLP",
+   "alias": null,
+   "full_name": "EthioNLP",
+   "type": "collective",
+   "founded": 2021,
+   "country": "Ethiopia",
+   "city": "Addis Ababa",
+   "lat": 9.032,
+   "lon": 38.7469,
+   "website": "https://ethionlp.github.io/",
+   "huggingface": "https://huggingface.co/EthioNLP",
+   "github": "https://github.com/EthioNLP",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Collaborative Ethiopian NLP research group advancing open-source language models, benchmarks, and datasets for Amharic, Afaan Oromo, Tigrinya, and other Ethiopian languages.",
+   "tagline": "Ethiopian NLP research collective building open models, corpora, and benchmarks for Amharic, Oromo, and Tigrinya.",
+   "about": [
+    "EthioNLP is a collaborative research group and open-source community dedicated to advancing natural language processing for Ethiopian languages, including Amharic, Afaan Oromo, Tigrinya, and Somali.",
+    "With 57 members on Hugging Face, EthioNLP publishes open language models, sentiment/classification benchmarks, and datasets on Hugging Face (EthioNLP) and GitHub (EthioNLP)."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "Open NLP models and benchmarks for Amharic, Afaan Oromo, and Tigrinya",
+    "Collaborative Ethiopian language technology community (57+ members on Hugging Face)"
+   ],
+   "focus": [
+    "Ethiopian languages",
+    "Amharic",
+    "NLP",
+    "datasets",
+    "African languages"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "EthioNLP Models & Datasets",
+     "url": "https://huggingface.co/EthioNLP",
+     "note": "Open models and datasets for Ethiopian languages including Amharic, Oromo, and Tigrinya."
+    }
+   ],
+   "openness": "Publishes open-source models, datasets, and benchmarks on Hugging Face (EthioNLP) and GitHub (EthioNLP).",
+   "key_people": [],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://ethionlp.github.io/",
+    "https://github.com/EthioNLP",
+    "https://huggingface.co/EthioNLP"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Africa",
+   "id": "ethionlp",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "MIT",
+       "count": 6,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 5,
+       "cls": "unstated"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "AFL-3.0",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 13,
+     "sample": 13
+    },
+    "code": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 3,
+       "cls": "unstated"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "MIT",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 6,
+     "sample": 6
+    },
+    "data": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 3,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 3,
+       "cls": "permissive"
+      }
+     ],
+     "n": 6,
+     "sample": 6
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-11-26",
+    "days": 3,
+    "status": "active",
+    "latest": {
+     "name": "EthioNLP/Gender-Bias-Evaluation-Dataset",
+     "url": "https://huggingface.co/datasets/EthioNLP/Gender-Bias-Evaluation-Dataset",
+     "date": "2024-05-25",
+     "kind": "dataset",
+     "days": 919
+    },
+    "recent_repos_90d": 1,
+    "latest_repo": {
+     "name": "ethionlp.github.io",
+     "url": "https://github.com/EthioNLP/ethionlp.github.io",
+     "pushed": "2026-11-26T16:29:24Z"
+    }
+   }
+  },
+  {
    "orig_id": "eurollm",
    "name": "EuroLLM",
    "alias": "UTTER",
@@ -18452,6 +18607,176 @@
    }
   },
   {
+   "orig_id": "flag-lab-uniandes",
+   "name": "FLAG Lab Uniandes",
+   "alias": null,
+   "full_name": "FLAG Lab Uniandes",
+   "type": "academic",
+   "founded": 2020,
+   "country": "Colombia",
+   "city": "Bogotá",
+   "lat": 4.6015,
+   "lon": -74.0661,
+   "website": "https://flaglab.github.io/",
+   "huggingface": "https://huggingface.co/Flaglab",
+   "github": "https://github.com/FLAGlab",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Foundations, Languages, Artificial Intelligence, and Algorithms Laboratory (FLAG Lab) at the Universidad de los Andes in Bogotá, Colombia, publishing 20+ open models and 20+ datasets across NLP, Spanish AI, and multi-agent systems.",
+   "tagline": "Universidad de los Andes AI and NLP research lab in Bogotá publishing open Spanish models, datasets, and agent frameworks.",
+   "about": [
+    "The FLAG Research Lab (Foundations, Languages, Artificial Intelligence, and Algorithms Laboratory) is an academic computer science research lab in the Department of Systems and Computing Engineering (DISC) at the Universidad de los Andes in Bogotá, Colombia, with principal investigators including Prof. Rubén Manrique.",
+    "The lab actively publishes 21+ open models and 21+ datasets on Hugging Face (Flaglab) alongside open-source research code on GitHub (FLAGlab), spanning Spanish and multilingual NLP, machine learning, and multi-agent systems."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "21+ open models and 21+ datasets published on Hugging Face from Colombia's Universidad de los Andes",
+    "Spanish NLP, multi-agent systems, and foundational algorithms research"
+   ],
+   "focus": [
+    "Spanish",
+    "NLP",
+    "agents",
+    "machine learning",
+    "datasets"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "FLAG Lab Models & Datasets",
+     "url": "https://huggingface.co/Flaglab",
+     "note": "21+ open models and 21+ datasets from Universidad de los Andes."
+    }
+   ],
+   "openness": "Publishes open research models, datasets, and code on Hugging Face (Flaglab) and GitHub (FLAGlab).",
+   "key_people": [
+    {
+     "name": "Rubén Manrique",
+     "role": "Professor & Principal Investigator, Universidad de los Andes",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://flaglab.github.io/",
+    "https://github.com/FLAGlab",
+    "https://huggingface.co/Flaglab"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Latin America",
+   "id": "flag-lab-uniandes",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "CC BY 4.0",
+       "count": 10,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-NC 4.0",
+       "count": 4,
+       "cls": "restricted"
+      },
+      {
+       "name": "Not stated",
+       "count": 3,
+       "cls": "unstated"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "MIT",
+       "count": 2,
+       "cls": "permissive"
+      }
+     ],
+     "n": 21,
+     "sample": 21
+    },
+    "code": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 15,
+       "cls": "unstated"
+      }
+     ],
+     "n": 43,
+     "sample": 15
+    },
+    "data": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "CC BY 4.0",
+       "count": 11,
+       "cls": "permissive"
+      },
+      {
+       "name": "MIT",
+       "count": 4,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 3,
+       "cls": "unstated"
+      },
+      {
+       "name": "Custom licence",
+       "count": 1,
+       "cls": "restricted"
+      },
+      {
+       "name": "CC BY-NC 4.0",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 21,
+     "sample": 20
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-11-26",
+    "days": 3,
+    "status": "active",
+    "latest": {
+     "name": "Flaglab/SciBETO-continual",
+     "url": "https://huggingface.co/Flaglab/SciBETO-continual",
+     "date": "2026-11-26",
+     "kind": "model",
+     "days": 3
+    },
+    "recent_repos_90d": 5,
+    "latest_repo": {
+     "name": "wiki_race",
+     "url": "https://github.com/FLAGlab/wiki_race",
+     "pushed": "2026-11-11T17:55:06Z"
+    }
+   }
+  },
+  {
    "orig_id": "flowers-inria",
    "name": "Flowers",
    "alias": "Inria and Univ. Bordeaux",
@@ -19605,7 +19930,7 @@
      "url": "https://huggingface.co/datasets/Ghana-NLP/ENGLISH_TWI_PARALLEL_TEXT",
      "date": "2025-11-14",
      "kind": "dataset",
-     "days": 380
+     "days": 381
     },
     "recent_repos_90d": 14,
     "latest_repo": {
@@ -20856,6 +21181,156 @@
     },
     "recent_repos_90d": null,
     "latest_repo": null
+   }
+  },
+  {
+   "orig_id": "hausanlp",
+   "name": "HausaNLP",
+   "alias": null,
+   "full_name": "HausaNLP",
+   "type": "collective",
+   "founded": 2021,
+   "country": "Nigeria",
+   "city": "Kano",
+   "lat": 12.0022,
+   "lon": 8.592,
+   "website": "https://hausanlp.github.io/",
+   "huggingface": "https://huggingface.co/HausaNLP",
+   "github": "https://github.com/hausanlp",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Open research group co-founded by Shamsuddeen Hassan Muhammad building open-source datasets, benchmarks, and language models for Hausa and West African languages.",
+   "tagline": "Nigerian NLP research group building open datasets, benchmarks, and language models for Hausa.",
+   "about": [
+    "HausaNLP is an open-source research group and community co-founded by Shamsuddeen Hassan Muhammad to advance natural language processing for Hausa—one of West Africa's most widely spoken languages.",
+    "Closely linked with Masakhane and Arewa Data Science, HausaNLP publishes sentiment, emotion, and translation datasets alongside open Hausa models on Hugging Face (HausaNLP) and GitHub (hausanlp)."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "Open Hausa NLP datasets and benchmarks (sentiment, emotion, NER, translation)",
+    "Active Hausa language models and tooling on Hugging Face and GitHub"
+   ],
+   "focus": [
+    "Hausa",
+    "African languages",
+    "NLP",
+    "datasets",
+    "evaluation"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "HausaNLP Models & Datasets",
+     "url": "https://huggingface.co/HausaNLP",
+     "note": "Open Hausa language models and annotated NLP datasets."
+    }
+   ],
+   "openness": "Publishes open-source Hausa datasets, benchmarks, and models on Hugging Face (HausaNLP) and GitHub (hausanlp).",
+   "key_people": [
+    {
+     "name": "Shamsuddeen Hassan Muhammad",
+     "role": "Co-founder & NLP Researcher",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://hausanlp.github.io/",
+    "https://github.com/hausanlp",
+    "https://huggingface.co/HausaNLP"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Africa",
+   "id": "hausanlp",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 8,
+       "cls": "unstated"
+      },
+      {
+       "name": "CC BY-NC-SA 4.0",
+       "count": 3,
+       "cls": "restricted"
+      }
+     ],
+     "n": 11,
+     "sample": 11
+    },
+    "code": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 8,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 4,
+       "cls": "permissive"
+      },
+      {
+       "name": "Custom licence",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 13,
+     "sample": 13
+    },
+    "data": {
+     "status": "restricted",
+     "chips": [
+      {
+       "name": "CC BY-NC-SA 4.0",
+       "count": 6,
+       "cls": "restricted"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 1,
+       "cls": "copyleft"
+      }
+     ],
+     "n": 7,
+     "sample": 7
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-11-26",
+    "days": 3,
+    "status": "active",
+    "latest": {
+     "name": "HausaNLP/AfriSentiLID-115",
+     "url": "https://huggingface.co/HausaNLP/AfriSentiLID-115",
+     "date": "2026-11-26",
+     "kind": "model",
+     "days": 4
+    },
+    "recent_repos_90d": 1,
+    "latest_repo": {
+     "name": "AfriLID",
+     "url": "https://github.com/hausanlp/AfriLID",
+     "pushed": "2026-11-26T09:17:54Z"
+    }
    }
   },
   {
@@ -24056,6 +24531,139 @@
     },
     "recent_repos_90d": null,
     "latest_repo": null
+   }
+  },
+  {
+   "orig_id": "inria-chile",
+   "name": "Inria Chile",
+   "alias": null,
+   "full_name": "Inria Chile",
+   "type": "institute",
+   "founded": 2012,
+   "country": "Chile",
+   "city": "Santiago",
+   "lat": -33.4172,
+   "lon": -70.6063,
+   "website": "https://inria.cl/",
+   "huggingface": "https://huggingface.co/inria-chile",
+   "github": "https://github.com/Inria-Chile",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Inria's Latin American research center in Santiago, Chile, advancing open scientific AI, climate and ocean modeling (Challenge OcéanIA), and computer vision in partnership with Chilean universities.",
+   "tagline": "Inria's Santiago research center building open scientific AI, ocean/climate models (OcéanIA), and datasets.",
+   "about": [
+    "Inria Chile is the Latin American research center of France's National Institute for Research in Digital Science and Technology (Inria), based in Santiago since 2012 and collaborating closely with leading Chilean universities.",
+    "The center develops open-source scientific AI, explainable vision models, and environmental datasets—including the OcéanIA climate and ocean-ecology AI challenge—published on Hugging Face and GitHub."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "Challenge OcéanIA — open AI models and datasets for ocean ecology and climate change",
+    "Scientific machine learning, explainable computer vision, and open research software in Chile"
+   ],
+   "focus": [
+    "AI for science",
+    "climate AI",
+    "computer vision",
+    "datasets",
+    "explainability"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "Inria Chile & OcéanIA",
+     "url": "https://huggingface.co/inria-chile",
+     "note": "Open datasets and scientific AI models for climate, oceanography, and ecology."
+    }
+   ],
+   "openness": "Publishes open scientific datasets, models, and research code on Hugging Face (inria-chile) and GitHub (Inria-Chile).",
+   "key_people": [],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://inria.cl/",
+    "https://github.com/Inria-Chile",
+    "https://huggingface.co/inria-chile"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Latin America",
+   "id": "inria-chile",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 1,
+       "cls": "unstated"
+      }
+     ],
+     "n": 1,
+     "sample": 1
+    },
+    "code": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "MIT",
+       "count": 8,
+       "cls": "permissive"
+      },
+      {
+       "name": "Custom licence",
+       "count": 7,
+       "cls": "restricted"
+      }
+     ],
+     "n": 27,
+     "sample": 15
+    },
+    "data": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "MIT",
+       "count": 6,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 3,
+       "cls": "unstated"
+      }
+     ],
+     "n": 9,
+     "sample": 9
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-11-24",
+    "days": 5,
+    "status": "active",
+    "latest": {
+     "name": "inria-chile/leaderboard-latamqa",
+     "url": "https://huggingface.co/datasets/inria-chile/leaderboard-latamqa",
+     "date": "2026-06-15",
+     "kind": "dataset",
+     "days": 167
+    },
+    "recent_repos_90d": 7,
+    "latest_repo": {
+     "name": "NPZ-t_DriverControl",
+     "url": "https://github.com/Inria-Chile/NPZ-t_DriverControl",
+     "pushed": "2026-11-24T14:29:08Z"
+    }
    }
   },
   {
@@ -27807,7 +28415,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "techiaith/stt_cy_parakeet_tdt_ctc_110m",
@@ -31191,7 +31799,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-19",
-    "days": 10,
+    "days": 11,
     "status": "active",
     "latest": null,
     "recent_repos_90d": 9,
@@ -31341,7 +31949,7 @@
    },
    "fresh": {
     "last_activity": "2026-02-19",
-    "days": 283,
+    "days": 284,
     "status": "quiet",
     "latest": {
      "name": "AI-Lab-Makerere/mit-b0_corm",
@@ -34555,7 +35163,7 @@
      "url": "https://huggingface.co/mideind/kyutai-stt-1b-is-en",
      "date": "2026-05-29",
      "kind": "model",
-     "days": 184
+     "days": 185
     },
     "recent_repos_90d": 8,
     "latest_repo": {
@@ -35026,7 +35634,7 @@
    },
    "fresh": {
     "last_activity": "2026-05-08",
-    "days": 205,
+    "days": 206,
     "status": "quiet",
     "latest": {
      "name": "MLRS/BERTu_SentiMalti",
@@ -35983,7 +36591,7 @@
      "url": "https://huggingface.co/mozilla-ai/kmcb-v1",
      "date": "2026-09-17",
      "kind": "model",
-     "days": 73
+     "days": 74
     },
     "recent_repos_90d": 30,
     "latest_repo": {
@@ -36484,6 +37092,133 @@
    }
   },
   {
+   "orig_id": "ncair",
+   "name": "NCAIR",
+   "alias": null,
+   "full_name": "NCAIR",
+   "type": "institute",
+   "founded": 2020,
+   "country": "Nigeria",
+   "city": "Abuja",
+   "lat": 9.0765,
+   "lon": 7.3986,
+   "website": "https://ncair.nitda.gov.ng/",
+   "huggingface": "https://huggingface.co/NCAIR1",
+   "github": "https://github.com/NCAIRNigeria",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "National Centre for Artificial Intelligence and Robotics (NCAIR) in Abuja, Nigeria, spearheading Nigeria's sovereign open-source multilingual LLM and speech initiative N-ATLaS across Nigerian English, Hausa, Igbo, and Yoruba.",
+   "tagline": "Nigeria's national AI research centre behind the open N-ATLaS multilingual LLM and speech initiative.",
+   "about": [
+    "The National Centre for Artificial Intelligence and Robotics (NCAIR) is a national research and innovation institute under NITDA and Nigeria's Federal Ministry of Communications, Innovation and Digital Economy in Abuja.",
+    "NCAIR leads N-ATLaS (the Nigerian Atlas for Languages & AI at Scale), releasing open-weight multilingual 8B language models and automatic speech recognition models supporting Nigerian-accented English, Hausa, Igbo, and Yoruba on Hugging Face (NCAIR1, 90k+ downloads) and GitHub (NCAIRNigeria)."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "N-ATLaS — Nigeria's open-weight 8B multilingual LLM for English, Hausa, Igbo, and Yoruba",
+    "Open Nigerian-language ASR acoustic models and tooling on Hugging Face (90k+ downloads)",
+    "National public AI research and robotics hub in Abuja"
+   ],
+   "focus": [
+    "African languages",
+    "language models",
+    "speech",
+    "Nigerian languages",
+    "robotics"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "N-ATLaS",
+     "url": "https://huggingface.co/NCAIR1",
+     "note": "Open-weight Nigerian multilingual LLM and ASR models covering English, Hausa, Igbo, and Yoruba."
+    }
+   ],
+   "openness": "Publishes open-weight Nigerian multilingual models and code on Hugging Face (NCAIR1) and GitHub (NCAIRNigeria).",
+   "key_people": [],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://ncair.nitda.gov.ng/",
+    "https://github.com/NCAIRNigeria",
+    "https://huggingface.co/NCAIR1"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Africa",
+   "id": "ncair",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "restricted",
+     "chips": [
+      {
+       "name": "Custom licence",
+       "count": 4,
+       "cls": "restricted"
+      },
+      {
+       "name": "Not stated",
+       "count": 1,
+       "cls": "unstated"
+      }
+     ],
+     "n": 5,
+     "sample": 5
+    },
+    "code": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "Apache-2.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "MIT",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 1,
+       "cls": "unstated"
+      }
+     ],
+     "n": 4,
+     "sample": 4
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2025-09-30",
+    "days": 426,
+    "status": "dormant",
+    "latest": {
+     "name": "NCAIR1/N-ATLaS",
+     "url": "https://huggingface.co/NCAIR1/N-ATLaS",
+     "date": "2025-09-19",
+     "kind": "model",
+     "days": 436
+    },
+    "recent_repos_90d": 0,
+    "latest_repo": {
+     "name": "NCAIR_Rasp-Bot",
+     "url": "https://github.com/NCAIRNigeria/NCAIR_Rasp-Bot",
+     "pushed": "2025-07-28T14:58:48Z"
+    }
+   }
+  },
+  {
    "orig_id": "neuphonic",
    "name": "Neuphonic",
    "alias": null,
@@ -36914,6 +37649,203 @@
      "name": "neuronpedia",
      "url": "https://github.com/hijohnnylin/neuronpedia",
      "pushed": "2026-11-21T06:07:35Z"
+    }
+   }
+  },
+  {
+   "orig_id": "nilc-usp",
+   "name": "NILC USP",
+   "alias": null,
+   "full_name": "NILC USP",
+   "type": "academic",
+   "founded": 1993,
+   "country": "Brazil",
+   "city": "São Carlos",
+   "lat": -22.0087,
+   "lon": -47.8909,
+   "website": "https://sites2.icmc.usp.br/taspardo/sucinto/nilc.html",
+   "huggingface": "https://huggingface.co/nilc-nlp",
+   "github": "https://github.com/nilc-nlp",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Interinstitutional Center for Computational Linguistics (NILC) at ICMC-USP in São Carlos, Brazil's longest-running NLP lab (founded 1993), publishing 50+ open Portuguese models, datasets, speech tools (Tarsila-ASR), and text-analysis suites (NILC-Metrix).",
+   "tagline": "Brazil's pioneering computational linguistics lab at ICMC-USP (founded 1993) with 50+ open Portuguese NLP models and datasets.",
+   "about": [
+    "Founded in 1993 at the Institute of Mathematical and Computer Sciences of the University of São Paulo (ICMC-USP) in São Carlos, NILC (Núcleo Interinstitucional de Linguística Computacional) is Brazil's oldest and most influential computational linguistics research center, led by faculty including Prof. Thiago Pardo and Prof. Sandra Aluísio.",
+    "NILC publishes 50+ open models and 19+ datasets on Hugging Face (nilc-nlp) alongside widely used open-source repositories on GitHub (nilc-nlp), including NILC-Metrix, Brazilian Portuguese word embeddings, AMR-BP, and Tarsila-ASR."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "50+ open Brazilian Portuguese NLP models and 19+ datasets on Hugging Face",
+    "NILC-Metrix linguistic complexity toolkit, Portuguese word embeddings, and Tarsila-ASR",
+    "Brazil's pioneering NLP research lab at ICMC-USP since 1993"
+   ],
+   "focus": [
+    "Portuguese",
+    "NLP",
+    "datasets",
+    "speech",
+    "summarization"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "NILC-NLP Hub",
+     "url": "https://huggingface.co/nilc-nlp",
+     "note": "50+ open Brazilian Portuguese NLP models and 19+ corpora."
+    },
+    {
+     "name": "NILC-Metrix & Tarsila-ASR",
+     "url": "https://github.com/nilc-nlp",
+     "note": "Open-source Portuguese text metrics, semantic parsing (AMR-BP), and ASR tooling."
+    }
+   ],
+   "openness": "Publishes open Brazilian Portuguese models, corpora, and NLP software on Hugging Face (nilc-nlp) and GitHub (nilc-nlp).",
+   "key_people": [
+    {
+     "name": "Thiago Pardo",
+     "role": "Professor & Researcher, ICMC-USP",
+     "url": null,
+     "note": null
+    },
+    {
+     "name": "Sandra Aluísio",
+     "role": "Professor & Researcher, ICMC-USP",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://sites2.icmc.usp.br/taspardo/sucinto/nilc.html",
+    "https://github.com/nilc-nlp",
+    "https://huggingface.co/nilc-nlp"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Latin America",
+   "id": "nilc-usp",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "Apache-2.0",
+       "count": 13,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 10,
+       "cls": "permissive"
+      },
+      {
+       "name": "MIT",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 1,
+       "cls": "unstated"
+      }
+     ],
+     "n": 50,
+     "sample": 25
+    },
+    "code": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 9,
+       "cls": "unstated"
+      },
+      {
+       "name": "Custom licence",
+       "count": 4,
+       "cls": "restricted"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "MIT",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 22,
+     "sample": 15
+    },
+    "data": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 10,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 3,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "UNKNOWN",
+       "count": 2,
+       "cls": "restricted"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 1,
+       "cls": "copyleft"
+      },
+      {
+       "name": "CC BY-NC-ND 4.0",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 19,
+     "sample": 19
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-10-31",
+    "days": 30,
+    "status": "active",
+    "latest": {
+     "name": "nilc-nlp/mupe-diversidades-prosodic",
+     "url": "https://huggingface.co/datasets/nilc-nlp/mupe-diversidades-prosodic",
+     "date": "2026-06-15",
+     "kind": "dataset",
+     "days": 167
+    },
+    "recent_repos_90d": 3,
+    "latest_repo": {
+     "name": "ssw-2027",
+     "url": "https://github.com/nilc-nlp/ssw-2027",
+     "pushed": "2026-10-31T05:48:28Z"
     }
    }
   },
@@ -42991,6 +43923,168 @@
    }
   },
   {
+   "orig_id": "pln-cmm",
+   "name": "PLN CMM",
+   "alias": null,
+   "full_name": "PLN CMM",
+   "type": "academic",
+   "founded": 2018,
+   "country": "Chile",
+   "city": "Santiago",
+   "lat": -33.4578,
+   "lon": -70.6646,
+   "website": "https://www.cmm.uchile.cl/",
+   "huggingface": "https://huggingface.co/plncmm",
+   "github": "https://github.com/plncmm",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Natural Language Processing group at the Center for Mathematical Modeling (CMM), University of Chile, building open Spanish clinical and biomedical NLP models and waiting-list text mining datasets.",
+   "tagline": "University of Chile Center for Mathematical Modeling NLP group specializing in open Spanish clinical and biomedical AI.",
+   "about": [
+    "PLN @ CMM is the Natural Language Processing research group at the Center for Mathematical Modeling (Centro de Modelamiento Matemático) of the University of Chile in Santiago, with researchers including Jocelyn Dunstan.",
+    "The group publishes open Spanish clinical language models (such as beto-clinical-wl-es), biomedical entity recognition corpora, and clinical abbreviation datasets on Hugging Face (plncmm) and GitHub (plncmm) under MIT and Apache-2.0 licences."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "Open Spanish clinical and biomedical NLP models (beto-clinical-wl-es)",
+    "Chilean hospital waiting-list text mining and clinical NER datasets"
+   ],
+   "focus": [
+    "Spanish",
+    "clinical NLP",
+    "biomedical AI",
+    "datasets",
+    "language models"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "beto-clinical-wl-es",
+     "url": "https://huggingface.co/plncmm/beto-clinical-wl-es",
+     "note": "Open-weight Spanish clinical transformer trained on Chilean medical waiting-list narratives."
+    }
+   ],
+   "openness": "Publishes open Spanish clinical NLP models, datasets, and code on Hugging Face (plncmm) and GitHub (plncmm) under MIT and Apache-2.0 licences.",
+   "key_people": [
+    {
+     "name": "Jocelyn Dunstan",
+     "role": "Researcher, Center for Mathematical Modeling (CMM)",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://www.cmm.uchile.cl/",
+    "https://github.com/plncmm",
+    "https://huggingface.co/plncmm"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Latin America",
+   "id": "pln-cmm",
+   "mlat": -33.40123,
+   "mlon": -70.6646,
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 3,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 3,
+       "cls": "permissive"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "OpenRAIL",
+       "count": 2,
+       "cls": "restricted"
+      }
+     ],
+     "n": 10,
+     "sample": 10
+    },
+    "code": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 10,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 4,
+       "cls": "permissive"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 25,
+     "sample": 15
+    },
+    "data": {
+     "status": "restricted",
+     "chips": [
+      {
+       "name": "CC BY-NC 4.0",
+       "count": 7,
+       "cls": "restricted"
+      },
+      {
+       "name": "Not stated",
+       "count": 5,
+       "cls": "unstated"
+      }
+     ],
+     "n": 12,
+     "sample": 12
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2024-08-28",
+    "days": 823,
+    "status": "dormant",
+    "latest": {
+     "name": "plncmm/achs-privacy-medical",
+     "url": "https://huggingface.co/datasets/plncmm/achs-privacy-medical",
+     "date": "2024-07-21",
+     "kind": "dataset",
+     "days": 862
+    },
+    "recent_repos_90d": 0,
+    "latest_repo": {
+     "name": "clinical-ner",
+     "url": "https://github.com/plncmm/clinical-ner",
+     "pushed": "2024-08-28T15:48:50Z"
+    }
+   }
+  },
+  {
    "orig_id": "pluralis-research",
    "name": "Pluralis Research",
    "alias": null,
@@ -46084,6 +47178,145 @@
    }
   },
   {
+   "orig_id": "pysentimiento",
+   "name": "pysentimiento",
+   "alias": null,
+   "full_name": "pysentimiento",
+   "type": "academic",
+   "founded": 2021,
+   "country": "Argentina",
+   "city": "Buenos Aires",
+   "lat": -34.6037,
+   "lon": -58.3816,
+   "website": "https://github.com/pysentimiento/pysentimiento",
+   "huggingface": "https://huggingface.co/pysentimiento",
+   "github": "https://github.com/pysentimiento",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Argentine open-source NLP research project led by Juan Manuel Pérez (University of Buenos Aires / CONICET), publishing RoBERTuito and widely adopted Spanish social-NLP models with over 785k downloads on Hugging Face.",
+   "tagline": "Buenos Aires open-source Spanish NLP project behind RoBERTuito and pysentimiento (785k+ HF downloads).",
+   "about": [
+    "pysentimiento is an open-source Spanish and multilingual social-NLP toolkit and model suite created by Juan Manuel Pérez and collaborators at the University of Buenos Aires (UBA) and CONICET in Argentina.",
+    "Its models—including RoBERTuito and Spanish sentiment, emotion, hate-speech, and irony classifiers—are among the most downloaded Spanish NLP models on Hugging Face (785k+ recent downloads across 26 models and 6 datasets), released alongside open code on GitHub."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "RoBERTuito — widely used open Spanish social-media language model",
+    "pysentimiento open-source toolkit and 26 models (785k+ downloads on Hugging Face)"
+   ],
+   "focus": [
+    "Spanish",
+    "NLP",
+    "sentiment analysis",
+    "language models",
+    "social media"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "RoBERTuito & pysentimiento",
+     "url": "https://huggingface.co/pysentimiento",
+     "note": "Open-weight Spanish transformer models and classifiers with 785k+ downloads."
+    }
+   ],
+   "openness": "Publishes open-source Spanish NLP models, datasets, and Python libraries on Hugging Face (pysentimiento) and GitHub (pysentimiento).",
+   "key_people": [
+    {
+     "name": "Juan Manuel Pérez",
+     "role": "Creator & Researcher, University of Buenos Aires / CONICET",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://github.com/pysentimiento",
+    "https://huggingface.co/pysentimiento"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Latin America",
+   "id": "pysentimiento",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 25,
+       "cls": "unstated"
+      }
+     ],
+     "n": 26,
+     "sample": 25
+    },
+    "code": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 2,
+       "cls": "unstated"
+      },
+      {
+       "name": "Custom licence",
+       "count": 1,
+       "cls": "restricted"
+      },
+      {
+       "name": "MIT",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 4,
+     "sample": 4
+    },
+    "data": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 6,
+       "cls": "unstated"
+      }
+     ],
+     "n": 6,
+     "sample": 6
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2024-08-12",
+    "days": 839,
+    "status": "dormant",
+    "latest": {
+     "name": "pysentimiento/emociones_colombia",
+     "url": "https://huggingface.co/datasets/pysentimiento/emociones_colombia",
+     "date": "2024-08-12",
+     "kind": "dataset",
+     "days": 839
+    },
+    "recent_repos_90d": 0,
+    "latest_repo": {
+     "name": "pysentimiento",
+     "url": "https://github.com/pysentimiento/pysentimiento",
+     "pushed": "2024-07-09T18:05:16Z"
+    }
+   }
+  },
+  {
    "orig_id": "qcri",
    "name": "Qatar Computing Research Institute",
    "alias": null,
@@ -47263,6 +48496,172 @@
    }
   },
   {
+   "orig_id": "robotsmali-ai4d-lab",
+   "name": "RobotsMali AI4D Lab",
+   "alias": null,
+   "full_name": "RobotsMali AI4D Lab",
+   "type": "nonprofit",
+   "founded": 2017,
+   "country": "Mali",
+   "city": "Bamako",
+   "lat": 12.6392,
+   "lon": -8.0029,
+   "website": "https://robotsmali.org/",
+   "huggingface": "https://huggingface.co/RobotsMali",
+   "github": "https://github.com/RobotsMali-AI",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "AI for Development (AI4D) research lab at RobotsMali in Bamako, Mali, building open-source speech recognition, text-to-speech, and NLP datasets and models for Bambara and Malian national languages.",
+   "tagline": "Bamako AI4D research lab building open speech and NLP models and corpora for Bambara and Malian languages.",
+   "about": [
+    "RobotsMali AI4D Lab is a robotics and artificial intelligence research center in Bamako, Mali, led by Principal Investigator Michael Leventhal. Part of the AI for Development (AI4D) network, the lab focuses on open-source linguistic technology for low-resource West African languages.",
+    "The lab publishes 27+ open models and 11+ datasets on Hugging Face (RobotsMali) alongside open training repositories on GitHub (RobotsMali-AI), including Bambara ASR and VITS speech synthesis models."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "Open Bambara ASR and VITS speech synthesis models and corpora",
+    "27+ open models and 11+ datasets for Malian languages on Hugging Face",
+    "AI for Development (AI4D) research and robotics education hub in Bamako"
+   ],
+   "focus": [
+    "Bambara",
+    "African languages",
+    "speech",
+    "ASR",
+    "datasets"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "Bambara ASR & TTS Models",
+     "url": "https://huggingface.co/RobotsMali",
+     "note": "Open-weight speech recognition and synthesis models and datasets for Bambara."
+    },
+    {
+     "name": "RobotsMali-AI Repositories",
+     "url": "https://github.com/RobotsMali-AI",
+     "note": "Open-source training and evaluation code for Bambara speech and NLP."
+    }
+   ],
+   "openness": "Publishes open speech models, corpora, and code on Hugging Face (RobotsMali) and GitHub (RobotsMali-AI).",
+   "key_people": [
+    {
+     "name": "Michael Leventhal",
+     "role": "Principal Investigator & Head of Lab",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://robotsmali.org/",
+    "https://github.com/RobotsMali-AI",
+    "https://huggingface.co/RobotsMali"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Africa",
+   "id": "robotsmali-ai4d-lab",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "CC BY 4.0",
+       "count": 24,
+       "cls": "permissive"
+      },
+      {
+       "name": "MIT",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 27,
+     "sample": 25
+    },
+    "code": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "MIT",
+       "count": 5,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 4,
+       "cls": "unstated"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "AGPL-3.0",
+       "count": 1,
+       "cls": "copyleft"
+      }
+     ],
+     "n": 12,
+     "sample": 12
+    },
+    "data": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "CC BY 4.0",
+       "count": 8,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 2,
+       "cls": "copyleft"
+      },
+      {
+       "name": "Not stated",
+       "count": 1,
+       "cls": "unstated"
+      }
+     ],
+     "n": 11,
+     "sample": 11
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-10-24",
+    "days": 36,
+    "status": "active",
+    "latest": {
+     "name": "RobotsMali/soloni-ic-slot-fintech-v0",
+     "url": "https://huggingface.co/RobotsMali/soloni-ic-slot-fintech-v0",
+     "date": "2026-08-18",
+     "kind": "model",
+     "days": 103
+    },
+    "recent_repos_90d": 5,
+    "latest_repo": {
+     "name": "sebeni",
+     "url": "https://github.com/RobotsMali-AI/sebeni",
+     "pushed": "2026-09-21T03:05:32Z"
+    }
+   }
+  },
+  {
    "orig_id": "rwkv",
    "name": "RWKV",
    "alias": null,
@@ -47468,7 +48867,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-22",
-    "days": 7,
+    "days": 8,
     "status": "active",
     "latest": {
      "name": "RWKV/RWKV7-G1l-13.3B-20261031",
@@ -51531,7 +52930,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-10",
-    "days": 19,
+    "days": 20,
     "status": "active",
     "latest": {
      "name": "tokyotech-llm/Medical-GPT-OSS-Swallow-120B",
@@ -52086,7 +53485,7 @@
      "url": "https://huggingface.co/swiss-ai/tiny-processor-apertus1p5",
      "date": "2026-11-17",
      "kind": "model",
-     "days": 12
+     "days": 13
     },
     "recent_repos_90d": 33,
     "latest_repo": {
@@ -56309,7 +57708,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "Ultralytics/YOLO26",
@@ -57418,7 +58817,7 @@
      "url": "https://huggingface.co/datasets/airesearch/ReTool-SFT-Rewrite",
      "date": "2026-10-23",
      "kind": "dataset",
-     "days": 37
+     "days": 38
     },
     "recent_repos_90d": 1,
     "latest_repo": {

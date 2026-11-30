@@ -1,0 +1,46 @@
+{
+ "id": "jocelyn-dunstan",
+ "name": "Jocelyn Dunstan",
+ "display": "Jocelyn Dunstan",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://www.cmm.uchile.cl/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "pln-cmm",
+   "org": "PLN CMM",
+   "role": "Researcher, Center for Mathematical Modeling (CMM)",
+   "current": true,
+   "since": null
+  },
+  {
+   "lab": "dcc-uchile",
+   "org": "DCC UChile",
+   "role": "Researcher, University of Chile",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Jocelyn Dunstan is a Chilean researcher at the Center for Mathematical Modeling (CMM) and Department of Computer Science at the University of Chile, focusing on clinical natural language processing in Spanish, digital health, and open biomedical text corpora.",
+ "known_for": [
+  "Open Spanish clinical NLP models and waiting-list biomedical text mining at CMM, University of Chile",
+  "Digital health and clinical named-entity recognition datasets in Spanish"
+ ],
+ "bio_sources": [
+  "https://github.com/plncmm",
+  "https://huggingface.co/plncmm"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}
