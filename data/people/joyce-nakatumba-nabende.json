@@ -1,0 +1,40 @@
+{
+ "id": "joyce-nakatumba-nabende",
+ "name": "Joyce Nakatumba-Nabende",
+ "display": "Joyce Nakatumba-Nabende",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://air.ug/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "makerere-ai-lab",
+   "org": "Makerere AI Lab",
+   "role": "Head of Lab & Senior Lecturer, Makerere University",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Joyce Nakatumba-Nabende is Senior Lecturer in the Department of Computer Science at Makerere University and Head of the Makerere Artificial Intelligence Research Lab (AIR Lab) in Kampala, Uganda. Her research advances African natural language processing, agricultural computer vision, and responsible AI for health and development.",
+ "known_for": [
+  "Head of the Makerere Artificial Intelligence Research Lab (AIR Lab) in Kampala, Uganda",
+  "Open datasets and benchmarks for Ugandan NLP and agricultural crop-disease computer vision"
+ ],
+ "bio_sources": [
+  "https://air.ug/",
+  "https://github.com/AI-Lab-Makerere",
+  "https://huggingface.co/AI-Lab-Makerere"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-23",
- "count": 232,
+ "count": 243,
  "labs": [
   {
    "orig_id": "aalto-speech",
@@ -661,7 +661,7 @@
      "url": "https://huggingface.co/agentica-org/DeepSWE-Verifier",
      "date": "2025-07-01",
      "kind": "model",
-     "days": 516
+     "days": 517
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -924,14 +924,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "aisingapore/Qwen-SEA-LION-v5-9B-SpecDecoder",
      "url": "https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-9B-SpecDecoder",
      "date": "2026-11-22",
      "kind": "model",
-     "days": 7
+     "days": 8
     },
     "recent_repos_90d": 6,
     "latest_repo": {
@@ -1424,7 +1424,7 @@
      "url": "https://huggingface.co/datasets/ai21labs/LIFTBench",
      "date": "2026-10-15",
      "kind": "dataset",
-     "days": 45
+     "days": 46
     },
     "recent_repos_90d": 2,
     "latest_repo": {
@@ -1709,7 +1709,7 @@
      "url": "https://huggingface.co/datasets/ai4bharat/IndicIFBench",
      "date": "2026-10-30",
      "kind": "dataset",
-     "days": 30
+     "days": 31
     },
     "recent_repos_90d": 13,
     "latest_repo": {
@@ -1909,7 +1909,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-19",
-    "days": 10,
+    "days": 11,
     "status": "active",
     "latest": null,
     "recent_repos_90d": 7,
@@ -2229,7 +2229,7 @@
      "url": "https://huggingface.co/datasets/AIML-TUDA/COCOLogic-v2",
      "date": "2026-07-14",
      "kind": "dataset",
-     "days": 138
+     "days": 139
     },
     "recent_repos_90d": 3,
     "latest_repo": {
@@ -2804,7 +2804,7 @@
      "url": "https://huggingface.co/alexandrainst/mmBERT-small-multi-wiki-qa-synthetic-hallucinations-with-ragtruth-uk",
      "date": "2026-07-10",
      "kind": "model",
-     "days": 142
+     "days": 143
     },
     "recent_repos_90d": 22,
     "latest_repo": {
@@ -3879,14 +3879,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "apollo-research/rl-dynamics-gradient-sketches-toy-adam5e5",
      "url": "https://huggingface.co/datasets/apollo-research/rl-dynamics-gradient-sketches-toy-adam5e5",
      "date": "2026-09-24",
      "kind": "dataset",
-     "days": 66
+     "days": 67
     },
     "recent_repos_90d": 0,
     "latest_repo": {
@@ -4641,6 +4641,183 @@
    }
   },
   {
+   "orig_id": "atlasia",
+   "name": "AtlasIA",
+   "alias": null,
+   "full_name": "AtlasIA",
+   "type": "nonprofit",
+   "founded": 2024,
+   "country": "Morocco",
+   "city": "Rabat",
+   "lat": 34.0209,
+   "lon": -6.8416,
+   "website": "https://www.atlasia.ma",
+   "huggingface": "https://huggingface.co/atlasia",
+   "github": "https://github.com/atlasia-ma",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Moroccan open-source AI research initiative building open language models, speech datasets, and evaluation benchmarks for Moroccan Darija and Amazigh.",
+   "tagline": "Moroccan open-source AI initiative building models, speech corpora, and benchmarks for Darija and Amazigh.",
+   "about": [
+    "AtlasIA is an open-source, nonprofit Moroccan AI initiative founded by a collective of Moroccan researchers and engineers to build sovereign language technology for Moroccan Darija and Amazigh. Through its community portal at atlasia.ma, contributors record speech, annotate text, and curate open evaluation suites.",
+    "The initiative publishes 23+ models and 50+ datasets on Hugging Face alongside training and scraping pipelines on GitHub (atlasia-ma), including the Al-Atlas Darija pretraining effort, Terjman translation models, TerjamaBench, and the MoulSot speech models and datasets."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "Al-Atlas Moroccan Darija pretraining models and corpora",
+    "Terjman translation models and TerjamaBench evaluation suite for Darija",
+    "MoulSot speech models and 50+ open Moroccan datasets on Hugging Face"
+   ],
+   "focus": [
+    "Moroccan Darija",
+    "Amazigh",
+    "language models",
+    "speech",
+    "datasets"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "MoulSot",
+     "url": "https://huggingface.co/atlasia",
+     "note": "Open speech models and datasets for Moroccan Darija."
+    },
+    {
+     "name": "TerjamaBench & Terjman",
+     "url": "https://github.com/atlasia-ma",
+     "note": "Open translation models and evaluation benchmarks bridging English and Moroccan Darija."
+    },
+    {
+     "name": "Al-Atlas Darija Pretraining",
+     "url": "https://github.com/atlasia-ma",
+     "note": "Open pretraining pipelines and datasets for Moroccan Darija language models."
+    }
+   ],
+   "openness": "Publishes open datasets, models, and training/evaluation repositories on Hugging Face (atlasia) and GitHub (atlasia-ma) under Apache-2.0, MIT, and CC BY licences.",
+   "key_people": [
+    {
+     "name": "Omar Choukrani",
+     "role": "Co-founder",
+     "url": null,
+     "note": null
+    },
+    {
+     "name": "Salah-Eddine Alabouch",
+     "role": "Core Contributor",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://www.atlasia.ma",
+    "https://github.com/atlasia-ma",
+    "https://huggingface.co/atlasia"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Africa",
+   "id": "atlasia",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "restricted",
+     "chips": [
+      {
+       "name": "CC BY-NC 4.0",
+       "count": 10,
+       "cls": "restricted"
+      },
+      {
+       "name": "Not stated",
+       "count": 7,
+       "cls": "unstated"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 4,
+       "cls": "permissive"
+      },
+      {
+       "name": "MIT",
+       "count": 2,
+       "cls": "permissive"
+      }
+     ],
+     "n": 23,
+     "sample": 23
+    },
+    "code": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 9,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 10,
+     "sample": 10
+    },
+    "data": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 18,
+       "cls": "unstated"
+      },
+      {
+       "name": "Custom licence",
+       "count": 1,
+       "cls": "restricted"
+      },
+      {
+       "name": "MIT",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 51,
+     "sample": 20
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-11-21",
+    "days": 8,
+    "status": "active",
+    "latest": {
+     "name": "atlasia/darija-dpo-negatives",
+     "url": "https://huggingface.co/datasets/atlasia/darija-dpo-negatives",
+     "date": "2026-08-21",
+     "kind": "dataset",
+     "days": 100
+    },
+    "recent_repos_90d": 1,
+    "latest_repo": {
+     "name": "OCRSmith",
+     "url": "https://github.com/atlasia-ma/OCRSmith",
+     "pushed": "2026-11-21T16:28:50Z"
+    }
+   }
+  },
+  {
    "orig_id": "audeering",
    "name": "audEERING",
    "alias": null,
@@ -4858,7 +5035,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "audeering/wav2small",
@@ -5353,7 +5530,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "BAAI/PingPongRealWorldRL",
@@ -5920,7 +6097,7 @@
      "url": "https://huggingface.co/datasets/bethgelab/video_saliency",
      "date": "2026-10-02",
      "kind": "dataset",
-     "days": 58
+     "days": 59
     },
     "recent_repos_90d": 5,
     "latest_repo": {
@@ -6138,14 +6315,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-21",
-    "days": 8,
+    "days": 9,
     "status": "active",
     "latest": {
      "name": "bharatgenai/BhashaBench-Multi",
      "url": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi",
      "date": "2026-06-05",
      "kind": "dataset",
-     "days": 177
+     "days": 178
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -8345,6 +8522,162 @@
    }
   },
   {
+   "orig_id": "c4ai-usp",
+   "name": "C4AI USP",
+   "alias": null,
+   "full_name": "C4AI USP",
+   "type": "academic",
+   "founded": 2020,
+   "country": "Brazil",
+   "city": "São Paulo",
+   "lat": -23.5558,
+   "lon": -46.7318,
+   "website": "https://c4ai.inova.usp.br/",
+   "huggingface": "https://huggingface.co/carolina-c4ai",
+   "github": "https://github.com/C4AI",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Center for Artificial Intelligence (C4AI) at the University of São Paulo, directed by Prof. Fábio Cozman, building open Brazilian Portuguese corpora (Corpus Carolina) and NLP/AI research software.",
+   "tagline": "University of São Paulo's Center for Artificial Intelligence behind Corpus Carolina and open Brazilian Portuguese NLP.",
+   "about": [
+    "The Center for Artificial Intelligence (C4AI) is a flagship academic AI research center at the University of São Paulo (USP), supported by FAPESP and led by Full Professor Fábio Gagliardi Cozman. Its research spans natural language processing, machine learning theory, AI in health, agriculture, and environment, and AI governance.",
+    "Through its GitHub organization (C4AI) and Hugging Face hub (carolina-c4ai), the center releases open-access Brazilian Portuguese language resources—most notably Corpus Carolina, a large, curated contemporary Brazilian Portuguese corpus—alongside domain-specific Portuguese NLP models and QA systems."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "Corpus Carolina — large open-access contemporary Brazilian Portuguese text corpus",
+    "Open Brazilian Portuguese NLP classifiers and environmental/domain QA systems",
+    "Brazil's flagship FAPESP-backed academic AI research center at USP"
+   ],
+   "focus": [
+    "Portuguese",
+    "NLP",
+    "datasets",
+    "machine learning",
+    "AI governance"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "Corpus Carolina",
+     "url": "https://huggingface.co/datasets/carolina-c4ai/corpus-carolina",
+     "note": "Open multi-purpose corpus of contemporary Brazilian Portuguese with provenance metadata."
+    },
+    {
+     "name": "C4AI Open Repositories",
+     "url": "https://github.com/C4AI",
+     "note": "Open-source NLP, QA, and machine learning repositories from USP's Center for AI."
+    }
+   ],
+   "openness": "Publishes open Brazilian Portuguese corpora, models, and research code on Hugging Face (carolina-c4ai) and GitHub (C4AI).",
+   "key_people": [
+    {
+     "name": "Fábio Cozman",
+     "role": "Director & Full Professor, University of São Paulo",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://c4ai.inova.usp.br/",
+    "https://github.com/C4AI",
+    "https://huggingface.co/carolina-c4ai"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Latin America",
+   "id": "c4ai-usp",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 5,
+       "cls": "unstated"
+      }
+     ],
+     "n": 5,
+     "sample": 5
+    },
+    "code": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 10,
+       "cls": "unstated"
+      },
+      {
+       "name": "GPL-3.0",
+       "count": 3,
+       "cls": "copyleft"
+      },
+      {
+       "name": "MIT",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 50,
+     "sample": 15
+    },
+    "data": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "CC BY 4.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 1,
+       "cls": "unstated"
+      }
+     ],
+     "n": 3,
+     "sample": 3
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-11-29",
+    "days": 1,
+    "status": "active",
+    "latest": {
+     "name": "carolina-c4ai/carol-subcorpora",
+     "url": "https://huggingface.co/datasets/carolina-c4ai/carol-subcorpora",
+     "date": "2025-10-02",
+     "kind": "dataset",
+     "days": 424
+    },
+    "recent_repos_90d": 4,
+    "latest_repo": {
+     "name": "large-language-models-for-portuguese",
+     "url": "https://github.com/C4AI/large-language-models-for-portuguese",
+     "pushed": "2026-11-29T00:29:41Z"
+    }
+   }
+  },
+  {
    "orig_id": "canopy-labs",
    "name": "Canopy Labs",
    "alias": null,
@@ -8985,13 +9318,149 @@
      "url": "https://huggingface.co/cartesia-ai/hnet_2stage_XL_code",
      "date": "2025-07-11",
      "kind": "model",
-     "days": 506
+     "days": 507
     },
     "recent_repos_90d": 10,
     "latest_repo": {
      "name": "cartesia-mcp",
      "url": "https://github.com/cartesia-ai/cartesia-mcp",
      "pushed": "2026-11-23T03:29:46Z"
+    }
+   }
+  },
+  {
+   "orig_id": "ceia-ufg",
+   "name": "CEIA UFG",
+   "alias": null,
+   "full_name": "CEIA UFG",
+   "type": "academic",
+   "founded": 2019,
+   "country": "Brazil",
+   "city": "Goiânia",
+   "lat": -16.6033,
+   "lon": -49.2665,
+   "website": "https://inf.ufg.br",
+   "huggingface": "https://huggingface.co/CEIA-RL",
+   "github": "https://github.com/CEIA-UFG-GROUPS",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Center of Excellence in Artificial Intelligence (CEIA) at the Federal University of Goiás (UFG) in Brazil, led by Prof. Anderson Soares, releasing open reinforcement learning, NLP, vision, and Brazilian Portuguese speech resources.",
+   "tagline": "Center of Excellence in AI at the Federal University of Goiás building open RL, NLP, and Portuguese speech systems.",
+   "about": [
+    "The Center of Excellence in Artificial Intelligence (CEIA) at the Institute of Informatics of the Federal University of Goiás (UFG) in Goiânia is one of Brazil's largest applied AI research hubs, led by Full Professor Anderson Soares.",
+    "CEIA and its affiliated research groups (including CEIA-RL and AKCIT) publish open models, datasets, and tooling across reinforcement learning, Brazilian Portuguese NLP, computer vision, and speech recognition on Hugging Face and GitHub."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "Applied AI research hub at the Federal University of Goiás (UFG) spanning RL, NLP, vision, and speech",
+    "Open RL models and domain evaluation datasets under CEIA-RL on Hugging Face",
+    "Open Brazilian Portuguese speech and MLOps/NLP training repositories on GitHub"
+   ],
+   "focus": [
+    "reinforcement learning",
+    "Portuguese",
+    "NLP",
+    "computer vision",
+    "speech"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "CEIA-RL Models & Datasets",
+     "url": "https://huggingface.co/CEIA-RL",
+     "note": "Open reinforcement learning checkpoints and Brazilian domain evaluation datasets."
+    },
+    {
+     "name": "CEIA-UFG-GROUPS",
+     "url": "https://github.com/CEIA-UFG-GROUPS",
+     "note": "Open repositories covering NLP, computer vision, and MLOps from CEIA UFG."
+    }
+   ],
+   "openness": "Publishes open research models, evaluation datasets, and code repositories on Hugging Face (CEIA-RL) and GitHub (CEIA-UFG-GROUPS).",
+   "key_people": [
+    {
+     "name": "Anderson Soares",
+     "role": "Founder & Director, Full Professor at UFG",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://inf.ufg.br",
+    "https://github.com/CEIA-UFG-GROUPS",
+    "https://huggingface.co/CEIA-RL"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Latin America",
+   "id": "ceia-ufg",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 16,
+       "cls": "unstated"
+      }
+     ],
+     "n": 16,
+     "sample": 16
+    },
+    "code": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 7,
+       "cls": "unstated"
+      }
+     ],
+     "n": 7,
+     "sample": 7
+    },
+    "data": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 16,
+       "cls": "unstated"
+      }
+     ],
+     "n": 16,
+     "sample": 16
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-11-27",
+    "days": 2,
+    "status": "active",
+    "latest": {
+     "name": "CEIA-RL/energy-eval-filtered_responses_multichoice_Qwen_Qwen3-32B_v3",
+     "url": "https://huggingface.co/datasets/CEIA-RL/energy-eval-filtered_responses_multichoice_Qwen_Qwen3-32B_v3",
+     "date": "2026-07-24",
+     "kind": "dataset",
+     "days": 129
+    },
+    "recent_repos_90d": 2,
+    "latest_repo": {
+     "name": "ceia-ufg-llmops-practice",
+     "url": "https://github.com/CEIA-UFG-GROUPS/ceia-ufg-llmops-practice",
+     "pushed": "2026-11-27T18:34:36Z"
     }
    }
   },
@@ -9539,7 +10008,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "chcaa/eno-poetry-annotations",
@@ -10028,7 +10497,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-09",
-    "days": 20,
+    "days": 21,
     "status": "active",
     "latest": {
      "name": "cis-lmu/cs-lid-eval",
@@ -10497,7 +10966,7 @@
    },
    "fresh": {
     "last_activity": "2026-08-07",
-    "days": 114,
+    "days": 115,
     "status": "quiet",
     "latest": {
      "name": "ckiplab/bert-base-han-chinese-pos-xiandai",
@@ -11820,14 +12289,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "commoncrawl/llms.txt",
      "url": "https://huggingface.co/datasets/commoncrawl/llms.txt",
      "date": "2026-08-10",
      "kind": "dataset",
-     "days": 111
+     "days": 112
     },
     "recent_repos_90d": 17,
     "latest_repo": {
@@ -12520,6 +12989,8 @@
    "confidence": "medium",
    "region": "Africa",
    "id": "crane-ai-labs",
+   "mlat": 0.29103,
+   "mlon": 32.5825,
    "logo": true,
    "lic": {
     "weights": {
@@ -12886,6 +13357,352 @@
      "name": "DaCy",
      "url": "https://github.com/centre-for-humanities-computing/DaCy",
      "pushed": "2026-11-22T22:18:41Z"
+    }
+   }
+  },
+  {
+   "orig_id": "data-science-for-social-impact",
+   "name": "Data Science for Social Impact",
+   "alias": null,
+   "full_name": "Data Science for Social Impact",
+   "type": "academic",
+   "founded": 2019,
+   "country": "South Africa",
+   "city": "Pretoria",
+   "lat": -25.7545,
+   "lon": 28.2314,
+   "website": "https://www.dsfsi.co.za/",
+   "huggingface": "https://huggingface.co/dsfsi",
+   "github": "https://github.com/dsfsi",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Academic AI and NLP research group at the University of Pretoria led by Prof. Vukosi Marivate, publishing 280+ open models and 20+ datasets for South African and low-resource African languages.",
+   "tagline": "University of Pretoria AI research group led by Vukosi Marivate building open NLP models and datasets for African languages.",
+   "about": [
+    "The Data Science for Social Impact (DSFSI) research group at the University of Pretoria, South Africa, is led by Prof. Vukosi Marivate (ABSA UP Chair of Data Science). The group focuses on machine learning, natural language processing for low-resource African languages, and data science applied to public-interest challenges.",
+    "DSFSI is one of Africa's most prolific open-science publishers on Hugging Face and GitHub, releasing over 280 open models and 24 datasets—including Vuk'uzenzele parallel corpora, NLLB distilled African translation models, and South African language benchmarks—under Apache-2.0 and CC BY 4.0."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "280+ open models and 24+ datasets for South African and African languages on Hugging Face",
+    "Vuk'uzenzele South African multilingual parallel corpora and African NLP benchmarks",
+    "Leadership in African NLP research and open data science at the University of Pretoria"
+   ],
+   "focus": [
+    "African languages",
+    "NLP",
+    "machine translation",
+    "datasets",
+    "data science"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "Vuk'uzenzele Parallel Corpora",
+     "url": "https://huggingface.co/datasets/dsfsi/vukuzenzele-sentence-aligned",
+     "note": "Sentence-aligned multilingual corpus across South African official languages."
+    },
+    {
+     "name": "NLLB Distilled African Translation Models",
+     "url": "https://huggingface.co/dsfsi",
+     "note": "Open-weight translation models across low-resource African language pairs."
+    }
+   ],
+   "openness": "Publishes open-weight NLP models, multilingual datasets, and research code on Hugging Face (dsfsi) and GitHub (dsfsi) primarily under Apache-2.0 and CC BY 4.0.",
+   "key_people": [
+    {
+     "name": "Vukosi Marivate",
+     "role": "Founder & Professor, Chair of Data Science at University of Pretoria",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://www.dsfsi.co.za/",
+    "https://github.com/dsfsi",
+    "https://huggingface.co/dsfsi"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Africa",
+   "id": "data-science-for-social-impact",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "Apache-2.0",
+       "count": 13,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 10,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 1,
+       "cls": "copyleft"
+      },
+      {
+       "name": "CC",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 284,
+     "sample": 25
+    },
+    "code": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "MIT",
+       "count": 7,
+       "cls": "permissive"
+      },
+      {
+       "name": "Custom licence",
+       "count": 3,
+       "cls": "restricted"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 3,
+       "cls": "copyleft"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 1,
+       "cls": "unstated"
+      }
+     ],
+     "n": 49,
+     "sample": 15
+    },
+    "data": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Custom licence",
+       "count": 7,
+       "cls": "restricted"
+      },
+      {
+       "name": "Not stated",
+       "count": 4,
+       "cls": "unstated"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 3,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 3,
+       "cls": "copyleft"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-NC-SA 4.0",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 24,
+     "sample": 20
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-11-24",
+    "days": 5,
+    "status": "active",
+    "latest": {
+     "name": "dsfsi/afriscience_mt",
+     "url": "https://huggingface.co/datasets/dsfsi/afriscience_mt",
+     "date": "2026-06-08",
+     "kind": "dataset",
+     "days": 174
+    },
+    "recent_repos_90d": 4,
+    "latest_repo": {
+     "name": "lacunafund-mirror",
+     "url": "https://github.com/dsfsi/lacunafund-mirror",
+     "pushed": "2026-11-24T13:35:07Z"
+    }
+   }
+  },
+  {
+   "orig_id": "dcc-uchile",
+   "name": "DCC UChile",
+   "alias": null,
+   "full_name": "DCC UChile",
+   "type": "academic",
+   "founded": 1975,
+   "country": "Chile",
+   "city": "Santiago",
+   "lat": -33.4578,
+   "lon": -70.6646,
+   "website": "https://www.dcc.uchile.cl/",
+   "huggingface": "https://huggingface.co/dccuchile",
+   "github": "https://github.com/dccuchile",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Department of Computer Science at the University of Chile in Santiago, creators of BETO (Spanish BERT), ALBETO, DistilBETO, and the WEFE word-embedding fairness framework, with nearly 200 open Spanish NLP models on Hugging Face.",
+   "tagline": "University of Chile CS department behind BETO, ALBETO, WEFE, and nearly 200 open Spanish NLP models.",
+   "about": [
+    "The Department of Computer Science (Departamento de Ciencias de la Computación, DCC) at the University of Chile in Santiago is one of Latin America's leading academic hubs for natural language processing, machine learning, and data science, closely connected with Chile's National Center for AI (CENIA) and the Center for Mathematical Modeling (CMM).",
+    "DCC UChile created BETO—one of the most widely downloaded Spanish language models on Hugging Face (500k+ recent downloads)—alongside lightweight variants (ALBETO, DistilBETO), nearly 200 open checkpoints, and open-source fairness evaluation tooling such as WEFE."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "BETO, ALBETO, and DistilBETO — foundational open-weight Spanish transformer models (500k+ downloads)",
+    "WEFE (Word Embeddings Fairness Evaluation) open-source framework",
+    "Nearly 200 open Spanish NLP checkpoints on Hugging Face under CC BY 4.0"
+   ],
+   "focus": [
+    "Spanish",
+    "NLP",
+    "language models",
+    "fairness",
+    "evaluation"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "BETO (bert-base-spanish-wwm-uncased)",
+     "url": "https://huggingface.co/dccuchile/bert-base-spanish-wwm-uncased",
+     "note": "Widely adopted open-weight Spanish BERT model pretrained by DCC UChile."
+    },
+    {
+     "name": "WEFE",
+     "url": "https://github.com/dccuchile/wefe",
+     "note": "Open-source Word Embeddings Fairness Evaluation framework."
+    }
+   ],
+   "openness": "Publishes nearly 200 open-weight Spanish NLP models on Hugging Face (dccuchile, primarily CC BY 4.0) and open-source NLP and fairness libraries on GitHub (dccuchile).",
+   "key_people": [
+    {
+     "name": "Felipe Bravo-Marquez",
+     "role": "Associate Professor, DCC UChile & Principal Researcher at CENIA",
+     "url": null,
+     "note": null
+    },
+    {
+     "name": "Jocelyn Dunstan",
+     "role": "Researcher, CMM & DCC UChile",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://www.dcc.uchile.cl/",
+    "https://github.com/dccuchile",
+    "https://huggingface.co/dccuchile"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Latin America",
+   "id": "dcc-uchile",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 23,
+       "cls": "unstated"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 2,
+       "cls": "permissive"
+      }
+     ],
+     "n": 199,
+     "sample": 25
+    },
+    "code": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 10,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 3,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "Custom licence",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 23,
+     "sample": 15
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-11-29",
+    "days": 0,
+    "status": "active",
+    "latest": {
+     "name": "dccuchile/patana-chilean-spanish-bert",
+     "url": "https://huggingface.co/dccuchile/patana-chilean-spanish-bert",
+     "date": "2023-07-20",
+     "kind": "model",
+     "days": 1229
+    },
+    "recent_repos_90d": 4,
+    "latest_repo": {
+     "name": "CC66Q",
+     "url": "https://github.com/dccuchile/CC66Q",
+     "pushed": "2026-11-29T20:46:40Z"
     }
    }
   },
@@ -13499,7 +14316,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -13753,7 +14570,7 @@
      "url": "https://huggingface.co/datasets/deepset/stackoverflow-survey-2023-text-sql",
      "date": "2023-11-21",
      "kind": "dataset",
-     "days": 1104
+     "days": 1105
     },
     "recent_repos_90d": 12,
     "latest_repo": {
@@ -14263,14 +15080,14 @@
    },
    "fresh": {
     "last_activity": "2026-10-25",
-    "days": 35,
+    "days": 36,
     "status": "active",
     "latest": {
      "name": "dicta-il/wordlist",
      "url": "https://huggingface.co/datasets/dicta-il/wordlist",
      "date": "2026-08-06",
      "kind": "dataset",
-     "days": 115
+     "days": 116
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -14476,14 +15293,14 @@
    },
    "fresh": {
     "last_activity": "2026-06-23",
-    "days": 159,
+    "days": 160,
     "status": "quiet",
     "latest": {
      "name": "DigitalUmuganda/Afrivoice_V2",
      "url": "https://huggingface.co/datasets/DigitalUmuganda/Afrivoice_V2",
      "date": "2026-06-23",
      "kind": "dataset",
-     "days": 159
+     "days": 160
     },
     "recent_repos_90d": null,
     "latest_repo": null
@@ -14966,7 +15783,7 @@
      "url": "https://huggingface.co/datasets/EdinburghNLP/CIRCUS",
      "date": "2026-11-02",
      "kind": "dataset",
-     "days": 27
+     "days": 28
     },
     "recent_repos_90d": 3,
     "latest_repo": {
@@ -15909,7 +16726,7 @@
      "url": "https://huggingface.co/datasets/epfl-llm/guidelines",
      "date": "2023-11-21",
      "kind": "dataset",
-     "days": 1104
+     "days": 1105
     },
     "recent_repos_90d": 0,
     "latest_repo": {
@@ -16602,7 +17419,7 @@
      "url": "https://huggingface.co/datasets/utter-project/VisionBlocks",
      "date": "2026-09-29",
      "kind": "dataset",
-     "days": 61
+     "days": 62
     },
     "recent_repos_90d": 0,
     "latest_repo": {
@@ -16834,14 +17651,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-22",
-    "days": 7,
+    "days": 8,
     "status": "active",
     "latest": {
      "name": "explosion/ner-drugs",
      "url": "https://huggingface.co/datasets/explosion/ner-drugs",
      "date": "2023-10-23",
      "kind": "dataset",
-     "days": 1133
+     "days": 1134
     },
     "recent_repos_90d": 24,
     "latest_repo": {
@@ -17617,14 +18434,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "FBK-MT/MCIF-ST",
      "url": "https://huggingface.co/datasets/FBK-MT/MCIF-ST",
      "date": "2026-07-26",
      "kind": "dataset",
-     "days": 126
+     "days": 127
     },
     "recent_repos_90d": 3,
     "latest_repo": {
@@ -18064,6 +18881,180 @@
      "name": "aviary",
      "url": "https://github.com/Future-House/aviary",
      "pushed": "2026-11-23T03:11:44Z"
+    }
+   }
+  },
+  {
+   "orig_id": "galsenai-lab",
+   "name": "GalsenAI Lab",
+   "alias": null,
+   "full_name": "GalsenAI Lab",
+   "type": "collective",
+   "founded": 2021,
+   "country": "Senegal",
+   "city": "Dakar",
+   "lat": 14.7167,
+   "lon": -17.4677,
+   "website": "https://galsen.ai",
+   "huggingface": "https://huggingface.co/galsenai",
+   "github": "https://github.com/Galsenaicommunity",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Senegalese AI research collective and lab in Dakar developing open-source NLP, speech synthesis, translation, and geospatial/health ML models for Wolof and other West African languages.",
+   "tagline": "Dakar AI research collective building open Wolof and West African speech, translation, and vision models.",
+   "about": [
+    "GalsenAI is a community-driven AI research lab and collective based in Dakar, Senegal, bringing together Senegalese researchers, engineers, and students to build open machine learning resources for local languages and applications.",
+    "The lab publishes open models and datasets on Hugging Face (galsenai) and code on GitHub (Galsenaicommunity), including Wolof-to-French NLLB translation models, Wolof TTS models and datasets, and WaxalNLP resources under Apache-2.0 and MIT licences."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "Open Wolof TTS models and datasets (wolof_tts, xTTS-v2-wolof)",
+    "Wolof-to-French neural machine translation models on Hugging Face",
+    "Senegalese AI ecosystem research spanning NLP, health, and geospatial ML"
+   ],
+   "focus": [
+    "Wolof",
+    "African languages",
+    "speech",
+    "machine translation",
+    "datasets"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "wolofToFrenchTranslator_nllb",
+     "url": "https://huggingface.co/galsenai/wolofToFrenchTranslator_nllb",
+     "note": "Open-weight NLLB translation model for Wolof and French."
+    },
+    {
+     "name": "wolof_tts",
+     "url": "https://huggingface.co/datasets/galsenai/wolof_tts",
+     "note": "Open Wolof text-to-speech dataset and synthesis checkpoints."
+    }
+   ],
+   "openness": "Publishes open-weight translation and speech models, datasets, and research code on Hugging Face (galsenai) and GitHub (Galsenaicommunity) under Apache-2.0 and MIT licences.",
+   "key_people": [],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://galsen.ai",
+    "https://github.com/Galsenaicommunity",
+    "https://huggingface.co/galsenai"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Africa",
+   "id": "galsenai-lab",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 11,
+       "cls": "unstated"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 5,
+       "cls": "permissive"
+      },
+      {
+       "name": "MIT",
+       "count": 2,
+       "cls": "permissive"
+      }
+     ],
+     "n": 18,
+     "sample": 18
+    },
+    "code": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "MIT",
+       "count": 3,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 2,
+       "cls": "unstated"
+      },
+      {
+       "name": "CC0 1.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 1,
+       "cls": "copyleft"
+      },
+      {
+       "name": "MPL-2.0",
+       "count": 1,
+       "cls": "copyleft"
+      }
+     ],
+     "n": 8,
+     "sample": 8
+    },
+    "data": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 5,
+       "cls": "unstated"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "CreativeML OpenRAIL-M",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 9,
+     "sample": 9
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-04-06",
+    "days": 237,
+    "status": "quiet",
+    "latest": {
+     "name": "galsenai/WaxalNLP",
+     "url": "https://huggingface.co/datasets/galsenai/WaxalNLP",
+     "date": "2026-04-06",
+     "kind": "dataset",
+     "days": 237
+    },
+    "recent_repos_90d": 0,
+    "latest_repo": {
+     "name": "Wolof-NMT",
+     "url": "https://github.com/Galsenaicommunity/Wolof-NMT",
+     "pushed": "2025-12-12T12:40:59Z"
     }
    }
   },
@@ -18821,7 +19812,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "giskardai/harmbench-scenarios",
@@ -19416,14 +20407,14 @@
    },
    "fresh": {
     "last_activity": "2025-12-16",
-    "days": 348,
+    "days": 349,
     "status": "quiet",
     "latest": {
      "name": "GPT-NL/DuidelijkeTaal-v1.0-split",
      "url": "https://huggingface.co/datasets/GPT-NL/DuidelijkeTaal-v1.0-split",
      "date": "2025-12-16",
      "kind": "dataset",
-     "days": 348
+     "days": 349
     },
     "recent_repos_90d": null,
     "latest_repo": null
@@ -19650,7 +20641,7 @@
      "url": "https://huggingface.co/datasets/GroNLP/squad-nl-v1.1",
      "date": "2024-12-20",
      "kind": "dataset",
-     "days": 709
+     "days": 710
     },
     "recent_repos_90d": null,
     "latest_repo": null
@@ -19861,7 +20852,7 @@
      "url": "https://huggingface.co/datasets/Hcompany/trajectories",
      "date": "2026-09-28",
      "kind": "dataset",
-     "days": 62
+     "days": 63
     },
     "recent_repos_90d": null,
     "latest_repo": null
@@ -20105,14 +21096,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "hazyresearch/ncm-datasets",
      "url": "https://huggingface.co/datasets/hazyresearch/ncm-datasets",
      "date": "2026-10-13",
      "kind": "dataset",
-     "days": 47
+     "days": 48
     },
     "recent_repos_90d": 4,
     "latest_repo": {
@@ -20588,7 +21579,7 @@
      "url": "https://huggingface.co/Helsinki-NLP/mammoth-eng_spa-g3a3-l3-h4d768",
      "date": "2026-10-16",
      "kind": "model",
-     "days": 44
+     "days": 45
     },
     "recent_repos_90d": 13,
     "latest_repo": {
@@ -21133,7 +22124,7 @@
    },
    "fresh": {
     "last_activity": "2024-01-20",
-    "days": 1044,
+    "days": 1045,
     "status": "dormant",
     "latest": {
      "name": "HooshvareLab/pn_summary",
@@ -21661,7 +22652,7 @@
      "url": "https://huggingface.co/datasets/HPLT/DocHPLT-v3-clean",
      "date": "2026-09-14",
      "kind": "dataset",
-     "days": 76
+     "days": 77
     },
     "recent_repos_90d": 4,
     "latest_repo": {
@@ -21955,7 +22946,7 @@
      "url": "https://huggingface.co/datasets/huggingface/funes-thomasmustier-pi-sessions",
      "date": "2026-11-05",
      "kind": "dataset",
-     "days": 24
+     "days": 25
     },
     "recent_repos_90d": 62,
     "latest_repo": {
@@ -22259,7 +23250,7 @@
      "url": "https://huggingface.co/datasets/NYTK/HuBoolQ",
      "date": "2026-06-16",
      "kind": "dataset",
-     "days": 166
+     "days": 167
     },
     "recent_repos_90d": 3,
     "latest_repo": {
@@ -22811,7 +23802,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "illuin/camembert-base",
@@ -23054,14 +24045,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-10",
-    "days": 19,
+    "days": 20,
     "status": "active",
     "latest": {
      "name": "ilsp/mythotopia_art_visuals",
      "url": "https://huggingface.co/datasets/ilsp/mythotopia_art_visuals",
      "date": "2026-11-10",
      "kind": "dataset",
-     "days": 19
+     "days": 20
     },
     "recent_repos_90d": null,
     "latest_repo": null
@@ -23345,7 +24336,7 @@
      "url": "https://huggingface.co/INSAIT-Institute/LADDER-RobotArena-Long",
      "date": "2026-11-11",
      "kind": "model",
-     "days": 18
+     "days": 19
     },
     "recent_repos_90d": 26,
     "latest_repo": {
@@ -23620,7 +24611,7 @@
      "url": "https://huggingface.co/datasets/ml-jku/moleculariq-v0.0",
      "date": "2026-02-26",
      "kind": "dataset",
-     "days": 276
+     "days": 277
     },
     "recent_repos_90d": 9,
     "latest_repo": {
@@ -24017,6 +25008,182 @@
      "name": "Eval360",
      "url": "https://github.com/LLM360/Eval360",
      "pushed": "2026-11-22T20:28:28Z"
+    }
+   }
+  },
+  {
+   "orig_id": "intron-health",
+   "name": "Intron Health",
+   "alias": null,
+   "full_name": "Intron Health",
+   "type": "startup",
+   "founded": 2020,
+   "country": "Nigeria",
+   "city": "Lagos",
+   "lat": 6.5244,
+   "lon": 3.3792,
+   "website": "https://www.intron.io",
+   "huggingface": "https://huggingface.co/intronhealth",
+   "github": "https://github.com/intron-innovation",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Nigerian voice AI lab and health-tech company founded by Dr. Tobi Olatunji, creators of the AfriSpeech-200 Pan-African speech benchmark and open African-accented ASR models and datasets.",
+   "tagline": "Lagos voice AI lab behind AfriSpeech-200 and open-source African-accented clinical and general speech recognition.",
+   "about": [
+    "Intron Health (Intron Innovation) is a Lagos-based voice AI company and research lab founded by Dr. Tobi Olatunji, a Nigerian physician and machine learning researcher. Built to solve clinical documentation bottlenecks in African hospitals, Intron develops speech-to-text and voice models that accurately handle diverse African accents and medical terminology.",
+    "Alongside its clinical voice platform, Intron publishes foundational open-source speech benchmarks and models on Hugging Face and GitHub—including AfriSpeech-200, AfriVox, and fine-tuned African Whisper ASR checkpoints."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "AfriSpeech-200 Pan-African accented English clinical and general ASR benchmark",
+    "Open African-accented Whisper ASR checkpoints and AfriVox speech datasets",
+    "Clinical voice AI infrastructure tailored to African healthcare systems"
+   ],
+   "focus": [
+    "speech",
+    "ASR",
+    "African languages",
+    "health AI",
+    "datasets"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "AfriSpeech-200",
+     "url": "https://huggingface.co/intronhealth",
+     "note": "Pan-African accented English speech dataset and benchmark covering clinical and general domains."
+    },
+    {
+     "name": "afrispeech-whisper-medium-all",
+     "url": "https://huggingface.co/intronhealth/afrispeech-whisper-medium-all",
+     "note": "Open-weight Whisper ASR model fine-tuned on African-accented speech."
+    }
+   ],
+   "openness": "Publishes open speech datasets (AfriSpeech, AfriVox), ASR checkpoints, and evaluation code on Hugging Face (intronhealth) and GitHub (intron-innovation).",
+   "key_people": [
+    {
+     "name": "Tobi Olatunji",
+     "role": "Founder & CEO",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://www.intron.io",
+    "https://github.com/intron-innovation",
+    "https://huggingface.co/intronhealth"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Africa",
+   "id": "intron-health",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "Custom licence",
+       "count": 1,
+       "cls": "restricted"
+      },
+      {
+       "name": "CC BY-NC-SA 4.0",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 3,
+     "sample": 3
+    },
+    "code": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 8,
+       "cls": "unstated"
+      },
+      {
+       "name": "Custom licence",
+       "count": 1,
+       "cls": "restricted"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "MIT",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 11,
+     "sample": 11
+    },
+    "data": {
+     "status": "restricted",
+     "chips": [
+      {
+       "name": "CC BY-NC-SA 4.0",
+       "count": 9,
+       "cls": "restricted"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 3,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 3,
+       "cls": "unstated"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 1,
+       "cls": "copyleft"
+      }
+     ],
+     "n": 16,
+     "sample": 16
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-11-11",
+    "days": 19,
+    "status": "active",
+    "latest": {
+     "name": "intronhealth/afrivox_in_the_wild",
+     "url": "https://huggingface.co/datasets/intronhealth/afrivox_in_the_wild",
+     "date": "2026-10-12",
+     "kind": "dataset",
+     "days": 49
+    },
+    "recent_repos_90d": 2,
+    "latest_repo": {
+     "name": "medical-asr-safety-taxonomy",
+     "url": "https://github.com/intron-innovation/medical-asr-safety-taxonomy",
+     "pushed": "2026-11-11T06:44:01Z"
     }
    }
   },
@@ -25588,7 +26755,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "kyutai/AURA-1.3B-Teacher-TalkVerse",
@@ -26647,7 +27814,7 @@
      "url": "https://huggingface.co/techiaith/stt_cy_parakeet_tdt_ctc_110m",
      "date": "2026-10-13",
      "kind": "model",
-     "days": 47
+     "days": 48
     },
     "recent_repos_90d": 5,
     "latest_repo": {
@@ -27427,14 +28594,14 @@
    },
    "fresh": {
     "last_activity": "2026-08-13",
-    "days": 108,
+    "days": 109,
     "status": "quiet",
     "latest": {
      "name": "lelapa/noisy_www_general_merged_zu_10pct",
      "url": "https://huggingface.co/datasets/lelapa/noisy_www_general_merged_zu_10pct",
      "date": "2025-11-15",
      "kind": "dataset",
-     "days": 379
+     "days": 380
     },
     "recent_repos_90d": 0,
     "latest_repo": {
@@ -29408,7 +30575,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "llm-jp/simple-evals-mm-explore",
@@ -30036,6 +31203,162 @@
    }
   },
   {
+   "orig_id": "makerere-ai-lab",
+   "name": "Makerere AI Lab",
+   "alias": null,
+   "full_name": "Makerere AI Lab",
+   "type": "academic",
+   "founded": 2010,
+   "country": "Uganda",
+   "city": "Kampala",
+   "lat": 0.3354,
+   "lon": 32.5686,
+   "website": "https://air.ug/",
+   "huggingface": "https://huggingface.co/AI-Lab-Makerere",
+   "github": "https://github.com/AI-Lab-Makerere",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Artificial Intelligence Research Lab at Makerere University in Kampala, Uganda, headed by Dr. Joyce Nakatumba-Nabende, publishing open agricultural vision datasets, Luganda NLP models, and applied ML tools.",
+   "tagline": "Makerere University's flagship AI research lab building open datasets and models for East African agriculture, health, and languages.",
+   "about": [
+    "The Makerere Artificial Intelligence Research Lab (AIR Lab) at Makerere University in Kampala is one of East Africa's longest-running academic AI labs, led by Dr. Joyce Nakatumba-Nabende with close collaborations across Uganda's AI ecosystem including Sunbird AI.",
+    "Its research spans computer vision for crop disease surveillance (including the widely used Beans dataset), natural language processing for Luganda and Ugandan languages, and responsible AI for health and environmental monitoring, with open datasets and code on GitHub and Hugging Face."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "Beans agricultural leaf-disease vision dataset (widely used Hugging Face benchmark)",
+    "English-Luganda machine translation models and Ugandan NLP corpora",
+    "Long-standing East African academic AI research and training hub at Makerere University"
+   ],
+   "focus": [
+    "computer vision",
+    "African languages",
+    "agriculture AI",
+    "health AI",
+    "datasets"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "Beans Dataset",
+     "url": "https://huggingface.co/datasets/AI-Lab-Makerere/beans",
+     "note": "Open agricultural leaf-disease classification dataset widely used across ML benchmarks."
+    },
+    {
+     "name": "lg_en",
+     "url": "https://huggingface.co/AI-Lab-Makerere/lg_en",
+     "note": "Open Luganda-English neural machine translation model."
+    }
+   ],
+   "openness": "Publishes open research datasets, translation models, and replication code on Hugging Face (AI-Lab-Makerere) and GitHub (AI-Lab-Makerere).",
+   "key_people": [
+    {
+     "name": "Joyce Nakatumba-Nabende",
+     "role": "Head of Lab & Senior Lecturer, Makerere University",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://air.ug/",
+    "https://github.com/AI-Lab-Makerere",
+    "https://huggingface.co/AI-Lab-Makerere"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Africa",
+   "id": "makerere-ai-lab",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "restricted",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 2,
+       "cls": "unstated"
+      },
+      {
+       "name": "Custom licence",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 3,
+     "sample": 3
+    },
+    "code": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 9,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 3,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC0 1.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "Custom licence",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 19,
+     "sample": 15
+    },
+    "data": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "MIT",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 1,
+     "sample": 1
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-02-19",
+    "days": 283,
+    "status": "quiet",
+    "latest": {
+     "name": "AI-Lab-Makerere/mit-b0_corm",
+     "url": "https://huggingface.co/AI-Lab-Makerere/mit-b0_corm",
+     "date": "2025-03-05",
+     "kind": "model",
+     "days": 634
+    },
+    "recent_repos_90d": 0,
+    "latest_repo": {
+     "name": "corm_experiments",
+     "url": "https://github.com/AI-Lab-Makerere/corm_experiments",
+     "pushed": "2026-02-19T12:35:27Z"
+    }
+   }
+  },
+  {
    "orig_id": "marin",
    "name": "Marin",
    "alias": "Open Athena",
@@ -30285,6 +31608,281 @@
      "name": "marin-logbooks",
      "url": "https://github.com/marin-community/marin-logbooks",
      "pushed": "2026-11-23T14:41:44Z"
+    }
+   }
+  },
+  {
+   "orig_id": "masakhane",
+   "name": "Masakhane",
+   "alias": null,
+   "full_name": "Masakhane",
+   "type": "collective",
+   "founded": null,
+   "country": "Kenya",
+   "city": "Kilifi",
+   "lat": -3.6305,
+   "lon": 39.8499,
+   "website": "https://www.masakhane.io",
+   "huggingface": "https://huggingface.co/masakhane",
+   "github": "https://github.com/masakhane-io",
+   "x": "https://twitter.com/MasakhaneNLP",
+   "discord": null,
+   "linkedin": null,
+   "contact_email": "community@masakhane.io",
+   "summary": "Masakhane is a grassroots research community that builds NLP resources for African languages, led by African researchers. Its Hugging Face org hosts hundreds of models and a set of benchmark datasets, and its code lives on GitHub.",
+   "tagline": null,
+   "about": [],
+   "mission": null,
+   "notice": null,
+   "known_for": [],
+   "focus": [
+    "low-resource languages",
+    "datasets",
+    "machine translation",
+    "distributed"
+   ],
+   "contributions": [
+    {
+     "title": "Participatory NLP for Africa",
+     "note": "Runs a grassroots community of African researchers building NLP resources.",
+     "year": null
+    },
+    {
+     "title": "Masakhane MT",
+     "note": "Built open machine-translation baselines for African languages.",
+     "year": null
+    },
+    {
+     "title": "MasakhaNER",
+     "note": "Created named entity recognition datasets and models for African languages.",
+     "year": null
+    },
+    {
+     "title": "AfriMMLU, AfriMGSM, MasakhaNEWS",
+     "note": "Released benchmarks for knowledge, math and news classification.",
+     "year": null
+    },
+    {
+     "title": "AfriQA",
+     "note": "Released cross-lingual question answering for African languages.",
+     "year": null
+    }
+   ],
+   "github_highlights": [
+    {
+     "name": "masakhane-mt",
+     "url": "https://github.com/masakhane-io/masakhane-mt",
+     "note": "Machine translation for Africa."
+    },
+    {
+     "name": "masakhane-ner",
+     "url": "https://github.com/masakhane-io/masakhane-ner",
+     "note": "NER for African languages."
+    },
+    {
+     "name": "masakhane-community",
+     "url": "https://github.com/masakhane-io/masakhane-community",
+     "note": "Community docs."
+    },
+    {
+     "name": "lafand-mt",
+     "url": "https://github.com/masakhane-io/lafand-mt",
+     "note": "MAFAND-MT."
+    }
+   ],
+   "hf_highlights": [
+    {
+     "name": "afrimgsm",
+     "url": "https://huggingface.co/datasets/masakhane/afrimgsm",
+     "kind": "dataset",
+     "note": "Math benchmark."
+    },
+    {
+     "name": "InjongoIntent",
+     "url": "https://huggingface.co/datasets/masakhane/InjongoIntent",
+     "kind": "dataset",
+     "note": "Intent detection."
+    },
+    {
+     "name": "afrimmlu",
+     "url": "https://huggingface.co/datasets/masakhane/afrimmlu",
+     "kind": "dataset",
+     "note": "Knowledge benchmark."
+    },
+    {
+     "name": "masakhanews",
+     "url": "https://huggingface.co/datasets/masakhane/masakhanews",
+     "kind": "dataset",
+     "note": "News classification."
+    }
+   ],
+   "papers": [
+    {
+     "title": "Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages",
+     "url": "https://arxiv.org/abs/2010.02353",
+     "year": "2020"
+    },
+    {
+     "title": "MasakhaNER: Named Entity Recognition for African Languages",
+     "url": "https://arxiv.org/abs/2103.11811",
+     "year": "2021"
+    }
+   ],
+   "notable_releases": [
+    {
+     "name": "AfriMGSM",
+     "url": "https://huggingface.co/datasets/masakhane/afrimgsm",
+     "note": "Math reasoning benchmark for African languages"
+    },
+    {
+     "name": "AfriMMLU",
+     "url": "https://huggingface.co/datasets/masakhane/afrimmlu",
+     "note": "Multi-task knowledge benchmark for African languages"
+    },
+    {
+     "name": "MasakhaNEWS",
+     "url": "https://huggingface.co/datasets/masakhane/masakhanews",
+     "note": "News classification dataset"
+    },
+    {
+     "name": "InjongoIntent",
+     "url": "https://huggingface.co/datasets/masakhane/InjongoIntent",
+     "note": "Intent detection dataset"
+    }
+   ],
+   "openness": "Models, datasets and code are published openly on Hugging Face and GitHub; licences vary per resource.",
+   "key_people": [],
+   "discord_note": null,
+   "contact_note": "Contact details and links are on the lab's website (https://www.masakhane.io); code questions go through issues on their GitHub organisation.",
+   "sources": [
+    "https://www.masakhane.io",
+    "https://huggingface.co/masakhane",
+    "https://github.com/masakhane-io",
+    "https://arxiv.org/abs/2010.02353"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Africa",
+   "id": "masakhane",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "AFL-3.0",
+       "count": 22,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 2,
+       "cls": "unstated"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 379,
+     "sample": 25
+    },
+    "code": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 5,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 4,
+       "cls": "permissive"
+      },
+      {
+       "name": "Custom licence",
+       "count": 3,
+       "cls": "restricted"
+      },
+      {
+       "name": "GPL-3.0",
+       "count": 1,
+       "cls": "copyleft"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      }
+     ],
+     "n": 25,
+     "sample": 15
+    },
+    "data": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "Apache-2.0",
+       "count": 10,
+       "cls": "permissive"
+      },
+      {
+       "name": "MIT",
+       "count": 3,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 1,
+       "cls": "copyleft"
+      },
+      {
+       "name": "UNKNOWN",
+       "count": 1,
+       "cls": "restricted"
+      },
+      {
+       "name": "CC BY-NC-SA 2.0",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 29,
+     "sample": 20
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-06-12",
+    "days": 171,
+    "status": "quiet",
+    "latest": {
+     "name": "masakhane/afriscience_mt",
+     "url": "https://huggingface.co/datasets/masakhane/afriscience_mt",
+     "date": "2026-06-09",
+     "kind": "dataset",
+     "days": 173
+    },
+    "recent_repos_90d": 0,
+    "latest_repo": {
+     "name": "afriscience_mt",
+     "url": "https://github.com/masakhane-io/afriscience_mt",
+     "pushed": "2026-06-12T11:57:14Z"
     }
    }
   },
@@ -30807,7 +32405,7 @@
      "url": "https://huggingface.co/dbmdz/detectron2-v2-model",
      "date": "2023-08-28",
      "kind": "model",
-     "days": 1189
+     "days": 1190
     },
     "recent_repos_90d": 17,
     "latest_repo": {
@@ -32006,7 +33604,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-17",
-    "days": 12,
+    "days": 13,
     "status": "active",
     "latest": {
      "name": "mistralai/Mistral-Large-4-1T-A52B-NVFP4",
@@ -32950,7 +34548,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "mideind/kyutai-stt-1b-is-en",
@@ -34875,7 +36473,7 @@
      "url": "https://huggingface.co/NbAiLab/nordlyd-asr-qwen06B-nov26preview",
      "date": "2026-11-18",
      "kind": "model",
-     "days": 11
+     "days": 12
     },
     "recent_repos_90d": 2,
     "latest_repo": {
@@ -35105,7 +36703,7 @@
      "url": "https://huggingface.co/neuphonic/neudecide",
      "date": "2026-10-06",
      "kind": "model",
-     "days": 54
+     "days": 55
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -35540,7 +37138,7 @@
      "url": "https://huggingface.co/PORTULAN/gervasio-70b-portuguese-ptpt-decoder-quantized-4bit",
      "date": "2025-09-03",
      "kind": "model",
-     "days": 452
+     "days": 453
     },
     "recent_repos_90d": null,
     "latest_repo": null
@@ -35983,14 +37581,14 @@
    },
    "fresh": {
     "last_activity": "2026-01-09",
-    "days": 324,
+    "days": 325,
     "status": "quiet",
     "latest": {
      "name": "NorwAI/NorwAI-Magistral-24B-reasoning",
      "url": "https://huggingface.co/NorwAI/NorwAI-Magistral-24B-reasoning",
      "date": "2025-09-10",
      "kind": "model",
-     "days": 445
+     "days": 446
     },
     "recent_repos_90d": null,
     "latest_repo": null
@@ -37576,7 +39174,7 @@
    },
    "fresh": {
     "last_activity": "2024-12-09",
-    "days": 720,
+    "days": 721,
     "status": "dormant",
     "latest": {
      "name": "occiglot/arcX",
@@ -38110,14 +39708,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "openbmb/MiniCPM-OCR-Jev-gguf",
      "url": "https://huggingface.co/openbmb/MiniCPM-OCR-Jev-gguf",
      "date": "2026-10-26",
      "kind": "model",
-     "days": 34
+     "days": 35
     },
     "recent_repos_90d": 26,
     "latest_repo": {
@@ -38837,7 +40435,7 @@
      "url": "https://huggingface.co/openGPT-X/Teuken-7B-instruct-v0.6",
      "date": "2025-07-28",
      "kind": "model",
-     "days": 489
+     "days": 490
     },
     "recent_repos_90d": 0,
     "latest_repo": {
@@ -39321,7 +40919,7 @@
      "url": "https://huggingface.co/OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1-FP8",
      "date": "2026-11-05",
      "kind": "model",
-     "days": 24
+     "days": 25
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -39862,14 +41460,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "OpenMOSS-Team/VideoGym-LTX-2.3",
      "url": "https://huggingface.co/OpenMOSS-Team/VideoGym-LTX-2.3",
      "date": "2026-11-23",
      "kind": "model",
-     "days": 6
+     "days": 7
     },
     "recent_repos_90d": 26,
     "latest_repo": {
@@ -40115,7 +41713,7 @@
      "url": "https://huggingface.co/open-thoughts/OpenThinkerAgent-8B-ColdStartSFTForRL",
      "date": "2026-06-09",
      "kind": "model",
-     "days": 173
+     "days": 174
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -40856,7 +42454,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "Photoroom/prxpixel-t2i",
@@ -41825,14 +43423,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-20",
-    "days": 9,
+    "days": 10,
     "status": "active",
     "latest": {
      "name": "Polygl0t/GigaLekh-ablation-EDU-1.5B",
      "url": "https://huggingface.co/Polygl0t/GigaLekh-ablation-EDU-1.5B",
      "date": "2026-05-07",
      "kind": "model",
-     "days": 206
+     "days": 207
     },
     "recent_repos_90d": 2,
     "latest_repo": {
@@ -43693,7 +45291,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-04",
-    "days": 25,
+    "days": 26,
     "status": "active",
     "latest": {
      "name": "projecte-aina/vinclat",
@@ -45429,7 +47027,7 @@
    },
    "fresh": {
     "last_activity": "2025-03-23",
-    "days": 616,
+    "days": 617,
     "status": "dormant",
     "latest": {
      "name": "rinna/qwen2.5-bakeneko-32b-instruct-v2-gptq-int4",
@@ -45654,7 +47252,7 @@
      "url": "https://huggingface.co/Roboflow/rf-detr-segmentation",
      "date": "2026-05-11",
      "kind": "model",
-     "days": 202
+     "days": 203
     },
     "recent_repos_90d": 16,
     "latest_repo": {
@@ -47185,7 +48783,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "internlm/Sage-S2.1-Flash",
@@ -48353,7 +49951,7 @@
      "url": "https://huggingface.co/stabilityai/sdxl-turbo-amdnpu-medusa",
      "date": "2026-11-09",
      "kind": "model",
-     "days": 20
+     "days": 21
     },
     "recent_repos_90d": 6,
     "latest_repo": {
@@ -48927,7 +50525,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "stanfordnlp/stanza-yrl",
@@ -49455,6 +51053,205 @@
    }
   },
   {
+   "orig_id": "sunbird-ai",
+   "name": "Sunbird AI",
+   "alias": null,
+   "full_name": "Sunbird AI",
+   "type": "nonprofit",
+   "founded": 2019,
+   "country": "Uganda",
+   "city": "Kampala",
+   "lat": 0.3476,
+   "lon": 32.5825,
+   "website": "https://sunbird.ai",
+   "huggingface": "https://huggingface.co/Sunbird",
+   "github": "https://github.com/SunbirdAI",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Independent nonprofit AI research organization in Kampala, Uganda building open-source speech, translation, and practical machine learning systems for East African languages including Luganda, Acholi, Ateso, Lugbara, and Runyankole.",
+   "tagline": "Kampala nonprofit AI lab building open speech, translation, and practical ML systems for Ugandan and East African languages.",
+   "about": [
+    "Sunbird AI is an independent nonprofit AI research lab based in Kampala, Uganda, co-founded by Ernest Mwebaze, John Quinn, and collaborators with strong academic roots at Makerere University. Its mission is to develop practical, open-source AI systems tailored to African contexts across language technology, public health, agriculture, and environmental monitoring.",
+    "On Hugging Face and GitHub, Sunbird AI publishes over 50 open models and 10 datasets—most notably the SALT multi-way parallel text and speech corpora for Ugandan languages and open multilingual TTS/ASR checkpoints such as orpheus-3b-tts-multilingual—under permissive licenses like Apache-2.0 and CC BY 4.0."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "SALT multi-way parallel text and speech datasets for Ugandan languages (Luganda, Acholi, Ateso, Lugbara, Runyankole)",
+    "Open-weight East African ASR, TTS, and machine translation models on Hugging Face",
+    "Applied AI for social impact across agriculture, public health, and air quality in Uganda"
+   ],
+   "focus": [
+    "African languages",
+    "speech",
+    "machine translation",
+    "datasets",
+    "social impact"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "SALT",
+     "url": "https://huggingface.co/datasets/Sunbird/salt",
+     "note": "Multi-way parallel text and speech dataset for Ugandan languages."
+    },
+    {
+     "name": "orpheus-3b-tts-multilingual",
+     "url": "https://huggingface.co/Sunbird/orpheus-3b-tts-multilingual",
+     "note": "Open-weight multilingual text-to-speech model supporting East African languages."
+    },
+    {
+     "name": "SunbirdAI/salt",
+     "url": "https://github.com/SunbirdAI/salt",
+     "note": "Open-source training and evaluation tooling for Ugandan language translation and speech."
+    }
+   ],
+   "openness": "Publishes open-weight speech and translation models, SALT datasets, and tooling on Hugging Face (Sunbird) and GitHub (SunbirdAI) primarily under Apache-2.0 and CC BY 4.0.",
+   "key_people": [
+    {
+     "name": "Ernest Mwebaze",
+     "role": "Co-founder & Executive Director",
+     "url": null,
+     "note": null
+    },
+    {
+     "name": "John Quinn",
+     "role": "Co-founder & Researcher",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://sunbird.ai",
+    "https://github.com/SunbirdAI",
+    "https://huggingface.co/Sunbird"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Africa",
+   "id": "sunbird-ai",
+   "mlat": 0.40417,
+   "mlon": 32.5825,
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Apache-2.0",
+       "count": 14,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 8,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 2,
+       "cls": "permissive"
+      },
+      {
+       "name": "Gemma terms",
+       "count": 1,
+       "cls": "restricted"
+      }
+     ],
+     "n": 52,
+     "sample": 25
+    },
+    "code": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 8,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 4,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 1,
+       "cls": "copyleft"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "GPL-3.0",
+       "count": 1,
+       "cls": "copyleft"
+      }
+     ],
+     "n": 46,
+     "sample": 15
+    },
+    "data": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 7,
+       "cls": "unstated"
+      },
+      {
+       "name": "Custom licence",
+       "count": 1,
+       "cls": "restricted"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 1,
+       "cls": "permissive"
+      },
+      {
+       "name": "CC BY-SA 4.0",
+       "count": 1,
+       "cls": "copyleft"
+      }
+     ],
+     "n": 10,
+     "sample": 10
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-11-24",
+    "days": 5,
+    "status": "active",
+    "latest": {
+     "name": "Sunbird/sunflower-pocket-tts-multilingual-onnx",
+     "url": "https://huggingface.co/Sunbird/sunflower-pocket-tts-multilingual-onnx",
+     "date": "2026-11-14",
+     "kind": "model",
+     "days": 16
+    },
+    "recent_repos_90d": 4,
+    "latest_repo": {
+     "name": "salt",
+     "url": "https://github.com/SunbirdAI/salt",
+     "pushed": "2026-11-20T18:36:10Z"
+    }
+   }
+  },
+  {
    "orig_id": "swallow-llm",
    "name": "Swallow LLM",
    "alias": null,
@@ -49741,7 +51538,7 @@
      "url": "https://huggingface.co/tokyotech-llm/Medical-GPT-OSS-Swallow-120B",
      "date": "2026-06-10",
      "kind": "model",
-     "days": 172
+     "days": 173
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -51258,7 +53055,7 @@
      "url": "https://huggingface.co/tartuNLP/fastpitch-est-multistyle",
      "date": "2026-11-16",
      "kind": "model",
-     "days": 13
+     "days": 14
     },
     "recent_repos_90d": 5,
     "latest_repo": {
@@ -51711,7 +53508,7 @@
      "url": "https://huggingface.co/datasets/tiiuae/OpenLVD-200m",
      "date": "2026-10-21",
      "kind": "dataset",
-     "days": 39
+     "days": 40
     },
     "recent_repos_90d": 20,
     "latest_repo": {
@@ -52375,14 +54172,14 @@
    },
    "fresh": {
     "last_activity": "2026-09-07",
-    "days": 83,
+    "days": 84,
     "status": "active",
     "latest": {
      "name": "tngtech/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4-GGUF",
      "url": "https://huggingface.co/tngtech/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4-GGUF",
      "date": "2026-09-04",
      "kind": "model",
-     "days": 86
+     "days": 87
     },
     "recent_repos_90d": null,
     "latest_repo": null
@@ -52922,7 +54719,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-22",
-    "days": 7,
+    "days": 8,
     "status": "active",
     "latest": {
      "name": "Transluce/PosteriorBench-paper-data",
@@ -53747,7 +55544,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 6,
+    "days": 7,
     "status": "active",
     "latest": {
      "name": "TurkuNLP/webmeta-demo-fi-sv",
@@ -54330,7 +56127,7 @@
      "url": "https://huggingface.co/UKPLab/zoom-in-final",
      "date": "2026-09-04",
      "kind": "model",
-     "days": 86
+     "days": 87
     },
     "recent_repos_90d": 23,
     "latest_repo": {
@@ -54526,6 +56323,178 @@
      "name": "inference",
      "url": "https://github.com/ultralytics/inference",
      "pushed": "2026-11-23T12:45:21Z"
+    }
+   }
+  },
+  {
+   "orig_id": "unicamp-deep-learning",
+   "name": "UNICAMP Deep Learning",
+   "alias": null,
+   "full_name": "UNICAMP Deep Learning",
+   "type": "academic",
+   "founded": 2019,
+   "country": "Brazil",
+   "city": "Campinas",
+   "lat": -22.8184,
+   "lon": -47.0647,
+   "website": "https://sites.google.com/unicamp.br/deep-learning-nlp",
+   "huggingface": "https://huggingface.co/unicamp-dl",
+   "github": "https://github.com/unicamp-dl",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Deep Learning, NLP, and Information Retrieval research group at the University of Campinas (UNICAMP) in Brazil, publishing open Portuguese language models (PTT5), neural rerankers (InRanker), and multilingual IR datasets (mMARCO).",
+   "tagline": "University of Campinas (UNICAMP) deep learning and NLP lab behind PTT5, mMARCO, and neural information retrieval models.",
+   "about": [
+    "UNICAMP Deep Learning (unicamp-dl) is an academic research group at the University of Campinas (UNICAMP) in Campinas, Brazil, led by faculty including Rodrigo Nogueira and Roberto Lotufo. The lab is a cornerstone of Brazilian Portuguese NLP and neural information retrieval research.",
+    "The group publishes 42+ open models and 9+ datasets on Hugging Face alongside open-source repositories on GitHub under MIT and Apache-2.0 licences—including PTT5 (Brazilian Portuguese T5), mMARCO (multilingual passage ranking), InRanker/ExaRanker, and Quati Portuguese retrieval benchmarks."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [
+    "mMARCO multilingual passage ranking dataset and neural reranking models (InRanker, ExaRanker)",
+    "PTT5 Brazilian Portuguese T5 models and Quati Portuguese information retrieval benchmark",
+    "Foundational Brazilian Portuguese NLP and neural search research at UNICAMP"
+   ],
+   "focus": [
+    "Portuguese",
+    "information retrieval",
+    "language models",
+    "NLP",
+    "datasets"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "mMARCO",
+     "url": "https://huggingface.co/datasets/unicamp-dl/mmarco",
+     "note": "Multilingual version of the MS MARCO passage ranking dataset across 14 languages."
+    },
+    {
+     "name": "PTT5 & Translation T5",
+     "url": "https://huggingface.co/unicamp-dl",
+     "note": "Open-weight Brazilian Portuguese T5 pretraining and translation models."
+    },
+    {
+     "name": "InRanker",
+     "url": "https://github.com/unicamp-dl",
+     "note": "Distilled zero-shot neural reranking models for information retrieval."
+    }
+   ],
+   "openness": "Publishes open-weight models, multilingual IR datasets, and research code on Hugging Face (unicamp-dl) and GitHub (unicamp-dl) under MIT and Apache-2.0 licences.",
+   "key_people": [
+    {
+     "name": "Rodrigo Nogueira",
+     "role": "Adjunct Professor, UNICAMP",
+     "url": null,
+     "note": null
+    },
+    {
+     "name": "Roberto Lotufo",
+     "role": "Professor, UNICAMP",
+     "url": null,
+     "note": null
+    }
+   ],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://sites.google.com/unicamp.br/deep-learning-nlp",
+    "https://github.com/unicamp-dl",
+    "https://huggingface.co/unicamp-dl"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "Latin America",
+   "id": "unicamp-deep-learning",
+   "logo": true,
+   "lic": {
+    "weights": {
+     "status": "open",
+     "chips": [
+      {
+       "name": "MIT",
+       "count": 15,
+       "cls": "permissive"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 6,
+       "cls": "permissive"
+      },
+      {
+       "name": "Not stated",
+       "count": 4,
+       "cls": "unstated"
+      }
+     ],
+     "n": 42,
+     "sample": 25
+    },
+    "code": {
+     "status": "mixed",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 8,
+       "cls": "unstated"
+      },
+      {
+       "name": "MIT",
+       "count": 5,
+       "cls": "permissive"
+      },
+      {
+       "name": "Apache-2.0",
+       "count": 2,
+       "cls": "permissive"
+      }
+     ],
+     "n": 18,
+     "sample": 15
+    },
+    "data": {
+     "status": "unstated",
+     "chips": [
+      {
+       "name": "Not stated",
+       "count": 7,
+       "cls": "unstated"
+      },
+      {
+       "name": "CC BY 4.0",
+       "count": 2,
+       "cls": "permissive"
+      }
+     ],
+     "n": 9,
+     "sample": 9
+    },
+    "as_of": "2026-11-30"
+   },
+   "fresh": {
+    "last_activity": "2026-10-07",
+    "days": 54,
+    "status": "active",
+    "latest": {
+     "name": "unicamp-dl/RAISE-SYNTHESIZE-Thinking",
+     "url": "https://huggingface.co/unicamp-dl/RAISE-SYNTHESIZE-Thinking",
+     "date": "2026-08-17",
+     "kind": "model",
+     "days": 105
+    },
+    "recent_repos_90d": 1,
+    "latest_repo": {
+     "name": "ia025_machado_livros",
+     "url": "https://github.com/unicamp-dl/ia025_machado_livros",
+     "pushed": "2026-10-07T01:44:38Z"
     }
    }
   },
@@ -56780,7 +58749,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-21",
-    "days": 8,
+    "days": 9,
     "status": "active",
     "latest": {
      "name": "Zyphra/ZONOS3-Mini-transformers",

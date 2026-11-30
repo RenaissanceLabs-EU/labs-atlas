@@ -1,0 +1,40 @@
+{
+ "id": "tobi-olatunji",
+ "name": "Tobi Olatunji",
+ "display": "Tobi Olatunji",
+ "kind": "person",
+ "handles": {
+  "github": "tobiolatunji",
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://www.intron.io",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "intron-health",
+   "org": "Intron Health",
+   "role": "Founder & CEO",
+   "current": true,
+   "since": 2020
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Tobi Olatunji is a Nigerian medical doctor, machine learning researcher, and Founder & CEO of Intron Health in Lagos, Nigeria. He led the creation of AfriSpeech-200, a landmark open Pan-African accented English speech benchmark for clinical and general automatic speech recognition.",
+ "known_for": [
+  "Founder & CEO of Intron Health (Intron Innovation) in Lagos, Nigeria",
+  "Lead creator of AfriSpeech-200, AfriVox, and open African-accented ASR benchmarks"
+ ],
+ "bio_sources": [
+  "https://www.intron.io",
+  "https://github.com/tobiolatunji",
+  "https://huggingface.co/intronhealth"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

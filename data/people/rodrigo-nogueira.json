@@ -1,0 +1,40 @@
+{
+ "id": "rodrigo-nogueira",
+ "name": "Rodrigo Nogueira",
+ "display": "Rodrigo Nogueira",
+ "kind": "person",
+ "handles": {
+  "github": "rodrigonogueira4",
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://sites.google.com/unicamp.br/deep-learning-nlp",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "unicamp-deep-learning",
+   "org": "UNICAMP Deep Learning",
+   "role": "Adjunct Professor, UNICAMP",
+   "current": true,
+   "since": 2019
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Rodrigo Nogueira is an Adjunct Professor at the University of Campinas (UNICAMP) in Brazil, where he co-leads the unicamp-dl deep learning and NLP group, and co-founder of Maritaca AI. After his PhD at NYU and postdoctoral work at the University of Waterloo, he pioneered neural passage reranking (monoT5, docT5query, InRanker) and Brazilian Portuguese open NLP resources including PTT5 and mMARCO.",
+ "known_for": [
+  "Neural information retrieval benchmarks and models (monoT5, docT5query, mMARCO, InRanker)",
+  "Co-lead of UNICAMP Deep Learning (unicamp-dl) and Brazilian Portuguese open NLP models (PTT5)"
+ ],
+ "bio_sources": [
+  "https://github.com/rodrigonogueira4",
+  "https://github.com/unicamp-dl",
+  "https://huggingface.co/unicamp-dl"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

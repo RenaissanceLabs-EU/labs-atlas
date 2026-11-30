@@ -20,6 +20,7 @@
 - [Arc Institute](https://labs.renaissancelabs.eu/labs/arc-institute/): A nonprofit biomedical research institute that builds open AI models for biology, including Evo 2 and virtual cell models.
 - [ARC Prize Foundation](https://labs.renaissancelabs.eu/labs/arc-prize-foundation/): A nonprofit that runs the ARC-AGI benchmarks and prize competitions to measure and encourage general reasoning in AI systems.
 - [Arcee AI](https://labs.renaissancelabs.eu/labs/arcee-ai/): A San Francisco model lab that trains open-weight models and maintains MergeKit, a widely used toolkit for merging open language models.
+- [AtlasIA](https://labs.renaissancelabs.eu/labs/atlasia/): Moroccan open-source AI initiative building models, speech corpora, and benchmarks for Darija and Amazigh.
 - [audEERING](https://labs.renaissancelabs.eu/labs/audeering/): Munich-area audio AI company and maker of the openSMILE toolkit and open speech emotion and age-gender models.
 - [AutoML Groups](https://labs.renaissancelabs.eu/labs/automl-groups/): The AutoML groups of Freiburg and Hannover, creators of auto-sklearn, SMAC3 and Auto-PyTorch.
 - [BAAI](https://labs.renaissancelabs.eu/labs/baai/): A Beijing nonprofit AI research academy behind the Wudao models, the FlagOpen ecosystem and the BGE embedding models.
@@ -35,9 +36,11 @@
 - [BSC Language Technologies Lab](https://labs.renaissancelabs.eu/labs/bsc-language-technologies-lab/): The Barcelona Supercomputing Center language technologies group that trains the open Salamandra and ALIA models for Iberian and European lan
 - [BUET CSE NLP Group](https://labs.renaissancelabs.eu/labs/buet-cse-nlp-group/): A BUET research group on low-resource Bangla NLP that releases BanglaBERT, BanglaT5 and the XL-Sum summarisation dataset.
 - [BUT Speech@FIT](https://labs.renaissancelabs.eu/labs/but-speech-fit/): Brno University of Technology's speech group, author of the VBx and DiariZen diarization toolkits and Czech language models.
+- [C4AI USP](https://labs.renaissancelabs.eu/labs/c4ai-usp/): University of São Paulo's Center for Artificial Intelligence behind Corpus Carolina and open Brazilian Portuguese NLP.
 - [Canopy Labs](https://labs.renaissancelabs.eu/labs/canopy-labs/): A speech AI lab behind Orpheus, a family of Llama-based text-to-speech models released in March 2025 for open use.
 - [Cardiff NLP](https://labs.renaissancelabs.eu/labs/cardiff-nlp/): Cardiff University's NLP group, known for TweetEval, TweetNLP and the Twitter-RoBERTa models for social media analysis.
 - [Cartesia](https://labs.renaissancelabs.eu/labs/cartesia/): A San Francisco voice AI company founded by the Stanford authors of Mamba-style state-space models, which also releases open Rene and Llamba
+- [CEIA UFG](https://labs.renaissancelabs.eu/labs/ceia-ufg/): Center of Excellence in AI at the Federal University of Goiás building open RL, NLP, and Portuguese speech systems.
 - [Center for AI Safety](https://labs.renaissancelabs.eu/labs/center-for-ai-safety/): A San Francisco nonprofit reducing societal-scale AI risk through research, field-building and open benchmarks such as HarmBench and WMDP.
 - [Center for Humanities Computing](https://labs.renaissancelabs.eu/labs/center-for-humanities-computing/): Aarhus University centre applying NLP to the humanities, behind DaCy, odyCy and the Scandinavian Embedding Benchmark.
 - [Chai Discovery](https://labs.renaissancelabs.eu/labs/chai-discovery/): A drug-discovery AI startup that released the open Chai-1 biomolecular structure model.
@@ -53,6 +56,8 @@
 - [Contextual AI](https://labs.renaissancelabs.eu/labs/contextual-ai/): An enterprise retrieval-augmented generation company whose research arm releases open alignment methods and retrieval models.
 - [Crane AI Labs](https://labs.renaissancelabs.eu/labs/crane-ai-labs/): Ugandan AI group building open Luganda and Swahili language models, speech models and datasets on Gemma.
 - [Danish Foundation Models](https://labs.renaissancelabs.eu/labs/danish-foundation-models/): A consortium of Danish universities building open language models, datasets and evaluations so that Danish is not left behind in AI.
+- [Data Science for Social Impact](https://labs.renaissancelabs.eu/labs/data-science-for-social-impact/): University of Pretoria AI research group led by Vukosi Marivate building open NLP models and datasets for African languages.
+- [DCC UChile](https://labs.renaissancelabs.eu/labs/dcc-uchile/): University of Chile CS department behind BETO, ALBETO, WEFE, and nearly 200 open Spanish NLP models.
 - [Deep Cogito](https://labs.renaissancelabs.eu/labs/deep-cogito/): A San Francisco lab releasing open-weight reasoning models trained by iterated distillation and amplification, with the stated aim of genera
 - [Deep Learning Indaba](https://labs.renaissancelabs.eu/labs/deep-learning-indaba/): A pan-African machine learning movement that strengthens African AI through an annual Indaba, local IndabaX events, mentorship and awards.
 - [DeepSeek](https://labs.renaissancelabs.eu/labs/deepseek/): A Hangzhou AI lab founded by Liang Wenfeng and owned by the hedge fund High-Flyer, known for open-weight V3, R1 and V4 models released under
@@ -76,6 +81,7 @@
 - [FBK Machine Translation Unit](https://labs.renaissancelabs.eu/labs/fbk-machine-translation-unit/): The machine translation group at Fondazione Bruno Kessler, publishing open speech and text translation datasets and software.
 - [Flowers](https://labs.renaissancelabs.eu/labs/flowers/): Flowers is an Inria team in Bordeaux studying curiosity-driven learning in humans and machines, led by Pierre-Yves Oudeyer.
 - [FutureHouse](https://labs.renaissancelabs.eu/labs/futurehouse/): A nonprofit AI-for-science lab, founded by Sam Rodriques and Andrew White, building language agents to automate scientific discovery.
+- [GalsenAI Lab](https://labs.renaissancelabs.eu/labs/galsenai-lab/): Dakar AI research collective building open Wolof and West African speech, translation, and vision models.
 - [Genmo](https://labs.renaissancelabs.eu/labs/genmo/): A video generation company that released Mochi 1, an open-source video model under the Apache 2.0 license.
 - [Gensyn](https://labs.renaissancelabs.eu/labs/gensyn/): A London-based project building decentralised infrastructure for machine learning, founded by Ben Fielding and Harry Grieve.
 - [Ghana NLP](https://labs.renaissancelabs.eu/labs/ghana-nlp/): An open-source community building language technology for Ghanaian languages such as Twi, Ewe and Frafra.
@@ -101,6 +107,7 @@
 - [Institute for Machine Learning, JKU Linz](https://labs.renaissancelabs.eu/labs/institute-for-machine-learning-jku-linz/): Johannes Kepler University's machine learning institute, led by Sepp Hochreiter, the inventor of LSTM and a driver of modern Hopfield networ
 - [Institute of Computer Science PAS](https://labs.renaissancelabs.eu/labs/institute-of-computer-science-pas/): IPI PAN, the Institute of Computer Science of the Polish Academy of Sciences, publishes open Polish retrieval models and question answering 
 - [Institute of Foundation Models](https://labs.renaissancelabs.eu/labs/institute-of-foundation-models/): MBZUAI research institute that sponsors LLM360, the fully open effort behind the Amber, K2 and TxT360 releases, and the K2 Horizon model fam
+- [Intron Health](https://labs.renaissancelabs.eu/labs/intron-health/): Lagos voice AI lab behind AfriSpeech-200 and open-source African-accented clinical and general speech recognition.
 - [ISSAI](https://labs.renaissancelabs.eu/labs/issai/): Nazarbayev University's institute for AI in Kazakhstan, publishing open Kazakh speech corpora, TTS data and the KazLLM language model.
 - [JeRTeh](https://labs.renaissancelabs.eu/labs/jerteh/): JeRTeh is a Serbian society that releases Serbian language models, corpora and tools for language technology.
 - [KBLab](https://labs.renaissancelabs.eu/labs/kblab/): Data lab inside the National Library of Sweden that trains open Swedish language and speech models, including KB-BERT and KB-Whisper, on the
@@ -125,7 +132,9 @@
 - [LMArena](https://labs.renaissancelabs.eu/labs/lmarena/): Berkeley-origin team behind Chatbot Arena, the crowd-sourced AI model leaderboard, now operating as the company Arena.
 - [Maincode](https://labs.renaissancelabs.eu/labs/maincode/): Melbourne AI company that owns its own GPU cluster, builds the Matilda assistant and has released open Maincoder models.
 - [MaiNLP](https://labs.renaissancelabs.eu/labs/mainlp/): MaiNLP is the Munich AI and NLP lab at LMU Munich, led by Barbara Plank, working on robust and inclusive human-facing NLP.
+- [Makerere AI Lab](https://labs.renaissancelabs.eu/labs/makerere-ai-lab/): Makerere University's flagship AI research lab building open datasets and models for East African agriculture, health, and languages.
 - [Marin](https://labs.renaissancelabs.eu/labs/marin/): Open lab begun at Stanford that develops foundation models in public, releasing code, data, weights and experiment logs for Marin 8B and 32B
+- [Masakhane](https://labs.renaissancelabs.eu/labs/masakhane/): Masakhane is a grassroots research community that builds NLP resources for African languages, led by African researchers. Its Hugging Face o
 - [MBZUAI](https://labs.renaissancelabs.eu/labs/mbzuai/): Graduate-level AI university in Abu Dhabi that runs the Institute of Foundation Models and publishes open models such as Jais and K2.
 - [MDZ Digital Library team](https://labs.renaissancelabs.eu/labs/mdz-digital-library-team/): The MDZ Digital Library team at the Bavarian State Library publishes the widely used dbmdz German, Italian and Turkish BERT models.
 - [Mesolitica](https://labs.renaissancelabs.eu/labs/mesolitica/): Malaysian AI lab building open Malay language models, speech systems and datasets, including MaLLaM and Malaysian Mistral.
@@ -203,6 +212,7 @@
 - [Stanford NLP Group](https://labs.renaissancelabs.eu/labs/stanford-nlp-group/): The Stanford NLP Group is a leading academic research group whose open software, including CoreNLP, GloVe, Stanza and DSPy, underpins much o
 - [StepFun](https://labs.renaissancelabs.eu/labs/stepfun/): StepFun is a Shanghai foundation-model company that has released open-weight language, speech and video models under permissive licenses.
 - [Stockmark](https://labs.renaissancelabs.eu/labs/stockmark/): Stockmark is a Tokyo company that has released large Japanese-language models, including the 100-billion-parameter Stockmark-100b, under per
+- [Sunbird AI](https://labs.renaissancelabs.eu/labs/sunbird-ai/): Kampala nonprofit AI lab building open speech, translation, and practical ML systems for Ugandan and East African languages.
 - [Swallow LLM](https://labs.renaissancelabs.eu/labs/swallow-llm/): Swallow is a Japanese LLM project at the Institute of Science Tokyo that continually pretrains open models to give them strong Japanese abil
 - [SWAP Research Group](https://labs.renaissancelabs.eu/labs/swap-research-group/): Bari's SWAP group, creators of the LLaMAntino family of open Italian language models.
 - [Swiss AI Initiative](https://labs.renaissancelabs.eu/labs/swiss-ai-initiative/): The Swiss AI Initiative is a national ETH Zurich and EPFL effort that trained the fully open Apertus language models on the Alps supercomput
@@ -224,6 +234,7 @@
 - [ÚFAL](https://labs.renaissancelabs.eu/labs/fal/): ÚFAL is Charles University's Institute of Formal and Applied Linguistics, behind UDPipe and Czech treebanks.
 - [UKP Lab](https://labs.renaissancelabs.eu/labs/ukp-lab/): The Ubiquitous Knowledge Processing Lab at TU Darmstadt created Sentence-BERT and publishes open NLP tools.
 - [Ultralytics](https://labs.renaissancelabs.eu/labs/ultralytics/): Ultralytics develops the YOLO model family and ultralytics library, released under AGPL-3.0 with enterprise licensing.
+- [UNICAMP Deep Learning](https://labs.renaissancelabs.eu/labs/unicamp-deep-learning/): University of Campinas (UNICAMP) deep learning and NLP lab behind PTT5, mMARCO, and neural information retrieval models.
 - [Unsloth](https://labs.renaissancelabs.eu/labs/unsloth/): Unsloth is an open-source project and company making LLM fine-tuning and reinforcement learning faster and lighter.
 - [Upstage](https://labs.renaissancelabs.eu/labs/upstage/): Upstage is a Korean AI company behind the Solar language models and document processing engines, some released openly.
 - [Vector Institute](https://labs.renaissancelabs.eu/labs/vector-institute/): Vector Institute is a Toronto nonprofit AI research institute that also publishes open tools for LLM work, federated learning and health AI.

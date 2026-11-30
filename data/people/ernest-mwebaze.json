@@ -1,0 +1,48 @@
+{
+ "id": "ernest-mwebaze",
+ "name": "Ernest Mwebaze",
+ "display": "Ernest Mwebaze",
+ "kind": "person",
+ "handles": {
+  "github": "emwebaze",
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://sunbird.ai",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "sunbird-ai",
+   "org": "Sunbird AI",
+   "role": "Co-founder & Executive Director",
+   "current": true,
+   "since": 2019
+  },
+  {
+   "lab": "makerere-ai-lab",
+   "org": "Makerere AI Lab",
+   "role": "Former Head of Lab",
+   "current": false,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Ernest Mwebaze is Co-founder and Executive Director of Sunbird AI in Kampala, Uganda. Previously a research scientist at Google AI in Accra and head of the Makerere University AI Research Lab, his work centers on practical machine learning for social impact and open speech and translation technologies for Ugandan and East African languages.",
+ "known_for": [
+  "Co-founder and Executive Director of Sunbird AI in Kampala, Uganda",
+  "SALT multi-way parallel text and speech datasets for Ugandan languages",
+  "Applied AI for agriculture, health, and open African language technology"
+ ],
+ "bio_sources": [
+  "https://sunbird.ai",
+  "https://github.com/emwebaze",
+  "https://github.com/SunbirdAI"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

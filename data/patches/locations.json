@@ -93,8 +93,11 @@
  },
  {
   "id": "masakhane",
-  "_remove": true,
-  "_note": "Grassroots pan-African community; no registered address found for Masakhane Research Foundation."
+  "city": "Kilifi",
+  "country": "Kenya",
+  "lat": -3.6305,
+  "lon": 39.8499,
+  "_note": "Masakhane Research Foundation is registered in Kilifi, Kenya (Jamii Town, Kilifi 80108)."
  },
  {
   "id": "crane-ai-labs",

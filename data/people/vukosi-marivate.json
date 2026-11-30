@@ -1,0 +1,48 @@
+{
+ "id": "vukosi-marivate",
+ "name": "Vukosi Marivate",
+ "display": "Vukosi Marivate",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://www.dsfsi.co.za/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "data-science-for-social-impact",
+   "org": "Data Science for Social Impact",
+   "role": "Founder & Professor, Chair of Data Science at University of Pretoria",
+   "current": true,
+   "since": 2019
+  },
+  {
+   "lab": "masakhane",
+   "org": "Masakhane",
+   "role": "Co-founder & Researcher",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Vukosi Marivate is Professor of Computer Science and ABSA UP Chair of Data Science at the University of Pretoria, where he leads the Data Science for Social Impact (DSFSI) research group. He is a co-founder of Masakhane and a leading figure in African NLP, publishing hundreds of open models, corpora, and benchmarks for South African and low-resource African languages.",
+ "known_for": [
+  "Founder and Director of Data Science for Social Impact (DSFSI) at the University of Pretoria",
+  "Co-founder of Masakhane, advancing open-source NLP across African languages",
+  "Vuk'uzenzele South African parallel corpora and open African language translation models"
+ ],
+ "bio_sources": [
+  "https://www.dsfsi.co.za/",
+  "https://github.com/dsfsi",
+  "https://huggingface.co/dsfsi"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

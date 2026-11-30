@@ -1,0 +1,40 @@
+{
+ "id": "felipe-bravo-marquez",
+ "name": "Felipe Bravo-Marquez",
+ "display": "Felipe Bravo-Marquez",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://felipebravom.com",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "dcc-uchile",
+   "org": "DCC UChile",
+   "role": "Associate Professor, Department of Computer Science, University of Chile",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Felipe Bravo-Marquez is an Associate Professor in the Department of Computer Science (DCC) at the University of Chile, Principal Researcher at Chile's National Center for Artificial Intelligence (CENIA), and researcher at the Millennium Institute for Foundational Research on Data (IMFD). His research focuses on Spanish NLP, word-embedding fairness (WEFE), sentiment analysis, and open Spanish language models.",
+ "known_for": [
+  "Associate Professor at DCC UChile and Principal Researcher at CENIA",
+  "Open Spanish NLP models and fairness tooling including WEFE (Word Embeddings Fairness Evaluation)"
+ ],
+ "bio_sources": [
+  "https://felipebravom.com",
+  "https://github.com/dccuchile",
+  "https://huggingface.co/dccuchile"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}
