@@ -1,0 +1,52 @@
+{
+ "id": "erik-lindahl",
+ "name": "Erik Lindahl",
+ "display": "Erik Lindahl",
+ "kind": "person",
+ "handles": {
+  "github": "eriklindahl",
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": "0000-0002-2734-2794",
+  "scholar": "https://scholar.google.com/citations?user=hzHM_rEAAAAJ",
+  "website": "https://www.biophysics.se/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "naiss",
+   "org": "NAISS",
+   "role": "Director",
+   "current": true,
+   "since": 2023
+  },
+  {
+   "lab": null,
+   "org": "Stockholm University & KTH Royal Institute of Technology (SciLifeLab)",
+   "role": "Professor of Biophysics",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Erik Lindahl is Director of NAISS (National Academic Infrastructure for Supercomputing in Sweden) and Professor of Biophysics at Stockholm University and KTH Royal Institute of Technology, affiliated with SciLifeLab. He is internationally recognized as a lead developer of GROMACS—one of the world's most widely used open-source molecular dynamics and GPU-accelerated scientific simulation packages—and leads Sweden's national academic supercomputing and AI compute infrastructure, including Alvis, Berzelius, Arrhenius, and the Mimer Sweden AI Factory.",
+ "known_for": [
+  "Director of NAISS (National Academic Infrastructure for Supercomputing in Sweden)",
+  "Lead developer of GROMACS, the open-source GPU-accelerated biomolecular simulation suite",
+  "Professor of Biophysics at Stockholm University, KTH Royal Institute of Technology, and SciLifeLab",
+  "Advancing European and Swedish exascale HPC and open AI compute infrastructure (Mimer Sweden AI Factory, EuroHPC)"
+ ],
+ "bio_sources": [
+  "https://www.naiss.se/",
+  "https://www.biophysics.se/",
+  "https://orcid.org/0000-0002-2734-2794",
+  "https://scholar.google.com/citations?user=hzHM_rEAAAAJ",
+  "https://github.com/eriklindahl",
+  "https://www.scilifelab.se/researchers/erik-lindahl/"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}
