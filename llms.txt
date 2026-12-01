@@ -158,6 +158,7 @@
 - [Motif Technologies](https://labs.renaissancelabs.eu/labs/motif-technologies/): Korean AI lab, a spin-off of the infrastructure firm Moreh, publishing open-weight Motif language models and the training techniques behind 
 - [Mozilla.ai](https://labs.renaissancelabs.eu/labs/mozilla-ai/): Mozilla-backed company building open-source tools that give people and organizations choice, transparency and control over how AI is used.
 - [Music Technology Group](https://labs.renaissancelabs.eu/labs/music-technology-group/): The Barcelona research group behind Essentia and Freesound-linked work, building open audio and music analysis software since 1994.
+- [NAISS](https://labs.renaissancelabs.eu/labs/naiss/): Sweden's national academic supercomputing and AI infrastructure (Alvis, Berzelius, Mimer Sweden AI Factory), hosted at Linköping University.
 - [NB AI-Lab](https://labs.renaissancelabs.eu/labs/nb-ai-lab/): The National Library of Norway's AI lab, which releases Norwegian language models, speech models and datasets built from the library's colle
 - [NCAIR](https://labs.renaissancelabs.eu/labs/ncair/): Nigeria's national AI research centre behind the open N-ATLaS multilingual LLM and speech initiative.
 - [Neuphonic](https://labs.renaissancelabs.eu/labs/neuphonic/): London voice-AI company building low-latency text-to-speech and publishing open on-device NeuTTS models and the NeuCodec audio codec.

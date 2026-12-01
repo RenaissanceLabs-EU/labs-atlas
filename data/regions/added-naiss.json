@@ -1,0 +1,76 @@
+[
+ {
+  "id": "naiss",
+  "name": "NAISS",
+  "type": "institute",
+  "founded": 2023,
+  "country": "Sweden",
+  "city": "Linköping",
+  "lat": 58.3999,
+  "lon": 15.5761,
+  "website": "https://www.naiss.se/",
+  "huggingface": "https://huggingface.co/naiss-se",
+  "github": "https://github.com/NAISS-Training",
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "National Academic Infrastructure for Supercomputing in Sweden (NAISS), hosted at Linköping University, providing Sweden's national HPC and GPU compute for open AI research—including Alvis, Berzelius, and the Mimer Sweden AI Factory—alongside open training materials and Hugging Face resources.",
+  "tagline": "Sweden's national academic supercomputing and AI infrastructure (Alvis, Berzelius, Mimer Sweden AI Factory), hosted at Linköping University.",
+  "about": [
+   "The National Academic Infrastructure for Supercomputing in Sweden (NAISS), established in 2023 and hosted by Linköping University, coordinates Sweden's national high-performance computing, storage, and AI compute infrastructure for academic and public-interest research.",
+   "NAISS operates and allocates national GPU and HPC clusters—including Alvis (at Chalmers), Berzelius (at NSC Linköping), Arrhenius, and the Mimer Sweden AI Factory (operated jointly with RISE)—powering open Swedish and European AI research. It publishes open HPC and AI training curricula on GitHub (NAISS-Training) and maintains an organization on Hugging Face (naiss-se)."
+  ],
+  "known_for": [
+   "National GPU and HPC compute infrastructure powering Swedish open AI research (Alvis, Berzelius, Arrhenius)",
+   "Mimer (Sweden AI Factory), operated jointly with RISE for European/Swedish AI compute and expertise",
+   "Open HPC, Slurm, and AI training repositories and curricula (NAISS-Training, training.naiss.se)",
+   "National supercomputing coordination hosted at Linköping University"
+  ],
+  "focus": [
+   "compute infrastructure",
+   "HPC",
+   "AI infrastructure",
+   "Swedish",
+   "education"
+  ],
+  "notable_releases": [
+   {
+    "name": "NAISS Hugging Face Organization",
+    "url": "https://huggingface.co/naiss-se",
+    "note": "Official NAISS organization on Hugging Face."
+   },
+   {
+    "name": "NAISS-Training",
+    "url": "https://github.com/NAISS-Training",
+    "note": "Open-source HPC, GPU, and AI training materials and workshop repositories."
+   },
+   {
+    "name": "Mimer (Sweden AI Factory)",
+    "url": "https://www.naiss.se/",
+    "note": "EuroHPC-linked Swedish AI Factory operated by NAISS and RISE."
+   }
+  ],
+  "openness": "Provides public academic supercomputing access for open research in Sweden, publishes open HPC/AI training materials on GitHub (NAISS-Training) and training.naiss.se, and maintains an organization on Hugging Face (naiss-se).",
+  "key_people": [
+   {
+    "name": "Erik Lindahl",
+    "role": "Director, NAISS"
+   },
+   {
+    "name": "Björn Alling",
+    "role": "Deputy Director, NAISS & NSC"
+   }
+  ],
+  "people_public": [
+   "Erik Lindahl",
+   "Björn Alling"
+  ],
+  "sources": [
+   "https://www.naiss.se/",
+   "https://huggingface.co/naiss-se",
+   "https://github.com/NAISS-Training"
+  ],
+  "confidence": "high"
+ }
+]
