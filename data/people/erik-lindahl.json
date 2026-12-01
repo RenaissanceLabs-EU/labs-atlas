@@ -7,10 +7,10 @@
   "github": "eriklindahl",
   "huggingface": null,
   "x": null,
-  "openalex": null,
+  "openalex": "A5008875190",
   "orcid": "0000-0002-2734-2794",
-  "scholar": "https://scholar.google.com/citations?user=hzHM_rEAAAAJ",
-  "website": "https://www.biophysics.se/",
+  "scholar": "https://scholar.google.com/citations?user=Xw102zUAAAAJ",
+  "website": "https://www.scilifelab.se/researchers/erik-lindahl/",
   "linkedin": null
  },
  "affiliations": [
@@ -39,12 +39,12 @@
   "Advancing European and Swedish exascale HPC and open AI compute infrastructure (Mimer Sweden AI Factory, EuroHPC)"
  ],
  "bio_sources": [
+  "https://www.scilifelab.se/researchers/erik-lindahl/",
+  "https://www.su.se/english/profiles/e/erlin",
   "https://www.naiss.se/",
-  "https://www.biophysics.se/",
   "https://orcid.org/0000-0002-2734-2794",
-  "https://scholar.google.com/citations?user=hzHM_rEAAAAJ",
-  "https://github.com/eriklindahl",
-  "https://www.scilifelab.se/researchers/erik-lindahl/"
+  "https://scholar.google.com/citations?user=Xw102zUAAAAJ",
+  "https://github.com/eriklindahl"
  ],
  "confidence": "high",
  "auto": false,
