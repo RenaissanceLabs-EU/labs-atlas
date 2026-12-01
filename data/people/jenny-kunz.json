@@ -1,0 +1,39 @@
+{
+ "id": "jenny-kunz",
+ "name": "Jenny Kunz",
+ "display": "Jenny Kunz",
+ "kind": "person",
+ "handles": {
+  "github": null,
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://liu-nlp.ai/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "liu-nlp",
+   "org": "LiU NLP",
+   "role": "Researcher, Linköping University",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Jenny Kunz is a researcher in the Natural Language Processing Group (LiU NLP) at Linköping University in Sweden. Her work focuses on large language model interpretability, probing classifiers, linguistic evaluation, and cross-lingual and Swedish NLP.",
+ "known_for": [
+  "LLM interpretability, probing classifiers, and linguistic evaluation at LiU NLP",
+  "Cross-lingual and Swedish NLP research at Linköping University"
+ ],
+ "bio_sources": [
+  "https://liu-nlp.ai/",
+  "https://huggingface.co/liu-nlp"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}

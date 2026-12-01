@@ -132,6 +132,7 @@
 - [LightOn](https://labs.renaissancelabs.eu/labs/lighton/): Paris-based, publicly listed AI company that open-sources retrieval models, ModernBERT variants and multi-vector search tools.
 - [LINAGORA](https://labs.renaissancelabs.eu/labs/linagora/): LINAGORA is a French open-source software company behind the LinTO voice assistant and the Lucie French open LLM.
 - [Liquid AI](https://labs.renaissancelabs.eu/labs/liquid-ai/): MIT CSAIL spin-out building efficient on-device foundation models, the LFM family, with open weights on Hugging Face.
+- [LiU NLP](https://labs.renaissancelabs.eu/labs/liu-nlp/): Linköping University NLP lab releasing 120+ open models and 160+ datasets for cross-lingual adaptation, probing, and Swedish NLP.
 - [LLM-jp](https://labs.renaissancelabs.eu/labs/llm-jp/): Community of researchers organized by Japan's National Institute of Informatics, building open Japanese-capable large language models.
 - [LMArena](https://labs.renaissancelabs.eu/labs/lmarena/): Berkeley-origin team behind Chatbot Arena, the crowd-sourced AI model leaderboard, now operating as the company Arena.
 - [Maincode](https://labs.renaissancelabs.eu/labs/maincode/): Melbourne AI company that owns its own GPU cluster, builds the Matilda assistant and has released open Maincoder models.

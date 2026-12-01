@@ -1,0 +1,82 @@
+[
+ {
+  "id": "liu-nlp",
+  "name": "LiU NLP",
+  "type": "academic",
+  "founded": 2012,
+  "country": "Sweden",
+  "city": "Linköping",
+  "lat": 58.3999,
+  "lon": 15.5761,
+  "website": "https://liu-nlp.ai/",
+  "huggingface": "https://huggingface.co/liu-nlp",
+  "github": "https://github.com/liu-nlp",
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "Natural Language Processing Group at Linköping University (LiU) in Sweden, led by Prof. Marco Kuhlmann, publishing 120+ open models and 160+ datasets on Hugging Face spanning cross-lingual LLM adaptation, compositional generalization, syntactic/morphological benchmarks, and Swedish NLP.",
+  "tagline": "Linköping University NLP lab releasing 120+ open models and 160+ datasets for cross-lingual adaptation, probing, and Swedish NLP.",
+  "about": [
+   "The Natural Language Processing Group at Linköping University (LiU NLP), led by Professor Marco Kuhlmann, conducts foundational and applied NLP research spanning large language model adaptation, interpretability and probing, compositional generalization, parsing, and Swedish/Nordic language technology.",
+   "Active on both Hugging Face (liu-nlp, with 123+ open models and 169+ datasets) and GitHub (liu-nlp), the group publishes Apache-2.0 research models such as HyperLlama, cross-lingual continued-pretraining suites, minimal-pair linguistic benchmarks (UniMorph-BLiMP, BLiMP single-error, morphological compositional generalization), Swedish instruction data (smol-smoltalk-swedish), and probing toolkits such as SIFT."
+  ],
+  "known_for": [
+   "120+ open research models and 160+ datasets on Hugging Face (liu-nlp) under Apache-2.0",
+   "Cross-lingual LLM adaptation, continued-pretraining scaling studies, and HyperLlama checkpoints",
+   "Linguistic and compositional generalization benchmarks (morphological_compositional_generalization, unimorph-blimp-200, blimp-single-error)",
+   "LLM interpretability, probing (SIFT), and Swedish NLP resources (smol-smoltalk-swedish)"
+  ],
+  "focus": [
+   "NLP",
+   "language models",
+   "multilingual",
+   "Swedish",
+   "interpretability",
+   "datasets"
+  ],
+  "notable_releases": [
+   {
+    "name": "HyperLlama Models",
+    "url": "https://huggingface.co/liu-nlp/hyperllama-572m-english-1x-cloned",
+    "note": "Apache-2.0 open-weight research checkpoints for studying LLM pretraining and adaptation."
+   },
+   {
+    "name": "Morphological Compositional Generalization & UniMorph-BLiMP",
+    "url": "https://huggingface.co/datasets/liu-nlp/morphological_compositional_generalization",
+    "note": "Open linguistic benchmarks probing compositional generalization and syntactic/morphological knowledge."
+   },
+   {
+    "name": "smol-smoltalk-swedish",
+    "url": "https://huggingface.co/datasets/liu-nlp/smol-smoltalk-swedish",
+    "note": "Open Swedish conversational/instruction dataset."
+   },
+   {
+    "name": "LiU-NLP GitHub",
+    "url": "https://github.com/liu-nlp",
+    "note": "Open-source research code for language adaptation scaling, SIFT probing, and parsing."
+   }
+  ],
+  "openness": "Publishes 120+ open research models, 160+ datasets, and paper code on Hugging Face (liu-nlp) and GitHub (liu-nlp), primarily under Apache-2.0.",
+  "key_people": [
+   {
+    "name": "Marco Kuhlmann",
+    "role": "Professor & Head of LiU NLP Group"
+   },
+   {
+    "name": "Jenny Kunz",
+    "role": "Researcher (Interpretability, Probing & Swedish NLP)"
+   }
+  ],
+  "people_public": [
+   "Marco Kuhlmann",
+   "Jenny Kunz"
+  ],
+  "sources": [
+   "https://liu-nlp.ai/",
+   "https://huggingface.co/liu-nlp",
+   "https://github.com/liu-nlp"
+  ],
+  "confidence": "high"
+ }
+]

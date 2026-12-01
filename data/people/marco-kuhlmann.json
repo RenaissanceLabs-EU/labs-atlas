@@ -1,0 +1,41 @@
+{
+ "id": "marco-kuhlmann",
+ "name": "Marco Kuhlmann",
+ "display": "Marco Kuhlmann",
+ "kind": "person",
+ "handles": {
+  "github": "khlmnn",
+  "huggingface": null,
+  "x": null,
+  "openalex": null,
+  "orcid": null,
+  "scholar": null,
+  "website": "https://liu-nlp.ai/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "liu-nlp",
+   "org": "LiU NLP",
+   "role": "Professor & Head of Group, Linköping University",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Marco Kuhlmann is Professor of Natural Language Processing and Head of the NLP Group (LiU NLP) at Linköping University in Sweden. His research spans dependency and graph parsing, formal language theory, cross-lingual adaptation of large language models, compositional generalization, and open Swedish NLP benchmarks and datasets.",
+ "known_for": [
+  "Professor and Head of the Natural Language Processing Group (LiU NLP) at Linköping University",
+  "Foundational work in dependency/graph parsing, cross-lingual LLM adaptation, and open linguistic benchmarks"
+ ],
+ "bio_sources": [
+  "https://liu-nlp.ai/",
+  "https://github.com/khlmnn",
+  "https://github.com/liu-nlp",
+  "https://huggingface.co/liu-nlp"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}
