@@ -924,7 +924,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-28",
-    "days": 3,
+    "days": 4,
     "status": "active",
     "latest": {
      "name": "aisingapore/Qwen-SEA-LION-v5-9B-SpecDecoder",
@@ -4132,7 +4132,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-28",
-    "days": 2,
+    "days": 3,
     "status": "active",
     "latest": {
      "name": "arcinstitute/PIE_splits",
@@ -5537,7 +5537,7 @@
      "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd",
      "date": "2026-11-30",
      "kind": "model",
-     "days": 1
+     "days": 2
     },
     "recent_repos_90d": 2,
     "latest_repo": {
@@ -5792,7 +5792,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-30",
-    "days": 1,
+    "days": 2,
     "status": "active",
     "latest": {
      "name": "bespokelabs/nimble-v4-max-decision-index",
@@ -6597,7 +6597,7 @@
      "url": "https://huggingface.co/datasets/bigcode/autocodearena-v0",
      "date": "2025-09-30",
      "kind": "dataset",
-     "days": 427
+     "days": 428
     },
     "recent_repos_90d": 2,
     "latest_repo": {
@@ -6884,7 +6884,7 @@
      "url": "https://huggingface.co/bigscience/bloom-7b1-petals",
      "date": "2023-01-22",
      "kind": "model",
-     "days": 1409
+     "days": 1410
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -7690,7 +7690,7 @@
      "url": "https://huggingface.co/browser-use/bu-30b-a3b-preview",
      "date": "2025-12-11",
      "kind": "model",
-     "days": 355
+     "days": 356
     },
     "recent_repos_90d": 4,
     "latest_repo": {
@@ -8205,7 +8205,7 @@
    },
    "fresh": {
     "last_activity": "2026-10-20",
-    "days": 42,
+    "days": 43,
     "status": "active",
     "latest": {
      "name": "csebuetnlp/BanglaSocialBias",
@@ -8650,7 +8650,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-29",
-    "days": 2,
+    "days": 3,
     "status": "active",
     "latest": {
      "name": "carolina-c4ai/carol-subcorpora",
@@ -9705,7 +9705,7 @@
      "url": "https://huggingface.co/datasets/cais/hle-diamond",
      "date": "2026-09-23",
      "kind": "dataset",
-     "days": 69
+     "days": 70
     },
     "recent_repos_90d": 5,
     "latest_repo": {
@@ -12831,7 +12831,7 @@
      "url": "https://huggingface.co/ContextualAI/ctxl-rerank-v2-instruct-multilingual-6b-fp8",
      "date": "2026-04-23",
      "kind": "model",
-     "days": 222
+     "days": 223
     },
     "recent_repos_90d": 0,
     "latest_repo": {
@@ -13058,7 +13058,7 @@
      "url": "https://huggingface.co/CraneAILabs/afrimed-pii-afroxlmr",
      "date": "2026-09-14",
      "kind": "model",
-     "days": 78
+     "days": 79
     },
     "recent_repos_90d": null,
     "latest_repo": null
@@ -13693,7 +13693,7 @@
      "url": "https://huggingface.co/dccuchile/patana-chilean-spanish-bert",
      "date": "2023-07-20",
      "kind": "model",
-     "days": 1230
+     "days": 1231
     },
     "recent_repos_90d": 4,
     "latest_repo": {
@@ -14320,7 +14320,7 @@
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
      "date": "2026-10-17",
      "kind": "model",
-     "days": 45
+     "days": 46
     },
     "recent_repos_90d": 19,
     "latest_repo": {
@@ -16077,7 +16077,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-30",
-    "days": 1,
+    "days": 2,
     "status": "active",
     "latest": {
      "name": "EleutherAI/pythia-160m-weight-seed2-corrected",
@@ -19565,7 +19565,7 @@
    },
    "fresh": {
     "last_activity": "2026-10-22",
-    "days": 39,
+    "days": 40,
     "status": "active",
     "latest": {
      "name": "genmo/mochi-1-preview",
@@ -20642,7 +20642,7 @@
      "url": "https://huggingface.co/gorilla-llm/gorilla-openfunctions-v2-gguf",
      "date": "2024-03-09",
      "kind": "model",
-     "days": 997
+     "days": 998
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -28184,7 +28184,7 @@
    },
    "fresh": {
     "last_activity": "2025-04-25",
-    "days": 585,
+    "days": 586,
     "status": "dormant",
     "latest": {
      "name": "language-and-voice-lab/talromur_e_loudnorm_xvector_finetune_fastspeech2",
@@ -34711,7 +34711,7 @@
      "url": "https://huggingface.co/datasets/MIT-Media-Lab/visualization",
      "date": "2026-10-15",
      "kind": "dataset",
-     "days": 47
+     "days": 48
     },
     "recent_repos_90d": 11,
     "latest_repo": {
@@ -34893,14 +34893,14 @@
    },
    "fresh": {
     "last_activity": "2026-06-01",
-    "days": 183,
+    "days": 184,
     "status": "quiet",
     "latest": {
      "name": "mit-oasys/oolong-pairs",
      "url": "https://huggingface.co/datasets/mit-oasys/oolong-pairs",
      "date": "2026-06-01",
      "kind": "dataset",
-     "days": 183
+     "days": 184
     },
     "recent_repos_90d": null,
     "latest_repo": null
@@ -35133,7 +35133,7 @@
      "url": "https://huggingface.co/datasets/mixedbread-ai/incompebench-lenient",
      "date": "2026-02-12",
      "kind": "dataset",
-     "days": 292
+     "days": 293
     },
     "recent_repos_90d": 13,
     "latest_repo": {
@@ -35674,7 +35674,7 @@
      "url": "https://huggingface.co/datasets/MLCommons/unsupervised_peoples_speech",
      "date": "2023-11-10",
      "kind": "dataset",
-     "days": 1117
+     "days": 1118
     },
     "recent_repos_90d": 33,
     "latest_repo": {
@@ -36396,7 +36396,7 @@
      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
      "date": "2026-11-02",
      "kind": "model",
-     "days": 29
+     "days": 30
     },
     "recent_repos_90d": 6,
     "latest_repo": {
@@ -37492,14 +37492,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-26",
-    "days": 4,
+    "days": 5,
     "status": "active",
     "latest": {
      "name": "NbAiLab/nb-gpt-synthentic-summaries",
      "url": "https://huggingface.co/datasets/NbAiLab/nb-gpt-synthentic-summaries",
      "date": "2026-11-26",
      "kind": "dataset",
-     "days": 4
+     "days": 5
     },
     "recent_repos_90d": 2,
     "latest_repo": {
@@ -39464,7 +39464,7 @@
    },
    "fresh": {
     "last_activity": "2026-03-14",
-    "days": 262,
+    "days": 263,
     "status": "quiet",
     "latest": {
      "name": "NovaSky-AI/DeepResearch-Data",
@@ -39801,7 +39801,7 @@
      "url": "https://huggingface.co/datasets/nvidia/Nemotron-Parse-Blog-Assets",
      "date": "2026-11-26",
      "kind": "dataset",
-     "days": 5
+     "days": 6
     },
     "recent_repos_90d": 30,
     "latest_repo": {
@@ -40276,7 +40276,7 @@
    },
    "fresh": {
     "last_activity": "2026-07-12",
-    "days": 142,
+    "days": 143,
     "status": "quiet",
     "latest": null,
     "recent_repos_90d": 0,
@@ -41312,7 +41312,7 @@
      "url": "https://huggingface.co/opencsg/Agentic-27B-V2-W4A16-G32",
      "date": "2026-11-30",
      "kind": "model",
-     "days": 1
+     "days": 2
     },
     "recent_repos_90d": 5,
     "latest_repo": {
@@ -44065,7 +44065,7 @@
      "url": "https://huggingface.co/datasets/physical-intelligence/aloha_pen_uncap_diverse",
      "date": "2025-02-02",
      "kind": "dataset",
-     "days": 667
+     "days": 668
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -44492,7 +44492,7 @@
      "url": "https://huggingface.co/datasets/plncmm/achs-privacy-medical",
      "date": "2024-07-21",
      "kind": "dataset",
-     "days": 863
+     "days": 864
     },
     "recent_repos_90d": 0,
     "latest_repo": {
@@ -45778,7 +45778,7 @@
      "url": "https://huggingface.co/PrimeIntellect/DeepSeek-V4.1-Flash-bf16",
      "date": "2026-10-15",
      "kind": "model",
-     "days": 47
+     "days": 48
     },
     "recent_repos_90d": 10,
     "latest_repo": {
@@ -48230,14 +48230,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-19",
-    "days": 12,
+    "days": 13,
     "status": "active",
     "latest": {
      "name": "RekaAI/Reka-Inverse-Dynamics-Model",
      "url": "https://huggingface.co/RekaAI/Reka-Inverse-Dynamics-Model",
      "date": "2026-10-01",
      "kind": "model",
-     "days": 61
+     "days": 62
     },
     "recent_repos_90d": 5,
     "latest_repo": {
@@ -50376,7 +50376,7 @@
    },
    "fresh": {
     "last_activity": "2026-11-23",
-    "days": 7,
+    "days": 8,
     "status": "active",
     "latest": {
      "name": "sesame/csm-1b",
@@ -50649,7 +50649,7 @@
      "url": "https://huggingface.co/datasets/internlm/Sage-SciPerception-Training",
      "date": "2026-11-29",
      "kind": "dataset",
-     "days": 2
+     "days": 3
     },
     "recent_repos_90d": 18,
     "latest_repo": {
@@ -52074,7 +52074,7 @@
    },
    "fresh": {
     "last_activity": "2026-09-01",
-    "days": 91,
+    "days": 92,
     "status": "quiet",
     "latest": {
      "name": "stanford-crfm/arabic-enterprise",
@@ -52662,7 +52662,7 @@
      "url": "https://huggingface.co/stepfun-ai/Step-5-Preview-NVFP4",
      "date": "2026-10-14",
      "kind": "model",
-     "days": 48
+     "days": 49
     },
     "recent_repos_90d": 3,
     "latest_repo": {
@@ -52901,7 +52901,7 @@
      "url": "https://huggingface.co/stockmark/Stockmark-Nemotron-3-Nano-Omni-JapanDocReader-FP8",
      "date": "2026-07-29",
      "kind": "model",
-     "days": 125
+     "days": 126
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -53395,14 +53395,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-30",
-    "days": 1,
+    "days": 2,
     "status": "active",
     "latest": {
      "name": "tokyotech-llm/SwaFlow-3B",
      "url": "https://huggingface.co/tokyotech-llm/SwaFlow-3B",
      "date": "2026-11-28",
      "kind": "model",
-     "days": 3
+     "days": 4
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -56448,7 +56448,7 @@
      "url": "https://huggingface.co/togethercomputer/HybridAgent-14B-Agentic",
      "date": "2026-10-09",
      "kind": "model",
-     "days": 52
+     "days": 53
     },
     "recent_repos_90d": 26,
     "latest_repo": {
@@ -56703,14 +56703,14 @@
    },
    "fresh": {
     "last_activity": "2026-11-30",
-    "days": 1,
+    "days": 2,
     "status": "active",
     "latest": {
      "name": "Transluce/PosteriorBench-paper-data",
      "url": "https://huggingface.co/datasets/Transluce/PosteriorBench-paper-data",
      "date": "2026-11-19",
      "kind": "dataset",
-     "days": 12
+     "days": 13
     },
     "recent_repos_90d": 9,
     "latest_repo": {
@@ -56965,7 +56965,7 @@
      "url": "https://huggingface.co/trillionlabs/Zoro-1-MLX-8bit",
      "date": "2026-11-17",
      "kind": "model",
-     "days": 14
+     "days": 15
     },
     "recent_repos_90d": 11,
     "latest_repo": {
@@ -58470,14 +58470,14 @@
    },
    "fresh": {
     "last_activity": "2026-10-07",
-    "days": 55,
+    "days": 56,
     "status": "active",
     "latest": {
      "name": "unicamp-dl/RAISE-SYNTHESIZE-Thinking",
      "url": "https://huggingface.co/unicamp-dl/RAISE-SYNTHESIZE-Thinking",
      "date": "2026-08-17",
      "kind": "model",
-     "days": 106
+     "days": 107
     },
     "recent_repos_90d": 1,
     "latest_repo": {
@@ -60740,7 +60740,7 @@
      "url": "https://huggingface.co/Zyphra/ZONOS3-Mini-transformers",
      "date": "2026-11-16",
      "kind": "model",
-     "days": 15
+     "days": 16
     },
     "recent_repos_90d": 12,
     "latest_repo": {

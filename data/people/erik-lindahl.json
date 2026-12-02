@@ -4,7 +4,7 @@
  "display": "Erik Lindahl",
  "kind": "person",
  "handles": {
-  "github": "eriklindahl",
+  "github": null,
   "huggingface": null,
   "x": null,
   "openalex": "A5008875190",
@@ -43,8 +43,7 @@
   "https://www.su.se/english/profiles/e/erlin",
   "https://www.naiss.se/",
   "https://orcid.org/0000-0002-2734-2794",
-  "https://scholar.google.com/citations?user=Xw102zUAAAAJ",
-  "https://github.com/eriklindahl"
+  "https://scholar.google.com/citations?user=Xw102zUAAAAJ"
  ],
  "confidence": "high",
  "auto": false,
