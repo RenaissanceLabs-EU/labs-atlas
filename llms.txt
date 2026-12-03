@@ -135,6 +135,7 @@
 - [LiU NLP](https://labs.renaissancelabs.eu/labs/liu-nlp/): Linköping University NLP lab releasing 120+ open models and 160+ datasets for cross-lingual adaptation, probing, and Swedish NLP.
 - [LLM-jp](https://labs.renaissancelabs.eu/labs/llm-jp/): Community of researchers organized by Japan's National Institute of Informatics, building open Japanese-capable large language models.
 - [LMArena](https://labs.renaissancelabs.eu/labs/lmarena/): Berkeley-origin team behind Chatbot Arena, the crowd-sourced AI model leaderboard, now operating as the company Arena.
+- [Machinekind](https://labs.renaissancelabs.eu/labs/machinekind/): Wrocław robotics and Physical AI collective building open hardware, locomotion policies, and Polish TTS models.
 - [Maincode](https://labs.renaissancelabs.eu/labs/maincode/): Melbourne AI company that owns its own GPU cluster, builds the Matilda assistant and has released open Maincoder models.
 - [MaiNLP](https://labs.renaissancelabs.eu/labs/mainlp/): MaiNLP is the Munich AI and NLP lab at LMU Munich, led by Barbara Plank, working on robust and inclusive human-facing NLP.
 - [Makerere AI Lab](https://labs.renaissancelabs.eu/labs/makerere-ai-lab/): Makerere University's flagship AI research lab building open datasets and models for East African agriculture, health, and languages.
@@ -159,6 +160,7 @@
 - [Mozilla.ai](https://labs.renaissancelabs.eu/labs/mozilla-ai/): Mozilla-backed company building open-source tools that give people and organizations choice, transparency and control over how AI is used.
 - [Music Technology Group](https://labs.renaissancelabs.eu/labs/music-technology-group/): The Barcelona research group behind Essentia and Freesound-linked work, building open audio and music analysis software since 1994.
 - [NAISS](https://labs.renaissancelabs.eu/labs/naiss/): Sweden's national academic supercomputing and AI infrastructure (Alvis, Berzelius, Mimer Sweden AI Factory), hosted at Linköping University.
+- [NASK](https://labs.renaissancelabs.eu/labs/nask/): Polish state research institute in Warsaw publishing open Polish safety, multimodal (LLaVA-PLLuM/Bielik), and anonymization models.
 - [NB AI-Lab](https://labs.renaissancelabs.eu/labs/nb-ai-lab/): The National Library of Norway's AI lab, which releases Norwegian language models, speech models and datasets built from the library's colle
 - [NCAIR](https://labs.renaissancelabs.eu/labs/ncair/): Nigeria's national AI research centre behind the open N-ATLaS multilingual LLM and speech initiative.
 - [Neuphonic](https://labs.renaissancelabs.eu/labs/neuphonic/): London voice-AI company building low-latency text-to-speech and publishing open on-device NeuTTS models and the NeuCodec audio codec.
@@ -183,11 +185,14 @@
 - [OpenLLM-Ro](https://labs.renaissancelabs.eu/labs/openllm-ro/): Community of Romanian researchers releasing open Romanian language models, datasets, benchmarks and training code.
 - [OpenMOSS](https://labs.renaissancelabs.eu/labs/openmoss/): Fudan-linked research group at the Shanghai Innovation Institute behind the MOSS models, MOSS-TTS speech and image releases and interpretabi
 - [OpenThoughts](https://labs.renaissancelabs.eu/labs/openthoughts/): A research collective curating fully open reasoning datasets and recipes, from the OpenThoughts3 data recipe to the OpenThinker models.
+- [OPI PIB](https://labs.renaissancelabs.eu/labs/opi-pib/): Polish state AI & IT research institute in Warsaw publishing PolDense and EuroDense open retrieval models.
 - [Oumi](https://labs.renaissancelabs.eu/labs/oumi/): A public benefit company building an unconditionally open platform for training, evaluating and deploying foundation models, with an open-so
 - [Part AI](https://labs.renaissancelabs.eu/labs/part-ai/): A Tehran-based developer of Persian-language models, known for the Dorna decoder LLMs and the TookaBERT and Tooka-SBERT encoders.
 - [Photoroom](https://labs.renaissancelabs.eu/labs/photoroom/): The Paris image-editing company that trains its own text-to-image models and releases them as open source under Apache 2.0.
 - [Physical Intelligence](https://labs.renaissancelabs.eu/labs/physical-intelligence/): A robotics foundation-model company whose pi0 family of vision-language-action models and openpi code give robot learning a shared open base
+- [PKO Bank Polski](https://labs.renaissancelabs.eu/labs/pko-bank-polski/): Poland's largest bank releasing Apache-2.0 Polish long-context encoder and ModernBERT embedding models on Hugging Face.
 - [Pleias](https://labs.renaissancelabs.eu/labs/pleias/): A Paris research company building language models and the Common Corpus dataset on openly licensed and rights-cleared data.
+- [PLLuM](https://labs.renaissancelabs.eu/labs/pllum/): Poland's national open LLM consortium releasing Apache-2.0 Polish chat and instruct models (PLLuM-12B, 8x7B).
 - [PLN CMM](https://labs.renaissancelabs.eu/labs/pln-cmm/): University of Chile Center for Mathematical Modeling NLP group specializing in open Spanish clinical and biomedical AI.
 - [Pluralis Research](https://labs.renaissancelabs.eu/labs/pluralis-research/): A research lab developing Protocol Learning, where large models are trained across many untrusted participants without any one holding the f
 - [Polygl0t](https://labs.renaissancelabs.eu/labs/polygl0t/): A University of Bonn project building open foundation models for low-resource languages, best known for the Tucano Portuguese models and the
@@ -252,6 +257,7 @@
 - [VISTEC-depa AI Research Institute of Thailand](https://labs.renaissancelabs.eu/labs/vistec-depa-ai-research-institute-of-thailand/): VISTEC-depa AIRI is a Thai institute publishing Thai NLP datasets and models such as WangchanBERTa and WangchanLION.
 - [Visual Geometry Group](https://labs.renaissancelabs.eu/labs/visual-geometry-group/): Oxford's Visual Geometry Group, source of VGG networks and open vision datasets and tools.
 - [VITA](https://labs.renaissancelabs.eu/labs/vita/): EPFL's lab on socially aware AI for transportation, with open pose and trajectory code.
+- [VoiceLab.AI](https://labs.renaissancelabs.eu/labs/voicelab-ai/): Gdańsk speech and conversational AI company publishing open Polish NLP and Trurl LLM models (119k+ HF downloads).
 - [Voxel51](https://labs.renaissancelabs.eu/labs/voxel51/): Voxel51 builds the open-source FiftyOne toolkit for curating datasets and evaluating computer vision models.
 - [YTU COSMOS AI Research Group](https://labs.renaissancelabs.eu/labs/ytu-cosmos-ai-research-group/): Yildiz Technical University's COSMOS group, publishing open Turkish language models.
 - [Z.ai](https://labs.renaissancelabs.eu/labs/z-ai/): Z.ai, formerly Zhipu AI, is a Tsinghua spinoff that releases the GLM models, including MIT-licensed open weights.

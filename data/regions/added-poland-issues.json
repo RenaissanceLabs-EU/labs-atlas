@@ -1,0 +1,352 @@
+[
+ {
+  "id": "pllum",
+  "name": "PLLuM",
+  "type": "institute",
+  "founded": 2024,
+  "country": "Poland",
+  "city": "Warsaw",
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "website": "https://pllum.org.pl/",
+  "huggingface": "https://huggingface.co/CYFRAGOVPL",
+  "github": null,
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "Polish Large Language Universal Model (PLLuM) consortium of Polish research institutes and universities building open Polish language models (PLLuM-12B, PLLuM-8x7B), published on Hugging Face under CYFRAGOVPL.",
+  "tagline": "Poland's national open LLM consortium releasing Apache-2.0 Polish chat and instruct models (PLLuM-12B, 8x7B).",
+  "about": [
+   "PLLuM (Polish Large Language Universal Model) is a national initiative to build an open family of large language models tailored to the Polish language and cultural context. It is developed by a consortium of Polish research and academic institutions including NASK, Wrocław University of Science and Technology, the Institute of Computer Science PAS, the Institute of Slavic Studies PAS, OPI PIB, the University of Lodz, COI, and ACK Cyfronet AGH.",
+   "Published on Hugging Face under the Ministry of Digital Affairs of Poland organization (CYFRAGOVPL), PLLuM has released 37+ open-weight checkpoints—including Apache-2.0 chat and instruct models such as PLLuM-12B-chat-2412, PLLuM-12B-chat-2512, and PLLuM-8x7B-chat-2412."
+  ],
+  "known_for": [
+   "PLLuM-12B and PLLuM-8x7B open-weight Polish chat and instruction-following LLMs (Apache-2.0)",
+   "37+ open Polish model checkpoints published under CYFRAGOVPL on Hugging Face",
+   "National consortium uniting Poland's top NLP institutes and supercomputing centers"
+  ],
+  "focus": [
+   "Polish",
+   "language models",
+   "sovereign AI",
+   "public sector"
+  ],
+  "notable_releases": [
+   {
+    "name": "PLLuM-12B-chat-2412 / 2512",
+    "url": "https://huggingface.co/CYFRAGOVPL/PLLuM-12B-chat-2412",
+    "note": "Apache-2.0 open-weight 12B Polish chat language models."
+   },
+   {
+    "name": "PLLuM-8x7B-chat-2412",
+    "url": "https://huggingface.co/CYFRAGOVPL/PLLuM-8x7B-chat-2412",
+    "note": "Apache-2.0 open-weight Mixture-of-Experts Polish chat model."
+   }
+  ],
+  "openness": "Publishes 37+ open-weight Polish language models on Hugging Face under CYFRAGOVPL, including Apache-2.0 licensed checkpoints.",
+  "related_labs": [
+   "nask",
+   "opi-pib",
+   "institute-of-computer-science-pas",
+   "clarin-pl"
+  ],
+  "sources": [
+   "https://pllum.org.pl/",
+   "https://huggingface.co/CYFRAGOVPL",
+   "https://github.com/RenaissanceLabs-EU/labs-atlas/issues/1"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "opi-pib",
+  "name": "OPI PIB",
+  "type": "institute",
+  "founded": 1990,
+  "country": "Poland",
+  "city": "Warsaw",
+  "lat": 52.2156,
+  "lon": 21.0061,
+  "website": "https://opi.org.pl/",
+  "huggingface": "https://huggingface.co/OPI-PIB",
+  "github": "https://github.com/OPI-PIB",
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "National Information Processing Institute (OPI PIB), a Polish state research institute in Warsaw founded in 1990, publishing open Polish and European dense retrieval models (PolDense, EuroDense) and contributing to PLLuM.",
+  "tagline": "Polish state AI & IT research institute in Warsaw publishing PolDense and EuroDense open retrieval models.",
+  "about": [
+   "The National Information Processing Institute (OPI PIB) is a Polish state research institute headquartered in Warsaw and established in 1990. It conducts R&D in artificial intelligence, natural language processing, and data analytics while supporting science and higher education policy.",
+   "OPI PIB is a partner in the PLLuM consortium and publishes open-weight Polish and multilingual dense retrieval and embedding models—including PolDense-400M, PolDense-1B, and EuroDense-435M—on Hugging Face (OPI-PIB, 24k+ downloads) alongside open-source repositories on GitHub (OPI-PIB)."
+  ],
+  "known_for": [
+   "PolDense (150M, 400M, 1B) and EuroDense-435M open dense retrieval models",
+   "Partner institute in Poland's national PLLuM open LLM consortium",
+   "Open-source Polish NLP and scientific information tooling on GitHub (OPI-PIB)"
+  ],
+  "focus": [
+   "Polish",
+   "information retrieval",
+   "embeddings",
+   "NLP",
+   "public sector"
+  ],
+  "notable_releases": [
+   {
+    "name": "PolDense-400M / PolDense-1B",
+    "url": "https://huggingface.co/OPI-PIB/PolDense-400M",
+    "note": "Open Polish dense retrieval models with 15k+ downloads on Hugging Face."
+   },
+   {
+    "name": "EuroDense-435M",
+    "url": "https://huggingface.co/OPI-PIB/EuroDense-435M",
+    "note": "Open European multilingual dense retrieval model."
+   }
+  ],
+  "openness": "Publishes open-weight Polish and European retrieval models on Hugging Face (OPI-PIB) and open-source code on GitHub (OPI-PIB).",
+  "related_labs": [
+   "pllum",
+   "nask",
+   "pko-bank-polski"
+  ],
+  "sources": [
+   "https://opi.org.pl/",
+   "https://huggingface.co/OPI-PIB",
+   "https://github.com/OPI-PIB",
+   "https://github.com/RenaissanceLabs-EU/labs-atlas/issues/2"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "voicelab-ai",
+  "name": "VoiceLab.AI",
+  "type": "startup",
+  "founded": 2016,
+  "country": "Poland",
+  "city": "Gdańsk",
+  "lat": 54.352,
+  "lon": 18.6466,
+  "website": "https://voicelab.ai/",
+  "huggingface": "https://huggingface.co/Voicelab",
+  "github": null,
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "Polish AI company in Gdańsk (founded 2016) specializing in speech recognition, voice biometrics, and conversational AI, releasing widely downloaded open Polish NLP and LLM checkpoints (vlt5-base-keywords, Trurl-2) on Hugging Face.",
+  "tagline": "Gdańsk speech and conversational AI company publishing open Polish NLP and Trurl LLM models (119k+ HF downloads).",
+  "about": [
+   "VoiceLab.AI is an independent Polish AI company founded in 2016 in Gdańsk, specializing in automatic speech recognition, voice biometrics, and conversational AI systems.",
+   "On Hugging Face (Voicelab), the team has released widely used open-weight Polish NLP models and LLMs with over 119,000 downloads—including vlt5-base-keywords (CC BY 4.0), herbert-base-cased-sentiment, and the Trurl-2 (7B and 13B) Polish-English instruction models."
+  ],
+  "known_for": [
+   "vlt5-base-keywords and herbert-base-cased-sentiment open Polish NLP models (115k+ combined downloads)",
+   "Trurl-2 (7B and 13B) open-weight Polish-English conversational LLMs",
+   "Polish speech recognition and voice biometrics technology from Gdańsk"
+  ],
+  "focus": [
+   "Polish",
+   "speech",
+   "language models",
+   "NLP",
+   "conversational AI"
+  ],
+  "notable_releases": [
+   {
+    "name": "vlt5-base-keywords",
+    "url": "https://huggingface.co/Voicelab/vlt5-base-keywords",
+    "note": "CC BY 4.0 Polish keyword extraction model (89k+ downloads)."
+   },
+   {
+    "name": "Trurl-2 (7B & 13B)",
+    "url": "https://huggingface.co/Voicelab/trurl-2-7b",
+    "note": "Open-weight Polish-English conversational language models."
+   }
+  ],
+  "openness": "Publishes open-weight Polish NLP and Trurl LLM checkpoints on Hugging Face (Voicelab) under CC BY 4.0 and Apache-2.0 licences.",
+  "sources": [
+   "https://voicelab.ai/",
+   "https://huggingface.co/Voicelab",
+   "https://github.com/RenaissanceLabs-EU/labs-atlas/issues/3"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "machinekind",
+  "name": "Machinekind",
+  "type": "collective",
+  "founded": 2025,
+  "country": "Poland",
+  "city": "Wrocław",
+  "lat": 51.1079,
+  "lon": 17.0385,
+  "website": "https://machinekind.ai",
+  "huggingface": "https://huggingface.co/machinekind",
+  "github": "https://github.com/machinekind",
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "Wrocław-based robotics and Physical AI collective founded in 2025 building open-source locomotion policies, world models, Polish speech synthesis (Matcha-TTS-PL), and direct-drive robotic hardware.",
+  "tagline": "Wrocław robotics and Physical AI collective building open hardware, locomotion policies, and Polish TTS models.",
+  "about": [
+   "Machinekind is a Wrocław-based robotics and Physical AI collective founded in 2025, bringing together machine learning engineers, roboticists, and mechanical designers to build open AI intelligence alongside physical hardware across the full stack.",
+   "Its open-source releases on Hugging Face (machinekind) and GitHub (machinekind) include the Matcha-TTS-PL family of Polish text-to-speech models, Polish synthetic speech datasets, locomotion policies, vision-language models, and direct-drive hardware designs."
+  ],
+  "known_for": [
+   "Matcha-TTS-PL open Polish text-to-speech models and synthetic speech datasets",
+   "Full-stack Physical AI and direct-drive robotics hardware collective in Wrocław",
+   "Open locomotion policies, world models, and VLM experimentation"
+  ],
+  "focus": [
+   "robotics",
+   "physical AI",
+   "speech",
+   "Polish",
+   "world models"
+  ],
+  "notable_releases": [
+   {
+    "name": "Matcha-TTS-PL",
+    "url": "https://huggingface.co/machinekind/Matcha-TTS-PL",
+    "note": "Open Polish text-to-speech checkpoints (CC BY-SA 4.0) alongside Edge and Pretrain variants."
+   },
+   {
+    "name": "polish-synthetic-speech-voxcpm2-v2",
+    "url": "https://huggingface.co/datasets/machinekind/polish-synthetic-speech-voxcpm2-v2",
+    "note": "Open Polish synthetic speech dataset on Hugging Face."
+   }
+  ],
+  "openness": "Publishes open speech models, datasets, and robotics code on Hugging Face (machinekind) and GitHub (machinekind) under Apache-2.0 and CC BY-SA 4.0.",
+  "sources": [
+   "https://machinekind.ai",
+   "https://huggingface.co/machinekind",
+   "https://github.com/machinekind",
+   "https://github.com/RenaissanceLabs-EU/labs-atlas/issues/4"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nask",
+  "name": "NASK",
+  "type": "institute",
+  "founded": 1991,
+  "country": "Poland",
+  "city": "Warsaw",
+  "lat": 52.237,
+  "lon": 20.985,
+  "website": "https://science.nask.pl/",
+  "huggingface": "https://huggingface.co/NASK-PIB",
+  "github": null,
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "NASK National Research Institute (Naukowa i Akademicka Sieć Komputerowa), a Polish state research institute in Warsaw founded in 1991, publishing open Polish AI safety, multimodal, anonymization, and jailbreak datasets and models on Hugging Face.",
+  "tagline": "Polish state research institute in Warsaw publishing open Polish safety, multimodal (LLaVA-PLLuM/Bielik), and anonymization models.",
+  "about": [
+   "NASK National Research Institute (Naukowa i Akademicka Sieć Komputerowa) is a Polish state research institute founded in 1991 and headquartered in Warsaw. It conducts scientific R&D in artificial intelligence, cybersecurity, biometrics, post-quantum cryptography, synthetic content detection, and online disinformation, and is a core member of the PLLuM consortium.",
+   "On Hugging Face (NASK-PIB), NASK publishes open models and datasets spanning Polish AI safety and guardrails (HerBERT-PL-Guard, a-art-jailbreaks), Polish multimodal VLMs (LLaVA-PLLuM-12b, LLaVA-Bielik-11b), and Apache-2.0 text anonymization (BANonymizer-PL)."
+  ],
+  "known_for": [
+   "HerBERT-PL-Guard and a-art-jailbreaks open Polish AI safety models and datasets",
+   "LLaVA-PLLuM-12b and LLaVA-Bielik-11b open Polish vision-language models",
+   "BANonymizer-PL Apache-2.0 Polish anonymization model and core PLLuM consortium member"
+  ],
+  "focus": [
+   "Polish",
+   "AI safety",
+   "cybersecurity",
+   "multimodal AI",
+   "datasets"
+  ],
+  "notable_releases": [
+   {
+    "name": "HerBERT-PL-Guard",
+    "url": "https://huggingface.co/NASK-PIB/HerBERT-PL-Guard",
+    "note": "Open Polish safety/guardrail classifier model."
+   },
+   {
+    "name": "LLaVA-PLLuM-12b & LLaVA-Bielik-11b",
+    "url": "https://huggingface.co/NASK-PIB/LLaVA-PLLuM-12b-nc-instruct",
+    "note": "Open Polish vision-language models built on PLLuM and Bielik."
+   },
+   {
+    "name": "BANonymizer-PL",
+    "url": "https://huggingface.co/NASK-PIB/BANonymizer-PL",
+    "note": "Apache-2.0 Polish text anonymization model."
+   }
+  ],
+  "openness": "Publishes open Polish safety, multimodal, and anonymization models and 11+ datasets on Hugging Face (NASK-PIB) under Apache-2.0 and CC BY-NC licences.",
+  "related_labs": [
+   "pllum",
+   "opi-pib",
+   "speakleash"
+  ],
+  "sources": [
+   "https://science.nask.pl/",
+   "https://huggingface.co/NASK-PIB",
+   "https://github.com/RenaissanceLabs-EU/labs-atlas/issues/5"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "pko-bank-polski",
+  "name": "PKO Bank Polski",
+  "type": "corporate",
+  "founded": 1919,
+  "country": "Poland",
+  "city": "Warsaw",
+  "lat": 52.2128,
+  "lon": 21.022,
+  "website": "https://www.pkobp.pl/",
+  "huggingface": "https://huggingface.co/PKOBP",
+  "github": null,
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "Poland's largest bank, listed as an open-release corporate exception for publishing Apache-2.0 Polish encoder and embedding models (polish-roberta-8k, embed-modernbert-68m/395m) on Hugging Face and backing domestic Polish AI initiatives.",
+  "tagline": "Poland's largest bank releasing Apache-2.0 Polish long-context encoder and ModernBERT embedding models on Hugging Face.",
+  "notice": "PKO Bank Polski is a major commercial bank, listed under the corporate open-release exception for its Apache-2.0 Polish encoder and embedding models on Hugging Face.",
+  "about": [
+   "PKO Bank Polski is Poland's largest bank, serving over 12 million customers and headquartered in Warsaw. Alongside partnering with Polish research institutes such as OPI PIB on domestic Polish AI initiatives, its AI team contributes open-weight Polish language technology.",
+   "On Hugging Face (PKOBP), the team publishes permissively licensed (Apache-2.0) Polish long-context encoder and embedding models—including polish-roberta-8k, embed-roberta-8k, embed-modernbert-68m, and embed-modernbert-395m."
+  ],
+  "known_for": [
+   "polish-roberta-8k — Apache-2.0 long-context Polish RoBERTa encoder",
+   "embed-modernbert-68m and embed-modernbert-395m Apache-2.0 Polish embedding models",
+   "Corporate backing and open-weight contributions to Poland's domestic AI ecosystem"
+  ],
+  "focus": [
+   "Polish",
+   "embeddings",
+   "language models",
+   "finance AI"
+  ],
+  "notable_releases": [
+   {
+    "name": "polish-roberta-8k",
+    "url": "https://huggingface.co/PKOBP/polish-roberta-8k",
+    "note": "Apache-2.0 long-context (8k) Polish RoBERTa encoder model."
+   },
+   {
+    "name": "embed-modernbert-68m / 395m",
+    "url": "https://huggingface.co/PKOBP/embed-modernbert-68m",
+    "note": "Apache-2.0 Polish ModernBERT embedding models."
+   }
+  ],
+  "openness": "Publishes open-weight Polish encoder and embedding models on Hugging Face (PKOBP) under Apache-2.0.",
+  "related_labs": [
+   "opi-pib",
+   "pllum"
+  ],
+  "sources": [
+   "https://www.pkobp.pl/",
+   "https://huggingface.co/PKOBP",
+   "https://github.com/RenaissanceLabs-EU/labs-atlas/issues/6"
+  ],
+  "confidence": "high"
+ }
+]
