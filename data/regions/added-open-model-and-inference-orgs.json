@@ -9,7 +9,7 @@
     "lon": -122.4194,
     "website": "https://www.tabbyml.com",
     "github": "https://github.com/TabbyML",
-    "huggingface": null,
+    "huggingface": "https://huggingface.co/TabbyML",
     "summary": "Independent company behind Tabby, a self-hosted AI coding assistant with public source code and editor integrations.",
     "focus": [
       "coding assistants",
