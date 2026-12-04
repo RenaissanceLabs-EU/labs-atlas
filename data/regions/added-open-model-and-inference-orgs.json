@@ -1,0 +1,105 @@
+[
+  {
+    "id": "tabbyml",
+    "name": "TabbyML",
+    "type": "startup",
+    "country": "United States",
+    "city": "San Francisco",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "website": "https://www.tabbyml.com",
+    "github": "https://github.com/TabbyML",
+    "huggingface": "https://huggingface.co/TabbyML",
+    "summary": "Independent company behind Tabby, a self-hosted AI coding assistant with public source code and editor integrations.",
+    "focus": [
+      "coding assistants",
+      "developer tools",
+      "self-hosted AI"
+    ],
+    "openness": "Tabby code is Apache-2.0. This entry covers the open-source assistant; licences for underlying models and commercial services are separate.",
+    "notable_releases": [
+      {
+        "name": "Tabby",
+        "url": "https://github.com/TabbyML/tabby",
+        "note": "Self-hosted coding assistant and editor integrations, with an OpenAPI interface."
+      }
+    ],
+    "sources": [
+      "https://github.com/TabbyML/tabby",
+      "https://github.com/TabbyML/tabby/blob/main/LICENSE",
+      "https://www.tabbyml.com/terms",
+      "https://www.linkedin.com/company/tabbyml"
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "vllm",
+    "name": "vLLM",
+    "type": "collective",
+    "country": "United States",
+    "city": "Berkeley",
+    "lat": 37.8715,
+    "lon": -122.273,
+    "website": "https://vllm.ai",
+    "github": "https://github.com/vllm-project",
+    "huggingface": null,
+    "summary": "Open-source community developing an inference and serving engine for language models, originating in UC Berkeley's Sky Computing Lab.",
+    "focus": [
+      "inference",
+      "model serving",
+      "AI infrastructure"
+    ],
+    "openness": "The vLLM inference engine is Apache-2.0. Licences for models served through it remain separate.",
+    "notable_releases": [
+      {
+        "name": "vLLM",
+        "url": "https://github.com/vllm-project/vllm",
+        "note": "Language-model inference and serving engine with PagedAttention and continuous batching."
+      }
+    ],
+    "sources": [
+      "https://docs.vllm.ai/en/latest/",
+      "https://github.com/vllm-project/vllm",
+      "https://github.com/vllm-project/vllm/blob/main/LICENSE"
+    ],
+    "confidence": "high",
+    "about": [
+      "The project is maintained by a distributed open-source community. The Berkeley map pin reflects its research origin, rather than a headquarters for all contributors."
+    ]
+  },
+  {
+    "id": "sglang",
+    "name": "SGLang",
+    "type": "collective",
+    "country": "United States",
+    "city": "Berkeley",
+    "lat": 37.8715,
+    "lon": -122.273,
+    "website": "https://sglang.ai",
+    "github": "https://github.com/sgl-project",
+    "huggingface": null,
+    "summary": "Open-source community building a serving framework for language and multimodal models, with research roots at UC Berkeley and Stanford.",
+    "focus": [
+      "inference",
+      "multimodal",
+      "model serving"
+    ],
+    "openness": "The SGLang framework is Apache-2.0. Model weights used with the framework have their own licences.",
+    "notable_releases": [
+      {
+        "name": "SGLang",
+        "url": "https://github.com/sgl-project/sglang",
+        "note": "Serving framework with RadixAttention for reuse of cached prefixes across generation calls."
+      }
+    ],
+    "sources": [
+      "https://github.com/sgl-project/sglang",
+      "https://github.com/sgl-project/sglang/blob/main/LICENSE",
+      "https://sky.cs.berkeley.edu/project/sglang/"
+    ],
+    "confidence": "high",
+    "about": [
+      "SGLang is a distributed open-source project, not a subsidiary of a model vendor. The Berkeley map pin reflects a documented research origin; it is not a headquarters claim."
+    ]
+  }
+]

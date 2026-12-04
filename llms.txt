@@ -218,6 +218,7 @@
 - [Sapienza NLP](https://labs.renaissancelabs.eu/labs/sapienza-nlp/): The Sapienza University of Rome NLP group led by Roberto Navigli, creator of BabelNet and the Minerva Italian language models.
 - [Sarvam AI](https://labs.renaissancelabs.eu/labs/sarvam-ai/): An Indian AI company building open and sovereign language models for Indian languages, including Sarvam 30B and 105B.
 - [Sesame](https://labs.renaissancelabs.eu/labs/sesame/): A conversational speech company that open-sourced the CSM-1B base speech model while building voice companions.
+- [SGLang](https://labs.renaissancelabs.eu/labs/sglang/): Open-source community building a serving framework for language and multimodal models, with research roots at UC Berkeley and Stanford.
 - [Shanghai AI Laboratory](https://labs.renaissancelabs.eu/labs/shanghai-ai-laboratory/): A state-backed Chinese research laboratory behind the open Intern family of language and multimodal models: InternLM, InternVL and Intern-S1
 - [Softcatala](https://labs.renaissancelabs.eu/labs/softcatala/): A volunteer-driven Catalan non-profit that makes software, translation and speech tools available in Catalan.
 - [SpeakLeash](https://labs.renaissancelabs.eu/labs/speakleash/): A Polish open community collecting Polish text and building the Bielik models with ACK Cyfronet AGH.
@@ -233,6 +234,7 @@
 - [SWAP Research Group](https://labs.renaissancelabs.eu/labs/swap-research-group/): Bari's SWAP group, creators of the LLaMAntino family of open Italian language models.
 - [Swiss AI Initiative](https://labs.renaissancelabs.eu/labs/swiss-ai-initiative/): The Swiss AI Initiative is a national ETH Zurich and EPFL effort that trained the fully open Apertus language models on the Alps supercomput
 - [syv.ai](https://labs.renaissancelabs.eu/labs/syv-ai/): Copenhagen AI consultancy that publishes open Danish speech and language models: the Hviske speech recognition series, Plapre text to speech
+- [TabbyML](https://labs.renaissancelabs.eu/labs/tabbyml/): Independent company behind Tabby, a self-hosted AI coding assistant with public source code and editor integrations.
 - [TAIDE](https://labs.renaissancelabs.eu/labs/taide/): TAIDE is a Taiwanese government-backed project releasing open Traditional Chinese language models for trustworthy local use.
 - [TakeLab](https://labs.renaissancelabs.eu/labs/takelab/): Zagreb's text analysis and knowledge engineering lab, a leading Croatian NLP group.
 - [TalTech Language Technology](https://labs.renaissancelabs.eu/labs/taltech-language-technology/): The TalTech language technology lab publishing open Estonian speech recognition and translation models.
@@ -257,6 +259,7 @@
 - [VISTEC-depa AI Research Institute of Thailand](https://labs.renaissancelabs.eu/labs/vistec-depa-ai-research-institute-of-thailand/): VISTEC-depa AIRI is a Thai institute publishing Thai NLP datasets and models such as WangchanBERTa and WangchanLION.
 - [Visual Geometry Group](https://labs.renaissancelabs.eu/labs/visual-geometry-group/): Oxford's Visual Geometry Group, source of VGG networks and open vision datasets and tools.
 - [VITA](https://labs.renaissancelabs.eu/labs/vita/): EPFL's lab on socially aware AI for transportation, with open pose and trajectory code.
+- [vLLM](https://labs.renaissancelabs.eu/labs/vllm/): Open-source community developing an inference and serving engine for language models, originating in UC Berkeley's Sky Computing Lab.
 - [VoiceLab.AI](https://labs.renaissancelabs.eu/labs/voicelab-ai/): Gdańsk speech and conversational AI company publishing open Polish NLP and Trurl LLM models (119k+ HF downloads).
 - [Voxel51](https://labs.renaissancelabs.eu/labs/voxel51/): Voxel51 builds the open-source FiftyOne toolkit for curating datasets and evaluating computer vision models.
 - [YTU COSMOS AI Research Group](https://labs.renaissancelabs.eu/labs/ytu-cosmos-ai-research-group/): Yildiz Technical University's COSMOS group, publishing open Turkish language models.
