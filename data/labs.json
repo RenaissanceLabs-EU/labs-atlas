@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-30",
- "count": 260,
+ "count": 263,
  "labs": [
   {
    "orig_id": "aalto-speech",
@@ -600,7 +600,7 @@
    "confidence": "high",
    "region": "North America",
    "id": "agentica",
-   "mlat": 37.78206,
+   "mlat": 37.76567,
    "mlon": -122.273,
    "logo": true,
    "lic": {
@@ -3530,7 +3530,7 @@
    "confidence": "medium",
    "region": "North America",
    "id": "answer-ai",
-   "mlat": 37.55949,
+   "mlat": 37.55581,
    "mlon": -122.4194,
    "logo": true,
    "lic": {
@@ -4292,8 +4292,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "arc-prize-foundation",
-   "mlat": 37.56453,
-   "mlon": -122.36082,
+   "mlat": 37.5606,
+   "mlon": -122.36177,
    "logo": true,
    "lic": {
     "weights": {
@@ -4529,8 +4529,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "arcee-ai",
-   "mlat": 37.5794,
-   "mlon": -122.30497,
+   "mlat": 37.57475,
+   "mlon": -122.30666,
    "logo": true,
    "lic": {
     "weights": {
@@ -7641,8 +7641,8 @@
    "confidence": "medium",
    "region": "North America",
    "id": "browser-use",
-   "mlat": 37.60342,
-   "mlon": -122.25448,
+   "mlat": 37.59765,
+   "mlon": -122.25648,
    "logo": true,
    "lic": {
     "weights": {
@@ -8754,8 +8754,8 @@
    "confidence": "medium",
    "region": "North America",
    "id": "canopy-labs",
-   "mlat": 37.63545,
-   "mlon": -122.2117,
+   "mlat": 37.6283,
+   "mlon": -122.21342,
    "logo": true,
    "lic": {
     "weights": {
@@ -9259,8 +9259,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "cartesia",
-   "mlat": 37.674,
-   "mlon": -122.17862,
+   "mlat": 37.66536,
+   "mlon": -122.17936,
    "logo": true,
    "lic": {
     "weights": {
@@ -9634,8 +9634,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "center-for-ai-safety",
-   "mlat": 37.71727,
-   "mlon": -122.15681,
+   "mlat": 37.7072,
+   "mlon": -122.15579,
    "logo": true,
    "lic": {
     "weights": {
@@ -10134,8 +10134,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "chai-discovery",
-   "mlat": 37.76324,
-   "mlon": -122.14728,
+   "mlat": 37.752,
+   "mlon": -122.14374,
    "logo": true,
    "lic": {
     "weights": {
@@ -13833,8 +13833,8 @@
    "confidence": "medium",
    "region": "North America",
    "id": "deep-cogito",
-   "mlat": 37.80975,
-   "mlon": -122.15047,
+   "mlat": 37.7978,
+   "mlon": -122.14374,
    "logo": true,
    "lic": {
     "weights": {
@@ -16898,8 +16898,8 @@
    "confidence": "medium",
    "region": "North America",
    "id": "epoch-ai",
-   "mlat": 37.85463,
-   "mlon": -122.16623,
+   "mlat": 37.8426,
+   "mlon": -122.15579,
    "logo": true,
    "lic": {
     "code": {
@@ -17079,8 +17079,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "essential-ai",
-   "mlat": 37.89578,
-   "mlon": -122.19384,
+   "mlat": 37.88444,
+   "mlon": -122.17936,
    "logo": true,
    "lic": {
     "weights": {
@@ -18150,8 +18150,8 @@
    "confidence": "medium",
    "region": "North America",
    "id": "far-ai",
-   "mlat": 37.84386,
-   "mlon": -122.16524,
+   "mlat": 37.80552,
+   "mlon": -122.16818,
    "logo": true,
    "lic": {
     "code": {
@@ -18330,8 +18330,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "fast-ai",
-   "mlat": 37.93128,
-   "mlon": -122.23199,
+   "mlat": 37.9215,
+   "mlon": -122.21342,
    "logo": true,
    "lic": {
     "code": {
@@ -19169,8 +19169,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "futurehouse",
-   "mlat": 37.95947,
-   "mlon": -122.2789,
+   "mlat": 37.95215,
+   "mlon": -122.25648,
    "logo": true,
    "lic": {
     "weights": {
@@ -19535,8 +19535,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "genmo",
-   "mlat": 37.97903,
-   "mlon": -122.33238,
+   "mlat": 37.97505,
+   "mlon": -122.30666,
    "logo": true,
    "lic": {
     "weights": {
@@ -20346,8 +20346,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "goodfire",
-   "mlat": 37.98904,
-   "mlon": -122.38994,
+   "mlat": 37.9892,
+   "mlon": -122.36177,
    "logo": true,
    "lic": {
     "weights": {
@@ -20573,8 +20573,8 @@
    "confidence": "medium",
    "region": "North America",
    "id": "gorilla",
-   "mlat": 37.94386,
-   "mlon": -122.2064,
+   "mlat": 37.89505,
+   "mlon": -122.1423,
    "logo": true,
    "lic": {
     "weights": {
@@ -29449,8 +29449,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "letta",
-   "mlat": 37.98904,
-   "mlon": -122.44886,
+   "mlat": 37.99399,
+   "mlon": -122.4194,
    "logo": true,
    "lic": {
     "code": {
@@ -31601,8 +31601,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "lmarena",
-   "mlat": 37.97903,
-   "mlon": -122.50642,
+   "mlat": 37.9892,
+   "mlon": -122.47703,
    "logo": true,
    "lic": {
     "weights": {
@@ -33830,8 +33830,8 @@
    "confidence": "medium",
    "region": "North America",
    "id": "metr",
-   "mlat": 37.94386,
-   "mlon": -122.3396,
+   "mlat": 37.96685,
+   "mlon": -122.21483,
    "logo": true,
    "lic": {
     "code": {
@@ -35774,8 +35774,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "mlcommons",
-   "mlat": 37.95947,
-   "mlon": -122.5599,
+   "mlat": 37.97505,
+   "mlon": -122.53214,
    "logo": true,
    "lic": {
     "code": {
@@ -36180,8 +36180,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "moondream",
-   "mlat": 37.93128,
-   "mlon": -122.60681,
+   "mlat": 37.95215,
+   "mlon": -122.58232,
    "logo": true,
    "lic": {
     "weights": {
@@ -36909,8 +36909,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "mozilla-ai",
-   "mlat": 37.89578,
-   "mlon": -122.64496,
+   "mlat": 37.9215,
+   "mlon": -122.62538,
    "logo": true,
    "lic": {
     "weights": {
@@ -38305,8 +38305,8 @@
    "confidence": "medium",
    "region": "North America",
    "id": "neuronpedia",
-   "mlat": 37.85463,
-   "mlon": -122.67257,
+   "mlat": 37.88444,
+   "mlon": -122.65944,
    "logo": true,
    "lic": {
     "weights": {
@@ -39716,8 +39716,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "novasky",
-   "mlat": 37.84386,
-   "mlon": -122.38076,
+   "mlat": 37.96685,
+   "mlon": -122.33117,
    "logo": true,
    "lic": {
     "weights": {
@@ -44447,8 +44447,8 @@
    "confidence": "medium",
    "region": "North America",
    "id": "physical-intelligence",
-   "mlat": 37.80975,
-   "mlon": -122.68833,
+   "mlat": 37.8426,
+   "mlon": -122.68301,
    "logo": true,
    "lic": {
     "weights": {
@@ -45305,8 +45305,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "pluralis-research",
-   "mlat": 37.76324,
-   "mlon": -122.69152,
+   "mlat": 37.7978,
+   "mlon": -122.69506,
    "logo": true,
    "lic": {
     "code": {
@@ -46345,8 +46345,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "prime-intellect",
-   "mlat": 37.71727,
-   "mlon": -122.68199,
+   "mlat": 37.752,
+   "mlon": -122.69506,
    "logo": true,
    "lic": {
     "weights": {
@@ -50997,8 +50997,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "sesame",
-   "mlat": 37.674,
-   "mlon": -122.66018,
+   "mlat": 37.7072,
+   "mlon": -122.68301,
    "logo": true,
    "lic": {
     "weights": {
@@ -51055,6 +51055,70 @@
      "pushed": "2026-11-23T23:40:52Z"
     }
    }
+  },
+  {
+   "orig_id": "sglang",
+   "name": "SGLang",
+   "alias": null,
+   "full_name": "SGLang",
+   "type": "collective",
+   "founded": null,
+   "country": "United States",
+   "city": "Berkeley",
+   "lat": 37.8715,
+   "lon": -122.273,
+   "website": "https://sglang.ai",
+   "huggingface": null,
+   "github": "https://github.com/sgl-project",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Open-source community building a serving framework for language and multimodal models, with research roots at UC Berkeley and Stanford.",
+   "tagline": null,
+   "about": [
+    "SGLang is a distributed open-source project, not a subsidiary of a model vendor. The Berkeley map pin reflects a documented research origin; it is not a headquarters claim."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [],
+   "focus": [
+    "inference",
+    "multimodal",
+    "model serving"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "SGLang",
+     "url": "https://github.com/sgl-project/sglang",
+     "note": "Serving framework with RadixAttention for reuse of cached prefixes across generation calls."
+    }
+   ],
+   "openness": "The SGLang framework is Apache-2.0. Model weights used with the framework have their own licences.",
+   "key_people": [],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://github.com/sgl-project/sglang",
+    "https://github.com/sgl-project/sglang/blob/main/LICENSE",
+    "https://sky.cs.berkeley.edu/project/sglang/"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "North America",
+   "id": "sglang",
+   "mlat": 37.89505,
+   "mlon": -122.4037,
+   "logo": false,
+   "lic": null,
+   "fresh": null
   },
   {
    "orig_id": "shanghai-ai-lab",
@@ -54837,6 +54901,69 @@
    }
   },
   {
+   "orig_id": "tabbyml",
+   "name": "TabbyML",
+   "alias": null,
+   "full_name": "TabbyML",
+   "type": "startup",
+   "founded": null,
+   "country": "United States",
+   "city": "San Francisco",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "website": "https://www.tabbyml.com",
+   "huggingface": null,
+   "github": "https://github.com/TabbyML",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Independent company behind Tabby, a self-hosted AI coding assistant with public source code and editor integrations.",
+   "tagline": null,
+   "about": [],
+   "mission": null,
+   "notice": null,
+   "known_for": [],
+   "focus": [
+    "coding assistants",
+    "developer tools",
+    "self-hosted AI"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "Tabby",
+     "url": "https://github.com/TabbyML/tabby",
+     "note": "Self-hosted coding assistant and editor integrations, with an OpenAPI interface."
+    }
+   ],
+   "openness": "Tabby code is Apache-2.0. This entry covers the open-source assistant; licences for underlying models and commercial services are separate.",
+   "key_people": [],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://github.com/TabbyML/tabby",
+    "https://github.com/TabbyML/tabby/blob/main/LICENSE",
+    "https://www.tabbyml.com/terms",
+    "https://www.linkedin.com/company/tabbyml"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "North America",
+   "id": "tabbyml",
+   "mlat": 37.66536,
+   "mlon": -122.65944,
+   "logo": false,
+   "lic": null,
+   "fresh": null
+  },
+  {
    "orig_id": "taide",
    "name": "TAIDE",
    "alias": null,
@@ -57015,8 +57142,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "together-ai",
-   "mlat": 37.63545,
-   "mlon": -122.6271,
+   "mlat": 37.6283,
+   "mlon": -122.62538,
    "logo": true,
    "lic": {
     "weights": {
@@ -57287,8 +57414,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "transluce",
-   "mlat": 37.60342,
-   "mlon": -122.58432,
+   "mlat": 37.59765,
+   "mlon": -122.58232,
    "logo": true,
    "lic": {
     "weights": {
@@ -59292,8 +59419,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "unsloth",
-   "mlat": 37.5794,
-   "mlon": -122.53383,
+   "mlat": 37.57475,
+   "mlon": -122.53214,
    "logo": true,
    "lic": {
     "weights": {
@@ -60452,6 +60579,70 @@
    }
   },
   {
+   "orig_id": "vllm",
+   "name": "vLLM",
+   "alias": null,
+   "full_name": "vLLM",
+   "type": "collective",
+   "founded": null,
+   "country": "United States",
+   "city": "Berkeley",
+   "lat": 37.8715,
+   "lon": -122.273,
+   "website": "https://vllm.ai",
+   "huggingface": null,
+   "github": "https://github.com/vllm-project",
+   "x": null,
+   "discord": null,
+   "linkedin": null,
+   "contact_email": null,
+   "summary": "Open-source community developing an inference and serving engine for language models, originating in UC Berkeley's Sky Computing Lab.",
+   "tagline": null,
+   "about": [
+    "The project is maintained by a distributed open-source community. The Berkeley map pin reflects its research origin, rather than a headquarters for all contributors."
+   ],
+   "mission": null,
+   "notice": null,
+   "known_for": [],
+   "focus": [
+    "inference",
+    "model serving",
+    "AI infrastructure"
+   ],
+   "contributions": [],
+   "github_highlights": [],
+   "hf_highlights": [],
+   "papers": [],
+   "notable_releases": [
+    {
+     "name": "vLLM",
+     "url": "https://github.com/vllm-project/vllm",
+     "note": "Language-model inference and serving engine with PagedAttention and continuous batching."
+    }
+   ],
+   "openness": "The vLLM inference engine is Apache-2.0. Licences for models served through it remain separate.",
+   "key_people": [],
+   "discord_note": null,
+   "contact_note": null,
+   "sources": [
+    "https://docs.vllm.ai/en/latest/",
+    "https://github.com/vllm-project/vllm",
+    "https://github.com/vllm-project/vllm/blob/main/LICENSE"
+   ],
+   "related_labs": [],
+   "featured": false,
+   "showcase_title": null,
+   "showcase": [],
+   "confidence": "high",
+   "region": "North America",
+   "id": "vllm",
+   "mlat": 37.80552,
+   "mlon": -122.37782,
+   "logo": false,
+   "lic": null,
+   "fresh": null
+  },
+  {
    "orig_id": "voicelab-ai",
    "name": "VoiceLab.AI",
    "alias": null,
@@ -61428,8 +61619,8 @@
    "confidence": "high",
    "region": "North America",
    "id": "zyphra",
-   "mlat": 37.56453,
-   "mlon": -122.47798,
+   "mlat": 37.5606,
+   "mlon": -122.47703,
    "logo": true,
    "lic": {
     "weights": {
