@@ -18,6 +18,13 @@
  },
  "affiliations": [
   {
+   "lab": "naiss",
+   "org": "NAISS",
+   "role": "Director of AI Foundation Models",
+   "current": true,
+   "since": 2026
+  },
+  {
    "lab": "renaissance-labs",
    "org": "Renaissance Labs",
    "role": "Founder",
@@ -41,14 +48,16 @@
  ],
  "independent": false,
  "fame_basis": null,
- "bio": "Birger Moëll is the founder of Renaissance Labs, a PhD in Artificial Intelligence from KTH Royal Institute of Technology, and a licensed clinical psychologist. His career bridges sovereign open-source AI, clinical psychology, speech diagnostics, and interactive education: he is a Senior Research Scientist at AI Sweden working on OpenEuroLLM, co-founder of Eir Space, and has taught Computational Linguistics as a Senior Lecturer at Uppsala University. Across GitHub (235+ repositories) and Hugging Face (110 models, 44 datasets), he has released Swedish and Nordic language models, deterministic RL environments, medical AI benchmarks, and six public learning platforms at Renaissance Labs in Sälja, Sweden.",
+ "bio": "Birger Moëll is the Director of AI Foundation Models at NAISS (National Academic Infrastructure for Supercomputing in Sweden), founder of Renaissance Labs, a PhD in Artificial Intelligence from KTH Royal Institute of Technology, and a licensed clinical psychologist. At NAISS he leads open Swedish foundation-model research on Berzelius and LUMI under the naiss-se organization—spanning the Hemma Swedish post-trained LLMs (Qwen4-35B-A3B, Gemma-4-12B, Inkling-2-Mini, Prelude-9B), the Saga Swedish and Nordic embedding models, the Ting calibrated 3-tier Swedish decision cascade, and the Tillsammans Swedish speech-recognition suite. Previously a Senior Research Scientist at AI Sweden working on OpenEuroLLM and Senior Lecturer in Computational Linguistics at Uppsala University, he is also co-founder of Eir Space and has released 110+ open models, 44+ datasets, deterministic RL environments, medical AI benchmarks, and six public learning platforms at Renaissance Labs in Sälja, Sweden.",
  "known_for": [
+  "Director of AI Foundation Models at NAISS — leading open Swedish foundation models under naiss-se (Hemma LLMs, Saga embeddings, Ting decision cascade, and Tillsammans Swedish ASR) on Berzelius and LUMI",
   "Founder of Renaissance Labs (Sälja, Sweden) — six public platforms (Labs, Learn, Mathematics, Code, Practice, Self), RL environment datasets, and code-drawn animated films",
   "PhD in AI from KTH (2025) on evaluating speech and language AI in the medical domain, plus the Swedish Medical LLM Benchmark (SMLB)",
-  "110 open models and 44 datasets on Hugging Face — from OpenEuroLLM, Ting-9B, and Sven-0.6B to Swedish Personas and MedQA reasoning traces",
+  "110+ open models and 44+ datasets on Hugging Face — from Hemma, Saga, Ting, Tillsammans, and OpenEuroLLM to Swedish Personas and MedQA reasoning traces",
   "Licensed clinical psychologist (Socialstyrelsen) and co-founder of Eir Space, building privacy-first health AI and online CBT platforms"
  ],
  "journey": [
+  {"year": "2026", "track": "ai", "title": "Director of AI Foundation Models", "org": "NAISS", "note": "Leading open Swedish foundation-model training, verifiable RL post-training, embeddings, calibrated decision cascades, and speech recognition under naiss-se (Hemma, Saga, Ting, Tillsammans) on Berzelius (H200) and LUMI."},
   {"year": "2026", "track": "ai", "title": "Founder, Renaissance Labs", "org": "Sälja, Sweden", "note": "Independent European AI lab building sovereign open models, verifiable RL environments (Practice, Lean Arena), Hugging Face Hub metadatasets, six interactive web platforms, and animated films."},
   {"year": "2026", "track": "ai", "title": "Senior Research Scientist", "org": "AI Sweden · OpenEuroLLM", "note": "Training sovereign open European large language models in the OpenEuroLLM initiative."},
   {"year": "2026", "track": "ai", "title": "Senior Lecturer in Computational Linguistics", "org": "Uppsala University", "note": "Taught Information Retrieval (5LN712) and Language Technology R&D; supervised MSc theses on LLMs, hallucinations, and medical/mathematical reasoning."},
@@ -83,6 +92,7 @@
   {"id": "wRlQHi8fDAE", "title": "Where the silicon ends", "duration": "18:18", "note": "GPUs, memory bandwidth, interconnects, and the physical limits of AI compute."}
  ],
  "bio_sources": [
+  "https://huggingface.co/naiss-se",
   "https://renaissancelabs.eu/",
   "https://birgermoell.com/cv%20birger%20moell%202026-03-16.pdf",
   "https://github.com/BirgerMoell",

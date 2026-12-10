@@ -15,35 +15,54 @@
   "discord": null,
   "linkedin": null,
   "contact_email": null,
-  "summary": "National Academic Infrastructure for Supercomputing in Sweden (NAISS), hosted at Linköping University, providing Sweden's national HPC and GPU compute for open AI research—including Alvis, Berzelius, and the Mimer Sweden AI Factory—alongside open training materials and Hugging Face resources.",
-  "tagline": "Sweden's national academic supercomputing and AI infrastructure (Alvis, Berzelius, Mimer Sweden AI Factory), hosted at Linköping University.",
+  "summary": "National Academic Infrastructure for Supercomputing in Sweden (NAISS), hosted at Linköping University, providing Sweden's national HPC and GPU compute (Alvis, Berzelius, Arrhenius, Mimer Sweden AI Factory) and releasing open Swedish foundation models (Hemma, Saga, Ting, Tillsammans), datasets, and HPC agent skills under naiss-se.",
+  "tagline": "Sweden's national academic supercomputing and AI infrastructure (Alvis, Berzelius, Mimer Sweden AI Factory) and open Swedish foundation models (Hemma, Saga, Ting, Tillsammans).",
   "about": [
    "The National Academic Infrastructure for Supercomputing in Sweden (NAISS), established in 2023 and hosted by Linköping University, coordinates Sweden's national high-performance computing, storage, and AI compute infrastructure for academic and public-interest research.",
-   "NAISS operates and allocates national GPU and HPC clusters—including Alvis (at Chalmers), Berzelius (at NSC Linköping), Arrhenius, and the Mimer Sweden AI Factory (operated jointly with RISE)—powering open Swedish and European AI research. It publishes open HPC and AI training curricula on GitHub (NAISS-Training) and maintains an organization on Hugging Face (naiss-se)."
+   "NAISS operates and allocates national GPU and HPC clusters—including Alvis (at Chalmers), Berzelius (at NSC Linköping, funded by the Knut and Alice Wallenberg Foundation), Arrhenius, and the Mimer Sweden AI Factory (operated jointly with RISE)—powering open Swedish and European AI research.",
+   "Under its open Hugging Face organization (naiss-se), NAISS also develops and releases open Swedish foundation models, benchmarks, and verifiable RL datasets—including the Hemma Swedish post-trained LLMs, the Saga Swedish and Nordic embedding models, the Ting calibrated 3-tier decision cascade, and the Tillsammans Swedish speech-recognition suite—alongside open HPC training materials (NAISS-Training) and cluster skills."
   ],
   "known_for": [
    "National GPU and HPC compute infrastructure powering Swedish open AI research (Alvis, Berzelius, Arrhenius)",
+   "Open Swedish foundation-model stack under naiss-se: Hemma LLMs (Qwen4-35B-A3B, Gemma-4-12B, Inkling-2-Mini, Prelude-9B), Saga embeddings, Ting decision cascade, and Tillsammans Swedish ASR",
    "Mimer (Sweden AI Factory), operated jointly with RISE for European/Swedish AI compute and expertise",
-   "Open HPC, Slurm, and AI training repositories and curricula (NAISS-Training, training.naiss.se)",
-   "National supercomputing coordination hosted at Linköping University"
+   "Open HPC, Slurm, and AI training repositories, verifiable Swedish RL datasets (svenska-rl, sv-open-data-rl), and NAISS Cluster Skills"
   ],
   "focus": [
    "compute infrastructure",
    "HPC",
    "AI infrastructure",
+   "foundation models",
    "Swedish",
+   "embeddings",
+   "speech",
    "education"
   ],
   "notable_releases": [
    {
-    "name": "NAISS Hugging Face Organization",
+    "name": "Hemma Swedish LLMs (Qwen4-35B-A3B, Gemma-4-12B, Inkling-2-Mini, Prelude-9B)",
     "url": "https://huggingface.co/naiss-se",
-    "note": "Official NAISS organization on Hugging Face."
+    "note": "Direct verifiable-RL post-trained Swedish language models with interactive arena and open training-data transparency."
    },
    {
-    "name": "NAISS-Training",
+    "name": "Saga Embeddings (sv-embed-saga-v2 & nordic-embed-saga-v1)",
+    "url": "https://huggingface.co/naiss-se/sv-embed-saga-v2",
+    "note": "Compact ~400M Swedish and Nordic dense retrieval encoders trained with prompt-dropout Matryoshka objectives."
+   },
+   {
+    "name": "Ting Decision Cascade (ting-cascade-v1)",
+    "url": "https://huggingface.co/naiss-se/ting-cascade-v1",
+    "note": "Calibrated 3-tier Swedish administrative decision cascade and SwedishDecisionBench v1."
+   },
+   {
+    "name": "Tillsammans Swedish ASR",
+    "url": "https://huggingface.co/naiss-se/tillsammans",
+    "note": "Open Swedish speech-recognition cascade and distilled Snabbast 16L/8L models."
+   },
+   {
+    "name": "NAISS-Training & NAISS Cluster Skills",
     "url": "https://github.com/NAISS-Training",
-    "note": "Open-source HPC, GPU, and AI training materials and workshop repositories."
+    "note": "Open-source HPC, GPU, and AI training materials and agent skills for NAISS clusters."
    },
    {
     "name": "Mimer (Sweden AI Factory)",
@@ -51,7 +70,7 @@
     "note": "EuroHPC-linked Swedish AI Factory operated by NAISS and RISE."
    }
   ],
-  "openness": "Provides public academic supercomputing access for open research in Sweden, publishes open HPC/AI training materials on GitHub (NAISS-Training) and training.naiss.se, and maintains an organization on Hugging Face (naiss-se).",
+  "openness": "Provides public academic supercomputing access for open research in Sweden, releases open-weight Swedish foundation models, verifiable RL datasets, and benchmarks on Hugging Face (naiss-se), and publishes open HPC/AI training materials on GitHub (NAISS-Training).",
   "key_people": [
    {
     "name": "Erik Lindahl",
@@ -60,11 +79,16 @@
    {
     "name": "Björn Alling",
     "role": "Deputy Director, NAISS & NSC"
+   },
+   {
+    "name": "Birger Moëll",
+    "role": "Director of AI Foundation Models, NAISS"
    }
   ],
   "people_public": [
    "Erik Lindahl",
-   "Björn Alling"
+   "Björn Alling",
+   "Birger Moëll"
   ],
   "sources": [
    "https://www.naiss.se/",
