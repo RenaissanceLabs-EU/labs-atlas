@@ -1,0 +1,44 @@
+{
+ "id": "mathias-creutz",
+ "name": "Mathias Creutz",
+ "display": "Mathias Creutz",
+ "kind": "person",
+ "handles": {
+  "github": "mathiascreutz",
+  "huggingface": null,
+  "x": null,
+  "openalex": "A5061159001",
+  "orcid": "0000-0003-1862-4172",
+  "scholar": null,
+  "website": "https://researchportal.helsinki.fi/en/persons/mathias-creutz/",
+  "linkedin": null
+ },
+ "affiliations": [
+  {
+   "lab": "helsinki-nlp",
+   "org": "Helsinki-NLP",
+   "role": "Senior University Lecturer in Language Technology",
+   "current": true,
+   "since": null
+  }
+ ],
+ "independent": false,
+ "fame_basis": null,
+ "bio": "Mathias Creutz is a Senior University Lecturer and Docent in Language Technology at the University of Helsinki and a senior faculty member of the Helsinki-NLP research group. He co-created Morfessor, a widely used family of methods and open-source tools for unsupervised morpheme segmentation in morphologically rich languages, and conducted foundational research on morph-based speech recognition and language modeling at Helsinki University of Technology (now Aalto University). At Helsinki-NLP, his recent work covers controlled and modular paraphrase generation, morphological generalization in neural machine translation and large language models, and grammatical error correction for Finnish learner texts.",
+ "known_for": [
+  "Co-creator of Morfessor for unsupervised morpheme segmentation in morphologically rich languages",
+  "Senior University Lecturer and Docent in Language Technology at Helsinki-NLP, University of Helsinki",
+  "Morph-based language modeling and speech recognition for Finnish and other highly inflecting languages",
+  "Controlled paraphrase generation, morphological generalization in LLMs and NMT, and Finnish learner-text correction"
+ ],
+ "bio_sources": [
+  "https://researchportal.helsinki.fi/en/persons/mathias-creutz/",
+  "https://blogs.helsinki.fi/language-technology/people/",
+  "https://aclanthology.org/people/m/mathias-creutz/",
+  "https://github.com/mathiascreutz",
+  "https://huggingface.co/mathiascreutz"
+ ],
+ "confidence": "high",
+ "auto": false,
+ "enriched": true
+}
