@@ -1,0 +1,304 @@
+[
+ {
+  "id": "klang",
+  "name": "Klang",
+  "type": "startup",
+  "founded": 2022,
+  "country": "Sweden",
+  "city": "Helsingborg",
+  "lat": 56.0465,
+  "lon": 12.6945,
+  "website": "https://klang.ai/",
+  "huggingface": "https://huggingface.co/KlangAI",
+  "github": "https://github.com/klang-ai",
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": "support@klang.ai",
+  "summary": "Swedish speech AI lab and transcription company (Klang AI AB), based in Helsingborg and Stockholm, releasing the CC BY 4.0 Pianissimo family of fast Nordic speech-recognition models (Swedish, Danish, Norwegian), the Klang Dialects speech benchmark, and MIT-licensed local transcription tools.",
+  "tagline": "Swedish speech AI company releasing the CC BY 4.0 Pianissimo Nordic speech-recognition models, the Klang Dialects benchmark, and local transcription tools.",
+  "about": [
+   "Klang (Klang AI AB) is an independent Swedish speech AI lab and conversation-intelligence company registered in Helsingborg with teams across Helsingborg and Stockholm. Alongside its EU-hosted transcription and meeting-notes platform, the company trains its own speech-recognition models for Nordic languages and dialects.",
+   "On Hugging Face (KlangAI), Klang releases the Pianissimo family of 600-million-parameter automatic speech recognition models for Swedish (pianissimo-sv), Danish (pianissimo-da), and Norwegian Bokmål and Nynorsk (pianissimo-no), fine-tuned from NVIDIA Parakeet TDT 0.6B v3 under CC BY 4.0, together with quantized GGUF, ONNX, Apple MLX, and CoreML weights for local inference on laptops, browsers, and phones.",
+   "Through Klang Research, the team also publishes technical reports and Klang Dialects, an open CC BY 4.0 Swedish speech-recognition benchmark built from 1,804 recordings across 656 speakers to evaluate regional dialect performance, plus MIT and Apache-2.0 client and offline browser tools on GitHub (klang-ai)."
+  ],
+  "mission": "Train fast, accurate speech models that understand how people actually speak across languages and regional dialects, with open weights that can run locally on user-controlled hardware as well as in EU-hosted infrastructure.",
+  "known_for": [
+   "Pianissimo open-weight 600M ASR models for Swedish, Danish, and Norwegian (Bokmål & Nynorsk) under CC BY 4.0",
+   "Quantized GGUF, ONNX, Apple MLX, and CoreML speech checkpoints (23 public model repositories on Hugging Face)",
+   "Klang Dialects — open CC BY 4.0 benchmark for regional Swedish dialect speech recognition (1,804 recordings, 656 speakers)",
+   "MIT-licensed local transcription CLI and offline Chrome browser transcription extension"
+  ],
+  "focus": [
+   "speech",
+   "ASR",
+   "Nordic languages",
+   "Swedish",
+   "datasets",
+   "local inference"
+  ],
+  "contributions": [
+   {
+    "title": "Klang AI AB founded",
+    "note": "Registered in Helsingborg, Sweden, building EU-hosted transcription and conversational intelligence.",
+    "year": "2022"
+   },
+   {
+    "title": "Klang Dialects benchmark",
+    "note": "Released a CC BY 4.0 Swedish dialect speech-recognition benchmark (5.15 hours, 1,804 clean recordings across 656 speakers) collected via Knäck Klang.",
+    "year": "2026"
+   },
+   {
+    "title": "Pianissimo for Swedish, Danish, and Norwegian",
+    "note": "Published CC BY 4.0 600M Parakeet-TDT fine-tunes for Swedish (4.46% WER on Common Voice sv), Danish, and Norwegian Bokmål/Nynorsk (13.8% mean WER across 15 Norwegian eval sets), with GGUF, ONNX, MLX, and CoreML exports.",
+    "year": "2026"
+   }
+  ],
+  "github_highlights": [
+   {
+    "name": "pianissimo-cli",
+    "url": "https://github.com/klang-ai/pianissimo-cli",
+    "note": "MIT-licensed command-line tool for running Pianissimo speech transcription locally."
+   },
+   {
+    "name": "pianissimo-chrome",
+    "url": "https://github.com/klang-ai/pianissimo-chrome",
+    "note": "MIT-licensed Chrome extension for offline in-browser transcription with Pianissimo."
+   },
+   {
+    "name": "agent-vm",
+    "url": "https://github.com/klang-ai/agent-vm",
+    "note": "Apache-2.0 host-side CLI for driving Windows VMs with checkpoints, UI automation, and virtual microphone input."
+   },
+   {
+    "name": "klang-sdk-ts",
+    "url": "https://github.com/klang-ai/klang-sdk-ts",
+    "note": "MIT-licensed TypeScript SDK for the Klang speech and conversation API."
+   }
+  ],
+  "hf_highlights": [
+   {
+    "name": "KlangAI/pianissimo-sv",
+    "url": "https://huggingface.co/KlangAI/pianissimo-sv",
+    "kind": "model",
+    "note": "600M Swedish ASR fine-tune of Parakeet TDT 0.6B v3 under CC BY 4.0 (4.46% WER on Common Voice Swedish)."
+   },
+   {
+    "name": "KlangAI/pianissimo-no",
+    "url": "https://huggingface.co/KlangAI/pianissimo-no",
+    "kind": "model",
+    "note": "600M Norwegian Bokmål & Nynorsk ASR model under CC BY 4.0 (13.8% mean WER across 15 Norwegian evaluation sets)."
+   },
+   {
+    "name": "KlangAI/pianissimo-da",
+    "url": "https://huggingface.co/KlangAI/pianissimo-da",
+    "kind": "model",
+    "note": "600M Danish ASR model under CC BY 4.0, accompanied by GGUF, ONNX, MLX, and CoreML variants."
+   },
+   {
+    "name": "KlangAI/klang-dialects",
+    "url": "https://huggingface.co/datasets/KlangAI/klang-dialects",
+    "kind": "dataset",
+    "note": "Open Swedish dialect speech benchmark under CC BY 4.0 (1,804 clean test recordings across 656 speakers)."
+   }
+  ],
+  "papers": [
+   {
+    "title": "Klang Pianissimo for Norwegian",
+    "url": "https://research.klang.ai/papers/klang-pianissimo-no/",
+    "year": "2026"
+   }
+  ],
+  "notable_releases": [
+   {
+    "name": "Pianissimo (SV, DA, NO)",
+    "url": "https://huggingface.co/KlangAI",
+    "note": "CC BY 4.0 600M Nordic speech-recognition models with GGUF, ONNX, MLX, and CoreML exports."
+   },
+   {
+    "name": "Klang Dialects",
+    "url": "https://huggingface.co/datasets/KlangAI/klang-dialects",
+    "note": "CC BY 4.0 Swedish regional dialect ASR benchmark (1,804 recordings, 656 speakers)."
+   },
+   {
+    "name": "Pianissimo CLI & Chrome",
+    "url": "https://github.com/klang-ai/pianissimo-chrome",
+    "note": "MIT-licensed local CLI and offline in-browser transcription tools."
+   }
+  ],
+  "openness": "All 23 Pianissimo model repositories and the Klang Dialects benchmark on Hugging Face (KlangAI) carry CC BY 4.0 licences, and public tooling on GitHub (klang-ai) is MIT or Apache-2.0. The hosted Klang meeting platform and Pianissimo Pro API are commercial products.",
+  "key_people": [
+   {
+    "name": "Niklas Silfverström",
+    "role": "Co-founder & CEO"
+   },
+   {
+    "name": "Mattias Fält",
+    "role": "Co-founder & Head of AI"
+   },
+   {
+    "name": "Andreas Argelius",
+    "role": "Co-founder & CTO"
+   },
+   {
+    "name": "Viktor Silfverström",
+    "role": "Co-founder & CPO"
+   },
+   {
+    "name": "Jacob Andersson",
+    "role": "Co-founder"
+   }
+  ],
+  "contact_note": "Support email and website contact form are listed on klang.ai; open-model code and issues live on GitHub (klang-ai).",
+  "sources": [
+   "https://klang.ai/",
+   "https://klang.ai/about/",
+   "https://research.klang.ai",
+   "https://huggingface.co/KlangAI",
+   "https://github.com/klang-ai"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "berget-ai",
+  "name": "Berget AI",
+  "type": "startup",
+  "founded": 2024,
+  "country": "Sweden",
+  "city": "Stockholm",
+  "lat": 59.3293,
+  "lon": 18.0686,
+  "website": "https://berget.ai/en",
+  "huggingface": "https://huggingface.co/bergetai",
+  "github": "https://github.com/berget-ai",
+  "x": null,
+  "discord": null,
+  "linkedin": null,
+  "contact_email": null,
+  "summary": "Swedish sovereign AI infrastructure company in Stockholm running zero-data-retention inference for open-weight models on its own hardware in Sweden, while releasing Apache-2.0 Swedish text-to-speech and command-gating decision models on Hugging Face (bergetai) and the CC0 berget-eval Swedish benchmark on GitHub.",
+  "tagline": "Swedish sovereign AI infrastructure company serving open models in Sweden and releasing Apache-2.0 Swedish TTS, agent guardrails, and the CC0 berget-eval suite.",
+  "about": [
+   "Founded in Stockholm in 2024 by Christian Landgren and Andreas Lundmark, Berget AI (Berget AI AB) builds European sovereign AI infrastructure—operating its own GPU hardware in Swedish data centres powered by fossil-free energy, under EU jurisdiction and with zero data retention.",
+   "Beyond serving open-weight language, multimodal, speech, and embedding models via OpenAI-compatible serverless and dedicated endpoints, Berget AI trains and releases Apache-2.0 models on Hugging Face (bergetai). These include Ingmar and Sten-LoRA (VoxCPM2 fine-tunes for natural Swedish prosody and speech synthesis) and bev-1, a compact System One joint-schema decision model trained on 221,759 judged operations decisions for gating agent commands.",
+   "On GitHub (berget-ai), the team publishes berget-eval—a CC0-1.0 evaluation framework and dataset measuring Swedish language competence, values alignment, censorship asymmetry, and context-dependent code security—alongside MIT and AGPL-3.0 agent guardrails (guardrails-md), coding-agent providers (pi-provider), and real-time captioning tools (tolk)."
+  ],
+  "mission": "Enable European private and public-sector organisations to build with open-source AI on Swedish hardware under EU law without surrendering control of their data, while contributing open models, evaluations, and developer tooling back to the community.",
+  "known_for": [
+   "Sovereign zero-data-retention inference and managed Kubernetes AI clusters on Berget-owned hardware in Sweden",
+   "Ingmar and Sten-LoRA — Apache-2.0 VoxCPM2 Swedish text-to-speech weights and LoRA adapters on Hugging Face",
+   "bev-1 — Apache-2.0 System One joint-schema decision model for gating destructive or credential-exposing agent commands, paired with guardrails-md",
+   "berget-eval — CC0-1.0 Swedish LLM benchmark testing language idiomaticity, World Values Survey alignment, refusal asymmetry, and contextual code security"
+  ],
+  "focus": [
+   "AI infrastructure",
+   "inference",
+   "Swedish",
+   "text-to-speech",
+   "evaluation",
+   "agents"
+  ],
+  "contributions": [
+   {
+    "title": "Berget AI founded in Stockholm",
+    "note": "Launched sovereign European inference and GPU cluster infrastructure hosted on Berget-owned hardware in Swedish data centres.",
+    "year": "2024"
+   },
+   {
+    "title": "bev-1 & guardrails-md agent command gate",
+    "note": "Released the Apache-2.0 bev-1 System One decision model (CLEF-Flash LoRA + joint schema head) and the MIT guardrails-md OpenCode plugin.",
+    "year": "2026"
+   },
+   {
+    "title": "Ingmar & Sten-LoRA Swedish text-to-speech",
+    "note": "Published Apache-2.0 VoxCPM2 merged weights and LoRA adapters fine-tuned on contributed Swedish audiobook narration for natural Swedish prosody.",
+    "year": "2026"
+   },
+   {
+    "title": "berget-eval Swedish evaluation suite",
+    "note": "Open-sourced a CC0-1.0 Swedish evaluation framework and dataset covering Swedish IT terminology, values, refusal asymmetry, and contextual code quality.",
+    "year": "2026"
+   }
+  ],
+  "github_highlights": [
+   {
+    "name": "berget-eval",
+    "url": "https://github.com/berget-ai/berget-eval",
+    "note": "CC0-1.0 Swedish fine-tuning data and evaluation suite for language, cultural alignment, refusal asymmetry, and code quality (15 stars)."
+   },
+   {
+    "name": "guardrails-md",
+    "url": "https://github.com/berget-ai/guardrails-md",
+    "note": "MIT-licensed OpenCode plugin using a System One decision model to inspect and gate agent bash commands (14 stars)."
+   },
+   {
+    "name": "tolk",
+    "url": "https://github.com/berget-ai/tolk",
+    "note": "AGPL-3.0 live captioning, real-time transcription, translation, and speaker-diarization web application."
+   },
+   {
+    "name": "pi-provider",
+    "url": "https://github.com/berget-ai/pi-provider",
+    "note": "MIT-licensed provider plugin for running EU/Swedish-hosted open models inside the Pi coding agent."
+   }
+  ],
+  "hf_highlights": [
+   {
+    "name": "bergetai/ingmar",
+    "url": "https://huggingface.co/bergetai/ingmar",
+    "kind": "model",
+    "note": "Apache-2.0 merged VoxCPM2 2B text-to-speech model fine-tuned for natural Swedish and English speech (48 kHz mono)."
+   },
+   {
+    "name": "bergetai/bev-1",
+    "url": "https://huggingface.co/bergetai/bev-1",
+    "kind": "model",
+    "note": "Apache-2.0 System One decision model (CLEF-Flash LoRA + joint schema head) for agent command risk and policy gating."
+   },
+   {
+    "name": "bergetai/sten-lora",
+    "url": "https://huggingface.co/bergetai/sten-lora",
+    "kind": "model",
+    "note": "Apache-2.0 Swedish LoRA adapter for VoxCPM2 trained on 7.5 hours (5,139 segments) of contributed Swedish audiobook narration."
+   }
+  ],
+  "notable_releases": [
+   {
+    "name": "Ingmar Swedish TTS",
+    "url": "https://huggingface.co/bergetai/ingmar",
+    "note": "Apache-2.0 Swedish and English VoxCPM2 speech-synthesis model."
+   },
+   {
+    "name": "bev-1 & guardrails.md",
+    "url": "https://huggingface.co/bergetai/bev-1",
+    "note": "Apache-2.0 System One agent command-gating decision model and MIT OpenCode plugin."
+   },
+   {
+    "name": "berget-eval",
+    "url": "https://github.com/berget-ai/berget-eval",
+    "note": "CC0-1.0 Swedish LLM evaluation framework for language, values, censorship, and contextual code security."
+   }
+  ],
+  "openness": "All three published models on Hugging Face (bergetai/ingmar, bev-1, sten-lora) are Apache-2.0, berget-eval is CC0-1.0, and developer tools on GitHub (berget-ai) are primarily MIT or AGPL-3.0. Berget AI's hosted serverless/dedicated inference and managed clusters are commercial services.",
+  "key_people": [
+   {
+    "name": "Andreas Lundmark",
+    "role": "Co-founder & CEO",
+    "url": "https://www.linkedin.com/in/andreaslundmark"
+   },
+   {
+    "name": "Christian Landgren",
+    "role": "Co-founder & CPTO",
+    "url": "https://www.linkedin.com/in/christianlandgren"
+   }
+  ],
+  "contact_note": "Contact is available through the website form on berget.ai; open-source issues and contributions go through the berget-ai GitHub repositories.",
+  "sources": [
+   "https://berget.ai/en",
+   "https://berget.ai/en/about",
+   "https://huggingface.co/bergetai",
+   "https://github.com/berget-ai",
+   "https://github.com/berget-ai/berget-eval"
+  ],
+  "confidence": "high"
+ }
+]

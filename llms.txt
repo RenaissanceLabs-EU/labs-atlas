@@ -24,6 +24,7 @@
 - [audEERING](https://labs.renaissancelabs.eu/labs/audeering/): Munich-area audio AI company and maker of the openSMILE toolkit and open speech emotion and age-gender models.
 - [AutoML Groups](https://labs.renaissancelabs.eu/labs/automl-groups/): The AutoML groups of Freiburg and Hannover, creators of auto-sklearn, SMAC3 and Auto-PyTorch.
 - [BAAI](https://labs.renaissancelabs.eu/labs/baai/): A Beijing nonprofit AI research academy behind the Wudao models, the FlagOpen ecosystem and the BGE embedding models.
+- [Berget AI](https://labs.renaissancelabs.eu/labs/berget-ai/): Swedish sovereign AI infrastructure company serving open models in Sweden and releasing Apache-2.0 Swedish TTS, agent guardrails, and the CC
 - [Bespoke Labs](https://labs.renaissancelabs.eu/labs/bespoke-labs/): A data research lab that builds the Curator data tooling, RL environments and benchmarks, and co-leads the OpenThoughts open reasoning data 
 - [Bethge Lab](https://labs.renaissancelabs.eu/labs/bethge-lab/): Tübingen lab studying robustness and human-like vision, known for the Foolbox toolbox and open robustness benchmarks.
 - [BharatGen](https://labs.renaissancelabs.eu/labs/bharatgen/): An India-wide consortium anchored at IIT Bombay that releases open-weight text, speech and vision models for Indian languages.
@@ -116,6 +117,7 @@
 - [JeRTeh](https://labs.renaissancelabs.eu/labs/jerteh/): JeRTeh is a Serbian society that releases Serbian language models, corpora and tools for language technology.
 - [KBLab](https://labs.renaissancelabs.eu/labs/kblab/): Data lab inside the National Library of Sweden that trains open Swedish language and speech models, including KB-BERT and KB-Whisper, on the
 - [Kempelen Institute of Intelligent Technologies](https://labs.renaissancelabs.eu/labs/kempelen-institute-of-intelligent-technologies/): Independent Slovak non-profit research institute for intelligent technologies, known for SlovakBERT and open Slovak NLP benchmarks.
+- [Klang](https://labs.renaissancelabs.eu/labs/klang/): Swedish speech AI company releasing the CC BY 4.0 Pianissimo Nordic speech-recognition models, the Klang Dialects benchmark, and local trans
 - [Kotoba Technologies](https://labs.renaissancelabs.eu/labs/kotoba-technologies/): Voice AI company that released the Kotoba-Whisper Japanese speech recognition models and builds real-time speech and translation models.
 - [Kyutai](https://labs.renaissancelabs.eu/labs/kyutai/): Paris non-profit open-science lab building speech-native and multimodal models, creator of Moshi, Mimi, Unmute and Helium.
 - [LAION](https://labs.renaissancelabs.eu/labs/laion/): German non-profit that releases large open datasets, tools and models for AI research, best known for LAION-400M, LAION-5B and OpenCLIP.
