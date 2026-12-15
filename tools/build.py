@@ -451,6 +451,7 @@ def asset_ver(relpath):
 
 CSS_VER = asset_ver("styles.css")
 JS_VER = asset_ver("app.js")
+DATA_VER = asset_ver("data/labs.json")
 
 
 def head(title, desc, path, extra="", image_id="home", image_alt=None, body_class=""):
@@ -505,7 +506,7 @@ def head(title, desc, path, extra="", image_id="home", image_alt=None, body_clas
 def scripts():
     return f"""<script src="/assets/vendor/d3.min.js"></script>
 <script src="/assets/vendor/topojson-client.min.js"></script>
-<script src="/app.js?v={JS_VER}" defer></script>
+<script src="/app.js?v={JS_VER}" data-labs-v="{DATA_VER}" defer></script>
 </body>
 </html>
 """
@@ -518,7 +519,7 @@ def foot():
 </footer>
 <script src="/assets/vendor/d3.min.js"></script>
 <script src="/assets/vendor/topojson-client.min.js"></script>
-<script src="/app.js?v={JS_VER}" defer></script>
+<script src="/app.js?v={JS_VER}" data-labs-v="{DATA_VER}" defer></script>
 </body>
 </html>
 """
@@ -1369,7 +1370,9 @@ def main():
     for l in labs:
         l["logo"] = os.path.exists(f"assets/logos/{l['id']}.png")
         l["lic"], l["fresh"] = lab_openness(l["id"])
+    global DATA_VER
     write("data/labs.json", json.dumps({"generated": TODAY, "count": len(labs), "labs": labs}, ensure_ascii=False, indent=1))
+    DATA_VER = asset_ver("data/labs.json")
     cols = ["id", "name", "type", "founded", "country", "city", "region", "lat", "lon", "website", "huggingface", "github", "x", "discord", "linkedin", "contact_email", "summary", "focus", "openness",
             "weights_licences", "code_licences", "data_licences", "activity_status", "last_activity"]
     def derived(l):

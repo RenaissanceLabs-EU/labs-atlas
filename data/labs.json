@@ -16319,7 +16319,7 @@
      "url": "https://huggingface.co/datasets/EleutherAI/selfpred-trajectories",
      "date": "2026-12-13",
      "kind": "dataset",
-     "days": 0
+     "days": 1
     },
     "recent_repos_90d": 7,
     "latest_repo": {
@@ -57846,7 +57846,7 @@
      "url": "https://huggingface.co/togethercomputer/HybridAgent-14B-Agentic",
      "date": "2026-10-09",
      "kind": "model",
-     "days": 65
+     "days": 66
     },
     "recent_repos_90d": 24,
     "latest_repo": {

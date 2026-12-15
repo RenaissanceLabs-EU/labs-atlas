@@ -27,8 +27,10 @@
     return s;
   }
 
+  var sc = document.querySelector('script[data-labs-v]');
+  var dv = sc && sc.getAttribute('data-labs-v');
   Promise.all([
-    fetch('/data/labs.json').then(function (r) { return r.json(); }),
+    fetch('/data/labs.json' + (dv ? '?v=' + encodeURIComponent(dv) : '')).then(function (r) { return r.json(); }),
     fetch('/assets/vendor/countries-110m.json').then(function (r) { return r.json(); })
   ]).then(function (res) {
     var labs = res[0].labs;
