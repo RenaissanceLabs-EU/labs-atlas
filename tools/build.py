@@ -9,6 +9,7 @@ Everything user-visible is HTML-escaped; only http(s) URLs are emitted as links.
 import csv, glob, hashlib, html, json, math, os, re, sys, datetime, shutil, unicodedata
 from urllib.parse import urlparse
 from relationships import Relationships
+from research_stack import Stack
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -527,6 +528,7 @@ def head(title, desc, path, extra="", image_id="home", image_alt=None, body_clas
   <nav aria-label="Main">
     <a href="/">Atlas</a>
     <a href="/map/">Full map</a>
+    <a href="/stack/"{' aria-current="page"' if path == '/stack/' else ''}>Stack</a>
     <a href="/impact/">Impact</a>
     <a href="/people/">People</a>
     <a href="/community/">Community</a>
@@ -571,7 +573,7 @@ def short(u):
 REUSE_CSS = f'<link rel="stylesheet" href="/assets/connections.css?v={asset_ver("assets/connections.css")}">'
 
 
-def lab_page(l, labs, relationships):
+def lab_page(l, labs, relationships, stack):
     loc = ", ".join(x for x in (l["city"], l["country"]) if x)
     near = sorted((o for o in labs if o["id"] != l["id"]), key=lambda o: hav(l, o))[:4]
     tagline = l["tagline"] or l["summary"]
@@ -723,6 +725,9 @@ def lab_page(l, labs, relationships):
     srcs = "".join(ext(s, esc(s)) for s in l["sources"])
     add("sources", "Sources", f'<div class="srcs">{srcs}</div><p class="fine">Compiled from the lab\'s public pages, Hugging Face and GitHub. Last checked {TODAY}. Something wrong or out of date? <a href="{CORRECT_URL}" target="_blank" rel="noopener">Open a GitHub issue</a> or tell us on <a href="https://discord.gg/6JUezWZbAm" target="_blank" rel="noopener">Discord</a>.</p>')
 
+    technologies = stack.profile(l["id"])
+    if technologies:
+        toc.append(("stack", "Research stack"))
     reuse = relationships.profile(l["id"], logo_html)
     if reuse:
         toc.append(("relationships", "Research connections"))
@@ -734,7 +739,7 @@ def lab_page(l, labs, relationships):
           "sameAs": [u for u in (l["huggingface"], l["github"], l["x"], l["linkedin"]) if u]}
     if l["founded"]: ld["foundingDate"] = str(l["founded"])
     extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c") + "</script>\n"
-    if reuse: extra += REUSE_CSS
+    if reuse or technologies: extra += REUSE_CSS
     alias = f'<span class="alias">{esc(l["alias"])}</span>' if l["alias"] else ""
     notice_html = f'<div class="wrap"><p class="notice"><b>Update</b> {esc(l["notice"])}</p></div>' if l["notice"] else ""
 
@@ -762,6 +767,7 @@ def lab_page(l, labs, relationships):
     <nav class="toc" aria-label="On this page"><span class="eyebrow">On this page</span>{toc_html}</nav>
     <div class="lab-body">{"".join(sections)}</div>
   </div>
+{technologies}
   {reuse}
   <section class="wrap nearby"><h2>Labs nearby</h2><div class="nb-grid">{nearby}</div></section>
 </main>
@@ -1569,6 +1575,7 @@ def main():
     if not labs:
         print("no labs found in data/regions/*.json"); sys.exit(1)
     relationships = Relationships(labs)
+    stack = Stack(relationships, logo_html)
     shutil.rmtree("labs", ignore_errors=True)
     shutil.rmtree("people", ignore_errors=True)
     LAB_NAMES_BY_ID.clear(); LAB_NAMES_BY_ID.update({l["id"]: l["name"] for l in labs})
@@ -1613,6 +1620,10 @@ def main():
             w.writerow([("; ".join(l[c]) if c == "focus" else (dv[c] if c in dv else l[c])) for c in cols])
     write("index.html", index_page(labs))
     write("impact/index.html", impact_page(labs))
+    stack_js = f'<script defer src="/assets/stack.js?v={asset_ver("assets/stack.js")}"></script>'
+    write("stack/index.html", head("Open Research Stack · Open Labs Atlas",
+          "Explore training tools and datasets with evidence from lab repositories, papers and model cards.",
+          "/stack/", REUSE_CSS + stack_js) + stack.directory() + foot())
     connection_js = f'<script defer src="/assets/reuse-graph.js?v={asset_ver("assets/reuse-graph.js")}"></script>'
     connection_js += f'<script defer src="/assets/connections.js?v={asset_ver("assets/connections.js")}"></script>'
     write("connections/index.html", head("Research connections · Open Labs Atlas",
@@ -1627,8 +1638,8 @@ def main():
         for p in PEOPLE.values():
             write(f"people/{p['id']}/index.html", person_page(p, labs_by_id))
     for l in labs:
-        write(f"labs/{l['id']}/index.html", lab_page(l, labs, relationships))
-    urls = ["/", "/map/", "/connections/", "/impact/", "/community/", "/about/", "/privacy/"] + (["/people/"] + [f"/people/{i}/" for i in PEOPLE] if PEOPLE else []) + [f"/labs/{l['id']}/" for l in labs]
+        write(f"labs/{l['id']}/index.html", lab_page(l, labs, relationships, stack))
+    urls = ["/", "/map/", "/stack/", "/connections/", "/impact/", "/community/", "/about/", "/privacy/"] + (["/people/"] + [f"/people/{i}/" for i in PEOPLE] if PEOPLE else []) + [f"/labs/{l['id']}/" for l in labs]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")

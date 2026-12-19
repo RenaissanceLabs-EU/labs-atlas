@@ -1,0 +1,71 @@
+category	name	description	project
+Training	PyTorch	Build and train neural networks with tensors and automatic differentiation.	https://github.com/pytorch/pytorch
+Training	JAX	Compile and differentiate numerical programs across accelerators.	https://github.com/jax-ml/jax
+Training	Megatron-LM	Split large language model training across GPUs and nodes.	https://github.com/NVIDIA/Megatron-LM
+Training	GPT-NeoX	Pretrain autoregressive language models on GPU clusters.	https://github.com/EleutherAI/gpt-neox
+Training	DeepSpeed	Distribute model states and optimizer memory across workers.	https://github.com/deepspeedai/DeepSpeed
+Training	Levanter	Train language models with JAX and named tensor axes.	https://github.com/marin-community/marin/tree/main/lib/levanter
+Training	Nanotron	Run parallel language model training experiments.	https://github.com/huggingface/nanotron
+Training	PyTorch Lightning	Organize training loops, checkpoints and distributed execution.	https://github.com/Lightning-AI/pytorch-lightning
+Training	Accelerate	Adapt PyTorch training scripts for distributed hardware.	https://github.com/huggingface/accelerate
+Training	NeMo	Develop speech and language models with NVIDIA’s toolkit.	https://github.com/NVIDIA/NeMo
+Data preparation	Datasets	Load, transform and stream datasets.	https://github.com/huggingface/datasets
+Data preparation	DataTrove	Filter and deduplicate text across large corpora.	https://github.com/huggingface/datatrove
+Data preparation	Dolma toolkit	Build and curate language model training corpora.	https://github.com/allenai/dolma
+Data preparation	Tokenizers	Train tokenizers and encode text into token IDs.	https://github.com/huggingface/tokenizers
+Data preparation	spaCy	Segment and annotate text in language processing pipelines.	https://github.com/explosion/spaCy
+Data preparation	GlotLID	Identify languages in multilingual text.	https://github.com/cisnlp/GlotLID
+Datasets	Common Crawl	Web archives used to construct training corpora.	https://commoncrawl.org/
+Datasets	FineWeb	English web text curated from Common Crawl.	https://huggingface.co/datasets/HuggingFaceFW/fineweb
+Datasets	FineWeb-Edu	A selection of FineWeb text scored for educational value.	https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu
+Datasets	FineWeb-2	Multilingual web text organized by language.	https://huggingface.co/datasets/HuggingFaceFW/fineweb-2
+Datasets	Dolma	A mixture of web text, papers, code and other documents.	https://huggingface.co/datasets/allenai/dolma
+Datasets	The Pile	A collection of text from 22 sources for language modeling.	https://pile.eleuther.ai/
+Datasets	RedPajama	Open pretraining corpora spanning web, code and reference text.	https://github.com/togethercomputer/RedPajama-Data
+Datasets	Nemotron-CC	English web data with quality labels and synthetic text.	https://data.commoncrawl.org/contrib/Nemotron/Nemotron-CC/index.html
+Datasets	StarCoderData	Source code curated for training code models.	https://huggingface.co/datasets/bigcode/starcoderdata
+Datasets	Proof-Pile 2	Mathematical text, code and scientific papers.	https://huggingface.co/datasets/EleutherAI/proof-pile-2
+Datasets	FineMath 3+	Mathematical web text selected by quality score.	https://huggingface.co/datasets/HuggingFaceTB/finemath
+Datasets	UltraFeedback	Preference annotations for instruction following and alignment.	https://huggingface.co/datasets/openbmb/UltraFeedback
+Datasets	LAION-5B	Image and text pairs for multimodal research.	https://laion.ai/blog/laion-5b/
+Model development	Transformers	Load, train and run pretrained models across modalities.	https://github.com/huggingface/transformers
+Model development	Diffusers	Build and run diffusion pipelines for image and video generation.	https://github.com/huggingface/diffusers
+Model development	Sentence Transformers	Encode text for retrieval and semantic similarity.	https://github.com/huggingface/sentence-transformers
+Model development	Hugging Face Hub	Publish and retrieve model weights, datasets and files.	https://github.com/huggingface/huggingface_hub
+Post-training	TRL	Fine-tune language models with supervised and preference objectives.	https://github.com/huggingface/trl
+Post-training	PEFT	Adapt models by training a small subset of parameters.	https://github.com/huggingface/peft
+Post-training	Prime-RL	Run distributed reinforcement learning for language models.	https://github.com/PrimeIntellect-ai/prime-rl
+Inference	vLLM	Batch requests and serve language models efficiently.	https://github.com/vllm-project/vllm
+Inference	SGLang	Serve language models and reuse shared prompt prefixes.	https://github.com/sgl-project/sglang
+Inference	Gradio	Build interactive interfaces for model demonstrations.	https://github.com/gradio-app/gradio
+Evaluation	Language Model Evaluation Harness	Run language models against a common collection of tasks.	https://github.com/EleutherAI/lm-evaluation-harness
+Evaluation	Arena-Hard-Auto	Compare model responses with automated judges.	https://github.com/lmarena/arena-hard-auto
+Evaluation	Delphi	Generate and score explanations of neural features.	https://github.com/EleutherAI/delphi
+Infrastructure	NCCL	Move tensors between GPUs with collective communication.	https://github.com/NVIDIA/nccl
+Infrastructure	Transformer Engine	Train transformer models with mixed precision.	https://github.com/NVIDIA/TransformerEngine
+Infrastructure	FlashAttention	Compute attention while reducing GPU memory traffic.	https://github.com/Dao-AILab/flash-attention
+Training	TensorFlow	Train and run neural networks across devices.	https://github.com/tensorflow/tensorflow
+Training	Keras	Define neural networks with a high-level modeling API.	https://github.com/keras-team/keras
+Training	Equinox	Represent neural networks as composable JAX modules.	https://github.com/patrick-kidger/equinox
+Training	Haliax	Use named axes to organize and shard JAX arrays.	https://github.com/marin-community/haliax
+Training	FSDP	Shard parameters, gradients and optimizer state across workers.	https://engineering.fb.com/2021/07/15/open-source/fsdp/
+Model development	scikit-learn	Fit and evaluate classical machine learning models.	https://github.com/scikit-learn/scikit-learn
+Model development	XGBoost	Train gradient-boosted decision trees.	https://github.com/dmlc/xgboost
+Data preparation	tiktoken	Encode and decode text with byte pair encoding.	https://github.com/openai/tiktoken
+Data preparation	SentencePiece	Train subword tokenizers on raw text.	https://github.com/google/sentencepiece
+Post-training	verl	Distribute reinforcement learning workloads across a cluster.	https://github.com/verl-project/verl
+Post-training	OpenRLHF	Train and align language models with reinforcement learning.	https://github.com/OpenRLHF/OpenRLHF
+Inference	ONNX Runtime	Execute exported models across hardware backends.	https://github.com/microsoft/onnxruntime
+Inference	TensorRT	Optimize and run models on NVIDIA GPUs.	https://github.com/NVIDIA/TensorRT
+Inference	llama.cpp	Run quantized models locally with C and C++.	https://github.com/ggml-org/llama.cpp
+Inference	Ollama	Run and manage local models through a command line or API.	https://github.com/ollama/ollama
+Inference	Streamlit	Build interactive web apps for Python models.	https://github.com/streamlit/streamlit
+Inference	Faiss	Index dense vectors for similarity search.	https://github.com/facebookresearch/faiss
+Infrastructure	Triton	Write GPU kernels in a Python-based language.	https://github.com/triton-lang/triton
+Infrastructure	Ray	Schedule distributed workloads across machines.	https://github.com/ray-project/ray
+Infrastructure	bitsandbytes	Reduce memory use with low-precision operations.	https://github.com/bitsandbytes-foundation/bitsandbytes
+Infrastructure	Safetensors	Store and load tensor weights without pickle.	https://github.com/huggingface/safetensors
+Experiment tracking	Weights & Biases	Log metrics and compare training runs.	https://github.com/wandb/wandb
+Experiment tracking	TensorBoard	Visualize training curves and model graphs.	https://github.com/tensorflow/tensorboard
+Experiment tracking	MLflow	Record parameters, metrics and experiment artifacts.	https://github.com/mlflow/mlflow
+Experiment tracking	Optuna	Search hyperparameter configurations across trials.	https://github.com/optuna/optuna

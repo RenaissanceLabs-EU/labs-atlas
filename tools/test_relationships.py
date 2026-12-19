@@ -1,5 +1,6 @@
 import json
 import unittest
+from research_stack import Stack, slug, MARKS
 from unittest.mock import patch
 from reuse_candidates import metadata, confirm, fingerprint
 from check_relationships import check
@@ -87,6 +88,35 @@ class EvidenceTests(unittest.TestCase):
                 else:
                     with self.assertRaises(ValueError):
                         validate([row], self.graph.names)
+
+    def test_stack_evidence_on_both_surfaces(self):
+        stack = Stack(self.graph, lambda lab, cls: '')
+        page = stack.directory()
+        for name, labs in stack.index.items():
+            self.assertTrue(labs)
+            self.assertIn(f'id="{slug(name)}"', page)
+            for lab, records in labs.items():
+                profile = stack.profile(lab)
+                self.assertIn(f'/stack/#{slug(name)}', profile)
+                for record in records:
+                    self.assertEqual(lab, record['downstream'])
+                    self.assertIn(citation(record), profile)
+                    self.assertIn(citation(record), page)
+
+    def test_stack_icons_are_local(self):
+        stack = Stack(self.graph, lambda lab, cls: '')
+        for name, icon in MARKS.items():
+            self.assertIn(name, stack.catalog)
+            self.assertRegex(icon['path'], r'^(logos|stack)/[\w-]+\.(svg|png|ico|webp|jpg)$')
+            self.assertTrue((DATA.parents[1] / 'assets' / icon['path']).is_file())
+            self.assertTrue(icon['source'])
+
+    def test_stack_does_not_infer_adoption(self):
+        stack = Stack(self.graph, lambda lab, cls: '')
+        self.assertNotIn('letta', stack.index['vLLM'])
+        self.assertFalse(stack.profile('unlisted'))
+        self.assertIn('marin', stack.index['Language Model Evaluation Harness'])
+        self.assertIn('mila-quebec-ai-institute', stack.index['Diffusers'])
 
     def test_directions(self):
         self.assertIn('Builds on', self.graph.profile('naiss'))

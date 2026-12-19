@@ -138,3 +138,23 @@ Use Code for a direct implementation with a cited path or explicit description.
 Citations may also point to a pinned GitHub Python file or dependency manifest.
 Coverage counts for the follow-up are separate from the initial counts because the
 two scans overlap. Preserve the follow_up objects when refreshing the initial counts.
+
+### Open Research Stack
+
+The directory at `/stack/` and lab cards use the same index in
+`tools/research_stack.py`. Add curated entries to `data/stack.tsv`. An exact
+work name or reviewed alias maps a relationship to its downstream lab.
+Model ancestry, project ownership and name similarity do not establish use.
+
+For projects outside the lab graph, add a scoped claim to
+`data/stack-evidence.json` with a pinned source, passage locator and SHA-256
+using the same normalization as the relationship records. Check each passage
+manually for the named project and lab. Keep examples and package requirements
+distinct from experiments. The scheduled relationship audit checks both files.
+Run `python3 tools/test_relationships.py`, `python3 tools/check_relationships.py`
+and `python3 tools/build.py` to validate and publish generated pages locally.
+
+Stack marks are served locally. `data/stack-icons.json` maps each entry to
+its project artwork or organization logo and records the source. When there
+is no appropriate mark, the renderer uses a monogram. Logos are for
+identification only and carry no evidence of use or endorsement.

@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Research Stack · Open Labs Atlas</title>
+<meta name="description" content="Explore training tools and datasets with evidence from lab repositories, papers and model cards.">
+<link rel="canonical" href="https://labs.renaissancelabs.eu/stack/">
+<meta property="og:site_name" content="Open Labs Atlas by Renaissance Labs">
+<meta property="og:title" content="Open Research Stack · Open Labs Atlas">
+<meta property="og:description" content="Explore training tools and datasets with evidence from lab repositories, papers and model cards.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://labs.renaissancelabs.eu/stack/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://labs.renaissancelabs.eu/assets/og/home.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Open Labs Atlas: a world map of independent AI labs committed to open source">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Open Research Stack · Open Labs Atlas">
+<meta name="twitter:description" content="Explore training tools and datasets with evidence from lab repositories, papers and model cards.">
+<meta name="twitter:image" content="https://labs.renaissancelabs.eu/assets/og/home.jpg">
+<meta name="twitter:image:alt" content="Open Labs Atlas: a world map of independent AI labs committed to open source">
+<meta name="theme-color" content="#fdfaf3">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preload" href="/assets/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=b05d0d55">
+<link rel="stylesheet" href="/assets/connections.css?v=318240dc"><script defer src="/assets/stack.js?v=d55936e8"></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="https://renaissancelabs.eu/" aria-label="Renaissance Labs"><img src="/assets/mark.png" alt="" width="28" height="28"><span>Renaissance Labs</span></a>
+  <nav aria-label="Main">
+    <a href="/">Atlas</a>
+    <a href="/map/">Full map</a>
+    <a href="/stack/" aria-current="page">Stack</a>
+    <a href="/impact/">Impact</a>
+    <a href="/people/">People</a>
+    <a href="/community/">Community</a>
+    <a href="/about/">About</a>
+    <a href="https://renaissancelabs.eu/">Main site</a>
+  </nav>
+</header>
+<main id="main" class="stack-page">
+          <section class="intro network-intro"><p class="eyebrow">Open Labs Atlas · Stack</p>
+          <h1>Open Research Stack</h1>
+          <p class="lede">Explore the tools and datasets behind open models. Select a technology to see the labs, projects and sources.</p></section>
+          <div class="wrap"><form class="tb-main" id="stack-tools" hidden>
+          <label class="search"><input type="search" aria-label="Search technologies and labs" placeholder="Search technologies or labs" name="q"></label>
+          <select class="sel" name="category" aria-label="Category"><option value="">All categories</option><option>Training</option><option>Data preparation</option><option>Datasets</option><option>Model development</option><option>Post-training</option><option>Inference</option><option>Evaluation</option><option>Experiment tracking</option><option>Infrastructure</option></select>
+          <label><input type="checkbox" name="direct"> Hide dependencies and examples</label>
+          <button type="reset">Reset</button></form>
+          <div class="stack-meta"><span role="status">70 technologies · 129 labs</span>
+          <details><summary>How to read the evidence</summary>
+          <p>Counts include labs with a cited project, paper, package dependency or example. A dependency lists a package. An example shows a possible setup. Neither proves training use. Each claim is limited to the work described in its source. Icons identify projects or their organizations. Coverage is selective.</p></details></div>
+          <section class="stack-category"><h2>Training</h2>
+                <details class="tech" id="megatron-lm" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/nvidia.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Megatron-LM</b>
+          <span class="tech-desc">Split large language model training across GPUs and nodes.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/bigcode.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/bigscience.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/eleutherai.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/stanford-crfm.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">5 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/NVIDIA/Megatron-LM" target="_blank" rel="noopener">Megatron-LM · Project ↗</a>
+          <article data-lab="bigcode">
+              <a class="stack-lab" href="/labs/bigcode/#stack"><span class="logo sm"><img src="/assets/logos/bigcode.png" alt="" width="96" height="96" loading="lazy"></span>BigCode</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>BigCode used Megatron-LM’s distributed optimizer to train StarCoder. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2305.06161v2#page=17">Paper · p. 17 ↗</a></p></div></div></article><article data-lab="bigscience">
+              <a class="stack-lab" href="/labs/bigscience/#stack"><span class="logo sm"><img src="/assets/logos/bigscience.png" alt="" width="96" height="96" loading="lazy"></span>BigScience</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>BLOOM used Megatron-LM through Megatron-DeepSpeed for tensor parallelism and data loading. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2211.05100v4#page=19">Paper · p. 19 ↗</a></p></div></div></article><article data-lab="eleutherai">
+              <a class="stack-lab" href="/labs/eleutherai/#stack"><span class="logo sm"><img src="/assets/logos/eleutherai.png" alt="" width="96" height="96" loading="lazy"></span>EleutherAI</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>EleutherAI based the GPT-NeoX training framework on NVIDIA’s Megatron-LM. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/EleutherAI/gpt-neox/blob/f75b29dcea221f8a79f10efcf2902442a2882056/README.md?plain=1#L6">GitHub · L6 ↗</a></p></div></div></article><article data-lab="stanford-crfm">
+              <a class="stack-lab" href="/labs/stanford-crfm/#stack"><span class="logo sm"><img src="/assets/logos/stanford-crfm.png" alt="" width="96" height="96" loading="lazy"></span>Stanford CRFM</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>HELM Efficiency documents autoregressive generation with Megatron-LM. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/stanford-crfm/helm-efficiency/blob/c31b8fcc2b990b629173d7c898f1cdfae929c9a4/README.md?plain=1#L29">GitHub · L29 ↗</a></p></div></div></article><article data-lab="swallow-llm">
+              <a class="stack-lab" href="/labs/swallow-llm/#stack"><span class="logo sm"><img src="/assets/logos/swallow-llm.png" alt="" width="96" height="96" loading="lazy"></span>Swallow LLM</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Swallow team used Megatron-LM for continual pretraining in its study of rewritten math and code data. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2505.02881v4#page=4">Paper · p. 4 ↗</a></p></div></div></article></div></details><details class="tech" id="gpt-neox" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/eleutherai.png" alt="" width="36" height="36" loading="lazy"></span><span><b>GPT-NeoX</b>
+          <span class="tech-desc">Pretrain autoregressive language models on GPU clusters.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/hitz-basque-center-for-language-technology.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/hungarian-research-centre-for-linguistics.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/tilde.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">3 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/EleutherAI/gpt-neox" target="_blank" rel="noopener">GPT-NeoX · Project ↗</a>
+          <article data-lab="hitz-basque-center-for-language-technology">
+              <a class="stack-lab" href="/labs/hitz-basque-center-for-language-technology/#stack"><span class="logo sm"><img src="/assets/logos/hitz-basque-center-for-language-technology.png" alt="" width="96" height="96" loading="lazy"></span>HiTZ Basque Center for Language Technology</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Latxa team used the GPT-NeoX library to train its Basque models. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2403.20266v2#page=4">Paper · p. 4 ↗</a></p></div></div></article><article data-lab="hungarian-research-centre-for-linguistics">
+              <a class="stack-lab" href="/labs/hungarian-research-centre-for-linguistics/#stack"><span class="logo sm"><img src="/assets/logos/hungarian-research-centre-for-linguistics.png" alt="" width="96" height="96" loading="lazy"></span>Hungarian Research Centre for Linguistics</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>PULI-GPTrio was trained with EleutherAI’s GPT-NeoX. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/NYTK/PULI-GPTrio/blob/186b03329681ac45d06bdfd9bc3e76a33204d64d/README.md#L19">Hugging Face · L19 ↗</a></p></div></div></article><article data-lab="tilde">
+              <a class="stack-lab" href="/labs/tilde/#stack"><span class="logo sm"><img src="/assets/logos/tilde.png" alt="" width="96" height="96" loading="lazy"></span>Tilde</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Tilde trained TildeOpen with GPT-NeoX on 768 AMD MI250X GPUs on LUMI. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2603.08182v2#page=3">Paper · p. 3 ↗</a></p></div></div></article></div></details><details class="tech" id="nemo" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/nvidia.png" alt="" width="36" height="36" loading="lazy"></span><span><b>NeMo</b>
+          <span class="tech-desc">Develop speech and language models with NVIDIA’s toolkit.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/classla.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/digital-umuganda.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/te-hiku-media.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">3 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/NVIDIA/NeMo" target="_blank" rel="noopener">NeMo · Project ↗</a>
+          <article data-lab="classla">
+              <a class="stack-lab" href="/labs/classla/#stack"><span class="logo sm"><img src="/assets/logos/classla.png" alt="" width="96" height="96" loading="lazy"></span>CLASSLA</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Slovene speech recognition service implements an API for NeMo Conformer CTC BPE models. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/clarinsi/Slovene_ASR_e2e/blob/6d5301ddc2d32ee67f600a9516c4ce7f09031d69/README.md?plain=1#L3">GitHub · L3 ↗</a></p></div></div></article><article data-lab="digital-umuganda">
+              <a class="stack-lab" href="/labs/digital-umuganda/#stack"><span class="logo sm"><img src="/assets/logos/digital-umuganda.png" alt="" width="96" height="96" loading="lazy"></span>Digital Umuganda</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Digital Umuganda trained its Kinyarwanda Conformer-CTC speech recognizer with NVIDIA NeMo. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/DigitalUmuganda/mbaza_noise_robust_asr_rw_v1/blob/308c211652459616d1565e7ef60492e82fbc87f1/README.md#L25">Hugging Face · L25 ↗</a></p></div></div></article><article data-lab="te-hiku-media">
+              <a class="stack-lab" href="/labs/te-hiku-media/#stack"><span class="logo sm"><img src="/assets/logos/te-hiku-media.png" alt="" width="96" height="96" loading="lazy"></span>Te Hiku Media</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Te Hiku Media’s Interspeech branch adds checkpoint loading to the NeMo speech recognition benchmark. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/TeHikuMedia/open_asr_leaderboard/blob/b035b01878399cddd4e9f431e7c8199cdbf95617/nemo_asr/run_eval.py?plain=1#L38-L51">GitHub · L38–51 ↗</a></p></div></div></article></div></details><details class="tech" id="pytorch" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/torch.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>PyTorch</b>
+          <span class="tech-desc">Build and train neural networks with tensors and automatic differentiation.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/buet-cse-nlp-group.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/eleutherai.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">3 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/pytorch/pytorch" target="_blank" rel="noopener">PyTorch · Project ↗</a>
+          <article data-lab="ai2">
+              <a class="stack-lab" href="/labs/ai2/#stack"><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span>Allen Institute for AI</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>The OLMo installation guide starts with PyTorch. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/allenai/OLMo/blob/090253dac6688f2532509daa7aa2eb5fae50e956/README.md?plain=1#L31">GitHub · L31 ↗</a></p></div></div></article><article data-lab="buet-cse-nlp-group">
+              <a class="stack-lab" href="/labs/buet-cse-nlp-group/#stack"><span class="logo sm"><img src="/assets/logos/buet-cse-nlp-group.png" alt="" width="96" height="96" loading="lazy"></span>BUET CSE NLP Group</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>BanglaNMT lists PyTorch in its installation requirements. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/csebuetnlp/banglanmt/blob/361801040950e5a50ddf51d4c02d36269fe5dd91/README.md?plain=1#L46">GitHub · L46 ↗</a></p></div></div></article><article data-lab="eleutherai">
+              <a class="stack-lab" href="/labs/eleutherai/#stack"><span class="logo sm"><img src="/assets/logos/eleutherai.png" alt="" width="96" height="96" loading="lazy"></span>EleutherAI</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>EleutherAI documents the PyTorch versions used to develop and test GPT-NeoX. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/EleutherAI/gpt-neox/blob/f75b29dcea221f8a79f10efcf2902442a2882056/README.md?plain=1#L74">GitHub · L74 ↗</a></p></div></div></article></div></details><details class="tech" id="pytorch-lightning" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/light.ico" alt="" width="36" height="36" loading="lazy"></span><span><b>PyTorch Lightning</b>
+          <span class="tech-desc">Organize training loops, checkpoints and distributed execution.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/boltz.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/clarin-pl.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/oatml.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">3 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/Lightning-AI/pytorch-lightning" target="_blank" rel="noopener">PyTorch Lightning · Project ↗</a>
+          <article data-lab="boltz">
+              <a class="stack-lab" href="/labs/boltz/#stack"><span class="logo sm"><img src="/assets/logos/boltz.png" alt="" width="96" height="96" loading="lazy"></span>Boltz</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>boltz lists pytorch-lightning in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/pyproject.toml?plain=1#L15">GitHub · L15 ↗</a></p></div></div></article><article data-lab="clarin-pl">
+              <a class="stack-lab" href="/labs/clarin-pl/#stack"><span class="logo sm"><img src="/assets/logos/clarin-pl.png" alt="" width="96" height="96" loading="lazy"></span>CLARIN-PL</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The LEPISZCZE paper identifies PyTorch Lightning as part of the clarinpl-embeddings stack. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2211.13112v1#page=5">Paper · p. 5 ↗</a></p></div></div></article><article data-lab="oatml">
+              <a class="stack-lab" href="/labs/oatml/#stack"><span class="logo sm"><img src="/assets/logos/oatml.png" alt="" width="96" height="96" loading="lazy"></span>OATML</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>RHO-Loss lists pytorch-lightning in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/OATML/RHO-Loss/blob/4c88851742ce5397153f4fef80abd4682958ac56/pyproject.toml?plain=1#L22">GitHub · L22 ↗</a></p></div></div></article></div></details><details class="tech" id="accelerate" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/hf.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>Accelerate</b>
+          <span class="tech-desc">Adapt PyTorch training scripts for distributed hardware.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/hugging-face.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/intron-health.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/accelerate" target="_blank" rel="noopener">Accelerate · Project ↗</a>
+          <article data-lab="hugging-face">
+              <a class="stack-lab" href="/labs/hugging-face/#stack"><span class="logo sm"><img src="/assets/logos/hugging-face.png" alt="" width="96" height="96" loading="lazy"></span>Hugging Face</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>TRL uses Accelerate to scale training across machines. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/huggingface/trl/blob/971b6fb31417ed367832554b695618930e255ad0/README.md?plain=1#L36">GitHub · L36 ↗</a></p></div></div></article><article data-lab="intron-health">
+              <a class="stack-lab" href="/labs/intron-health/#stack"><span class="logo sm"><img src="/assets/logos/intron-health.png" alt="" width="96" height="96" loading="lazy"></span>Intron Health</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>AfriMed-QA lists accelerate in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/intron-innovation/AfriMed-QA/blob/9bb0ffc03ef41a0568c3f47223a23997922afb52/requirements.txt?plain=1#L1">GitHub · L1 ↗</a></p></div></div></article></div></details><details class="tech" id="deepspeed" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/deepspeedai.png" alt="" width="36" height="36" loading="lazy"></span><span><b>DeepSpeed</b>
+          <span class="tech-desc">Distribute model states and optimizer memory across workers.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/eleutherai.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/hugging-face.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/deepspeedai/DeepSpeed" target="_blank" rel="noopener">DeepSpeed · Project ↗</a>
+          <article data-lab="eleutherai">
+              <a class="stack-lab" href="/labs/eleutherai/#stack"><span class="logo sm"><img src="/assets/logos/eleutherai.png" alt="" width="96" height="96" loading="lazy"></span>EleutherAI</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>GPT-NeoX incorporates techniques from DeepSpeed. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/EleutherAI/gpt-neox/blob/f75b29dcea221f8a79f10efcf2902442a2882056/README.md?plain=1#L6">GitHub · L6 ↗</a></p></div></div></article><article data-lab="hugging-face">
+              <a class="stack-lab" href="/labs/hugging-face/#stack"><span class="logo sm"><img src="/assets/logos/hugging-face.png" alt="" width="96" height="96" loading="lazy"></span>Hugging Face</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>TRL supports DeepSpeed through Accelerate. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/huggingface/trl/blob/971b6fb31417ed367832554b695618930e255ad0/README.md?plain=1#L36">GitHub · L36 ↗</a></p></div></div></article></div></details><details class="tech" id="fsdp" data-category="Training">
+          <summary><span class="logo sm stack-initials" style="--tone:301" aria-hidden="true">FS</span><span><b>FSDP</b>
+          <span class="tech-desc">Shard parameters, gradients and optimizer state across workers.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/goodfire.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://engineering.fb.com/2021/07/15/open-source/fsdp/" target="_blank" rel="noopener">FSDP · Project ↗</a>
+          <article data-lab="goodfire">
+              <a class="stack-lab" href="/labs/goodfire/#stack"><span class="logo sm"><img src="/assets/logos/goodfire.png" alt="" width="96" height="96" loading="lazy"></span>Goodfire</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Goodfire’s reference configuration sets the FSDP mesh axis to 32. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/goodfire-ai/param-decomp/blob/fe8ae9e07f8a1c10589e95d76b98d5121c4f328b/README.md?plain=1#L55">GitHub · L55 ↗</a></p></div></div></article><article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Levanter supports fully sharded data parallelism on GPUs and TPUs. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/marin-community/levanter/blob/982cef7f1d8d1a642b825fcd30ab1b44a912f478/README.md?plain=1#L49">GitHub · L49 ↗</a></p></div></div></article></div></details><details class="tech" id="jax" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/jax.png" alt="" width="36" height="36" loading="lazy"></span><span><b>JAX</b>
+          <span class="tech-desc">Compile and differentiate numerical programs across accelerators.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/goodfire.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/jax-ml/jax" target="_blank" rel="noopener">JAX · Project ↗</a>
+          <article data-lab="goodfire">
+              <a class="stack-lab" href="/labs/goodfire/#stack"><span class="logo sm"><img src="/assets/logos/goodfire.png" alt="" width="96" height="96" loading="lazy"></span>Goodfire</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Goodfire’s parameter decomposition project trains with a JAX engine. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/goodfire-ai/param-decomp/blob/fe8ae9e07f8a1c10589e95d76b98d5121c4f328b/README.md?plain=1#L174">GitHub · L174 ↗</a></p></div></div></article><article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Levanter project in the Marin organization identifies JAX as a foundation of its implementation. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/marin-community/levanter/blob/982cef7f1d8d1a642b825fcd30ab1b44a912f478/README.md?plain=1#L40">GitHub · L40 ↗</a></p></div></div></article></div></details><details class="tech" id="equinox" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/equinox.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Equinox</b>
+          <span class="tech-desc">Represent neural networks as composable JAX modules.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/patrick-kidger/equinox" target="_blank" rel="noopener">Equinox · Project ↗</a>
+          <article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Levanter identifies Equinox as part of its JAX implementation. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/marin-community/levanter/blob/982cef7f1d8d1a642b825fcd30ab1b44a912f478/README.md?plain=1#L40">GitHub · L40 ↗</a></p></div></div></article></div></details><details class="tech" id="haliax" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/marin.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Haliax</b>
+          <span class="tech-desc">Use named axes to organize and shard JAX arrays.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/marin-community/haliax" target="_blank" rel="noopener">Haliax · Project ↗</a>
+          <article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Levanter identifies Haliax as part of its JAX implementation. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/marin-community/levanter/blob/982cef7f1d8d1a642b825fcd30ab1b44a912f478/README.md?plain=1#L40">GitHub · L40 ↗</a></p></div></div></article></div></details><details class="tech" id="keras" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/keras.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Keras</b>
+          <span class="tech-desc">Define neural networks with a high-level modeling API.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/mdz-digital-library-team.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/keras-team/keras" target="_blank" rel="noopener">Keras · Project ↗</a>
+          <article data-lab="mdz-digital-library-team">
+              <a class="stack-lab" href="/labs/mdz-digital-library-team/#stack"><span class="logo sm"><img src="/assets/logos/mdz-digital-library-team.png" alt="" width="96" height="96" loading="lazy"></span>MDZ Digital Library team</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The deep-eos authors implemented their neural network architectures with Keras and TensorFlow. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/dbmdz/deep-eos/blob/97459a38947e6060dd68df34a917aaa27154f068/README.md?plain=1#L314">GitHub · L314 ↗</a></p></div></div></article></div></details><details class="tech" id="levanter" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/marin.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Levanter</b>
+          <span class="tech-desc">Train language models with JAX and named tensor axes.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/marin-community/marin/tree/main/lib/levanter" target="_blank" rel="noopener">Levanter · Project ↗</a>
+          <article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>Marin’s training example imports the Adam optimizer configuration from Levanter. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/marin-community/marin/blob/27aef8fe570184f97748a5da5446d9f11137d3c2/README.md?plain=1#L87">GitHub · L87 ↗</a></p></div></div></article></div></details><details class="tech" id="nanotron" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/hf.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>Nanotron</b>
+          <span class="tech-desc">Run parallel language model training experiments.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/liu-nlp.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/nanotron" target="_blank" rel="noopener">Nanotron · Project ↗</a>
+          <article data-lab="liu-nlp">
+              <a class="stack-lab" href="/labs/liu-nlp/#stack"><span class="logo sm"><img src="/assets/logos/liu-nlp.png" alt="" width="96" height="96" loading="lazy"></span>LiU NLP</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>SIFT publishes the Nanotron configurations used for each experiment condition. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/liu-nlp/SIFT/blob/731372d427d132fb303c0c64b30e33372efa36e7/README.md?plain=1#L48">GitHub · L48 ↗</a></p></div></div></article></div></details><details class="tech" id="tensorflow" data-category="Training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/tensorflow.png" alt="" width="36" height="36" loading="lazy"></span><span><b>TensorFlow</b>
+          <span class="tech-desc">Train and run neural networks across devices.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/mdz-digital-library-team.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/tensorflow/tensorflow" target="_blank" rel="noopener">TensorFlow · Project ↗</a>
+          <article data-lab="mdz-digital-library-team">
+              <a class="stack-lab" href="/labs/mdz-digital-library-team/#stack"><span class="logo sm"><img src="/assets/logos/mdz-digital-library-team.png" alt="" width="96" height="96" loading="lazy"></span>MDZ Digital Library team</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The deep-eos authors implemented their neural network architectures with Keras and TensorFlow. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/dbmdz/deep-eos/blob/97459a38947e6060dd68df34a917aaa27154f068/README.md?plain=1#L314">GitHub · L314 ↗</a></p></div></div></article></div></details></section><section class="stack-category"><h2>Data preparation</h2>
+                <details class="tech" id="datasets" data-category="Data preparation">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/hf.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>Datasets</b>
+          <span class="tech-desc">Load, transform and stream datasets.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/c4ai-usp.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/ellis-alicante.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/gensyn.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/heidelberg-nlp.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">9 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/datasets" target="_blank" rel="noopener">Datasets · Project ↗</a>
+          <article data-lab="c4ai-usp">
+              <a class="stack-lab" href="/labs/c4ai-usp/#stack"><span class="logo sm"><img src="/assets/logos/c4ai-usp.png" alt="" width="96" height="96" loading="lazy"></span>C4AI USP</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>token-counter lists datasets in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/C4AI/token-counter/blob/54ba0450a957d512333378db89c3cb951fbb1e84/pyproject.toml?plain=1#L10">GitHub · L10 ↗</a></p></div></div></article><article data-lab="ellis-alicante">
+              <a class="stack-lab" href="/labs/ellis-alicante/#stack"><span class="logo sm"><img src="/assets/logos/ellis-alicante.png" alt="" width="96" height="96" loading="lazy"></span>ELLIS Alicante</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The crisis study’s data loader imports load_dataset from Hugging Face Datasets. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/ellisalicante/LLMs-Mental-Health-Crisis/blob/f4a70c1fd4ea6f7e09d50721065db4a4039e9fac/src/load_datasets.py?plain=1#L2">GitHub · L2 ↗</a></p></div></div></article><article data-lab="gensyn">
+              <a class="stack-lab" href="/labs/gensyn/#stack"><span class="logo sm"><img src="/assets/logos/gensyn.png" alt="" width="96" height="96" loading="lazy"></span>Gensyn</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>blockassist lists datasets in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/gensyn-ai/blockassist/blob/93cc34b167e836d5423e19a06857570b197cc6e9/pyproject.toml?plain=1#L17">GitHub · L17 ↗</a></p></div></div></article><article data-lab="heidelberg-nlp">
+              <a class="stack-lab" href="/labs/heidelberg-nlp/#stack"><span class="logo sm"><img src="/assets/logos/heidelberg-nlp.png" alt="" width="96" height="96" loading="lazy"></span>Heidelberg NLP</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>GraphLanguageModels lists datasets in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/Heidelberg-NLP/GraphLanguageModels/blob/a7a47d6fc81787ec2b3cbfde2b29f9d495fa3221/requirements.txt?plain=1#L12">GitHub · L12 ↗</a></p></div></div></article><article data-lab="helsinki-nlp">
+              <a class="stack-lab" href="/labs/helsinki-nlp/#stack"><span class="logo sm"><img src="/assets/logos/helsinki-nlp.png" alt="" width="96" height="96" loading="lazy"></span>Helsinki-NLP</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>OpusFilter lists datasets in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/Helsinki-NLP/OpusFilter/blob/6f896a006cb0c490d84a0e6c60341e23fbb20562/pyproject.toml?plain=1#L101">GitHub · L101 ↗</a></p></div></div></article><article data-lab="mit-media-lab">
+              <a class="stack-lab" href="/labs/mit-media-lab/#stack"><span class="logo sm"><img src="/assets/logos/mit-media-lab.png" alt="" width="96" height="96" loading="lazy"></span>MIT Media Lab</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>medical_hallucination lists datasets in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/mitmedialab/medical_hallucination/blob/9d696a626a02d1f5e152f810ca1ace899ca62056/requirements.txt?plain=1#L22">GitHub · L22 ↗</a></p></div></div></article><article data-lab="mlcommons">
+              <a class="stack-lab" href="/labs/mlcommons/#stack"><span class="logo sm"><img src="/assets/logos/mlcommons.png" alt="" width="96" height="96" loading="lazy"></span>MLCommons</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The MLCommons Llama 2 LoRA training script imports the Datasets loader. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/mlcommons/training/blob/e309244f7f81ecb00da434cae98355a73fc50ff0/llama2_70b_lora/scripts/train.py?plain=1#L19">GitHub · L19 ↗</a></p></div></div></article><article data-lab="polymathic-ai">
+              <a class="stack-lab" href="/labs/polymathic-ai/#stack"><span class="logo sm"><img src="/assets/logos/polymathic-ai.png" alt="" width="96" height="96" loading="lazy"></span>Polymathic AI</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>AstroCLIP lists datasets in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/PolymathicAI/AstroCLIP/blob/e129576a16bccd25a2794be21fab34d05c608661/requirements.txt?plain=1#L2">GitHub · L2 ↗</a></p></div></div></article><article data-lab="vector-institute">
+              <a class="stack-lab" href="/labs/vector-institute/#stack"><span class="logo sm"><img src="/assets/logos/vector-institute.png" alt="" width="96" height="96" loading="lazy"></span>Vector Institute</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Cyclops uses Hugging Face Datasets to load and slice multiple data modalities. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/VectorInstitute/cyclops/blob/e39538938ca1ae960b92b22737f653d47aaf7bf3/README.md?plain=1#L15">GitHub · L15 ↗</a></p></div></div></article></div></details><details class="tech" id="spacy" data-category="Data preparation">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/spacy.png" alt="" width="36" height="36" loading="lazy"></span><span><b>spaCy</b>
+          <span class="tech-desc">Segment and annotate text in language processing pipelines.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/bethge-lab.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/center-for-humanities-computing.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/jerteh.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/mdz-digital-library-team.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">5 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/explosion/spaCy" target="_blank" rel="noopener">spaCy · Project ↗</a>
+          <article data-lab="bethge-lab">
+              <a class="stack-lab" href="/labs/bethge-lab/#stack"><span class="logo sm"><img src="/assets/logos/bethge-lab.png" alt="" width="96" height="96" loading="lazy"></span>Bethge Lab</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Bethge Lab’s frequency study processes documents in a spaCy pipeline. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/bethgelab/frequency_determines_performance/blob/11ef009f9d0d9c0d190b4ede58e07d378ef79d32/README.md?plain=1#L32">GitHub · L32 ↗</a></p></div></div></article><article data-lab="center-for-humanities-computing">
+              <a class="stack-lab" href="/labs/center-for-humanities-computing/#stack"><span class="logo sm"><img src="/assets/logos/center-for-humanities-computing.png" alt="" width="96" height="96" loading="lazy"></span>Center for Humanities Computing</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>DaCy builds its Danish NLP pipeline on spaCy. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2107.05295v1#page=1">Paper · p. 1 ↗</a></p></div></div></article><article data-lab="jerteh">
+              <a class="stack-lab" href="/labs/jerteh/#stack"><span class="logo sm"><img src="/assets/logos/jerteh.png" alt="" width="96" height="96" loading="lazy"></span>JeRTeh</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>BEaSTagger lists spacy in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/jerteh/BEaSTagger/blob/cbcbbbe309d3d8f137746a33bb036ae86a21077c/requirements.txt?plain=1#L2">GitHub · L2 ↗</a></p></div></div></article><article data-lab="mdz-digital-library-team">
+              <a class="stack-lab" href="/labs/mdz-digital-library-team/#stack"><span class="logo sm"><img src="/assets/logos/mdz-digital-library-team.png" alt="" width="96" height="96" loading="lazy"></span>MDZ Digital Library team</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The German BERT team used spaCy to split sentences during preprocessing. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/dbmdz/berts/blob/74a0428e803724ac7f05057edc9088b4b4e71973/README.md?plain=1#L46">GitHub · L46 ↗</a></p></div></div></article><article data-lab="takelab">
+              <a class="stack-lab" href="/labs/takelab/#stack"><span class="logo sm"><img src="/assets/logos/takelab.png" alt="" width="96" height="96" loading="lazy"></span>TakeLab</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>podium lists spacy in setup.py. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/TakeLab/podium/blob/11ef32d889e483d4d77a44b61e0b5da956ee3a54/setup.py?plain=1#L56">GitHub · L56 ↗</a></p></div></div></article></div></details><details class="tech" id="tokenizers" data-category="Data preparation">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/hf.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>Tokenizers</b>
+          <span class="tech-desc">Train tokenizers and encode text into token IDs.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/bigcode.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/sesame.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/tokenizers" target="_blank" rel="noopener">Tokenizers · Project ↗</a>
+          <article data-lab="bigcode">
+              <a class="stack-lab" href="/labs/bigcode/#stack"><span class="logo sm"><img src="/assets/logos/bigcode.png" alt="" width="96" height="96" loading="lazy"></span>BigCode</a>
+              <div><div class="reuse-line" data-kind="Tokenizer">
+            <small>Tokenizer</small><p>BigCode trained StarCoder’s byte-level BPE tokenizer with the Hugging Face library. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2305.06161v2#page=16">Paper · p. 16 ↗</a></p></div></div></article><article data-lab="sesame">
+              <a class="stack-lab" href="/labs/sesame/#stack"><span class="logo sm"><img src="/assets/logos/sesame.png" alt="" width="96" height="96" loading="lazy"></span>Sesame</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>csm lists tokenizers in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/SesameAILabs/csm/blob/daed31e6d42cf71873999075de204fa37d2acec3/requirements.txt?plain=1#L3">GitHub · L3 ↗</a></p></div></div></article></div></details><details class="tech" id="datatrove" data-category="Data preparation">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/hf.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>DataTrove</b>
+          <span class="tech-desc">Filter and deduplicate text across large corpora.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/swiss-ai-initiative.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/datatrove" target="_blank" rel="noopener">DataTrove · Project ↗</a>
+          <article data-lab="swiss-ai-initiative">
+              <a class="stack-lab" href="/labs/swiss-ai-initiative/#stack"><span class="logo sm"><img src="/assets/logos/swiss-ai-initiative.png" alt="" width="96" height="96" loading="lazy"></span>Swiss AI Initiative</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Apertus v1 and v1.5 pretraining data pipelines build on DataTrove. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/swiss-ai/pretrain-data/blob/edfa79ba7cd236307aab4c26898bc620b26c423e/README.md?plain=1#L2">GitHub · L2 ↗</a></p></div></div></article></div></details><details class="tech" id="dolma-toolkit" data-category="Data preparation">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/dolma.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>Dolma toolkit</b>
+          <span class="tech-desc">Build and curate language model training corpora.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/hitz-basque-center-for-language-technology.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/allenai/dolma" target="_blank" rel="noopener">Dolma toolkit · Project ↗</a>
+          <article data-lab="hitz-basque-center-for-language-technology">
+              <a class="stack-lab" href="/labs/hitz-basque-center-for-language-technology/#stack"><span class="logo sm"><img src="/assets/logos/hitz-basque-center-for-language-technology.png" alt="" width="96" height="96" loading="lazy"></span>HiTZ Basque Center for Language Technology</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Latxa used the Dolma toolkit alongside Corpus Cleaner to normalize, deduplicate and filter its data. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2403.20266v2#page=3">Paper · p. 3 ↗</a></p></div></div></article></div></details><details class="tech" id="glotlid" data-category="Data preparation">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/glotlid.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>GlotLID</b>
+          <span class="tech-desc">Identify languages in multilingual text.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/latam-gpt.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/cisnlp/GlotLID" target="_blank" rel="noopener">GlotLID · Project ↗</a>
+          <article data-lab="latam-gpt">
+              <a class="stack-lab" href="/labs/latam-gpt/#stack"><span class="logo sm"><img src="/assets/logos/latam-gpt.png" alt="" width="96" height="96" loading="lazy"></span>Latam-GPT</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Latam-GPT language identifier builds on GlotLID’s work and data. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/latam-gpt/language_identifier/blob/9a01c56c350886ae5c5134f224eab996332efe3b/README.md?plain=1#L4">GitHub · L4 ↗</a></p></div></div></article></div></details><details class="tech" id="sentencepiece" data-category="Data preparation">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/google.png" alt="" width="36" height="36" loading="lazy"></span><span><b>SentencePiece</b>
+          <span class="tech-desc">Train subword tokenizers on raw text.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/buet-cse-nlp-group.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/google/sentencepiece" target="_blank" rel="noopener">SentencePiece · Project ↗</a>
+          <article data-lab="buet-cse-nlp-group">
+              <a class="stack-lab" href="/labs/buet-cse-nlp-group/#stack"><span class="logo sm"><img src="/assets/logos/buet-cse-nlp-group.png" alt="" width="96" height="96" loading="lazy"></span>BUET CSE NLP Group</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>BanglaNMT lists SentencePiece in its installation requirements. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/csebuetnlp/banglanmt/blob/361801040950e5a50ddf51d4c02d36269fe5dd91/README.md?plain=1#L50">GitHub · L50 ↗</a></p></div></div></article></div></details><details class="tech" id="tiktoken" data-category="Data preparation">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/openai.png" alt="" width="36" height="36" loading="lazy"></span><span><b>tiktoken</b>
+          <span class="tech-desc">Encode and decode text with byte pair encoding.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/reka.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/openai/tiktoken" target="_blank" rel="noopener">tiktoken · Project ↗</a>
+          <article data-lab="reka">
+              <a class="stack-lab" href="/labs/reka/#stack"><span class="logo sm"><img src="/assets/logos/reka.png" alt="" width="96" height="96" loading="lazy"></span>Reka</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Reka documents its tiktoken-based tokenizer in the vLLM plugin. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/reka-ai/vllm-reka/blob/de1c791a831310debe8d077dee0530608f7e5eb8/README.md?plain=1#L264">GitHub · L264 ↗</a></p></div></div></article></div></details></section><section class="stack-category"><h2>Datasets</h2>
+                <details class="tech" id="common-crawl" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/common-crawl-foundation.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Common Crawl</b>
+          <span class="tech-desc">Web archives used to construct training corpora.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/aleph-alpha.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/essential-ai.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/institute-of-foundation-models.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">5 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://commoncrawl.org/" target="_blank" rel="noopener">Common Crawl · Project ↗</a>
+          <article data-lab="aleph-alpha">
+              <a class="stack-lab" href="/labs/aleph-alpha/#stack"><span class="logo sm"><img src="/assets/logos/aleph-alpha.png" alt="" width="96" height="96" loading="lazy"></span>Aleph Alpha</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>The organic subset of Aleph-Alpha-GermanWeb draws 78 billion words from Common Crawl. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2505.00022v3#page=1">Paper · p. 1 ↗</a></p></div></div></article><article data-lab="ai2">
+              <a class="stack-lab" href="/labs/ai2/#stack"><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span>Allen Institute for AI</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>Table 2 of the OLMo paper lists web pages from Common Crawl in the Dolma pretraining corpus. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2402.00838v4#page=3">Paper · p. 3 ↗</a></p></div></div></article><article data-lab="essential-ai">
+              <a class="stack-lab" href="/labs/essential-ai/#stack"><span class="logo sm"><img src="/assets/logos/essential-ai.png" alt="" width="96" height="96" loading="lazy"></span>Essential AI</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>Essential AI generated synthetic training tokens for eai-distill-0.5b from 104 million Common Crawl documents. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/EssentialAI/eai-distill-0.5b/blob/39f51ea6e8f1e959961feea0403c69ecfcc8b342/README.md#L21">Hugging Face · L21 ↗</a></p></div></div></article><article data-lab="institute-of-foundation-models">
+              <a class="stack-lab" href="/labs/institute-of-foundation-models/#stack"><span class="logo sm"><img src="/assets/logos/institute-of-foundation-models.png" alt="" width="96" height="96" loading="lazy"></span>Institute of Foundation Models</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>MegaMath extracted mathematical documents from Common Crawl with math-specific HTML processing. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/LLM360/MegaMath/blob/52471d65673c784868629e2165470cd05f6c8975/README.md?plain=1#L17">GitHub · L17 ↗</a></p></div></div></article><article data-lab="kyutai">
+              <a class="stack-lab" href="/labs/kyutai/#stack"><span class="logo sm"><img src="/assets/logos/kyutai.png" alt="" width="96" height="96" loading="lazy"></span>Kyutai</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>Kyutai processed web crawl data with dactory to train Helium-1. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/kyutai/helium-1-2b/blob/5764947fc2e782982c24f363eacd9baea3e821f8/README.md#L111">Hugging Face · L111 ↗</a></p></div></div></article></div></details><details class="tech" id="the-pile" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/eleutherai.png" alt="" width="36" height="36" loading="lazy"></span><span><b>The Pile</b>
+          <span class="tech-desc">A collection of text from 22 sources for language modeling.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/far-ai.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/hitz-basque-center-for-language-technology.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/stanford-crfm.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">3 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://pile.eleuther.ai/" target="_blank" rel="noopener">The Pile · Project ↗</a>
+          <article data-lab="far-ai">
+              <a class="stack-lab" href="/labs/far-ai/#stack"><span class="logo sm"><img src="/assets/logos/far-ai.png" alt="" width="96" height="96" loading="lazy"></span>FAR.AI</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>The Tuned Lens paper, coauthored by FAR AI researchers, used The Pile’s validation set for BLOOM and GPT-2. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2303.08112v6#page=4">Paper · p. 4 ↗</a></p></div></div></article><article data-lab="hitz-basque-center-for-language-technology">
+              <a class="stack-lab" href="/labs/hitz-basque-center-for-language-technology/#stack"><span class="logo sm"><img src="/assets/logos/hitz-basque-center-for-language-technology.png" alt="" width="96" height="96" loading="lazy"></span>HiTZ Basque Center for Language Technology</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>Latxa included 500,000 English documents sampled from The Pile during continued pretraining. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2403.20266v2#page=4">Paper · p. 4 ↗</a></p></div></div></article><article data-lab="stanford-crfm">
+              <a class="stack-lab" href="/labs/stanford-crfm/#stack"><span class="logo sm"><img src="/assets/logos/stanford-crfm.png" alt="" width="96" height="96" loading="lazy"></span>Stanford CRFM</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>BioMedLM 2.7B was trained on biomedical abstracts and papers from The Pile. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/stanford-crfm/BioMedLM/blob/3e1a0abb814b8398bc34b4b6680ecf2c26d6a66f/README.md#L15">Hugging Face · L15 ↗</a></p></div></div></article></div></details><details class="tech" id="fineweb-edu" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/HuggingFaceFW.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>FineWeb-Edu</b>
+          <span class="tech-desc">A selection of FineWeb text scored for educational value.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/cartesia.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/eurollm.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu" target="_blank" rel="noopener">FineWeb-Edu · Project ↗</a>
+          <article data-lab="cartesia">
+              <a class="stack-lab" href="/labs/cartesia/#stack"><span class="logo sm"><img src="/assets/logos/cartesia.png" alt="" width="96" height="96" loading="lazy"></span>Cartesia</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>Llamba’s distillation data included FineWeb-Edu-4.0, a derivative of FineWeb-Edu. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2502.14458v2#page=6">Paper · p. 6 ↗</a></p></div></div></article><article data-lab="eurollm">
+              <a class="stack-lab" href="/labs/eurollm/#stack"><span class="logo sm"><img src="/assets/logos/eurollm.png" alt="" width="96" height="96" loading="lazy"></span>EuroLLM</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>EuroLLM-9B selected English documents with education scores above two from FineWeb-Edu. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2506.04079v2#page=4">Paper · p. 4 ↗</a></p></div></div></article></div></details><details class="tech" id="dolma" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/dolma.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>Dolma</b>
+          <span class="tech-desc">A mixture of web text, papers, code and other documents.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://huggingface.co/datasets/allenai/dolma" target="_blank" rel="noopener">Dolma · Project ↗</a>
+          <article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>Marin used components of Dolma via Dolmino to train Marin 32B Base. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md#L33-L45">Hugging Face · L33–45 ↗</a></p></div></div></article></div></details><details class="tech" id="finemath-3" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/HuggingFaceTB.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>FineMath 3+</b>
+          <span class="tech-desc">Mathematical web text selected by quality score.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://huggingface.co/datasets/HuggingFaceTB/finemath" target="_blank" rel="noopener">FineMath 3+ · Project ↗</a>
+          <article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>Marin lists FineMath 3+ among the training datasets for Marin 32B Base. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md#L33-L40">Hugging Face · L33–40 ↗</a></p></div></div></article></div></details><details class="tech" id="fineweb" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/HuggingFaceFW.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>FineWeb</b>
+          <span class="tech-desc">English web text curated from Common Crawl.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/transluce.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://huggingface.co/datasets/HuggingFaceFW/fineweb" target="_blank" rel="noopener">FineWeb · Project ↗</a>
+          <article data-lab="transluce">
+              <a class="stack-lab" href="/labs/transluce/#stack"><span class="logo sm"><img src="/assets/logos/transluce.png" alt="" width="96" height="96" loading="lazy"></span>Transluce</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>The investigator agents study sampled 64-token prefixes from FineWeb to construct reference pairs. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2502.01236v1#page=7">Paper · p. 7 ↗</a></p></div></div></article></div></details><details class="tech" id="fineweb-2" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/HuggingFaceFW.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>FineWeb-2</b>
+          <span class="tech-desc">Multilingual web text organized by language.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/liu-nlp.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://huggingface.co/datasets/HuggingFaceFW/fineweb-2" target="_blank" rel="noopener">FineWeb-2 · Project ↗</a>
+          <article data-lab="liu-nlp">
+              <a class="stack-lab" href="/labs/liu-nlp/#stack"><span class="logo sm"><img src="/assets/logos/liu-nlp.png" alt="" width="96" height="96" loading="lazy"></span>LiU NLP</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>The HyperLlama team used language-specific subsets of FineWeb-2 for adaptation. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/liu-nlp/hyperllama-572m-english-1x-cloned/blob/b74fe9f45acef4e844f6c8f2d44d86b591349b9b/README.md#L29">Hugging Face · L29 ↗</a></p></div></div></article></div></details><details class="tech" id="laion-5b" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/laion.png" alt="" width="36" height="36" loading="lazy"></span><span><b>LAION-5B</b>
+          <span class="tech-desc">Image and text pairs for multimodal research.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/compvis.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://laion.ai/blog/laion-5b/" target="_blank" rel="noopener">LAION-5B · Project ↗</a>
+          <article data-lab="compvis">
+              <a class="stack-lab" href="/labs/compvis/#stack"><span class="logo sm"><img src="/assets/logos/compvis.png" alt="" width="96" height="96" loading="lazy"></span>CompVis</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>CompVis trained Stable Diffusion on a subset of LAION-5B at 512 × 512 resolution. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/CompVis/stable-diffusion/blob/21f890f9da3cfbeaba8e2ac3c425ee9e998d5229/README.md?plain=1#L16">GitHub · L16 ↗</a></p></div></div></article></div></details><details class="tech" id="nemotron-cc" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/nvidia.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Nemotron-CC</b>
+          <span class="tech-desc">English web data with quality labels and synthetic text.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://data.commoncrawl.org/contrib/Nemotron/Nemotron-CC/index.html" target="_blank" rel="noopener">Nemotron-CC · Project ↗</a>
+          <article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>Marin lists Nemotron-CC among the training datasets for Marin 32B Base. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md#L33-L37">Hugging Face · L33–37 ↗</a></p></div></div></article></div></details><details class="tech" id="proof-pile-2" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/eleutherai.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Proof-Pile 2</b>
+          <span class="tech-desc">Mathematical text, code and scientific papers.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://huggingface.co/datasets/EleutherAI/proof-pile-2" target="_blank" rel="noopener">Proof-Pile 2 · Project ↗</a>
+          <article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>Marin lists Proof-Pile 2 among the training datasets for Marin 32B Base. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md#L33-L39">Hugging Face · L33–39 ↗</a></p></div></div></article></div></details><details class="tech" id="redpajama" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/together-ai.png" alt="" width="36" height="36" loading="lazy"></span><span><b>RedPajama</b>
+          <span class="tech-desc">Open pretraining corpora spanning web, code and reference text.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/epfl-llm-team.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/togethercomputer/RedPajama-Data" target="_blank" rel="noopener">RedPajama · Project ↗</a>
+          <article data-lab="epfl-llm-team">
+              <a class="stack-lab" href="/labs/epfl-llm-team/#stack"><span class="logo sm"><img src="/assets/logos/epfl-llm-team.png" alt="" width="96" height="96" loading="lazy"></span>EPFL LLM Team</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>The Meditron team sampled 420 million RedPajama tokens for general-domain replay. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2311.16079v1#page=5">Paper · p. 5 ↗</a></p></div></div></article></div></details><details class="tech" id="starcoderdata" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/bigcode.png" alt="" width="36" height="36" loading="lazy"></span><span><b>StarCoderData</b>
+          <span class="tech-desc">Source code curated for training code models.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://huggingface.co/datasets/bigcode/starcoderdata" target="_blank" rel="noopener">StarCoderData · Project ↗</a>
+          <article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>Marin lists StarCoderData among the training datasets for Marin 32B Base. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md#L33-L38">Hugging Face · L33–38 ↗</a></p></div></div></article></div></details><details class="tech" id="ultrafeedback" data-category="Datasets">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/openbmb-modelbest.png" alt="" width="36" height="36" loading="lazy"></span><span><b>UltraFeedback</b>
+          <span class="tech-desc">Preference annotations for instruction following and alignment.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/hugging-face.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://huggingface.co/datasets/openbmb/UltraFeedback" target="_blank" rel="noopener">UltraFeedback · Project ↗</a>
+          <article data-lab="hugging-face">
+              <a class="stack-lab" href="/labs/hugging-face/#stack"><span class="logo sm"><img src="/assets/logos/hugging-face.png" alt="" width="96" height="96" loading="lazy"></span>Hugging Face</a>
+              <div><div class="reuse-line" data-kind="Data">
+            <small>Data</small><p>The Zephyr team used OpenBMB’s preference data for the DPO stage of Zephyr 7B β. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/HuggingFaceH4/zephyr-7b-beta/blob/892b3d7a7b1cf10c7a701c60881cd93df615734c/README.md#L247">Hugging Face · L247 ↗</a></p></div></div></article></div></details></section><section class="stack-category"><h2>Model development</h2>
+                <details class="tech" id="transformers" data-category="Model development">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/hf.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>Transformers</b>
+          <span class="tech-desc">Load, train and run pretrained models across modalities.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/adapterhub.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/ai21-labs.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/ailab.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/apollo-research.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">40 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/transformers" target="_blank" rel="noopener">Transformers · Project ↗</a>
+          <article data-lab="adapterhub">
+              <a class="stack-lab" href="/labs/adapterhub/#stack"><span class="logo sm"><img src="/assets/logos/adapterhub.png" alt="" width="96" height="96" loading="lazy"></span>AdapterHub</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>CPGAdapters documents adapter-transformers as an extension of Hugging Face Transformers. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/adapter-hub/CPGAdapters/blob/3a2735704668a4c3860f5add2e244231557a5440/README.md?plain=1#L16">GitHub · L16 ↗</a></p></div></div></article><article data-lab="ai21-labs">
+              <a class="stack-lab" href="/labs/ai21-labs/#stack"><span class="logo sm"><img src="/assets/logos/ai21-labs.png" alt="" width="96" height="96" loading="lazy"></span>AI21 Labs</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>AI21’s in-context retrieval code builds on Transformers and Pyserini. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/AI21Labs/in-context-ralm/blob/d39d329673c007fc9a5dc3b61a22f6bc853df84f/README.md?plain=1#L5">GitHub · L5 ↗</a></p></div></div></article><article data-lab="ailab">
+              <a class="stack-lab" href="/labs/ailab/#stack"><span class="logo sm"><img src="/assets/logos/ailab.png" alt="" width="96" height="96" loading="lazy"></span>AiLab</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Barometrs imports Transformers models and tokenizers in its model loader. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/LUMII-AILab/Barometrs/blob/dab8bc3e3d6494e1b25e2f81e9cd5291a190e68f/core/load_model.py?plain=1#L2-L3">GitHub · L2–3 ↗</a></p></div></div></article><article data-lab="apollo-research">
+              <a class="stack-lab" href="/labs/apollo-research/#stack"><span class="logo sm"><img src="/assets/logos/apollo-research.png" alt="" width="96" height="96" loading="lazy"></span>Apollo Research</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>deception-detection lists transformers in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/ApolloResearch/deception-detection/blob/f8ec4010e74927394709dffa22b97bdf8cd5a62f/pyproject.toml?plain=1#L18">GitHub · L18 ↗</a></p></div></div></article><article data-lab="arcee-ai">
+              <a class="stack-lab" href="/labs/arcee-ai/#stack"><span class="logo sm"><img src="/assets/logos/arcee-ai.png" alt="" width="96" height="96" loading="lazy"></span>Arcee AI</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Arcee’s DistillKit builds on Transformers, TRL and Accelerate. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/arcee-ai/DistillKit/blob/59573b8bfe3e3800bf7f92ae803fbf7971cd07ec/README.md?plain=1#L393">GitHub · L393 ↗</a></p></div></div></article><article data-lab="audeering">
+              <a class="stack-lab" href="/labs/audeering/#stack"><span class="logo sm"><img src="/assets/logos/audeering.png" alt="" width="96" height="96" loading="lazy"></span>audEERING</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>The wav2small card imports Wav2Vec2PreTrainedModel and PretrainedConfig from Transformers. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/audeering/wav2small/blob/6ea3fe5be073ba13083bb60d14af2736dc258de9/README.md#L24">Hugging Face · L24 ↗</a></p></div></div></article><article data-lab="automl-groups">
+              <a class="stack-lab" href="/labs/automl-groups/#stack"><span class="logo sm"><img src="/assets/logos/automl-groups.png" alt="" width="96" height="96" loading="lazy"></span>AutoML Groups</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>HW-GPT-Bench imports Transformers in its downstream evaluation utilities. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/automl/HW-GPT-Bench/blob/1f43ee8322e6295d56c1e2004319123509fd53b8/downstream_eval/utils.py?plain=1#L7-L9">GitHub · L7–9 ↗</a></p></div></div></article><article data-lab="cardiff-nlp">
+              <a class="stack-lab" href="/labs/cardiff-nlp/#stack"><span class="logo sm"><img src="/assets/logos/cardiff-nlp.png" alt="" width="96" height="96" loading="lazy"></span>Cardiff NLP</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The TweetEval researchers used the Transformers library in their Twitter language model experiments. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2010.12421v2#page=3">Paper · p. 3 ↗</a></p></div></div></article><article data-lab="cis-lmu-munich">
+              <a class="stack-lab" href="/labs/cis-lmu-munich/#stack"><span class="logo sm"><img src="/assets/logos/cis-lmu-munich.png" alt="" width="96" height="96" loading="lazy"></span>CIS, LMU Munich</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Glot500 builds on Transformers and XTREME. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/cisnlp/Glot500/blob/d5eb3d386a9e5bd1f56c9d8fd034685ae6c47269/README.md?plain=1#L289">GitHub · L289 ↗</a></p></div></div></article><article data-lab="ckip-lab">
+              <a class="stack-lab" href="/labs/ckip-lab/#stack"><span class="logo sm"><img src="/assets/logos/ckip-lab.png" alt="" width="96" height="96" loading="lazy"></span>CKIP Lab</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>ckip-transformers lists transformers in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/ckiplab/ckip-transformers/blob/0ac59256949ac3baa853dc9056c070d5e93fe878/requirements.txt?plain=1#L3">GitHub · L3 ↗</a></p></div></div></article><article data-lab="cltl">
+              <a class="stack-lab" href="/labs/cltl/#stack"><span class="logo sm"><img src="/assets/logos/cltl.png" alt="" width="96" height="96" loading="lazy"></span>CLTL</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The gm-ner-xlmrbase card identifies the Transformers token classification script used for fine-tuning. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/CLTL/gm-ner-xlmrbase/blob/120252d7c808f3997ca6423a57087077273f79e0/README.md#L56">Hugging Face · L56 ↗</a></p></div></div></article><article data-lab="deep-learning-indaba">
+              <a class="stack-lab" href="/labs/deep-learning-indaba/#stack"><span class="logo sm"><img src="/assets/logos/deep-learning-indaba.png" alt="" width="96" height="96" loading="lazy"></span>Deep Learning Indaba</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The 2024 low-resource language model practical loads mT5 with Transformers. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/deep-learning-indaba/indaba-pracs-2024/blob/82562aea3587b560cc03f1506eab351873c6ea9b/practicals/Low_Resource_LLMs/utils.py?plain=1#L102-L108">GitHub · L102–108 ↗</a></p></div></div></article><article data-lab="flag-lab-uniandes">
+              <a class="stack-lab" href="/labs/flag-lab-uniandes/#stack"><span class="logo sm"><img src="/assets/logos/flag-lab-uniandes.png" alt="" width="96" height="96" loading="lazy"></span>FLAG Lab Uniandes</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>The ESNLIR-RoBERTa example uses the Transformers sequence classification API. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/Flaglab/ESNLIR-RoBERTa/blob/4d8f87173eeba82585971b1c3132cad87bb06236/README.md#L82">Hugging Face · L82 ↗</a></p></div></div></article><article data-lab="flowers">
+              <a class="stack-lab" href="/labs/flowers/#stack"><span class="logo sm"><img src="/assets/logos/flowers.png" alt="" width="96" height="96" loading="lazy"></span>Flowers</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>Grounding_LLMs_with_online_RL lists transformers in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/flowersteam/Grounding_LLMs_with_online_RL/blob/31847fb8c1db58bc8f595bea8f8cbaf26fb79dc2/requirements.txt?plain=1#L9">GitHub · L9 ↗</a></p></div></div></article><article data-lab="goodfire">
+              <a class="stack-lab" href="/labs/goodfire/#stack"><span class="logo sm"><img src="/assets/logos/goodfire.png" alt="" width="96" height="96" loading="lazy"></span>Goodfire</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>causalab lists transformers in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/goodfire-ai/causalab/blob/07cf9b9671e8feeee8f3ee2337ae4572018ff9e8/pyproject.toml?plain=1#L20">GitHub · L20 ↗</a></p></div></div></article><article data-lab="gronlp">
+              <a class="stack-lab" href="/labs/gronlp/#stack"><span class="logo sm"><img src="/assets/logos/gronlp.png" alt="" width="96" height="96" loading="lazy"></span>GroNLP</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The HateBERT researchers obtained their pretrained model through Transformers. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2010.12472v2#page=3">Paper · p. 3 ↗</a></p></div></div></article><article data-lab="hausanlp">
+              <a class="stack-lab" href="/labs/hausanlp/#stack"><span class="logo sm"><img src="/assets/logos/hausanlp.png" alt="" width="96" height="96" loading="lazy"></span>HausaNLP</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>The AfriLID example imports the Transformers pipeline for language identification. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/hausanlp/AfriLID/blob/0622de26e099216dfb7e334ffd0d0a3198864599/README.md?plain=1#L23">GitHub · L23 ↗</a></p></div></div></article><article data-lab="hooshvare-research-lab">
+              <a class="stack-lab" href="/labs/hooshvare-research-lab/#stack"><span class="logo sm"><img src="/assets/logos/hooshvare-research-lab.png" alt="" width="96" height="96" loading="lazy"></span>Hooshvare Research Lab</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>parsbert lists transformers in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/hooshvare/parsbert/blob/a99d91d1e16250a0122b0bb5a96dfb2c8f193060/requirements.txt?plain=1#L1">GitHub · L1 ↗</a></p></div></div></article><article data-lab="inria-chile">
+              <a class="stack-lab" href="/labs/inria-chile/#stack"><span class="logo sm"><img src="/assets/logos/inria-chile.png" alt="" width="96" height="96" loading="lazy"></span>Inria Chile</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Planktonzilla uses Transformers for plankton identification experiments. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/Inria-Chile/planktonzilla/blob/30302750c01f848f5b71735e0ba5eb4fd7d9439a/README.md?plain=1#L23">GitHub · L23 ↗</a></p></div></div></article><article data-lab="kotoba-technologies">
+              <a class="stack-lab" href="/labs/kotoba-technologies/#stack"><span class="logo sm"><img src="/assets/logos/kotoba-technologies.png" alt="" width="96" height="96" loading="lazy"></span>Kotoba Technologies</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>kotoba-recipes lists transformers in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/kotoba-tech/kotoba-recipes/blob/66dea2b7ad2b107b4cc19d1a63c9ff838283a035/requirements.txt?plain=1#L5">GitHub · L5 ↗</a></p></div></div></article><article data-lab="lightly">
+              <a class="stack-lab" href="/labs/lightly/#stack"><span class="logo sm"><img src="/assets/logos/lightly.png" alt="" width="96" height="96" loading="lazy"></span>Lightly</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>lightly-train lists transformers in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/pyproject.toml?plain=1#L47">GitHub · L47 ↗</a></p></div></div></article><article data-lab="mainlp">
+              <a class="stack-lab" href="/labs/mainlp/#stack"><span class="logo sm"><img src="/assets/logos/mainlp.png" alt="" width="96" height="96" loading="lazy"></span>MaiNLP</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>CrossRE lists transformers in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/mainlp/CrossRE/blob/a58885fa760559d2dc9e176e730fe731f020d6f3/requirements.txt?plain=1#L4">GitHub · L4 ↗</a></p></div></div></article><article data-lab="masakhane">
+              <a class="stack-lab" href="/labs/masakhane/#stack"><span class="logo sm"><img src="/assets/logos/masakhane.png" alt="" width="96" height="96" loading="lazy"></span>Masakhane</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Lafand-MT documents fine-tuning mT5, M2M100 and ByT5 with Transformers. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/masakhane-io/lafand-mt/blob/c1a423500753a28b2fae8f5d5e1634de768cd89b/README.md?plain=1#L57">GitHub · L57 ↗</a></p></div></div></article><article data-lab="mila-quebec-ai-institute">
+              <a class="stack-lab" href="/labs/mila-quebec-ai-institute/#stack"><span class="logo sm"><img src="/assets/logos/mila-quebec-ai-institute.png" alt="" width="96" height="96" loading="lazy"></span>Mila - Quebec AI Institute</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Milabench’s diffusion benchmark imports Diffusers components and a Transformers text encoder. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/mila-iqia/milabench/blob/093ce0df0a52aa29e7cf30d82a432bcdb56d307c/benchmarks/diffusion/prepare.py?plain=1#L28-L34">GitHub · L28–34 ↗</a></p></div></div></article><article data-lab="mlrs">
+              <a class="stack-lab" href="/labs/mlrs/#stack"><span class="logo sm"><img src="/assets/logos/mlrs.png" alt="" width="96" height="96" loading="lazy"></span>MLRS</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>BERTu’s pretraining instructions invoke the Transformers masked language modeling script. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/MLRS/BERTu/blob/c472d7e9a2bc5cf52463879d061bb8d5ddf62a78/pretrain/README.md?plain=1#L26">GitHub · L26 ↗</a></p></div></div></article><article data-lab="music-technology-group">
+              <a class="stack-lab" href="/labs/music-technology-group/#stack"><span class="logo sm"><img src="/assets/logos/music-technology-group.png" alt="" width="96" height="96" loading="lazy"></span>Music Technology Group</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>AllMusicCaps imports AutoModel and AutoConfig from Transformers in its MERT module. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/MTG/allmusiccaps/blob/602ad59bfe7c11374ea0e9a57aa349d6a8ed3de0/amclap/clap_modules/mert.py?plain=1#L6">GitHub · L6 ↗</a></p></div></div></article><article data-lab="nilc-usp">
+              <a class="stack-lab" href="/labs/nilc-usp/#stack"><span class="logo sm"><img src="/assets/logos/nilc-usp.png" alt="" width="96" height="96" loading="lazy"></span>NILC USP</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>The distilled Whisper CORAA-MUPE card lists Transformers 4.41.2. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/nilc-nlp/distil-whisper-coraa-mupe-asr/blob/2b4d2b41889a45b45626f4c1085a452507019bfa/README.md#L80">Hugging Face · L80 ↗</a></p></div></div></article><article data-lab="nlx-group">
+              <a class="stack-lab" href="/labs/nlx-group/#stack"><span class="logo sm"><img src="/assets/logos/nlx-group.png" alt="" width="96" height="96" loading="lazy"></span>NLX Group</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>The Albertina Portuguese encoder example imports the Transformers pipeline. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/PORTULAN/albertina-100m-portuguese-ptbr-encoder/blob/d2a39d3d82408cc2a2618beb57a4fe908ee44b27/README.md#L143">Hugging Face · L143 ↗</a></p></div></div></article><article data-lab="part-ai">
+              <a class="stack-lab" href="/labs/part-ai/#stack"><span class="logo sm"><img src="/assets/logos/part-ai.png" alt="" width="96" height="96" loading="lazy"></span>Part AI</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>The TookaBERT example loads a masked language model through Transformers. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/PartAI/TookaBERT-Base/blob/fa5ca89df5670700d9325b8872ac65c17cb24582/README.md#L26">Hugging Face · L26 ↗</a></p></div></div></article><article data-lab="physical-intelligence">
+              <a class="stack-lab" href="/labs/physical-intelligence/#stack"><span class="logo sm"><img src="/assets/logos/physical-intelligence.png" alt="" width="96" height="96" loading="lazy"></span>Physical Intelligence</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>openpi lists transformers in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/pyproject.toml?plain=1#L38">GitHub · L38 ↗</a></p></div></div></article><article data-lab="pluralis-research">
+              <a class="stack-lab" href="/labs/pluralis-research/#stack"><span class="logo sm"><img src="/assets/logos/pluralis-research.png" alt="" width="96" height="96" loading="lazy"></span>Pluralis Research</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>AsyncPP lists transformers in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/PluralisResearch/AsyncPP/blob/584658e6769ad3e2058ef1b5a28b9ea7df51de17/requirements.txt?plain=1#L9">GitHub · L9 ↗</a></p></div></div></article><article data-lab="princeton-nlp-group">
+              <a class="stack-lab" href="/labs/princeton-nlp-group/#stack"><span class="logo sm"><img src="/assets/logos/princeton-nlp-group.png" alt="" width="96" height="96" loading="lazy"></span>Princeton NLP Group</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Princeton implemented MeZO by adapting the Transformers Trainer. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/princeton-nlp/MeZO/blob/552cb1b710767f9a6e1dc8f9645d7640376f9941/README.md?plain=1#L32">GitHub · L32 ↗</a></p></div></div></article><article data-lab="prior-labs">
+              <a class="stack-lab" href="/labs/prior-labs/#stack"><span class="logo sm"><img src="/assets/logos/prior-labs.png" alt="" width="96" height="96" loading="lazy"></span>Prior Labs</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>tabpfn-extensions lists transformers in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/PriorLabs/tabpfn-extensions/blob/a42dd3e2b26c82c39f9bfed88bc3d5cb2c0e171a/pyproject.toml?plain=1#L89">GitHub · L89 ↗</a></p></div></div></article><article data-lab="projecte-aina">
+              <a class="stack-lab" href="/labs/projecte-aina/#stack"><span class="logo sm"><img src="/assets/logos/projecte-aina.png" alt="" width="96" height="96" loading="lazy"></span>Projecte Aina</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The lm-catalan repository credits Transformers as the basis for its code. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/projecte-aina/lm-catalan/blob/a7ef6bd839e6deb7d38ca188c3adbd443a44a843/README.md?plain=1#L131">GitHub · L131 ↗</a></p></div></div></article><article data-lab="pysentimiento">
+              <a class="stack-lab" href="/labs/pysentimiento/#stack"><span class="logo sm"><img src="/assets/logos/pysentimiento.png" alt="" width="96" height="96" loading="lazy"></span>pysentimiento</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>pysentimiento lists transformers in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/pysentimiento/pysentimiento/blob/60822acfd805ad5d95437c695daa33c18dbda060/pyproject.toml?plain=1#L12">GitHub · L12 ↗</a></p></div></div></article><article data-lab="sri-lab">
+              <a class="stack-lab" href="/labs/sri-lab/#stack"><span class="logo sm"><img src="/assets/logos/sri-lab.png" alt="" width="96" height="96" loading="lazy"></span>SRI Lab</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The LMQL experiments instantiated their language models through Transformers with a PyTorch backend. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2212.06094v3#page=16">Paper · p. 16 ↗</a></p></div></div></article><article data-lab="taide">
+              <a class="stack-lab" href="/labs/taide/#stack"><span class="logo sm"><img src="/assets/logos/taide.png" alt="" width="96" height="96" loading="lazy"></span>TAIDE</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>The TAIDE benchmark documents response generation using the Transformers chat template. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/taide-taiwan/taide-bench-eval/blob/25466afbfa22a55ecd773ef7aa4f7e31dabf8ce4/README.md?plain=1#L39">GitHub · L39 ↗</a></p></div></div></article><article data-lab="turing-inc">
+              <a class="stack-lab" href="/labs/turing-inc/#stack"><span class="logo sm"><img src="/assets/logos/turing-inc.png" alt="" width="96" height="96" loading="lazy"></span>Turing Inc.</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>One-D-Piece lists transformers in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/turingmotors/One-D-Piece/blob/473665d1ec5d4f96e07f1c379166f668ee17b961/requirements.txt?plain=1#L5">GitHub · L5 ↗</a></p></div></div></article><article data-lab="vita">
+              <a class="stack-lab" href="/labs/vita/#stack"><span class="logo sm"><img src="/assets/logos/vita.png" alt="" width="96" height="96" loading="lazy"></span>VITA</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>Stable-Video-Infinity lists transformers in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/vita-epfl/Stable-Video-Infinity/blob/557afca50d5766514c67ae39000b03e0dd66d6e5/requirements.txt?plain=1#L4">GitHub · L4 ↗</a></p></div></div></article><article data-lab="ytu-cosmos-ai-research-group">
+              <a class="stack-lab" href="/labs/ytu-cosmos-ai-research-group/#stack"><span class="logo sm"><img src="/assets/logos/ytu-cosmos-ai-research-group.png" alt="" width="96" height="96" loading="lazy"></span>YTU COSMOS AI Research Group</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>The Turkish Gemma 9B T1 example loads its tokenizer and causal language model through Transformers. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/ytu-ce-cosmos/Turkish-Gemma-9b-T1/blob/bc2e3064994eefab3c9043ff58c5b3c7cbfc6c40/README.md#L98">Hugging Face · L98 ↗</a></p></div></div></article></div></details><details class="tech" id="diffusers" data-category="Model development">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/hf.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>Diffusers</b>
+          <span class="tech-desc">Build and run diffusion pipelines for image and video generation.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/aiml-lab.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/mila-quebec-ai-institute.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/diffusers" target="_blank" rel="noopener">Diffusers · Project ↗</a>
+          <article data-lab="aiml-lab">
+              <a class="stack-lab" href="/labs/aiml-lab/#stack"><span class="logo sm"><img src="/assets/logos/aiml-lab.png" alt="" width="96" height="96" loading="lazy"></span>AIML Lab</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The semantic image editing pipeline builds on Hugging Face Diffusers. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/ml-research/semantic-image-editing/blob/d284e44077cc6d94389693e1db6b1e5495f9e0b8/README.md?plain=1#L32">GitHub · L32 ↗</a></p></div></div></article><article data-lab="mila-quebec-ai-institute">
+              <a class="stack-lab" href="/labs/mila-quebec-ai-institute/#stack"><span class="logo sm"><img src="/assets/logos/mila-quebec-ai-institute.png" alt="" width="96" height="96" loading="lazy"></span>Mila - Quebec AI Institute</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Milabench’s diffusion benchmark imports Diffusers components and a Transformers text encoder. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/mila-iqia/milabench/blob/093ce0df0a52aa29e7cf30d82a432bcdb56d307c/benchmarks/diffusion/prepare.py?plain=1#L28-L34">GitHub · L28–34 ↗</a></p></div></div></article></div></details><details class="tech" id="hugging-face-hub" data-category="Model development">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/hf.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>Hugging Face Hub</b>
+          <span class="tech-desc">Publish and retrieve model weights, datasets and files.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/giskard.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/machinekind.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/huggingface_hub" target="_blank" rel="noopener">Hugging Face Hub · Project ↗</a>
+          <article data-lab="giskard">
+              <a class="stack-lab" href="/labs/giskard/#stack"><span class="logo sm"><img src="/assets/logos/giskard.png" alt="" width="96" height="96" loading="lazy"></span>Giskard</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Phare download script imports snapshot_download from Hugging Face Hub. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/Giskard-AI/phare/blob/6f1a1c64f121c093f60edbc0bca134261c093ea4/download_phare.py?plain=1#L9">GitHub · L9 ↗</a></p></div></div></article><article data-lab="machinekind">
+              <a class="stack-lab" href="/labs/machinekind/#stack"><span class="logo sm"><img src="/assets/logos/machinekind.png" alt="" width="96" height="96" loading="lazy"></span>Machinekind</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>MachineKind’s Matcha-TTS-PL-Pretrain card demonstrates downloading ONNX files with the Hub client. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/machinekind/Matcha-TTS-PL-Pretrain/blob/096641ac0dbc5231e8e7bb83b227c10e7e2346eb/README.md#L42-L44">Hugging Face · L42–44 ↗</a></p></div></div></article></div></details><details class="tech" id="sentence-transformers" data-category="Model development">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/sentence.ico" alt="" width="36" height="36" loading="lazy"></span><span><b>Sentence Transformers</b>
+          <span class="tech-desc">Encode text for retrieval and semantic similarity.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/gpt-nl.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/probabl.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/sentence-transformers" target="_blank" rel="noopener">Sentence Transformers · Project ↗</a>
+          <article data-lab="gpt-nl">
+              <a class="stack-lab" href="/labs/gpt-nl/#stack"><span class="logo sm"><img src="/assets/logos/gpt-nl.png" alt="" width="96" height="96" loading="lazy"></span>GPT-NL</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>GPT-NL’s RobBERT 2026 beta card shows how to load its encoder with Sentence Transformers. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/GPT-NL/GPT-NL-fine-tuned-RobBERT-2026-beta-release/blob/6afc858ae90a6a9a7879ff5fc55e7bd102ed756c/README.md#L50">Hugging Face · L50 ↗</a></p></div></div></article><article data-lab="probabl">
+              <a class="stack-lab" href="/labs/probabl/#stack"><span class="logo sm"><img src="/assets/logos/probabl.png" alt="" width="96" height="96" loading="lazy"></span>probabl</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Probabl’s sklearn-ragger-duck wraps Sentence Transformers in a scikit-learn estimator. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/probabl-ai/sklearn-ragger-duck/blob/655cdd34b7b8e57bde746265ffa35102dafac4a6/ragger_duck/embedding/_sentence_transformer.py?plain=1#L5-L16">GitHub · L5–16 ↗</a></p></div></div></article></div></details><details class="tech" id="scikit-learn" data-category="Model development">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/scikit2.png" alt="" width="36" height="36" loading="lazy"></span><span><b>scikit-learn</b>
+          <span class="tech-desc">Fit and evaluate classical machine learning models.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/automl-groups.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/scikit-learn/scikit-learn" target="_blank" rel="noopener">scikit-learn · Project ↗</a>
+          <article data-lab="automl-groups">
+              <a class="stack-lab" href="/labs/automl-groups/#stack"><span class="logo sm"><img src="/assets/logos/automl-groups.png" alt="" width="96" height="96" loading="lazy"></span>AutoML Groups</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>SMAC uses the scikit-learn random forest implementation starting with version 2.4.0. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/automl/SMAC3/blob/841488796a82944b7c753c62eec3dfb74f72585e/README.md?plain=1#L61">GitHub · L61 ↗</a></p></div></div></article></div></details><details class="tech" id="xgboost" data-category="Model development">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/xgboost.png" alt="" width="36" height="36" loading="lazy"></span><span><b>XGBoost</b>
+          <span class="tech-desc">Train gradient-boosted decision trees.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/open-climate-fix.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/dmlc/xgboost" target="_blank" rel="noopener">XGBoost · Project ↗</a>
+          <article data-lab="open-climate-fix">
+              <a class="stack-lab" href="/labs/open-climate-fix/#stack"><span class="logo sm"><img src="/assets/logos/open-climate-fix.png" alt="" width="96" height="96" loading="lazy"></span>Open Climate Fix</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Open Climate Fix includes an XGBoost model in its Quartz solar forecasting project. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/openclimatefix/open-source-quartz-solar-forecast/blob/9ef6e88eefd600e4c78701d2a2abb57b58155976/README.md?plain=1#L140">GitHub · L140 ↗</a></p></div></div></article></div></details></section><section class="stack-category"><h2>Post-training</h2>
+                <details class="tech" id="peft" data-category="Post-training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/hf.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>PEFT</b>
+          <span class="tech-desc">Adapt models by training a small subset of parameters.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/illuin-technology.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/stanford-nlp-group.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/peft" target="_blank" rel="noopener">PEFT · Project ↗</a>
+          <article data-lab="illuin-technology">
+              <a class="stack-lab" href="/labs/illuin-technology/#stack"><span class="logo sm"><img src="/assets/logos/illuin-technology.png" alt="" width="96" height="96" loading="lazy"></span>Illuin Technology</a>
+              <div><div class="reuse-line" data-kind="Dependency">
+            <small>Dependency</small><p>colpali lists peft in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/illuin-tech/colpali/blob/97487f8871ff4d5d2284411fe61bdcd2cfe99894/pyproject.toml?plain=1#L37">GitHub · L37 ↗</a></p></div></div></article><article data-lab="stanford-nlp-group">
+              <a class="stack-lab" href="/labs/stanford-nlp-group/#stack"><span class="logo sm"><img src="/assets/logos/stanford-nlp-group.png" alt="" width="96" height="96" loading="lazy"></span>Stanford NLP Group</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>PyReFT supports joint LoRA and ReFT training using Hugging Face PEFT. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/stanfordnlp/pyreft/blob/dafd0995a366d7b47160a337dcc388eda7431821/README.md?plain=1#L145">GitHub · L145 ↗</a></p></div></div></article></div></details><details class="tech" id="trl" data-category="Post-training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/trl.png" alt="" width="36" height="36" loading="lazy"></span><span><b>TRL</b>
+          <span class="tech-desc">Fine-tune language models with supervised and preference objectives.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/ceia-ufg.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/the-alan-turing-institute.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/trl" target="_blank" rel="noopener">TRL · Project ↗</a>
+          <article data-lab="ceia-ufg">
+              <a class="stack-lab" href="/labs/ceia-ufg/#stack"><span class="logo sm"><img src="/assets/logos/ceia-ufg.png" alt="" width="96" height="96" loading="lazy"></span>CEIA UFG</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The energy-exp1-dpo-offline model was trained using Hugging Face TRL. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/CEIA-RL/energy-exp1-dpo-offline/blob/7b215ad6b7170c9d8b51636f71095e9ac49f7b43/README.md#L15">Hugging Face · L15 ↗</a></p></div></div></article><article data-lab="the-alan-turing-institute">
+              <a class="stack-lab" href="/labs/the-alan-turing-institute/#stack"><span class="logo sm"><img src="/assets/logos/the-alan-turing-institute.png" alt="" width="96" height="96" loading="lazy"></span>The Alan Turing Institute</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Turing Institute’s t0-s1-3B card documents supervised fine-tuning with TRL. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/alan-turing-institute/t0-s1-3B/blob/e25d8e2a75f9442515bd45d7786b89890e3c70a3/README.md#L114">Hugging Face · L114 ↗</a></p></div></div></article></div></details><details class="tech" id="verl" data-category="Post-training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/verl-project.png" alt="" width="36" height="36" loading="lazy"></span><span><b>verl</b>
+          <span class="tech-desc">Distribute reinforcement learning workloads across a cluster.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/agentica.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/novasky.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/verl-project/verl" target="_blank" rel="noopener">verl · Project ↗</a>
+          <article data-lab="agentica">
+              <a class="stack-lab" href="/labs/agentica/#stack"><span class="logo sm"><img src="/assets/logos/agentica.png" alt="" width="96" height="96" loading="lazy"></span>Agentica</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Agentica reports running its training experiments on a heavily modified fork of verl. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/agentica-project/rllm/blob/7b47687f6a9ef1bf5cbd56dd1af61fff08c4b0e4/README.md?plain=1#L80">GitHub · L80 ↗</a></p></div></div></article><article data-lab="novasky">
+              <a class="stack-lab" href="/labs/novasky/#stack"><span class="logo sm"><img src="/assets/logos/novasky.png" alt="" width="96" height="96" loading="lazy"></span>NovaSky</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>SkyRL credits verl among the projects that contributed design ideas and code. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/NovaSky-AI/SkyRL/blob/5fdc22f7bfb497e39e931e011c2c8ccbefaa7ca0/README.md?plain=1#L82">GitHub · L82 ↗</a></p></div></div></article></div></details><details class="tech" id="openrlhf" data-category="Post-training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/openrlhf.png" alt="" width="36" height="36" loading="lazy"></span><span><b>OpenRLHF</b>
+          <span class="tech-desc">Train and align language models with reinforcement learning.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/novasky.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/OpenRLHF/OpenRLHF" target="_blank" rel="noopener">OpenRLHF · Project ↗</a>
+          <article data-lab="novasky">
+              <a class="stack-lab" href="/labs/novasky/#stack"><span class="logo sm"><img src="/assets/logos/novasky.png" alt="" width="96" height="96" loading="lazy"></span>NovaSky</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>SkyRL credits OpenRLHF among the projects that contributed design ideas and code. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/NovaSky-AI/SkyRL/blob/5fdc22f7bfb497e39e931e011c2c8ccbefaa7ca0/README.md?plain=1#L82">GitHub · L82 ↗</a></p></div></div></article></div></details><details class="tech" id="prime-rl" data-category="Post-training">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/prime-intellect.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Prime-RL</b>
+          <span class="tech-desc">Run distributed reinforcement learning for language models.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/mit-oasys-lab.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/PrimeIntellect-ai/prime-rl" target="_blank" rel="noopener">Prime-RL · Project ↗</a>
+          <article data-lab="mit-oasys-lab">
+              <a class="stack-lab" href="/labs/mit-oasys-lab/#stack"><span class="logo sm"><img src="/assets/logos/mit-oasys-lab.png" alt="" width="96" height="96" loading="lazy"></span>MIT OASYS Lab</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The RLM training harness uses Prime Intellect’s verifiers and prime-rl. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/mit-oasys/rlm-qwen3-30b-a3b-v0.1/blob/7d72253525f47b1a8c3c4e1059ff88e40232dd2f/README.md#L62">Hugging Face · L62 ↗</a></p></div></div></article></div></details></section><section class="stack-category"><h2>Inference</h2>
+                <details class="tech" id="vllm" data-category="Inference">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/vllm.ico" alt="" width="36" height="36" loading="lazy"></span><span><b>vLLM</b>
+          <span class="tech-desc">Batch requests and serve language models efficiently.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/bespoke-labs.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/browser-use.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/canopy-labs.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">16 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/vllm-project/vllm" target="_blank" rel="noopener">vLLM · Project ↗</a>
+          <article data-lab="ai2">
+              <a class="stack-lab" href="/labs/ai2/#stack"><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span>Allen Institute for AI</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Open Instruct supports GRPO training with vLLM alongside DeepSpeed. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/allenai/open-instruct/blob/0e0b022eb54dd645c6e9c35c57fb7ba4950dea02/README.md?plain=1#L76-L77">GitHub · L76–77 ↗</a></p></div></div></article><article data-lab="bespoke-labs">
+              <a class="stack-lab" href="/labs/bespoke-labs/#stack"><span class="logo sm"><img src="/assets/logos/bespoke-labs.png" alt="" width="96" height="96" loading="lazy"></span>Bespoke Labs</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The MiniCheck team used vLLM to accelerate inference for Bespoke-MiniCheck-7B. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/bespokelabs/Bespoke-MiniCheck-7B/blob/1ed7786bcda3fa1dc35f7c4ed9e3f36b785d33b8/README.md#L82">Hugging Face · L82 ↗</a></p></div></div></article><article data-lab="browser-use">
+              <a class="stack-lab" href="/labs/browser-use/#stack"><span class="logo sm"><img src="/assets/logos/browser-use.png" alt="" width="96" height="96" loading="lazy"></span>Browser Use</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>Browser Use recommends vLLM in the BU 30B preview quickstart. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/browser-use/bu-30b-a3b-preview/blob/28f795cd9ec73aedf2970a8914bbbf0d18accd82/README.md#L52">Hugging Face · L52 ↗</a></p></div></div></article><article data-lab="canopy-labs">
+              <a class="stack-lab" href="/labs/canopy-labs/#stack"><span class="logo sm"><img src="/assets/logos/canopy-labs.png" alt="" width="96" height="96" loading="lazy"></span>Canopy Labs</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Orpheus-TTS uses vLLM for fast speech inference. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/canopyai/Orpheus-TTS/blob/e64661fe6d02c414fc77c53578c9d64082614861/README.md?plain=1#L56">GitHub · L56 ↗</a></p></div></div></article><article data-lab="dfki">
+              <a class="stack-lab" href="/labs/dfki/#stack"><span class="logo sm"><img src="/assets/logos/dfki.png" alt="" width="96" height="96" loading="lazy"></span>DFKI</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>The SLM Efficiency suite runs inference through vLLM and records runtime and energy measurements. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/DFKI/SLM-Efficiency-EvalSuite/blob/be547549c98ba656a2e478cf67286ed816e160a3/README.md?plain=1#L34">GitHub · L34 ↗</a></p></div></div></article><article data-lab="dicta-israel-center-for-text-analysis">
+              <a class="stack-lab" href="/labs/dicta-israel-center-for-text-analysis/#stack"><span class="logo sm"><img src="/assets/logos/dicta-israel-center-for-text-analysis.png" alt="" width="96" height="96" loading="lazy"></span>DICTA: Israel Center for Text Analysis</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Dicta-LM 3.0 used vLLM as the generation backend for its NeMo-RL setup. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2602.02104v1#page=10">Paper · p. 10 ↗</a></p></div></div></article><article data-lab="edinburghnlp">
+              <a class="stack-lab" href="/labs/edinburghnlp/#stack"><span class="logo sm"><img src="/assets/logos/edinburghnlp.png" alt="" width="96" height="96" loading="lazy"></span>EdinburghNLP</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>MMLongBench v1.1 added vLLM support for its evaluation workflow. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/EdinburghNLP/MMLongBench/blob/4e415ee0927fc3cf85a37f94011191d5d4977d62/README.md?plain=1#L33">GitHub · L33 ↗</a></p></div></div></article><article data-lab="hugging-face">
+              <a class="stack-lab" href="/labs/hugging-face/#stack"><span class="logo sm"><img src="/assets/logos/hugging-face.png" alt="" width="96" height="96" loading="lazy"></span>Hugging Face</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>TRL’s asynchronous GRPO trainer uses a vLLM server to generate rollouts while weights update. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/huggingface/trl/blob/24adb7d592e11892f7bb333fd958e5dcefee2ff7/README.md?plain=1#L113">GitHub · L113 ↗</a></p></div></div></article><article data-lab="hungarian-research-centre-for-linguistics">
+              <a class="stack-lab" href="/labs/hungarian-research-centre-for-linguistics/#stack"><span class="logo sm"><img src="/assets/logos/hungarian-research-centre-for-linguistics.png" alt="" width="96" height="96" loading="lazy"></span>Hungarian Research Centre for Linguistics</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>A HuGME evaluation task requires a vLLM server for its tokenizer endpoints. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/nytud/hugme/blob/2b3b62db3b432daf295831c8cf9231a95bd47374/README.md?plain=1#L225">GitHub · L225 ↗</a></p></div></div></article><article data-lab="neuphonic">
+              <a class="stack-lab" href="/labs/neuphonic/#stack"><span class="logo sm"><img src="/assets/logos/neuphonic.png" alt="" width="96" height="96" loading="lazy"></span>Neuphonic</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>NeuTTS used vLLM to benchmark throughput on an RTX 4090. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/neuphonic/neutts/blob/ac69851f28fc63a487917e7c2e27f0d75c759cba/README.md?plain=1#L80">GitHub · L80 ↗</a></p></div></div></article><article data-lab="opengpt-x">
+              <a class="stack-lab" href="/labs/opengpt-x/#stack"><span class="logo sm"><img src="/assets/logos/opengpt-x.png" alt="" width="96" height="96" loading="lazy"></span>OpenGPT-X</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Teuken 7B commercial release documents serving its multilingual chat template with vLLM. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/openGPT-X/Teuken-7B-instruct-commercial-v0.4/blob/e91cc26f0a5b1082c1375fd161ccb8cc0a05b291/README.md#L139">Hugging Face · L139 ↗</a></p></div></div></article><article data-lab="openhands">
+              <a class="stack-lab" href="/labs/openhands/#stack"><span class="logo sm"><img src="/assets/logos/openhands.png" alt="" width="96" height="96" loading="lazy"></span>OpenHands</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>OpenHands describes using a modified vLLM server to evaluate its 32B critic. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/OpenHands/openhands-critic-32b-exp-20250417/blob/3b786f2f6e7bad8c9a406435b29c7e0146bda9ff/README.md#L73">Hugging Face · L73 ↗</a></p></div></div></article><article data-lab="pleias">
+              <a class="stack-lab" href="/labs/pleias/#stack"><span class="logo sm"><img src="/assets/logos/pleias.png" alt="" width="96" height="96" loading="lazy"></span>Pleias</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Pleias RAG library uses vLLM for GPU inference. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/Pleias/Pleias-RAG-Library/blob/2459a74ba4d1e09301e196aca7670d0060a890af/README.md?plain=1#L29">GitHub · L29 ↗</a></p></div></div></article><article data-lab="reka">
+              <a class="stack-lab" href="/labs/reka/#stack"><span class="logo sm"><img src="/assets/logos/reka.png" alt="" width="96" height="96" loading="lazy"></span>Reka</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Reka’s plugin serves the multimodal Reka Edge model through vLLM. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/reka-ai/vllm-reka/blob/de1c791a831310debe8d077dee0530608f7e5eb8/README.md?plain=1#L5">GitHub · L5 ↗</a></p></div></div></article><article data-lab="sglang">
+              <a class="stack-lab" href="/labs/sglang/#stack"><span class="logo sm mono" style="--h:48" aria-hidden="true">SG</span>SGLang</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>SGLang credits vLLM among the projects whose design and code it reused. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/sgl-project/sglang/blob/f59a2acd91f96bb14f9012778069b1b86379ae4b/README.md?plain=1#L122">GitHub · L122 ↗</a></p></div></div></article><article data-lab="voxel51">
+              <a class="stack-lab" href="/labs/voxel51/#stack"><span class="logo sm"><img src="/assets/logos/voxel51.png" alt="" width="96" height="96" loading="lazy"></span>Voxel51</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The FiftyOne plugin directory describes a Gemma 4 monitor that reads the vLLM metrics endpoint. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/voxel51/fiftyone-plugins/blob/d57bb9548382621cdef24766ecf82f1122e11bad/README.md?plain=1#L819">GitHub · L819 ↗</a></p></div></div></article></div></details><details class="tech" id="onnx-runtime" data-category="Inference">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/onnx.png" alt="" width="36" height="36" loading="lazy"></span><span><b>ONNX Runtime</b>
+          <span class="tech-desc">Execute exported models across hardware backends.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/lightly.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/machinekind.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/openmoss.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">3 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/microsoft/onnxruntime" target="_blank" rel="noopener">ONNX Runtime · Project ↗</a>
+          <article data-lab="lightly">
+              <a class="stack-lab" href="/labs/lightly/#stack"><span class="logo sm"><img src="/assets/logos/lightly.png" alt="" width="96" height="96" loading="lazy"></span>Lightly</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>LightlyTrain publishes a C++ inference recipe for ONNX Runtime. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/README.md?plain=1#L40">GitHub · L40 ↗</a></p></div></div></article><article data-lab="machinekind">
+              <a class="stack-lab" href="/labs/machinekind/#stack"><span class="logo sm"><img src="/assets/logos/machinekind.png" alt="" width="96" height="96" loading="lazy"></span>Machinekind</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>The Matcha-TTS-PL-Pretrain card describes inference with ONNX Runtime. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/machinekind/Matcha-TTS-PL-Pretrain/blob/096641ac0dbc5231e8e7bb83b227c10e7e2346eb/README.md#L45">Hugging Face · L45 ↗</a></p></div></div></article><article data-lab="openmoss">
+              <a class="stack-lab" href="/labs/openmoss/#stack"><span class="logo sm"><img src="/assets/logos/openmoss.png" alt="" width="96" height="96" loading="lazy"></span>OpenMOSS</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>MOSS-TTS supports ONNX Runtime for its audio tokenizer in the edge inference pipeline. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/OpenMOSS/MOSS-TTS/blob/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/README.md?plain=1#L475">GitHub · L475 ↗</a></p></div></div></article></div></details><details class="tech" id="tensorrt" data-category="Inference">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/nvidia.png" alt="" width="36" height="36" loading="lazy"></span><span><b>TensorRT</b>
+          <span class="tech-desc">Optimize and run models on NVIDIA GPUs.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/lightly.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/openmoss.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/NVIDIA/TensorRT" target="_blank" rel="noopener">TensorRT · Project ↗</a>
+          <article data-lab="lightly">
+              <a class="stack-lab" href="/labs/lightly/#stack"><span class="logo sm"><img src="/assets/logos/lightly.png" alt="" width="96" height="96" loading="lazy"></span>Lightly</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>LightlyTrain publishes a C++ inference recipe for TensorRT. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/README.md?plain=1#L40">GitHub · L40 ↗</a></p></div></div></article><article data-lab="openmoss">
+              <a class="stack-lab" href="/labs/openmoss/#stack"><span class="logo sm"><img src="/assets/logos/openmoss.png" alt="" width="96" height="96" loading="lazy"></span>OpenMOSS</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>MOSS-TTS supports TensorRT for its audio tokenizer in the edge inference pipeline. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/OpenMOSS/MOSS-TTS/blob/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/README.md?plain=1#L475">GitHub · L475 ↗</a></p></div></div></article></div></details><details class="tech" id="faiss" data-category="Inference">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/meta.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Faiss</b>
+          <span class="tech-desc">Index dense vectors for similarity search.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/buet-cse-nlp-group.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/facebookresearch/faiss" target="_blank" rel="noopener">Faiss · Project ↗</a>
+          <article data-lab="buet-cse-nlp-group">
+              <a class="stack-lab" href="/labs/buet-cse-nlp-group/#stack"><span class="logo sm"><img src="/assets/logos/buet-cse-nlp-group.png" alt="" width="96" height="96" loading="lazy"></span>BUET CSE NLP Group</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>BanglaNMT lists Faiss in its installation requirements. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/csebuetnlp/banglanmt/blob/361801040950e5a50ddf51d4c02d36269fe5dd91/README.md?plain=1#L48">GitHub · L48 ↗</a></p></div></div></article></div></details><details class="tech" id="gradio" data-category="Inference">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/gradio.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Gradio</b>
+          <span class="tech-desc">Build interactive interfaces for model demonstrations.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/ncair.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/gradio-app/gradio" target="_blank" rel="noopener">Gradio · Project ↗</a>
+          <article data-lab="ncair">
+              <a class="stack-lab" href="/labs/ncair/#stack"><span class="logo sm"><img src="/assets/logos/ncair.png" alt="" width="96" height="96" loading="lazy"></span>NCAIR</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>NCAIR’s ChatBot uses Gradio, part of Hugging Face, for its interface. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/NCAIRNigeria/ChatBot/blob/dad0c3220becfdc3b5047c05daf6c1efca60648f/README.md?plain=1#L5-L12">GitHub · L5–12 ↗</a></p></div></div></article></div></details><details class="tech" id="llama-cpp" data-category="Inference">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/llamacpp.png" alt="" width="36" height="36" loading="lazy"></span><span><b>llama.cpp</b>
+          <span class="tech-desc">Run quantized models locally with C and C++.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/openmoss.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener">llama.cpp · Project ↗</a>
+          <article data-lab="openmoss">
+              <a class="stack-lab" href="/labs/openmoss/#stack"><span class="logo sm"><img src="/assets/logos/openmoss.png" alt="" width="96" height="96" loading="lazy"></span>OpenMOSS</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>MOSS-TTS uses llama.cpp for the Qwen3 backbone in its edge inference path. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/OpenMOSS/MOSS-TTS/blob/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/README.md?plain=1#L475">GitHub · L475 ↗</a></p></div></div></article></div></details><details class="tech" id="ollama" data-category="Inference">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/ollama2.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Ollama</b>
+          <span class="tech-desc">Run and manage local models through a command line or API.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/hazy-research.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/ollama/ollama" target="_blank" rel="noopener">Ollama · Project ↗</a>
+          <article data-lab="hazy-research">
+              <a class="stack-lab" href="/labs/hazy-research/#stack"><span class="logo sm"><img src="/assets/logos/hazy-research.png" alt="" width="96" height="96" loading="lazy"></span>Hazy Research</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Minions container uses Ollama for local inference. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/HazyResearch/minions/blob/a87d0ee9063485ae2c065679c0471fd559aa5f4c/README.md?plain=1#L485">GitHub · L485 ↗</a></p></div></div></article></div></details><details class="tech" id="sglang" data-category="Inference">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/sglang.png" alt="" width="36" height="36" loading="lazy"></span><span><b>SGLang</b>
+          <span class="tech-desc">Serve language models and reuse shared prompt prefixes.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/lmarena.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/sgl-project/sglang" target="_blank" rel="noopener">SGLang · Project ↗</a>
+          <article data-lab="lmarena">
+              <a class="stack-lab" href="/labs/lmarena/#stack"><span class="logo sm"><img src="/assets/logos/lmarena.png" alt="" width="96" height="96" loading="lazy"></span>LMArena</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>RouteLLM used SGLang to compute MMLU and GSM8K results for model pairs. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/lm-sys/RouteLLM/blob/0b64fdafe049e596a3f5657c219329f24af24198/README.md?plain=1#L167">GitHub · L167 ↗</a></p></div></div></article></div></details><details class="tech" id="streamlit" data-category="Inference">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/streamlit.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>Streamlit</b>
+          <span class="tech-desc">Build interactive web apps for Python models.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/compvis.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/streamlit/streamlit" target="_blank" rel="noopener">Streamlit · Project ↗</a>
+          <article data-lab="compvis">
+              <a class="stack-lab" href="/labs/compvis/#stack"><span class="logo sm"><img src="/assets/logos/compvis.png" alt="" width="96" height="96" loading="lazy"></span>CompVis</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>CompVis provides a Streamlit demo for image completion in taming-transformers. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/CompVis/taming-transformers/blob/3ba01b241669f5ade541ce990f7650a3b8f65318/README.md?plain=1#L35">GitHub · L35 ↗</a></p></div></div></article></div></details></section><section class="stack-category"><h2>Evaluation</h2>
+                <details class="tech" id="language-model-evaluation-harness" data-category="Evaluation">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/eleutherai.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Language Model Evaluation Harness</b>
+          <span class="tech-desc">Run language models against a common collection of tasks.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/bharatgen.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/center-for-ai-safety.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/ethionlp.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/lelapa-ai.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">7 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/EleutherAI/lm-evaluation-harness" target="_blank" rel="noopener">Language Model Evaluation Harness · Project ↗</a>
+          <article data-lab="bharatgen">
+              <a class="stack-lab" href="/labs/bharatgen/#stack"><span class="logo sm"><img src="/assets/logos/bharatgen.png" alt="" width="96" height="96" loading="lazy"></span>BharatGen</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>BhashaBench uses EleutherAI’s harness to evaluate language models on BBK. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/Bharatgen-Tech/BhashaBench/blob/babd1e1d97d5361da53fe1f11b941400399206e0/README.md?plain=1#L9">GitHub · L9 ↗</a></p></div></div></article><article data-lab="center-for-ai-safety">
+              <a class="stack-lab" href="/labs/center-for-ai-safety/#stack"><span class="logo sm"><img src="/assets/logos/center-for-ai-safety.png" alt="" width="96" height="96" loading="lazy"></span>Center for AI Safety</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>The WMDP authors used EleutherAI’s harness to standardize evaluation prompts. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2403.03218v8#page=11">Paper · p. 11 ↗</a></p></div></div></article><article data-lab="ethionlp">
+              <a class="stack-lab" href="/labs/ethionlp/#stack"><span class="logo sm"><img src="/assets/logos/ethionlp.png" alt="" width="96" height="96" loading="lazy"></span>EthioNLP</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>EthioProverbEval supplies ProverbEval configurations for EleutherAI’s evaluation harness. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/EthioNLP/EthioProverbEval/blob/8c6e92671f7fb59afdf7cd8295efca71b2120a10/README.md?plain=1#L3">GitHub · L3 ↗</a></p></div></div></article><article data-lab="lelapa-ai">
+              <a class="stack-lab" href="/labs/lelapa-ai/#stack"><span class="logo sm"><img src="/assets/logos/lelapa-ai.png" alt="" width="96" height="96" loading="lazy"></span>Lelapa AI</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>InkubaLM used EleutherAI’s harness for its evaluation of low-resource African languages. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2408.17024v2#page=7">Paper · p. 7 ↗</a></p></div></div></article><article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>Marin reports evaluating Marin 32B Base with the default settings of EleutherAI’s harness. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md#L109">Hugging Face · L109 ↗</a></p></div></div></article><article data-lab="novasky">
+              <a class="stack-lab" href="/labs/novasky/#stack"><span class="logo sm"><img src="/assets/logos/novasky.png" alt="" width="96" height="96" loading="lazy"></span>NovaSky</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>SkyThought reports MMLU and ARC-C results with EleutherAI’s lm-eval harness. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/NovaSky-AI/SkyThought/blob/0d190f11fd8e885bbe113aeccacba5ccde5b1102/README.md?plain=1#L116-L118">GitHub · L116–118 ↗</a></p></div></div></article><article data-lab="renaissance-labs">
+              <a class="stack-lab" href="/labs/renaissance-labs/#stack"><span class="logo sm"><img src="/assets/logos/renaissance-labs.png" alt="" width="96" height="96" loading="lazy"></span>Renaissance Labs</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>Renaissance Labs’ metabench runs lm-eval alongside EuroEval and combines their results. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/RenaissanceLabs-EU/skills/blob/64e36af451411ae0a890f735cb4a69dd598e8642/README.md?plain=1#L10">GitHub · L10 ↗</a></p></div></div></article></div></details><details class="tech" id="arena-hard-auto" data-category="Evaluation">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/lmarena.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Arena-Hard-Auto</b>
+          <span class="tech-desc">Compare model responses with automated judges.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/ilsp-athena-research-center.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/lmarena/arena-hard-auto" target="_blank" rel="noopener">Arena-Hard-Auto · Project ↗</a>
+          <article data-lab="ilsp-athena-research-center">
+              <a class="stack-lab" href="/labs/ilsp-athena-research-center/#stack"><span class="logo sm"><img src="/assets/logos/ilsp-athena-research-center.png" alt="" width="96" height="96" loading="lazy"></span>ILSP / Athena Research Center</a>
+              <div><div class="reuse-line" data-kind="Evaluation">
+            <small>Evaluation</small><p>The Krikri team used Arena-Hard-Auto and a post-edited Greek translation. <a class="evidence" target="_blank" rel="noopener" href="https://huggingface.co/ilsp/Llama-Krikri-8B-Instruct/blob/5b6f2625e9b329ec70ab8cb6cbea7a06629b431f/README.md#L179">Hugging Face · L179 ↗</a></p></div></div></article></div></details><details class="tech" id="delphi" data-category="Evaluation">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/eleutherai.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Delphi</b>
+          <span class="tech-desc">Generate and score explanations of neural features.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/neuronpedia.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/EleutherAI/delphi" target="_blank" rel="noopener">Delphi · Project ↗</a>
+          <article data-lab="neuronpedia">
+              <a class="stack-lab" href="/labs/neuronpedia/#stack"><span class="logo sm"><img src="/assets/logos/neuronpedia.png" alt="" width="96" height="96" loading="lazy"></span>Neuronpedia</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Neuronpedia’s interpretation server uses Delphi to generate and score explanations of neural network features. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/hijohnnylin/neuronpedia/blob/7d3f8e3ce7be2c337a0e52498beb86b181255056/README.md?plain=1#L258">GitHub · L258 ↗</a></p></div></div></article></div></details></section><section class="stack-category"><h2>Experiment tracking</h2>
+                <details class="tech" id="weights-biases" data-category="Experiment tracking">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/wandb.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Weights &amp; Biases</b>
+          <span class="tech-desc">Log metrics and compare training runs.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/agentica.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/lightly.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">3 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/wandb/wandb" target="_blank" rel="noopener">Weights &amp; Biases · Project ↗</a>
+          <article data-lab="agentica">
+              <a class="stack-lab" href="/labs/agentica/#stack"><span class="logo sm"><img src="/assets/logos/agentica.png" alt="" width="96" height="96" loading="lazy"></span>Agentica</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The rLLM repository links to DeepSWE training runs and ablations on Weights &amp; Biases. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/agentica-project/rllm/blob/7b47687f6a9ef1bf5cbd56dd1af61fff08c4b0e4/README.md?plain=1#L39">GitHub · L39 ↗</a></p></div></div></article><article data-lab="ai2">
+              <a class="stack-lab" href="/labs/ai2/#stack"><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span>Allen Institute for AI</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>AI2 links OLMo 2 runs to their Weights &amp; Biases records. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/allenai/OLMo/blob/090253dac6688f2532509daa7aa2eb5fae50e956/README.md?plain=1#L106">GitHub · L106 ↗</a></p></div></div></article><article data-lab="lightly">
+              <a class="stack-lab" href="/labs/lightly/#stack"><span class="logo sm"><img src="/assets/logos/lightly.png" alt="" width="96" height="96" loading="lazy"></span>Lightly</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>LightlyTrain lists Weights &amp; Biases as an option for monitoring training progress. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/README.md?plain=1#L599">GitHub · L599 ↗</a></p></div></div></article></div></details><details class="tech" id="mlflow" data-category="Experiment tracking">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/mlflow.ico" alt="" width="36" height="36" loading="lazy"></span><span><b>MLflow</b>
+          <span class="tech-desc">Record parameters, metrics and experiment artifacts.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/lightly.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/mlflow/mlflow" target="_blank" rel="noopener">MLflow · Project ↗</a>
+          <article data-lab="lightly">
+              <a class="stack-lab" href="/labs/lightly/#stack"><span class="logo sm"><img src="/assets/logos/lightly.png" alt="" width="96" height="96" loading="lazy"></span>Lightly</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>LightlyTrain lists MLflow as an option for monitoring training progress. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/README.md?plain=1#L599">GitHub · L599 ↗</a></p></div></div></article></div></details><details class="tech" id="optuna" data-category="Experiment tracking">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/optuna.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Optuna</b>
+          <span class="tech-desc">Search hyperparameter configurations across trials.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/automl-groups.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/optuna/optuna" target="_blank" rel="noopener">Optuna · Project ↗</a>
+          <article data-lab="automl-groups">
+              <a class="stack-lab" href="/labs/automl-groups/#stack"><span class="logo sm"><img src="/assets/logos/automl-groups.png" alt="" width="96" height="96" loading="lazy"></span>AutoML Groups</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>DeepCAVE provides a converter for Optuna runs. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/automl/DeepCAVE/blob/cb3d2f848e0898e32fec9b9c801efc104923ff5e/README.md?plain=1#L108">GitHub · L108 ↗</a></p></div></div></article></div></details><details class="tech" id="tensorboard" data-category="Experiment tracking">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/tensorboard.png" alt="" width="36" height="36" loading="lazy"></span><span><b>TensorBoard</b>
+          <span class="tech-desc">Visualize training curves and model graphs.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/lightly.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/tensorflow/tensorboard" target="_blank" rel="noopener">TensorBoard · Project ↗</a>
+          <article data-lab="lightly">
+              <a class="stack-lab" href="/labs/lightly/#stack"><span class="logo sm"><img src="/assets/logos/lightly.png" alt="" width="96" height="96" loading="lazy"></span>Lightly</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>LightlyTrain lists TensorBoard as an option for monitoring training progress. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/README.md?plain=1#L599">GitHub · L599 ↗</a></p></div></div></article></div></details></section><section class="stack-category"><h2>Infrastructure</h2>
+                <details class="tech" id="bitsandbytes" data-category="Infrastructure">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/bitsandbytes-foundation.png" alt="" width="36" height="36" loading="lazy"></span><span><b>bitsandbytes</b>
+          <span class="tech-desc">Reduce memory use with low-precision operations.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/openbmb-modelbest.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/reka.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/bitsandbytes-foundation/bitsandbytes" target="_blank" rel="noopener">bitsandbytes · Project ↗</a>
+          <article data-lab="openbmb-modelbest">
+              <a class="stack-lab" href="/labs/openbmb-modelbest/#stack"><span class="logo sm"><img src="/assets/logos/openbmb-modelbest.png" alt="" width="96" height="96" loading="lazy"></span>OpenBMB / ModelBest</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>MiniCPM’s 1B int4 variant uses bitsandbytes. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/OpenBMB/MiniCPM-V/blob/c338612890a93889f08be0155c62706c6e4d00ef/README.md?plain=1#L82">GitHub · L82 ↗</a></p></div></div></article><article data-lab="reka">
+              <a class="stack-lab" href="/labs/reka/#stack"><span class="logo sm"><img src="/assets/logos/reka.png" alt="" width="96" height="96" loading="lazy"></span>Reka</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Reka’s vLLM server defaults to four-bit quantization with bitsandbytes. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/reka-ai/vllm-reka/blob/de1c791a831310debe8d077dee0530608f7e5eb8/README.md?plain=1#L116">GitHub · L116 ↗</a></p></div></div></article></div></details><details class="tech" id="flashattention" data-category="Infrastructure">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/Dao-AILab.png" alt="" width="36" height="36" loading="lazy"></span><span><b>FlashAttention</b>
+          <span class="tech-desc">Compute attention while reducing GPU memory traffic.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/openmoss.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/Dao-AILab/flash-attention" target="_blank" rel="noopener">FlashAttention · Project ↗</a>
+          <article data-lab="ai2">
+              <a class="stack-lab" href="/labs/ai2/#stack"><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span>Allen Institute for AI</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>OLMo-core lists flash-attn as an optional attention backend. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/allenai/OLMo-core/blob/adeccd3654097d6b8541f65fce5de53b68551c95/README.md?plain=1#L51">GitHub · L51 ↗</a></p></div></div></article><article data-lab="openmoss">
+              <a class="stack-lab" href="/labs/openmoss/#stack"><span class="logo sm"><img src="/assets/logos/openmoss.png" alt="" width="96" height="96" loading="lazy"></span>OpenMOSS</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>MOSS-TTS documents FlashAttention 2 as an optional acceleration package. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/OpenMOSS/MOSS-TTS/blob/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/README.md?plain=1#L279">GitHub · L279 ↗</a></p></div></div></article></div></details><details class="tech" id="transformer-engine" data-category="Infrastructure">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/nvidia.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Transformer Engine</b>
+          <span class="tech-desc">Train transformer models with mixed precision.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span><span class="logo sm"><img src="/assets/logos/arc-institute.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">2 labs</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/NVIDIA/TransformerEngine" target="_blank" rel="noopener">Transformer Engine · Project ↗</a>
+          <article data-lab="ai2">
+              <a class="stack-lab" href="/labs/ai2/#stack"><span class="logo sm"><img src="/assets/logos/ai2.png" alt="" width="96" height="96" loading="lazy"></span>Allen Institute for AI</a>
+              <div><div class="reuse-line" data-kind="Usage example">
+            <small>Usage example</small><p>OLMo-core lists Transformer Engine as an optional attention backend. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/allenai/OLMo-core/blob/adeccd3654097d6b8541f65fce5de53b68551c95/README.md?plain=1#L51">GitHub · L51 ↗</a></p></div></div></article><article data-lab="arc-institute">
+              <a class="stack-lab" href="/labs/arc-institute/#stack"><span class="logo sm"><img src="/assets/logos/arc-institute.png" alt="" width="96" height="96" loading="lazy"></span>Arc Institute</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>The Evo 2 installation instructions require NVIDIA Transformer Engine. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/ArcInstitute/evo2/blob/53f195997257c56c00e5ef8d33a54f5baad143a6/README.md?plain=1#L69">GitHub · L69 ↗</a></p></div></div></article></div></details><details class="tech" id="nccl" data-category="Infrastructure">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/nvidia.png" alt="" width="36" height="36" loading="lazy"></span><span><b>NCCL</b>
+          <span class="tech-desc">Move tensors between GPUs with collective communication.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/fbk-machine-translation-unit.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/NVIDIA/nccl" target="_blank" rel="noopener">NCCL · Project ↗</a>
+          <article data-lab="fbk-machine-translation-unit">
+              <a class="stack-lab" href="/labs/fbk-machine-translation-unit/#stack"><span class="logo sm"><img src="/assets/logos/fbk-machine-translation-unit.png" alt="" width="96" height="96" loading="lazy"></span>FBK Machine Translation Unit</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>FBK-fairseq lists NVIDIA NCCL as a requirement for training new models. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/hlt-mt/FBK-fairseq/blob/4cd7c6dcda7b5e7714f611d99a5d216bbdfc20f4/README.md?plain=1#L195">GitHub · L195 ↗</a></p></div></div></article></div></details><details class="tech" id="ray" data-category="Infrastructure">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/ray.ico" alt="" width="36" height="36" loading="lazy"></span><span><b>Ray</b>
+          <span class="tech-desc">Schedule distributed workloads across machines.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/opencsg.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/ray-project/ray" target="_blank" rel="noopener">Ray · Project ↗</a>
+          <article data-lab="opencsg">
+              <a class="stack-lab" href="/labs/opencsg/#stack"><span class="logo sm"><img src="/assets/logos/opencsg.png" alt="" width="96" height="96" loading="lazy"></span>OpenCSG</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>OpenCSG’s inference service uses Ray for multi-node resource management. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/OpenCSGs/llm-inference/blob/4ea759902cdaa07f37adc0510d13e5505afa1136/README.md?plain=1#L15">GitHub · L15 ↗</a></p></div></div></article></div></details><details class="tech" id="safetensors" data-category="Infrastructure">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/safetensors.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>Safetensors</b>
+          <span class="tech-desc">Store and load tensor weights without pickle.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/huggingface/safetensors" target="_blank" rel="noopener">Safetensors · Project ↗</a>
+          <article data-lab="marin">
+              <a class="stack-lab" href="/labs/marin/#stack"><span class="logo sm"><img src="/assets/logos/marin.png" alt="" width="96" height="96" loading="lazy"></span>Marin</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Levanter supports model interchange with Hugging Face through Safetensors. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/marin-community/levanter/blob/982cef7f1d8d1a642b825fcd30ab1b44a912f478/README.md?plain=1#L50">GitHub · L50 ↗</a></p></div></div></article></div></details><details class="tech" id="triton" data-category="Infrastructure">
+          <summary><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/triton-lang.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Triton</b>
+          <span class="tech-desc">Write GPU kernels in a Python-based language.</span></span>
+          <span class="stack-marks" aria-hidden="true"><span class="logo sm"><img src="/assets/logos/lighton.png" alt="" width="96" height="96" loading="lazy"></span></span>
+          <span class="stack-count">1 lab</span></summary>
+          <div class="stack-records"><a class="stack-project" href="https://github.com/triton-lang/triton" target="_blank" rel="noopener">Triton · Project ↗</a>
+          <article data-lab="lighton">
+              <a class="stack-lab" href="/labs/lighton/#stack"><span class="logo sm"><img src="/assets/logos/lighton.png" alt="" width="96" height="96" loading="lazy"></span>LightOn</a>
+              <div><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Fast-PLAID provides a Triton implementation of K-means. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/lightonai/fast-plaid/blob/df2be46ee930d066507a813208e4cfd1117eac74/README.md?plain=1#L513">GitHub · L513 ↗</a></p></div></div></article></div></details></section></div></main><footer class="foot wrap">
+  <p class="brand"><img src="/assets/mark.png" alt="" width="22" height="22"> Renaissance Labs · Open Labs Atlas · Made in Europe</p>
+  <p class="foot-links"><a href="/privacy/">Privacy policy</a><a href="/labs.csv">Download data (CSV)</a><a href="https://github.com/RenaissanceLabs-EU/labs-atlas/issues/new?template=suggest-lab.yml" target="_blank" rel="noopener">Suggest a lab</a><a href="https://discord.gg/6JUezWZbAm" target="_blank" rel="noopener">Discord</a><a href="https://huggingface.co/RenaissanceLabsEU" target="_blank" rel="noopener">Hugging Face</a><a href="https://github.com/RenaissanceLabs-EU/labs-atlas" target="_blank" rel="noopener">GitHub</a></p>
+</footer>
+<script src="/assets/vendor/d3.min.js"></script>
+<script src="/assets/vendor/topojson-client.min.js"></script>
+<script src="/app.js?v=a9d8f3ab" data-labs-v="6dce3fcb" defer></script>
+</body>
+</html>

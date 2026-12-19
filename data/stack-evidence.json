@@ -1,0 +1,407 @@
+[
+  {
+    "downstream": "eleutherai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "EleutherAI documents the PyTorch versions used to develop and test GPT-NeoX.",
+    "source": "https://github.com/EleutherAI/gpt-neox/blob/f75b29dcea221f8a79f10efcf2902442a2882056/README.md",
+    "locator": "L74",
+    "sha256": "be66e3d96c818409c849f6e3aa8a9ef9735c41164c16fa12760bb281bfc64c28"
+  },
+  {
+    "downstream": "eleutherai",
+    "work": "DeepSpeed",
+    "kind": "Code",
+    "claim": "GPT-NeoX incorporates techniques from DeepSpeed.",
+    "source": "https://github.com/EleutherAI/gpt-neox/blob/f75b29dcea221f8a79f10efcf2902442a2882056/README.md",
+    "locator": "L6",
+    "sha256": "9dfa55c52d8d0b0e0d93c9b12c7fd2a142bdff332b62dc1653c9b4af46424dbd"
+  },
+  {
+    "downstream": "ai2",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The OLMo installation guide starts with PyTorch.",
+    "source": "https://github.com/allenai/OLMo/blob/090253dac6688f2532509daa7aa2eb5fae50e956/README.md",
+    "locator": "L31",
+    "sha256": "b39e4607452b960b6f3cb9ae0e4f362ca68f21df47643813210d80e9f3a6bb66"
+  },
+  {
+    "downstream": "ai2",
+    "work": "FlashAttention",
+    "kind": "Usage example",
+    "claim": "OLMo-core lists flash-attn as an optional attention backend.",
+    "source": "https://github.com/allenai/OLMo-core/blob/adeccd3654097d6b8541f65fce5de53b68551c95/README.md",
+    "locator": "L51",
+    "sha256": "0e10956e3840aa23aea7ad7c0ec7def2d281047d5c946cf02543f30bc20d2243"
+  },
+  {
+    "downstream": "ai2",
+    "work": "Transformer Engine",
+    "kind": "Usage example",
+    "claim": "OLMo-core lists Transformer Engine as an optional attention backend.",
+    "source": "https://github.com/allenai/OLMo-core/blob/adeccd3654097d6b8541f65fce5de53b68551c95/README.md",
+    "locator": "L51",
+    "sha256": "0e10956e3840aa23aea7ad7c0ec7def2d281047d5c946cf02543f30bc20d2243"
+  },
+  {
+    "downstream": "hugging-face",
+    "work": "Accelerate",
+    "kind": "Code",
+    "claim": "TRL uses Accelerate to scale training across machines.",
+    "source": "https://github.com/huggingface/trl/blob/971b6fb31417ed367832554b695618930e255ad0/README.md",
+    "locator": "L36",
+    "sha256": "87019eafd1e2f0d7aeedf7fe9ed2b6fd1aee88a8ee4da3d0d2f2b531d4f02c6f"
+  },
+  {
+    "downstream": "hugging-face",
+    "work": "DeepSpeed",
+    "kind": "Code",
+    "claim": "TRL supports DeepSpeed through Accelerate.",
+    "source": "https://github.com/huggingface/trl/blob/971b6fb31417ed367832554b695618930e255ad0/README.md",
+    "locator": "L36",
+    "sha256": "87019eafd1e2f0d7aeedf7fe9ed2b6fd1aee88a8ee4da3d0d2f2b531d4f02c6f"
+  },
+  {
+    "downstream": "marin",
+    "work": "Levanter",
+    "kind": "Usage example",
+    "claim": "Marin’s training example imports the Adam optimizer configuration from Levanter.",
+    "source": "https://github.com/marin-community/marin/blob/27aef8fe570184f97748a5da5446d9f11137d3c2/README.md",
+    "locator": "L87",
+    "sha256": "20a373a4b0f2041419b842ea7e10aaa5cb3d905fdb501d299d3dba3b31328a38"
+  },
+  {
+    "downstream": "marin",
+    "work": "JAX",
+    "kind": "Code",
+    "claim": "The Levanter project in the Marin organization identifies JAX as a foundation of its implementation.",
+    "source": "https://github.com/marin-community/levanter/blob/982cef7f1d8d1a642b825fcd30ab1b44a912f478/README.md",
+    "locator": "L40",
+    "sha256": "604294c46c6c25d2f340f9017279e2c99df62b264434149b3fe2d0a5c96706d2"
+  },
+  {
+    "downstream": "goodfire",
+    "work": "JAX",
+    "kind": "Code",
+    "claim": "Goodfire’s parameter decomposition project trains with a JAX engine.",
+    "source": "https://github.com/goodfire-ai/param-decomp/blob/fe8ae9e07f8a1c10589e95d76b98d5121c4f328b/README.md",
+    "locator": "L174",
+    "sha256": "ffa796aa84bbe1a710b5b15a33d8ec4f5b41deece413d9b80124d710c062adf7"
+  },
+  {
+    "downstream": "goodfire",
+    "work": "FSDP",
+    "kind": "Code",
+    "claim": "Goodfire’s reference configuration sets the FSDP mesh axis to 32.",
+    "source": "https://github.com/goodfire-ai/param-decomp/blob/fe8ae9e07f8a1c10589e95d76b98d5121c4f328b/README.md",
+    "locator": "L55",
+    "sha256": "b0caa7e83fc87615fb5486d54a220ef6fc6667ed1bb748fcfc5047c46950e1ab"
+  },
+  {
+    "downstream": "marin",
+    "work": "FSDP",
+    "kind": "Code",
+    "claim": "Levanter supports fully sharded data parallelism on GPUs and TPUs.",
+    "source": "https://github.com/marin-community/levanter/blob/982cef7f1d8d1a642b825fcd30ab1b44a912f478/README.md",
+    "locator": "L49",
+    "sha256": "be69597a6aeac23f8f6368116d9273c06890428a465fc7dd751832a3d84b74e4"
+  },
+  {
+    "downstream": "marin",
+    "work": "Safetensors",
+    "kind": "Code",
+    "claim": "Levanter supports model interchange with Hugging Face through Safetensors.",
+    "source": "https://github.com/marin-community/levanter/blob/982cef7f1d8d1a642b825fcd30ab1b44a912f478/README.md",
+    "locator": "L50",
+    "sha256": "ae5d3d8b32d88d22fe93a7a3ec7a12264608f317be6f0930b651d1d3d04ddb29"
+  },
+  {
+    "downstream": "marin",
+    "work": "Haliax",
+    "kind": "Code",
+    "claim": "Levanter identifies Haliax as part of its JAX implementation.",
+    "source": "https://github.com/marin-community/levanter/blob/982cef7f1d8d1a642b825fcd30ab1b44a912f478/README.md",
+    "locator": "L40",
+    "sha256": "604294c46c6c25d2f340f9017279e2c99df62b264434149b3fe2d0a5c96706d2"
+  },
+  {
+    "downstream": "marin",
+    "work": "Equinox",
+    "kind": "Code",
+    "claim": "Levanter identifies Equinox as part of its JAX implementation.",
+    "source": "https://github.com/marin-community/levanter/blob/982cef7f1d8d1a642b825fcd30ab1b44a912f478/README.md",
+    "locator": "L40",
+    "sha256": "604294c46c6c25d2f340f9017279e2c99df62b264434149b3fe2d0a5c96706d2"
+  },
+  {
+    "downstream": "mdz-digital-library-team",
+    "work": "Keras",
+    "kind": "Code",
+    "claim": "The deep-eos authors implemented their neural network architectures with Keras and TensorFlow.",
+    "source": "https://github.com/dbmdz/deep-eos/blob/97459a38947e6060dd68df34a917aaa27154f068/README.md",
+    "locator": "L314",
+    "sha256": "f90924473e69e3902161a3b7bcb052a14c107eb7943e8cfe5677df6cdfe30dda"
+  },
+  {
+    "downstream": "mdz-digital-library-team",
+    "work": "TensorFlow",
+    "kind": "Code",
+    "claim": "The deep-eos authors implemented their neural network architectures with Keras and TensorFlow.",
+    "source": "https://github.com/dbmdz/deep-eos/blob/97459a38947e6060dd68df34a917aaa27154f068/README.md",
+    "locator": "L314",
+    "sha256": "f90924473e69e3902161a3b7bcb052a14c107eb7943e8cfe5677df6cdfe30dda"
+  },
+  {
+    "downstream": "lightly",
+    "work": "MLflow",
+    "kind": "Usage example",
+    "claim": "LightlyTrain lists MLflow as an option for monitoring training progress.",
+    "source": "https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/README.md",
+    "locator": "L599",
+    "sha256": "2000588ee62f0ef3471aef7824458f17dd309155616c37d065e97e768b8af687"
+  },
+  {
+    "downstream": "lightly",
+    "work": "TensorBoard",
+    "kind": "Usage example",
+    "claim": "LightlyTrain lists TensorBoard as an option for monitoring training progress.",
+    "source": "https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/README.md",
+    "locator": "L599",
+    "sha256": "2000588ee62f0ef3471aef7824458f17dd309155616c37d065e97e768b8af687"
+  },
+  {
+    "downstream": "lightly",
+    "work": "Weights & Biases",
+    "kind": "Usage example",
+    "claim": "LightlyTrain lists Weights & Biases as an option for monitoring training progress.",
+    "source": "https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/README.md",
+    "locator": "L599",
+    "sha256": "2000588ee62f0ef3471aef7824458f17dd309155616c37d065e97e768b8af687"
+  },
+  {
+    "downstream": "agentica",
+    "work": "Weights & Biases",
+    "kind": "Code",
+    "claim": "The rLLM repository links to DeepSWE training runs and ablations on Weights & Biases.",
+    "source": "https://github.com/agentica-project/rllm/blob/7b47687f6a9ef1bf5cbd56dd1af61fff08c4b0e4/README.md",
+    "locator": "L39",
+    "sha256": "8285f60dec6bcd61dbe40b38e49fc17f1b4b1b3154e211a96364603a8efefbc6"
+  },
+  {
+    "downstream": "ai2",
+    "work": "Weights & Biases",
+    "kind": "Code",
+    "claim": "AI2 links OLMo 2 runs to their Weights & Biases records.",
+    "source": "https://github.com/allenai/OLMo/blob/090253dac6688f2532509daa7aa2eb5fae50e956/README.md",
+    "locator": "L106",
+    "sha256": "76c9fb417b1cb7c3891814b02ffedc0eb129e5a152955571cb4eba26255881fa"
+  },
+  {
+    "downstream": "agentica",
+    "work": "verl",
+    "kind": "Code",
+    "claim": "Agentica reports running its training experiments on a heavily modified fork of verl.",
+    "source": "https://github.com/agentica-project/rllm/blob/7b47687f6a9ef1bf5cbd56dd1af61fff08c4b0e4/README.md",
+    "locator": "L80",
+    "sha256": "9cad8dd03e9f927f640b6fe181bbaaa3ec5ecacad1f4437fdfca62bba74f3924"
+  },
+  {
+    "downstream": "novasky",
+    "work": "verl",
+    "kind": "Code",
+    "claim": "SkyRL credits verl among the projects that contributed design ideas and code.",
+    "source": "https://github.com/NovaSky-AI/SkyRL/blob/5fdc22f7bfb497e39e931e011c2c8ccbefaa7ca0/README.md",
+    "locator": "L82",
+    "sha256": "52efceac9bcc3739e1810000593f80bde9dbe8867153cf71543354909af87666"
+  },
+  {
+    "downstream": "novasky",
+    "work": "OpenRLHF",
+    "kind": "Code",
+    "claim": "SkyRL credits OpenRLHF among the projects that contributed design ideas and code.",
+    "source": "https://github.com/NovaSky-AI/SkyRL/blob/5fdc22f7bfb497e39e931e011c2c8ccbefaa7ca0/README.md",
+    "locator": "L82",
+    "sha256": "52efceac9bcc3739e1810000593f80bde9dbe8867153cf71543354909af87666"
+  },
+  {
+    "downstream": "openmoss",
+    "work": "ONNX Runtime",
+    "kind": "Code",
+    "claim": "MOSS-TTS supports ONNX Runtime for its audio tokenizer in the edge inference pipeline.",
+    "source": "https://github.com/OpenMOSS/MOSS-TTS/blob/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/README.md",
+    "locator": "L475",
+    "sha256": "b29c48c182da3ec8a4b2f4b27092fdebc68909287a7e93bd28b7700ad19e31d7"
+  },
+  {
+    "downstream": "lightly",
+    "work": "ONNX Runtime",
+    "kind": "Usage example",
+    "claim": "LightlyTrain publishes a C++ inference recipe for ONNX Runtime.",
+    "source": "https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/README.md",
+    "locator": "L40",
+    "sha256": "6141ce7c2244b15854424a759178b0fd1c3fe0212d721675a08ccb9b580ec43c"
+  },
+  {
+    "downstream": "openmoss",
+    "work": "TensorRT",
+    "kind": "Code",
+    "claim": "MOSS-TTS supports TensorRT for its audio tokenizer in the edge inference pipeline.",
+    "source": "https://github.com/OpenMOSS/MOSS-TTS/blob/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/README.md",
+    "locator": "L475",
+    "sha256": "b29c48c182da3ec8a4b2f4b27092fdebc68909287a7e93bd28b7700ad19e31d7"
+  },
+  {
+    "downstream": "lightly",
+    "work": "TensorRT",
+    "kind": "Usage example",
+    "claim": "LightlyTrain publishes a C++ inference recipe for TensorRT.",
+    "source": "https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/README.md",
+    "locator": "L40",
+    "sha256": "6141ce7c2244b15854424a759178b0fd1c3fe0212d721675a08ccb9b580ec43c"
+  },
+  {
+    "downstream": "openmoss",
+    "work": "llama.cpp",
+    "kind": "Code",
+    "claim": "MOSS-TTS uses llama.cpp for the Qwen3 backbone in its edge inference path.",
+    "source": "https://github.com/OpenMOSS/MOSS-TTS/blob/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/README.md",
+    "locator": "L475",
+    "sha256": "b29c48c182da3ec8a4b2f4b27092fdebc68909287a7e93bd28b7700ad19e31d7"
+  },
+  {
+    "downstream": "openmoss",
+    "work": "FlashAttention",
+    "kind": "Usage example",
+    "claim": "MOSS-TTS documents FlashAttention 2 as an optional acceleration package.",
+    "source": "https://github.com/OpenMOSS/MOSS-TTS/blob/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/README.md",
+    "locator": "L279",
+    "sha256": "3098aebb33ec804bbc80c1956821b9619a786a4c89d2020946bb3d82b52a650d"
+  },
+  {
+    "downstream": "machinekind",
+    "work": "ONNX Runtime",
+    "kind": "Usage example",
+    "claim": "The Matcha-TTS-PL-Pretrain card describes inference with ONNX Runtime.",
+    "source": "https://huggingface.co/machinekind/Matcha-TTS-PL-Pretrain/blob/096641ac0dbc5231e8e7bb83b227c10e7e2346eb/README.md",
+    "locator": "L45",
+    "sha256": "c528678da91cfb72cde51fcd4fb479eea44eb9e4d9e74ded5588b8d088d66528"
+  },
+  {
+    "downstream": "hazy-research",
+    "work": "Ollama",
+    "kind": "Code",
+    "claim": "The Minions container uses Ollama for local inference.",
+    "source": "https://github.com/HazyResearch/minions/blob/a87d0ee9063485ae2c065679c0471fd559aa5f4c/README.md",
+    "locator": "L485",
+    "sha256": "d2e8cc140bc8f46529055dd84c02465e1b101155145bbd5ee4f11454a650c7f7"
+  },
+  {
+    "downstream": "automl-groups",
+    "work": "Optuna",
+    "kind": "Code",
+    "claim": "DeepCAVE provides a converter for Optuna runs.",
+    "source": "https://github.com/automl/DeepCAVE/blob/cb3d2f848e0898e32fec9b9c801efc104923ff5e/README.md",
+    "locator": "L108",
+    "sha256": "819a154cb5820ba5389d2222ce400f678bb502a4b6d930e22d90e7b1a8c6a577"
+  },
+  {
+    "downstream": "opencsg",
+    "work": "Ray",
+    "kind": "Code",
+    "claim": "OpenCSG’s inference service uses Ray for multi-node resource management.",
+    "source": "https://github.com/OpenCSGs/llm-inference/blob/4ea759902cdaa07f37adc0510d13e5505afa1136/README.md",
+    "locator": "L15",
+    "sha256": "caca885599c0690913a13d4654842115bac24817d021983b6287fb141cfc4ffa"
+  },
+  {
+    "downstream": "compvis",
+    "work": "Streamlit",
+    "kind": "Code",
+    "claim": "CompVis provides a Streamlit demo for image completion in taming-transformers.",
+    "source": "https://github.com/CompVis/taming-transformers/blob/3ba01b241669f5ade541ce990f7650a3b8f65318/README.md",
+    "locator": "L35",
+    "sha256": "e5dcd51fa95a6cc4ddc7ef65f64324c94cf08ec96c265e897431b4d31987c182"
+  },
+  {
+    "downstream": "lighton",
+    "work": "Triton",
+    "kind": "Code",
+    "claim": "Fast-PLAID provides a Triton implementation of K-means.",
+    "source": "https://github.com/lightonai/fast-plaid/blob/df2be46ee930d066507a813208e4cfd1117eac74/README.md",
+    "locator": "L513",
+    "sha256": "c210023367f2a8b557f24a6c9c0e7ae4beeb2fbba7361ab8f1f64c34945ffb38"
+  },
+  {
+    "downstream": "open-climate-fix",
+    "work": "XGBoost",
+    "kind": "Code",
+    "claim": "Open Climate Fix includes an XGBoost model in its Quartz solar forecasting project.",
+    "source": "https://github.com/openclimatefix/open-source-quartz-solar-forecast/blob/9ef6e88eefd600e4c78701d2a2abb57b58155976/README.md",
+    "locator": "L140",
+    "sha256": "e703bb7228e7960e4cb4268087f43ebbb70a6d952298455439ff28cce2508c27"
+  },
+  {
+    "downstream": "openbmb-modelbest",
+    "work": "bitsandbytes",
+    "kind": "Code",
+    "claim": "MiniCPM’s 1B int4 variant uses bitsandbytes.",
+    "source": "https://github.com/OpenBMB/MiniCPM-V/blob/c338612890a93889f08be0155c62706c6e4d00ef/README.md",
+    "locator": "L82",
+    "sha256": "df24486d893d5be40cdfb8a7c4eaa8d08da4ed376252d51fa0999a8d4dc62184"
+  },
+  {
+    "downstream": "reka",
+    "work": "bitsandbytes",
+    "kind": "Code",
+    "claim": "Reka’s vLLM server defaults to four-bit quantization with bitsandbytes.",
+    "source": "https://github.com/reka-ai/vllm-reka/blob/de1c791a831310debe8d077dee0530608f7e5eb8/README.md",
+    "locator": "L116",
+    "sha256": "063bafc3c282ac95fa3ede625d104ae233ff96fba095bbe5c964b09fbe01e7b7"
+  },
+  {
+    "downstream": "reka",
+    "work": "tiktoken",
+    "kind": "Code",
+    "claim": "Reka documents its tiktoken-based tokenizer in the vLLM plugin.",
+    "source": "https://github.com/reka-ai/vllm-reka/blob/de1c791a831310debe8d077dee0530608f7e5eb8/README.md",
+    "locator": "L264",
+    "sha256": "f686acde7456e193dff9ca5b3d10ef84f1f5757908a5913c26ca7c4d31667db3"
+  },
+  {
+    "downstream": "automl-groups",
+    "work": "scikit-learn",
+    "kind": "Code",
+    "claim": "SMAC uses the scikit-learn random forest implementation starting with version 2.4.0.",
+    "source": "https://github.com/automl/SMAC3/blob/841488796a82944b7c753c62eec3dfb74f72585e/README.md",
+    "locator": "L61",
+    "sha256": "8de0198074bfee4dd3aed059f7a101af0b522365a4d05b243bd0e5d3d0315251"
+  },
+  {
+    "downstream": "buet-cse-nlp-group",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "BanglaNMT lists PyTorch in its installation requirements.",
+    "source": "https://github.com/csebuetnlp/banglanmt/blob/361801040950e5a50ddf51d4c02d36269fe5dd91/README.md",
+    "locator": "L46",
+    "sha256": "6441f3a1cca9ee7754b9c4eab10510d8e759faa15393a16d9b2ed473b666e01c"
+  },
+  {
+    "downstream": "buet-cse-nlp-group",
+    "work": "Faiss",
+    "kind": "Usage example",
+    "claim": "BanglaNMT lists Faiss in its installation requirements.",
+    "source": "https://github.com/csebuetnlp/banglanmt/blob/361801040950e5a50ddf51d4c02d36269fe5dd91/README.md",
+    "locator": "L48",
+    "sha256": "b3cf887d52c5b2a7cd180288bb9068556dd1e07f85842c7e1768c00510b8d27b"
+  },
+  {
+    "downstream": "buet-cse-nlp-group",
+    "work": "SentencePiece",
+    "kind": "Usage example",
+    "claim": "BanglaNMT lists SentencePiece in its installation requirements.",
+    "source": "https://github.com/csebuetnlp/banglanmt/blob/361801040950e5a50ddf51d4c02d36269fe5dd91/README.md",
+    "locator": "L50",
+    "sha256": "274694a0ba37bf26fea0ed994b033d7a115519f0a2e2f9a6f103467065fa2630"
+  }
+]

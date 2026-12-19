@@ -1,0 +1,278 @@
+{
+  "Accelerate": {
+    "path": "stack/hf.svg",
+    "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "Arena-Hard-Auto": {
+    "path": "logos/lmarena.png",
+    "source": "Atlas lab logo"
+  },
+  "Common Crawl": {
+    "path": "logos/common-crawl-foundation.png",
+    "source": "Atlas lab logo"
+  },
+  "DataTrove": {
+    "path": "stack/hf.svg",
+    "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "Datasets": {
+    "path": "stack/hf.svg",
+    "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "DeepSpeed": {
+    "path": "stack/deepspeedai.png",
+    "source": "https://github.com/deepspeedai.png?size=96"
+  },
+  "Delphi": {
+    "path": "logos/eleutherai.png",
+    "source": "Atlas lab logo"
+  },
+  "Diffusers": {
+    "path": "stack/hf.svg",
+    "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "Dolma": {
+    "path": "stack/dolma.webp",
+    "source": "https://raw.githubusercontent.com/allenai/dolma/main/docs/assets/AI2_Blog_1400x685_2x.webp"
+  },
+  "Dolma toolkit": {
+    "path": "stack/dolma.webp",
+    "source": "https://raw.githubusercontent.com/allenai/dolma/main/docs/assets/AI2_Blog_1400x685_2x.webp"
+  },
+  "Equinox": {
+    "path": "stack/equinox.png",
+    "source": "https://raw.githubusercontent.com/patrick-kidger/equinox/main/docs/_static/favicon.png"
+  },
+  "Faiss": {
+    "path": "stack/meta.png",
+    "source": "https://github.com/facebookresearch.png?size=96"
+  },
+  "FineMath 3+": {
+    "path": "stack/HuggingFaceTB.webp",
+    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/651e96991b97c9f33d26bde6/e4VK7uW5sTeCYupD0s_ob.png"
+  },
+  "FineWeb": {
+    "path": "stack/HuggingFaceFW.webp",
+    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/62596f9e1c0a084224b93e00/1NVyAAh-WfULT4i_LWZNB.png"
+  },
+  "FineWeb-2": {
+    "path": "stack/HuggingFaceFW.webp",
+    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/62596f9e1c0a084224b93e00/1NVyAAh-WfULT4i_LWZNB.png"
+  },
+  "FineWeb-Edu": {
+    "path": "stack/HuggingFaceFW.webp",
+    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/62596f9e1c0a084224b93e00/1NVyAAh-WfULT4i_LWZNB.png"
+  },
+  "FlashAttention": {
+    "path": "stack/Dao-AILab.png",
+    "source": "https://github.com/Dao-AILab.png?size=96"
+  },
+  "GPT-NeoX": {
+    "path": "logos/eleutherai.png",
+    "source": "Atlas lab logo"
+  },
+  "GlotLID": {
+    "path": "stack/glotlid.svg",
+    "source": "https://raw.githubusercontent.com/cisnlp/GlotLID/main/assets/images/glotlid_logo.svg"
+  },
+  "Gradio": {
+    "path": "stack/gradio.png",
+    "source": "https://www.gradio.app/favicon.png"
+  },
+  "Haliax": {
+    "path": "logos/marin.png",
+    "source": "Atlas lab logo"
+  },
+  "Hugging Face Hub": {
+    "path": "stack/hf.svg",
+    "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "JAX": {
+    "path": "stack/jax.png",
+    "source": "https://docs.jax.dev/en/latest/_static/favicon.png"
+  },
+  "Keras": {
+    "path": "stack/keras.png",
+    "source": "https://keras.io/img/k-keras-social.png"
+  },
+  "LAION-5B": {
+    "path": "logos/laion.png",
+    "source": "Atlas lab logo"
+  },
+  "Language Model Evaluation Harness": {
+    "path": "logos/eleutherai.png",
+    "source": "Atlas lab logo"
+  },
+  "Levanter": {
+    "path": "logos/marin.png",
+    "source": "Atlas lab logo"
+  },
+  "MLflow": {
+    "path": "stack/mlflow.ico",
+    "source": "https://mlflow.org/img/mlflow-favicon.ico"
+  },
+  "Megatron-LM": {
+    "path": "logos/nvidia.png",
+    "source": "Atlas lab logo"
+  },
+  "NCCL": {
+    "path": "logos/nvidia.png",
+    "source": "Atlas lab logo"
+  },
+  "Nanotron": {
+    "path": "stack/hf.svg",
+    "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "NeMo": {
+    "path": "logos/nvidia.png",
+    "source": "Atlas lab logo"
+  },
+  "Nemotron-CC": {
+    "path": "logos/nvidia.png",
+    "source": "Atlas lab logo"
+  },
+  "ONNX Runtime": {
+    "path": "stack/onnx.png",
+    "source": "https://onnxruntime.ai/favicon.ico"
+  },
+  "Ollama": {
+    "path": "stack/ollama2.png",
+    "source": "https://github.com/ollama.png?size=96"
+  },
+  "OpenRLHF": {
+    "path": "stack/openrlhf.png",
+    "source": "https://github.com/OpenRLHF.png?size=96"
+  },
+  "Optuna": {
+    "path": "stack/optuna.png",
+    "source": "https://github.com/optuna.png?size=96"
+  },
+  "PEFT": {
+    "path": "stack/hf.svg",
+    "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "Prime-RL": {
+    "path": "logos/prime-intellect.png",
+    "source": "Atlas lab logo"
+  },
+  "Proof-Pile 2": {
+    "path": "logos/eleutherai.png",
+    "source": "Atlas lab logo"
+  },
+  "PyTorch": {
+    "path": "stack/torch.webp",
+    "source": "https://pytorch.org/wp-content/uploads/2024/10/cropped-favicon-192x192.webp"
+  },
+  "PyTorch Lightning": {
+    "path": "stack/light.ico",
+    "source": "https://lightning.ai/favicon/favicon.ico"
+  },
+  "Ray": {
+    "path": "stack/ray.ico",
+    "source": "https://docs.ray.io/en/latest/_static/favicon.ico"
+  },
+  "RedPajama": {
+    "path": "logos/together-ai.png",
+    "source": "Atlas lab logo"
+  },
+  "SGLang": {
+    "path": "stack/sglang.png",
+    "source": "https://docs.sglang.ai/mintlify-assets/_mintlify/favicons/lmsysorg/HxNR9zohmNorO5Pc/_generated/favicon/android-chrome-192x192.png"
+  },
+  "Safetensors": {
+    "path": "stack/safetensors.webp",
+    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/1666970060075-5dd96eb166059660ed1ee413.png"
+  },
+  "Sentence Transformers": {
+    "path": "stack/sentence.ico",
+    "source": "https://www.sbert.net/_static/favicon.ico"
+  },
+  "SentencePiece": {
+    "path": "stack/google.png",
+    "source": "https://github.com/google.png?size=96"
+  },
+  "StarCoderData": {
+    "path": "logos/bigcode.png",
+    "source": "Atlas lab logo"
+  },
+  "Streamlit": {
+    "path": "stack/streamlit.svg",
+    "source": "https://streamlit.io/favicon.svg"
+  },
+  "TRL": {
+    "path": "stack/trl.png",
+    "source": "https://raw.githubusercontent.com/huggingface/trl/main/assets/logo-light.png"
+  },
+  "TensorBoard": {
+    "path": "stack/tensorboard.png",
+    "source": "https://raw.githubusercontent.com/tensorflow/tensorboard/master/tensorboard/logo/favicon.png"
+  },
+  "TensorFlow": {
+    "path": "stack/tensorflow.png",
+    "source": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/tensorflow/images/apple-touch-icon-180x180.png"
+  },
+  "TensorRT": {
+    "path": "logos/nvidia.png",
+    "source": "Atlas lab logo"
+  },
+  "The Pile": {
+    "path": "logos/eleutherai.png",
+    "source": "Atlas lab logo"
+  },
+  "Tokenizers": {
+    "path": "stack/hf.svg",
+    "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "Transformer Engine": {
+    "path": "logos/nvidia.png",
+    "source": "Atlas lab logo"
+  },
+  "Transformers": {
+    "path": "stack/hf.svg",
+    "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "Triton": {
+    "path": "stack/triton-lang.png",
+    "source": "https://github.com/triton-lang.png?size=96"
+  },
+  "UltraFeedback": {
+    "path": "logos/openbmb-modelbest.png",
+    "source": "Atlas lab logo"
+  },
+  "Weights & Biases": {
+    "path": "stack/wandb.png",
+    "source": "https://github.com/wandb.png?size=96"
+  },
+  "XGBoost": {
+    "path": "stack/xgboost.png",
+    "source": "https://raw.githubusercontent.com/dmlc/dmlc.github.io/master/img/logo-m/xgboost.png"
+  },
+  "bitsandbytes": {
+    "path": "stack/bitsandbytes-foundation.png",
+    "source": "https://github.com/bitsandbytes-foundation.png?size=96"
+  },
+  "llama.cpp": {
+    "path": "stack/llamacpp.png",
+    "source": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/ui/apps/chat/tests/stories/brand/assets/files/native/windows/Square44x44Logo.scale-400.png"
+  },
+  "scikit-learn": {
+    "path": "stack/scikit2.png",
+    "source": "https://github.com/scikit-learn.png?size=96"
+  },
+  "spaCy": {
+    "path": "stack/spacy.png",
+    "source": "https://spacy.io/icons/icon-192x192.png"
+  },
+  "tiktoken": {
+    "path": "stack/openai.png",
+    "source": "https://github.com/openai.png?size=96"
+  },
+  "vLLM": {
+    "path": "stack/vllm.ico",
+    "source": "https://docs.vllm.ai/en/latest/assets/logos/vllm-logo-only-light.ico"
+  },
+  "verl": {
+    "path": "stack/verl-project.png",
+    "source": "https://github.com/verl-project.png?size=96"
+  }
+}

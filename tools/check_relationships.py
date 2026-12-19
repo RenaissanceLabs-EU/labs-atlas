@@ -6,6 +6,7 @@ import json
 import re
 import subprocess
 from relationships import DATA, validate
+from research_stack import extra_rows
 
 
 @lru_cache(None)
@@ -29,7 +30,9 @@ def check(row):
 
 if __name__ == '__main__':
     rows = json.loads(DATA.read_text())
-    validate(rows, {r['id'] for r in json.loads((DATA.parent/'labs.json').read_text())['labs']})
+    names = {r['id'] for r in json.loads((DATA.parent/'labs.json').read_text())['labs']}
+    validate(rows, names)
+    rows.extend(extra_rows(names))
     failures = 0
     with ThreadPoolExecutor(5) as pool:
         jobs = [(r, pool.submit(check, r)) for r in rows]
