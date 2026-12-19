@@ -3128,5 +3128,245 @@
     "source": "https://huggingface.co/Goodfire/DeepSeek-R1-SAE-l37/blob/effa77ba1aefb296d711521fd4ba97c5ab4c6427/README.md",
     "locator": "L5-L22",
     "sha256": "833fe3356b407b360dfde000cdd310c2bf4111353943f1e1243a8e44cfe39a1b"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "marin",
+    "kind": "Data",
+    "work": "Nemotron-CC",
+    "claim": "Marin lists Nemotron-CC among the training datasets for Marin 32B Base.",
+    "source": "https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md",
+    "locator": "L33-L37",
+    "sha256": "4a2e6bd7e9e7b0e4d5f9429feef885e07850fdf8c6bff16d7815009d1e94b664"
+  },
+  {
+    "upstream": "bigcode",
+    "downstream": "marin",
+    "kind": "Data",
+    "work": "StarCoderData",
+    "claim": "Marin lists StarCoderData among the training datasets for Marin 32B Base.",
+    "source": "https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md",
+    "locator": "L33-L38",
+    "sha256": "a5013937a33c86909abc4b7020a4f6f9b95220b9e9db38e2067b46adb23322b3"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "marin",
+    "kind": "Data",
+    "work": "Proof-Pile 2",
+    "claim": "Marin lists Proof-Pile 2 among the training datasets for Marin 32B Base.",
+    "source": "https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md",
+    "locator": "L33-L39",
+    "sha256": "20c3c0ccbf85433726f4c5ea8d2fb4da4405b8f22b688f9e575a94220df50baa"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "marin",
+    "kind": "Data",
+    "work": "FineMath 3+",
+    "claim": "Marin lists FineMath 3+ among the training datasets for Marin 32B Base.",
+    "source": "https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md",
+    "locator": "L33-L40",
+    "sha256": "ed9366d3ca7e69a75c01640c51217b87ca2f93226a5427b99cf06b3b342984e2"
+  },
+  {
+    "upstream": "ai2",
+    "downstream": "marin",
+    "kind": "Data",
+    "work": "Dolma",
+    "claim": "Marin used components of Dolma via Dolmino to train Marin 32B Base.",
+    "source": "https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md",
+    "locator": "L33-L45",
+    "sha256": "908e6b7e2b81d633f6cb125c16906e42f2bb89ab16aea8f672be2775f493b1eb"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "marin",
+    "kind": "Evaluation",
+    "work": "LM Evaluation Harness",
+    "claim": "Marin reports evaluating Marin 32B Base with the default settings of EleutherAI’s harness.",
+    "source": "https://huggingface.co/marin-community/marin-32b-base/blob/f19b346615212ff9a6d92c10861a9cdb100cbf97/README.md",
+    "locator": "L109",
+    "sha256": "1ebd12b80b2fa4de605ddb53f1311f33e0508a98b3ddc4059cff8f698d141c80"
+  },
+  {
+    "upstream": "aalto-speech-recognition",
+    "downstream": "helsinki-nlp",
+    "kind": "Code",
+    "work": "Morfessor",
+    "claim": "Helsinki-NLP’s OpusFilter uses Morfessor to load models for word segmentation.",
+    "source": "https://github.com/Helsinki-NLP/OpusFilter/blob/6f896a006cb0c490d84a0e6c60341e23fbb20562/opusfilter/subwords.py",
+    "locator": "L100-L110",
+    "sha256": "88325d2b52aca56c452faab2732e4affcc89aef080fc2ee5c84377bec6f70c31"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "ailab",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "Barometrs imports Transformers models and tokenizers in its model loader.",
+    "source": "https://github.com/LUMII-AILab/Barometrs/blob/dab8bc3e3d6494e1b25e2f81e9cd5291a190e68f/core/load_model.py",
+    "locator": "L2-L3",
+    "sha256": "bffb36ec353996e0416b68174f5f01317a7a9e33e86c809785375effe8f16f9c"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "arc-prize-foundation",
+    "kind": "Code",
+    "work": "DeepSeek API",
+    "claim": "The ARC-AGI benchmarking adapter configures a client for DeepSeek’s API.",
+    "source": "https://github.com/arcprize/arc-agi-benchmarking/blob/82d20e6859f5e1bf7ebca20870d74d6929d9714f/src/arc_agi_benchmarking/adapters/deepseek.py",
+    "locator": "L5-L10",
+    "sha256": "87d5542bed4cf2b0221fb26bd07384a9612c50be34a6b06e94fb8a00b62f6afb"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "automl-groups",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "HW-GPT-Bench imports Transformers in its downstream evaluation utilities.",
+    "source": "https://github.com/automl/HW-GPT-Bench/blob/1f43ee8322e6295d56c1e2004319123509fd53b8/downstream_eval/utils.py",
+    "locator": "L7-L9",
+    "sha256": "1f546e4c9a89e6aca5bf3d116f2bea44495c5d2da21f5ebd6609aa970bedf1ff"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "bioptimus",
+    "kind": "Hardware",
+    "work": "A100 GPUs",
+    "claim": "Bioptimus reports training H-optimus-0 on pods of eight NVIDIA A100 GPUs.",
+    "source": "https://github.com/bioptimus/releases/blob/218eb7e2754123a7cf47d3a4e3222fad20a7c611/models/h-optimus/v0/README.md",
+    "locator": "L19",
+    "sha256": "216695633417803f135914d4084496a9da75409ec480bcb340916029cc6a1fee"
+  },
+  {
+    "upstream": "chai-discovery",
+    "downstream": "boltz",
+    "kind": "Evaluation",
+    "work": "Chai-1 predictions",
+    "claim": "Boltz released Chai-1 predictions alongside its own for comparison on its test benchmark and CASP15.",
+    "source": "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/docs/evaluation.md",
+    "locator": "L22",
+    "sha256": "b4abcb05c6ee94e6fb88bc3e71b1d5b8bd0ac16a6eead58132c77a557ef2dd6b"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "deep-learning-indaba",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "The 2024 low-resource language model practical loads mT5 with Transformers.",
+    "source": "https://github.com/deep-learning-indaba/indaba-pracs-2024/blob/82562aea3587b560cc03f1506eab351873c6ea9b/practicals/Low_Resource_LLMs/utils.py",
+    "locator": "L102-L108",
+    "sha256": "292ab6be263288498957664a1f06bfc3bc7ef700526c15a89108551bc88b9a32"
+  },
+  {
+    "upstream": "genmo",
+    "downstream": "hugging-face",
+    "kind": "Code",
+    "work": "Mochi noise schedule",
+    "claim": "The Diffusers Mochi pipeline credits Genmo’s inference code for its linear-quadratic schedule.",
+    "source": "https://github.com/huggingface/diffusers/blob/0a0bdb377aa7716a1f5033faaa370c088f6903a8/src/diffusers/pipelines/mochi/pipeline_mochi.py",
+    "locator": "L60-L63",
+    "sha256": "871481b22da976f0047040091c5fbd40caefc1fa8fafc8e3c0dd0b5825f56525"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "letta",
+    "kind": "Code",
+    "work": "vLLM provider type",
+    "claim": "Letta’s Python SDK lists vLLM as a provider type. This records API support only.",
+    "source": "https://github.com/letta-ai/letta-python/blob/3731731b18af66f7aa79001796b861d5829bae1a/src/letta_client/types/provider_type.py",
+    "locator": "L7-L29",
+    "sha256": "778b7fb077cccd5b5905b7ec80bf2991d75a4f4a5b4a59c35781451699a3f9cb"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "machinekind",
+    "kind": "Usage example",
+    "work": "Hugging Face Hub",
+    "claim": "MachineKind’s Matcha-TTS-PL-Pretrain card demonstrates downloading ONNX files with the Hub client.",
+    "source": "https://huggingface.co/machinekind/Matcha-TTS-PL-Pretrain/blob/096641ac0dbc5231e8e7bb83b227c10e7e2346eb/README.md",
+    "locator": "L42-L44",
+    "sha256": "ebac6779b706d58df23fb5381bf536cd05c1d20c1341e51fb397fc1abd2f979b"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "mila-quebec-ai-institute",
+    "kind": "Code",
+    "work": "Diffusers and Transformers",
+    "claim": "Milabench’s diffusion benchmark imports Diffusers components and a Transformers text encoder.",
+    "source": "https://github.com/mila-iqia/milabench/blob/093ce0df0a52aa29e7cf30d82a432bcdb56d307c/benchmarks/diffusion/prepare.py",
+    "locator": "L28-L34",
+    "sha256": "604ed6a24262075f40c8a9e1f48085793e640665f7df200c20bf3dda4482d793"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "mlrs",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "BERTu’s pretraining instructions invoke the Transformers masked language modeling script.",
+    "source": "https://github.com/MLRS/BERTu/blob/c472d7e9a2bc5cf52463879d061bb8d5ddf62a78/pretrain/README.md",
+    "locator": "L26",
+    "sha256": "0befc2ce53d03ef240d490dc182d58009ed1a33638202a021d099f94fb863095"
+  },
+  {
+    "upstream": "ai2",
+    "downstream": "mlrs",
+    "kind": "Code",
+    "work": "AllenNLP",
+    "claim": "MLRS credits AllenNLP as the basis of the earlier BERTu fine-tuning code for replicating the original results.",
+    "source": "https://github.com/MLRS/BERTu/blob/c472d7e9a2bc5cf52463879d061bb8d5ddf62a78/finetune/README.md",
+    "locator": "L31-L32",
+    "sha256": "d9cb533bcf170844d98429dbc8cee1b48e1b330fc40e4648da6fd2e8c89b913e"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "music-technology-group",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "AllMusicCaps imports AutoModel and AutoConfig from Transformers in its MERT module.",
+    "source": "https://github.com/MTG/allmusiccaps/blob/602ad59bfe7c11374ea0e9a57aa349d6a8ed3de0/amclap/clap_modules/mert.py",
+    "locator": "L6",
+    "sha256": "600f666e55eb0f0db9752a5559f1a04f21a5d8635a4486c73749a5f5e079e2fb"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "ncair",
+    "kind": "Code",
+    "work": "Gradio",
+    "claim": "NCAIR’s ChatBot uses Gradio, part of Hugging Face, for its interface.",
+    "source": "https://github.com/NCAIRNigeria/ChatBot/blob/dad0c3220becfdc3b5047c05daf6c1efca60648f/README.md",
+    "locator": "L5-L12",
+    "sha256": "3f51f90732e0bf91a47f278730e2492b57d182fb24007d95dbc713202783b52a"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "probabl",
+    "kind": "Code",
+    "work": "Sentence Transformers",
+    "claim": "Probabl’s sklearn-ragger-duck wraps Sentence Transformers in a scikit-learn estimator.",
+    "source": "https://github.com/probabl-ai/sklearn-ragger-duck/blob/655cdd34b7b8e57bde746265ffa35102dafac4a6/ragger_duck/embedding/_sentence_transformer.py",
+    "locator": "L5-L16",
+    "sha256": "d97e1676d4c7fce0e5f50aa0b170a2448c229c1b59649459cfd10724a54350b3"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "te-hiku-media",
+    "kind": "Code",
+    "work": "NeMo ASR",
+    "claim": "Te Hiku Media’s Interspeech branch adds checkpoint loading to the NeMo speech recognition benchmark.",
+    "source": "https://github.com/TeHikuMedia/open_asr_leaderboard/blob/b035b01878399cddd4e9f431e7c8199cdbf95617/nemo_asr/run_eval.py",
+    "locator": "L38-L51",
+    "sha256": "a32014a9ec3d07be203c2d5308be0eb1c8edc3455e4e8353a688abbce19764cd"
+  },
+  {
+    "upstream": "visual-geometry-group",
+    "downstream": "hugging-face",
+    "kind": "Code",
+    "work": "VGG architecture",
+    "claim": "Hugging Face’s timm implements Oxford’s VGG architecture through an adaptation of torchvision’s code.",
+    "source": "https://github.com/huggingface/pytorch-image-models/blob/70962d05fb5ad43aeadf73364f8fd53aae7fad0c/timm/models/vgg.py",
+    "locator": "L1-L7",
+    "sha256": "e4fba9ceec6daf7c34ce73061772eaecc8b7e9c961ee046e85231390d57bb98b"
   }
 ]

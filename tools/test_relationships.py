@@ -75,6 +75,19 @@ class EvidenceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate([{**row,'source':unsafe}],self.graph.names)
 
+    def test_nested_evidence_is_limited_to_github(self):
+        row = dict(self.graph.rows[0], kind='Evaluation')
+        for host, path in [('github.com', 'docs/evaluation.md'), ('github.com', 'pretrain/README.md'),
+                           ('huggingface.co', 'docs/evaluation.md'), ('huggingface.co', 'v0/README.md'),
+                           ('github.com', '../README.md')]:
+            row['source'] = f'https://{host}/team/model/blob/' + 'a'*40 + '/' + path
+            with self.subTest(source=row['source']):
+                if host == 'github.com' and '..' not in path:
+                    validate([row], self.graph.names)
+                else:
+                    with self.assertRaises(ValueError):
+                        validate([row], self.graph.names)
+
     def test_directions(self):
         self.assertIn('Builds on', self.graph.profile('naiss'))
         self.assertIn('Used by', self.graph.profile('openeurollm'))

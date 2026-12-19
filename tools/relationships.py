@@ -7,7 +7,7 @@ import re
 from urllib.parse import urlparse
 
 DATA = Path(__file__).resolve().parents[1] / 'data/relationships.json'
-KINDS = ('Code', 'Data', 'Evaluation', 'Model', 'Tokenizer', 'Dependency', 'Usage example')
+KINDS = ('Code', 'Data', 'Evaluation', 'Model', 'Tokenizer', 'Hardware', 'Dependency', 'Usage example')
 HOSTS = {'github.com': 'GitHub', 'huggingface.co': 'Hugging Face', 'arxiv.org': 'Paper'}
 
 
@@ -22,10 +22,12 @@ def validate(rows, ids):
         if r['kind'] not in KINDS or not r['claim'].strip() or not r['work'].strip():
             raise ValueError(f'Missing claim or category for {key}')
         paper = re.fullmatch(r'https://arxiv\.org/pdf/\d{4}\.\d{4,5}v[1-9]\d*', r['source'])
-        repo = re.fullmatch(r'https://(github\.com|huggingface\.co)/[\w.-]+/[\w.-]+/blob/[0-9a-f]{40}/(?:README\.md|pyproject\.toml|requirements\.txt|setup\.py|(?:[\w-]+/)*[\w-]+\.py)', r['source'])
-        if r['kind']=='Dependency' and (not repo or repo[1]!='github.com' or r['source'].endswith('/README.md')):
+        repo = re.fullmatch(r'https://(github\.com|huggingface\.co)/[\w.-]+/[\w.-]+/blob/[0-9a-f]{40}/((?:[\w-]+/)*README\.md|docs/[\w-]+\.md|pyproject\.toml|requirements\.txt|setup\.py|(?:[\w-]+/)*[\w-]+\.py)', r['source'])
+        if repo and repo[1] == 'huggingface.co' and repo[2] != 'README.md':
+            raise ValueError(f'Expected a root model card for {key}')
+        if r['kind']=='Dependency' and (not repo or repo[1]!='github.com' or r['source'].endswith('.md')):
             raise ValueError(f'Expected a pinned GitHub dependency file for {key}')
-        if repo and not r['source'].endswith('/README.md'):
+        if repo and not r['source'].endswith('.md'):
             manifest = r['source'].endswith(('/requirements.txt','/pyproject.toml','/setup.py'))
             if repo[1]!='github.com' or r['kind'] != ('Dependency' if manifest else 'Code'):
                 raise ValueError(f'File type does not support claim for {key}')
@@ -122,8 +124,8 @@ class Relationships:
         </section>
         <div class="wrap reuse">
           <details><summary>How we check connections</summary>
-          <p>The Atlas checked {len(self.coverage)} lab profiles and found evidence for {len(self.peers)}. The initial scan covered up to 100 models and three repositories per account, plus linked arXiv papers. A second pass checked up to 500 models and ten repositories for each of the 119 initially unconnected labs. A dependency identifies a declared package. A usage example identifies a documented way to run a tool. Neither establishes that the lab trained a model with it. Model cards establish declared ancestry. They do not independently establish a training method. Each entry describes a specific use documented in a model card, repository or paper. Links point to the reviewed revision and lines or page. A release under a lab’s account can include work credited to another team.</p>
-          <p>Shared topics, citations alone and benchmark comparisons are excluded. Reuse does not imply a partnership. Missing entries mean we haven’t documented a connection here.</p>
+          <p>The Atlas checked {len(self.coverage)} lab profiles and found evidence for {len(self.peers)}. The initial scan covered up to 100 models and three repositories per account, plus linked arXiv papers. A second pass checked up to 500 models and ten repositories for each of the 119 initially unconnected labs. A manual review of the remaining 17 included downstream projects and individual code changes. Hardware identifies equipment used for training. Evaluation includes published model predictions used for scoring. A dependency identifies a declared package. A usage example identifies a documented way to run a tool. Neither establishes that the lab trained a model with it. Model cards establish declared ancestry. They do not independently establish a training method. Each entry describes a specific use documented in a model card, repository or paper. Links point to the reviewed revision and lines or page. A release under a lab’s account can include work credited to another team.</p>
+          <p>Shared topics, citations alone and comparisons that only quote published scores are excluded. Reuse does not imply a partnership. Missing entries mean we haven’t documented a connection here.</p>
           <a href="/data/reuse-coverage.json">Scan coverage (JSON)</a> · <a href="/data/relationships.json">Download evidence records (JSON)</a></details>
         </div>
         <div class="toolbar" hidden id="connection-tools"><div class="wrap">
