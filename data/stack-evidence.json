@@ -403,5 +403,2489 @@
     "source": "https://github.com/csebuetnlp/banglanmt/blob/361801040950e5a50ddf51d4c02d36269fe5dd91/README.md",
     "locator": "L50",
     "sha256": "274694a0ba37bf26fea0ed994b033d7a115519f0a2e2f9a6f103467065fa2630"
+  },
+  {
+    "downstream": "ai-singapore",
+    "work": "DeepSpeed",
+    "kind": "Code",
+    "claim": "The SEA-LION team used DeepSpeed with LLaMAFactory for instruction fine-tuning.",
+    "source": "https://arxiv.org/pdf/2504.05747v4",
+    "locator": "page=3",
+    "sha256": "e00a26678a049bef353e499218784afb51207cb298e6f9bf084ebe74d95394eb"
+  },
+  {
+    "downstream": "ai-sweden",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "The GPT-SW3 team trained its tokenizer with SentencePiece.",
+    "source": "https://arxiv.org/pdf/2305.12987v3",
+    "locator": "page=3",
+    "sha256": "ab5ec1de8514f21525e38a1d9e1eb8a870244bd46cc64e5ef1eed98daadb9da7"
+  },
+  {
+    "downstream": "almanach",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "The CamemBERT authors segmented their training text with SentencePiece.",
+    "source": "https://arxiv.org/pdf/1911.03894v3",
+    "locator": "page=4",
+    "sha256": "be911563d4a1a8ad64d24b99c6078d7dba532fc076468858f3b619591be1463b"
+  },
+  {
+    "downstream": "answer-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "ModernBERT uses PyTorch’s compiler to optimize execution.",
+    "source": "https://arxiv.org/pdf/2412.13663v2",
+    "locator": "page=3",
+    "sha256": "4e01975437a624565514b6d50bd526a8455562287c88d68abf5ed413a4522d82"
+  },
+  {
+    "downstream": "baai",
+    "work": "vLLM",
+    "kind": "Code",
+    "claim": "The Emu3 team accelerated its data labeling pipeline with vLLM.",
+    "source": "https://arxiv.org/pdf/2409.18869v1",
+    "locator": "page=4",
+    "sha256": "abe7f4964c22a83a8bfefead08ee09fea8bbb64377877d00d36849886d7a583d"
+  },
+  {
+    "downstream": "bsc-language-technologies-lab",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "Salamandra’s tokenizer uses the SentencePiece implementation of byte pair encoding.",
+    "source": "https://arxiv.org/pdf/2502.08489v2",
+    "locator": "page=6",
+    "sha256": "debed6da60a5c834093e5f53d6e0c20d3a32d6fddba5ba3255d2a911f39a27d3"
+  },
+  {
+    "downstream": "deepseek",
+    "work": "vLLM",
+    "kind": "Code",
+    "claim": "The DeepSeek-R1 report describes distributing prompts across vLLM workers.",
+    "source": "https://arxiv.org/pdf/2501.12948v2",
+    "locator": "page=17",
+    "sha256": "cc981a4dd081de2a5c50c9c0461a53b8959c1698caed06914623a72c09d44476"
+  },
+  {
+    "downstream": "fast-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The fastai paper describes building its layered deep learning API on PyTorch.",
+    "source": "https://arxiv.org/pdf/2002.04688v2",
+    "locator": "page=1",
+    "sha256": "2f9528fd4ff7cb5ff3913a7848b6e176ad23a5bf0f3be8730e1507a52f332acd"
+  },
+  {
+    "downstream": "futurehouse",
+    "work": "DeepSpeed",
+    "kind": "Code",
+    "claim": "The chemistry reasoning study used DeepSpeed ZeRO Stage 3 to shard the model.",
+    "source": "https://arxiv.org/pdf/2506.17238v2",
+    "locator": "page=34",
+    "sha256": "23588df326d200199b6d16fad1322b617336cf82a229a0d5a8767f0adcdac3e7"
+  },
+  {
+    "downstream": "idiap-research-institute",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The linear attention study used a PyTorch implementation of Reformer for comparison.",
+    "source": "https://arxiv.org/pdf/2006.16236v3",
+    "locator": "page=5",
+    "sha256": "7d110263c737d2ce912e5dc9855f1c43d9c4a8ef30df917e73108d2b1bf73bd0"
+  },
+  {
+    "downstream": "insait",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "INSAIT reports training BgGPT 1.0 with PyTorch.",
+    "source": "https://arxiv.org/pdf/2412.10893v1",
+    "locator": "page=3",
+    "sha256": "d633d74ecf4355d9be07ef01088abe3820f5a1f93982994f3491ea64adad1def"
+  },
+  {
+    "downstream": "issai",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "The Kazakh speech corpus study used SentencePiece for byte pair encoding.",
+    "source": "https://arxiv.org/pdf/2009.10334v2",
+    "locator": "page=6",
+    "sha256": "809e61526d2d13ea9513d8a965609509e4da81a4c08bb266aacdf99cfe1f3e2f"
+  },
+  {
+    "downstream": "kblab",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "The National Library of Sweden’s language modeling study used SentencePiece after cleaning and splitting the text.",
+    "source": "https://arxiv.org/pdf/2007.01658v1",
+    "locator": "page=3",
+    "sha256": "845b5351d06a904e29ec9f77851752f9ce95e6fcc4545237004f157ebf3ab03d"
+  },
+  {
+    "downstream": "kempelen-institute-of-intelligent-technologies",
+    "work": "Keras",
+    "kind": "Code",
+    "claim": "The YouTube recommendation audit implemented its classifier in Keras and TensorFlow.",
+    "source": "https://arxiv.org/pdf/2210.10085v1",
+    "locator": "page=16",
+    "sha256": "3cc40f4efd682a47ef18e80f997687559cb5bb050ee485546f057c0fdb40a344"
+  },
+  {
+    "downstream": "lightblue",
+    "work": "vLLM",
+    "kind": "Code",
+    "claim": "ALoFTRAG used vLLM to generate ratings for reference texts.",
+    "source": "https://arxiv.org/pdf/2501.11929v1",
+    "locator": "page=2",
+    "sha256": "a41539e82d4525035a1127a6d3dfa293bc977b02518da46cde6e96ff3f1c6545"
+  },
+  {
+    "downstream": "llm-jp",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "LLM-jp developed tokenizers using the SentencePiece unigram model.",
+    "source": "https://arxiv.org/pdf/2407.03963v2",
+    "locator": "page=3",
+    "sha256": "75ec6a883312d1c0895e39490adefb3f33dfe8f0a68de875e35e91b1f26af451"
+  },
+  {
+    "downstream": "mbzuai",
+    "work": "DeepSpeed",
+    "kind": "Code",
+    "claim": "The GLaMM implementation uses DeepSpeed ZeRO Stage 2.",
+    "source": "https://arxiv.org/pdf/2311.03356v3",
+    "locator": "page=12",
+    "sha256": "4f50103815277a626d0e7729f5de1fb39bdd394036c06f460360581ff267b790"
+  },
+  {
+    "downstream": "minimax",
+    "work": "FlashAttention",
+    "kind": "Code",
+    "claim": "MiniMax-01’s softmax attention experiments used FlashAttention 2.",
+    "source": "https://arxiv.org/pdf/2501.08313v1",
+    "locator": "page=8",
+    "sha256": "138ad9b9c5f23fa8e1062f834b484493a1e3e1400ddebe6b55b7d74f9c7957f7"
+  },
+  {
+    "downstream": "nomic-ai",
+    "work": "DeepSpeed",
+    "kind": "Code",
+    "claim": "The Nomic Embed paper reports using DeepSpeed Stage 2 for training.",
+    "source": "https://arxiv.org/pdf/2402.01613v2",
+    "locator": "page=5",
+    "sha256": "81909103b24d18b56b8139926efab9792ea1609b2f88fabf7e1105502c758297"
+  },
+  {
+    "downstream": "norwai",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "The NorwAI report describes training Norwegian tokenizers with SentencePiece.",
+    "source": "https://arxiv.org/pdf/2601.03034v2",
+    "locator": "page=5",
+    "sha256": "1c04a6158ca359e4167f64ae3369002cf063659cb4c4072d02bddec4fdd2644f"
+  },
+  {
+    "downstream": "openthoughts",
+    "work": "DeepSpeed",
+    "kind": "Code",
+    "claim": "The OpenThoughts paper reports training with DeepSpeed across its hyperparameter experiments.",
+    "source": "https://arxiv.org/pdf/2506.04178v2",
+    "locator": "page=22",
+    "sha256": "3ca912f3f32b91c2edf6764ca01c3667ab523dd7a6ae00167f6ebeaa9855288a"
+  },
+  {
+    "downstream": "polygl0t",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The Tucano team built its Portuguese language model training code on PyTorch.",
+    "source": "https://arxiv.org/pdf/2411.07854v1",
+    "locator": "page=13",
+    "sha256": "c3652ac285bd3b668488a2049aedf0397dd2cae7153ef2346dff1f99d3e37daf"
+  },
+  {
+    "downstream": "preferred-networks",
+    "work": "vLLM",
+    "kind": "Code",
+    "claim": "The PLaMo-100B authors accelerated response generation with vLLM.",
+    "source": "https://arxiv.org/pdf/2410.07563v2",
+    "locator": "page=9",
+    "sha256": "f7784073c1b8bc6ae3282ef8ae05c0b211ed85d14c71e42898afd4f954dd7756"
+  },
+  {
+    "downstream": "proxecto-nos",
+    "work": "DeepSpeed",
+    "kind": "Code",
+    "claim": "The Galician language model study used DeepSpeed with ZeRO Stage 2 for pretraining.",
+    "source": "https://arxiv.org/pdf/2406.13893v1",
+    "locator": "page=5",
+    "sha256": "a84dedeff9259d8923e521b807176791d78fab596b87a73d1e0b41e5b08e876e"
+  },
+  {
+    "downstream": "pyannoteai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The pyannote.audio authors built their speaker diarization toolkit on PyTorch.",
+    "source": "https://arxiv.org/pdf/1911.01255v1",
+    "locator": "page=1",
+    "sha256": "89b8b835aefac06b2dbf297957737993414552acd30998041c96bd12ed85e3fa"
+  },
+  {
+    "downstream": "rwkv",
+    "work": "Language Model Evaluation Harness",
+    "kind": "Evaluation",
+    "claim": "The RWKV-7 report specifies lm-eval version 0.4.8 for its evaluation results.",
+    "source": "https://arxiv.org/pdf/2503.14456v2",
+    "locator": "page=9",
+    "sha256": "bda712a729fc0e0cad88b157993b9275ffab93be529c1599faec06f9ad263b1e"
+  },
+  {
+    "downstream": "sapienza-nlp",
+    "work": "PyTorch Lightning",
+    "kind": "Code",
+    "claim": "The ReLiK authors implemented their entity and relation extraction system with PyTorch Lightning.",
+    "source": "https://arxiv.org/pdf/2408.00103v3",
+    "locator": "page=13",
+    "sha256": "fcf2c6f4317a1ef3348ccb3131f95e7faa6b5ca0895feabb58ad8f3c5dd028d7"
+  },
+  {
+    "downstream": "shanghai-ai-laboratory",
+    "work": "FSDP",
+    "kind": "Code",
+    "claim": "The Intern-S1 team distributed model parameters across GPUs with FSDP.",
+    "source": "https://arxiv.org/pdf/2508.15763v2",
+    "locator": "page=6",
+    "sha256": "fef1366b182e7426fc1c226e2b163a2f17247a95dd03b0a6c195b3aca2b0d6c2"
+  },
+  {
+    "downstream": "speakleash",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Bielik 7B training combined PyTorch scaled dot product attention with fused AdamW.",
+    "source": "https://arxiv.org/pdf/2410.18565v2",
+    "locator": "page=12",
+    "sha256": "353dc158b80b9d64f381639f5d00ae5b1b2b34425f6641601d88ccc036d2e020"
+  },
+  {
+    "downstream": "stepfun",
+    "work": "vLLM",
+    "kind": "Code",
+    "claim": "Step-3’s serving system adapts vLLM for its attention instances.",
+    "source": "https://arxiv.org/pdf/2507.19427v1",
+    "locator": "page=12",
+    "sha256": "d4a1809d7c3435ccf2514a8f494fc5c9445d0f15bb7b82ede2ce876f1bb74c32"
+  },
+  {
+    "downstream": "tartunlp",
+    "work": "DataTrove",
+    "kind": "Code",
+    "claim": "The EstLLM team filtered Estonian training data with DataTrove.",
+    "source": "https://arxiv.org/pdf/2603.02041v3",
+    "locator": "page=16",
+    "sha256": "8f0b460cbb48f7d7ce821afb8a34d4c77d872a19bdda7508db7d6adbd404ec41"
+  },
+  {
+    "downstream": "tng-technology-consulting",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The Chimera authors implemented their model merging method in PyTorch.",
+    "source": "https://arxiv.org/pdf/2506.14794v1",
+    "locator": "page=6",
+    "sha256": "f609bbb32dfd50306a6217d10cb95a77364e5704b2e03e7c4ac5eb9e62dbb10f"
+  },
+  {
+    "downstream": "trillion-labs",
+    "work": "vLLM",
+    "kind": "Evaluation",
+    "claim": "The Trillion 7B team measured throughput on 1,000 Korean documents with vLLM.",
+    "source": "https://arxiv.org/pdf/2504.15431v1",
+    "locator": "page=9",
+    "sha256": "ccd49fdccf9650b1ab581ec5f676a6bb42979983256e00b15f6dfb4aa8a1f8df"
+  },
+  {
+    "downstream": "turkunlp",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "The Finnish BERT study used SentencePiece to build its vocabulary.",
+    "source": "https://arxiv.org/pdf/1912.07076v1",
+    "locator": "page=3",
+    "sha256": "cca8c396abc9b522b361f46459446df435fd2b3badd57ce9d7f89fc7060b05a1"
+  },
+  {
+    "downstream": "vistec-depa-ai-research-institute-of-thailand",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "The WangchanBERTa study compared SentencePiece with word and syllable tokenization.",
+    "source": "https://arxiv.org/pdf/2101.09635v2",
+    "locator": "page=1",
+    "sha256": "bc52e0085f0a94cda22e6c1e89fc9a80d0f643eeba6f93b2e324557f234fa7eb"
+  },
+  {
+    "downstream": "zyphra",
+    "work": "vLLM",
+    "kind": "Evaluation",
+    "claim": "The Zamba study used vLLM to evaluate competing models.",
+    "source": "https://arxiv.org/pdf/2405.16712v1",
+    "locator": "page=7",
+    "sha256": "cc65e53a77d4b0eda2350871e2fbf645aea0e40b07b04c4dab4fdda9cb5b384d"
+  },
+  {
+    "downstream": "common-crawl-foundation",
+    "work": "Apache Spark",
+    "kind": "Code",
+    "claim": "Common Crawl’s cc-pyspark job processes WARC and WAT records with Spark.",
+    "source": "https://github.com/commoncrawl/cc-pyspark/blob/e7362d266b9a2bf43dc28b2c013662205d4fc952/sparkcc.py",
+    "locator": "L14-L27",
+    "sha256": "c13a7abec96f6e1705707bd7d497c622ebced99a9af7c657f5223711cdff1974"
+  },
+  {
+    "downstream": "bioptimus",
+    "work": "scikit-learn",
+    "kind": "Usage example",
+    "claim": "The H1 jumpstart guide includes scikit-learn in its installation instructions.",
+    "source": "https://github.com/bioptimus/h1-jumpstart/blob/7e9f6e5f9f89c0ffdaedea47a2a92ba073e9742e/README.md",
+    "locator": "L17",
+    "sha256": "9e465126d79e68e50fa49419311fe8c2bc834e5daf6c0fe81eaac28e750ec1d1"
+  },
+  {
+    "downstream": "dcc-uchile",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The BETO card publishes PyTorch weights for both cased and uncased models.",
+    "source": "https://huggingface.co/dccuchile/bert-base-spanish-wwm-cased/blob/c4d86612f51b4f46759c8390d1798c2febe71b93/README.md",
+    "locator": "L18-L19",
+    "sha256": "a3969493fd93a4f27bf4664ef25819b4cd40d0eb0d27b2dc75390f2b707d6de7"
+  },
+  {
+    "downstream": "makerere-ai-lab",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The mit-b0_corm model card records Transformers 4.44.1 in its framework versions.",
+    "source": "https://huggingface.co/AI-Lab-Makerere/mit-b0_corm/blob/6b59769cac80f7ddd8bfc77359743e9cf8fa788d/README.md",
+    "locator": "L130-L134",
+    "sha256": "05d92e12d64cfbf06722b43badeb8b60d5705870314fa6f4316bf37e7deb039d"
+  },
+  {
+    "downstream": "moonshot-ai",
+    "work": "SGLang",
+    "kind": "Usage example",
+    "claim": "Moonshot’s Kimi-K2 README points to a deployment example for SGLang.",
+    "source": "https://github.com/moonshotai/Kimi-K2/blob/1b4022bbb7187cf4011a8bdf0b4cd10e2daa26c4/README.md",
+    "locator": "L661-L666",
+    "sha256": "8e0110f769bde71c18ca43f1ad3fb5aceb0931214efd660d69f3362e5a826787"
+  },
+  {
+    "downstream": "genmo",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Genmo’s Mochi inference script checks GPU availability with PyTorch. The cited fork preserves the original Genmo commit.",
+    "source": "https://github.com/jzhang38/Mochi/blob/075b6e36db58f1242921deff83a1066887b9c9e1/src/mochi_preview/infer.py",
+    "locator": "L33",
+    "sha256": "9f26f91c4a70fd4f1ee5c667fc77a2b29d425c1129904f3d738edade9907011d"
+  },
+  {
+    "downstream": "genmo",
+    "work": "Ray",
+    "kind": "Code",
+    "claim": "The Mochi inference script initializes Ray. The cited fork preserves the original Genmo commit.",
+    "source": "https://github.com/jzhang38/Mochi/blob/075b6e36db58f1242921deff83a1066887b9c9e1/src/mochi_preview/infer.py",
+    "locator": "L28",
+    "sha256": "b77a9269e4bb512c966dd51b5dee78a3f5002357c44fd3ff0217fe42281d581b"
+  },
+  {
+    "downstream": "aalto-speech-recognition",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Wav2vec2Interpretation imports PyTorch in scripts/extract_data.py.",
+    "source": "https://github.com/aalto-speech/Wav2vec2Interpretation/blob/2758d6b493d3735e854225547a0cb53f9cc0dd15/scripts/extract_data.py",
+    "locator": "L2",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "aalto-speech-recognition",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "Wav2vec2Interpretation imports Transformers in scripts/eval_pre_clusters_asr.py.",
+    "source": "https://github.com/aalto-speech/Wav2vec2Interpretation/blob/2758d6b493d3735e854225547a0cb53f9cc0dd15/scripts/eval_pre_clusters_asr.py",
+    "locator": "L5",
+    "sha256": "e0ac684d1c2989f4c76d27970640377507ca2b1276804a3498239923abdf1290"
+  },
+  {
+    "downstream": "aalto-speech-recognition",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "large-scale-monolingual-speech-foundation-models imports Datasets in scripts/data_preprocessing/kavi_2_0/run_wav2vec2_asr.py.",
+    "source": "https://github.com/aalto-speech/large-scale-monolingual-speech-foundation-models/blob/923e789310618de8b5840c31d8f9e8133d12a4a3/scripts/data_preprocessing/kavi_2_0/run_wav2vec2_asr.py",
+    "locator": "L12",
+    "sha256": "0eb2826cfa2bd710d9afa5378f43a97114ea1b0d2229fdef30cfa1896778828f"
+  },
+  {
+    "downstream": "ai-singapore",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "sealion imports Transformers (AutoModelForCausalLM) in models/sea-lion-v1/inference/inference.py.",
+    "source": "https://github.com/aisingapore/sealion/blob/3c409b4552e417846e04e3cf885f098ea90557fa/models/sea-lion-v1/inference/inference.py",
+    "locator": "L2",
+    "sha256": "e7ea504fcb5c716661ccf87abe822dbb78ffe6842dbd6bd34bc729a3bce0a642"
+  },
+  {
+    "downstream": "ai-sweden",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The Llama-3-8B-instruct model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/AI-Sweden-Models/Llama-3-8B-instruct/blob/88546994bd2b86c823a8f12238ac9236221979eb/README.md",
+    "locator": "L19",
+    "sha256": "5b294e99efe4ced3a17a354c1ad2cce6747e9e9e55592f8688109a9c9126c173"
+  },
+  {
+    "downstream": "ai-sweden",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The Llama-3-8B-instruct model card shows a code example that imports PyTorch.",
+    "source": "https://huggingface.co/AI-Sweden-Models/Llama-3-8B-instruct/blob/88546994bd2b86c823a8f12238ac9236221979eb/README.md",
+    "locator": "L20",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "ai4bharat",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "IndicTrans2 imports SentencePiece in inference/engine.py.",
+    "source": "https://github.com/AI4Bharat/IndicTrans2/blob/4f08e39cc6bf13cd62e2445dc725f22bff1a9219/inference/engine.py",
+    "locator": "L7",
+    "sha256": "e4ef56823627e63e5d4b7de9047916269c6e9fc51e68e562948318361351cbeb"
+  },
+  {
+    "downstream": "alexandra-institute",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "danlp imports PyTorch in danlp/models/bert_models.py.",
+    "source": "https://github.com/alexandrainst/danlp/blob/2caa9804f0b9cc092985962c5eb0b7e03bfa0be3/danlp/models/bert_models.py",
+    "locator": "L5",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "alexandra-institute",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "danlp imports Transformers (AutoModelForTokenClassification) in danlp/models/bert_models.py.",
+    "source": "https://github.com/alexandrainst/danlp/blob/2caa9804f0b9cc092985962c5eb0b7e03bfa0be3/danlp/models/bert_models.py",
+    "locator": "L17",
+    "sha256": "fa0c0d79ebb13749be975527f1a611e1471e9a1d2344793d7983d82d0fddc794"
+  },
+  {
+    "downstream": "alexandra-institute",
+    "work": "Keras",
+    "kind": "Code",
+    "claim": "danlp imports Keras (Embedding) in danlp/models/embeddings.py.",
+    "source": "https://github.com/alexandrainst/danlp/blob/2caa9804f0b9cc092985962c5eb0b7e03bfa0be3/danlp/models/embeddings.py",
+    "locator": "L117",
+    "sha256": "30cfbff4329a2bf5bdb61bd37a927f754943cc3b62a7712327a5d60741e4bfbb"
+  },
+  {
+    "downstream": "almanach",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The camembert-base-legacy model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/almanach/camembert-base-legacy/blob/526a8049d1b57501a19e24f3ae990a3db94fedd7/README.md",
+    "locator": "L33",
+    "sha256": "2c08b532dd43e5e4212301ddd2c1421cb739c89e31de14e3e0f8af8de95d1c13"
+  },
+  {
+    "downstream": "almanach",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The camembert-base-legacy model card shows a code example that imports PyTorch.",
+    "source": "https://huggingface.co/almanach/camembert-base-legacy/blob/526a8049d1b57501a19e24f3ae990a3db94fedd7/README.md",
+    "locator": "L59",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "answer-ai",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The ModernBERT-base model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/answerdotai/ModernBERT-base/blob/8949b909ec900327062f0ebf497f51aef5e6f0c8/README.md",
+    "locator": "L64",
+    "sha256": "e5fc2a797808dbdffafd633c29a0a26b3aaa954ac0b1ba40a86333b06225ff92"
+  },
+  {
+    "downstream": "answer-ai",
+    "work": "Sentence Transformers",
+    "kind": "Usage example",
+    "claim": "The answerai-colbert-small-v1 model card shows a code example that imports Sentence Transformers.",
+    "source": "https://huggingface.co/answerdotai/answerai-colbert-small-v1/blob/934fa8bb4ce2284f4c2baa232d81aca4d076fa5e/README.md",
+    "locator": "L34",
+    "sha256": "242e44961da477ae7fd3de71c390ce22587b1cf9574c0771d590c6fb7feca124"
+  },
+  {
+    "downstream": "arc-prize-foundation",
+    "work": "Hugging Face Hub",
+    "kind": "Code",
+    "claim": "arc-agi-benchmarking imports Hugging Face Hub (HfApi) in cli/submission_cli.py.",
+    "source": "https://github.com/arcprize/arc-agi-benchmarking/blob/82d20e6859f5e1bf7ebca20870d74d6929d9714f/cli/submission_cli.py",
+    "locator": "L7",
+    "sha256": "c9f21e72d606c8050eb30162b8a3ff6f4ac1da212f2d138868b49c526b05e7b5"
+  },
+  {
+    "downstream": "atlasia",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "darija-translator imports Datasets in src/darija_translator/train.py.",
+    "source": "https://github.com/atlasia-ma/darija-translator/blob/0fdafcf05f33a4a3b4db41682648d1bf021acb52/src/darija_translator/train.py",
+    "locator": "L5",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "downstream": "atlasia",
+    "work": "TRL",
+    "kind": "Code",
+    "claim": "darija-translator imports TRL (SFTConfig) in src/darija_translator/train.py.",
+    "source": "https://github.com/atlasia-ma/darija-translator/blob/0fdafcf05f33a4a3b4db41682648d1bf021acb52/src/darija_translator/train.py",
+    "locator": "L9",
+    "sha256": "696ba0242640de6845ee4e69260dc864d320b183691c7e52e7ba92cf025a2274"
+  },
+  {
+    "downstream": "baai",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "FlagEmbedding imports Transformers in research/BGE_M3/trainer.py.",
+    "source": "https://github.com/FlagOpen/FlagEmbedding/blob/897baa67c0ffddbfccf4e6776ff55310d67809d4/research/BGE_M3/trainer.py",
+    "locator": "L2",
+    "sha256": "46262aff6031046a767ac064729575634a283408dd5ac8e041089f53b81f064a"
+  },
+  {
+    "downstream": "baai",
+    "work": "Sentence Transformers",
+    "kind": "Code",
+    "claim": "FlagEmbedding imports Sentence Transformers (SentenceTransformer) in research/BGE_M3/trainer.py.",
+    "source": "https://github.com/FlagOpen/FlagEmbedding/blob/897baa67c0ffddbfccf4e6776ff55310d67809d4/research/BGE_M3/trainer.py",
+    "locator": "L1",
+    "sha256": "4fb1d16e9db3a9c06b605a297821616babdb1de2efb0b16d5cc9ed4215c79b35"
+  },
+  {
+    "downstream": "berget-ai",
+    "work": "Hugging Face Hub",
+    "kind": "Usage example",
+    "claim": "The sten-lora model card shows a code example that imports Hugging Face Hub.",
+    "source": "https://huggingface.co/bergetai/sten-lora/blob/0a7ae5f86824cdaad8d90b568639c968e85c0c6c/README.md",
+    "locator": "L38",
+    "sha256": "49d644c580f840587a1cffb8330bf8d16a183e9c0d7e8bed50a897e819eaa8eb"
+  },
+  {
+    "downstream": "black-forest-labs",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "flux imports PyTorch in src/flux/model.py.",
+    "source": "https://github.com/black-forest-labs/flux/blob/802fb4713906133fcbd0d8dc5351620ca4773036/src/flux/model.py",
+    "locator": "L3",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "bsc-language-technologies-lab",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "salamandra imports PyTorch in conversion/convert_salamandra_nemo2hf.py.",
+    "source": "https://github.com/langtech-bsc/salamandra/blob/b85b206198c3f54bdd098d638a7d90d41434a17d/conversion/convert_salamandra_nemo2hf.py",
+    "locator": "L5",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "bsc-language-technologies-lab",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "salamandra imports Transformers in conversion/convert_salamandra_nemo2hf.py.",
+    "source": "https://github.com/langtech-bsc/salamandra/blob/b85b206198c3f54bdd098d638a7d90d41434a17d/conversion/convert_salamandra_nemo2hf.py",
+    "locator": "L18",
+    "sha256": "e0ac684d1c2989f4c76d27970640377507ca2b1276804a3498239923abdf1290"
+  },
+  {
+    "downstream": "but-speech-fit",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "DiariZen imports PyTorch in diarizen/trainer_utils.py.",
+    "source": "https://github.com/BUTSpeechFIT/DiariZen/blob/844f5555b0a98acd0931511fc641a8c5b8ba92c7/diarizen/trainer_utils.py",
+    "locator": "L6",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "but-speech-fit",
+    "work": "Accelerate",
+    "kind": "Code",
+    "claim": "DiariZen imports Accelerate in diarizen/trainer_utils.py.",
+    "source": "https://github.com/BUTSpeechFIT/DiariZen/blob/844f5555b0a98acd0931511fc641a8c5b8ba92c7/diarizen/trainer_utils.py",
+    "locator": "L7",
+    "sha256": "bb625dbc0dd9ef38d924db182293400d1381ca9d7691663170d141994e28ebfd"
+  },
+  {
+    "downstream": "chai-discovery",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "chai-lab imports PyTorch in chai_lab/model/utils.py.",
+    "source": "https://github.com/chaidiscovery/chai-lab/blob/27e6055bed9e2abeb455674108aaec453a42d84e/chai_lab/model/utils.py",
+    "locator": "L7",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "cjvt",
+    "work": "scikit-learn",
+    "kind": "Code",
+    "claim": "reldi-tagger imports scikit-learn (DictVectorizer) in train_lemmatiser.py.",
+    "source": "https://github.com/clarinsi/reldi-tagger/blob/994f746857fefe96ee4c2ff7b18dceb03043ee43/train_lemmatiser.py",
+    "locator": "L3",
+    "sha256": "b168e6352b8e65c8aec22a0fbef5b17f1e2d385a20c8cb549fab4f2c3153b205"
+  },
+  {
+    "downstream": "clips",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The e5-base-trm-nl model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/clips/e5-base-trm-nl/blob/6bd5722f236da48b4b8bcb28cc1fc478f7089956/README.md",
+    "locator": "L32",
+    "sha256": "7faefb6dcb99a53663d4c9c091ffba1ba604fea80939275da676bc9b75e5f983"
+  },
+  {
+    "downstream": "clips",
+    "work": "Sentence Transformers",
+    "kind": "Usage example",
+    "claim": "The e5-base-trm-nl model card shows a code example that imports Sentence Transformers.",
+    "source": "https://huggingface.co/clips/e5-base-trm-nl/blob/6bd5722f236da48b4b8bcb28cc1fc478f7089956/README.md",
+    "locator": "L67",
+    "sha256": "719957b9226f8077ca9bb10eb6fd83ec603f95bc08cdf54f93b15340d034f45c"
+  },
+  {
+    "downstream": "contextual-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "HALOs imports PyTorch in train/data.py.",
+    "source": "https://github.com/ContextualAI/HALOs/blob/4831988636b4cbc1c30c0bce78df568cf0f8103b/train/data.py",
+    "locator": "L23",
+    "sha256": "1dc6294c37c47e6993996657e813d02c1352d00074dc98967f53fa1798d1314f"
+  },
+  {
+    "downstream": "contextual-ai",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "HALOs imports Datasets in train/data.py.",
+    "source": "https://github.com/ContextualAI/HALOs/blob/4831988636b4cbc1c30c0bce78df568cf0f8103b/train/data.py",
+    "locator": "L22",
+    "sha256": "b9073f52689f6e69e7877931efb3d8cf390004ae6a502f32f31bd65a7fe30ae1"
+  },
+  {
+    "downstream": "crane-ai-labs",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The ganda-gemma-1b-GGUF model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/CraneAILabs/ganda-gemma-1b-GGUF/blob/3e71638d6d491574d73df61b4334852d25ecd06c/README.md",
+    "locator": "L58",
+    "sha256": "e7ea504fcb5c716661ccf87abe822dbb78ffe6842dbd6bd34bc729a3bce0a642"
+  },
+  {
+    "downstream": "crane-ai-labs",
+    "work": "Hugging Face Hub",
+    "kind": "Usage example",
+    "claim": "The swahili-gemma-1b-GGUF model card shows a code example that imports Hugging Face Hub.",
+    "source": "https://huggingface.co/CraneAILabs/swahili-gemma-1b-GGUF/blob/5b5c026013dad452e71c1d51ef81065b0ecae6ec/README.md",
+    "locator": "L61",
+    "sha256": "49d644c580f840587a1cffb8330bf8d16a183e9c0d7e8bed50a897e819eaa8eb"
+  },
+  {
+    "downstream": "danish-foundation-models",
+    "work": "spaCy",
+    "kind": "Code",
+    "claim": "DaCy imports spaCy (Danish) in src/dacy/ner/wrapped_models.py.",
+    "source": "https://github.com/centre-for-humanities-computing/DaCy/blob/f893adab8040d9e4b1e4d08355ef5edf9d29d2b9/src/dacy/ner/wrapped_models.py",
+    "locator": "L1",
+    "sha256": "d0ab0b55ed5f00304dd79c48a13ea6d08a06e6bace8179fe85e6b03f5f712a23"
+  },
+  {
+    "downstream": "data-science-for-social-impact",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The PuoBERTa model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/dsfsi/PuoBERTa/blob/be93cf7eaab3ecfeed0e168009f11636dcaddf5c/README.md",
+    "locator": "L43",
+    "sha256": "a99a0df54e83382cb3ed068ba72ee8ea969aef845a663e745f3121fabd8ecd9b"
+  },
+  {
+    "downstream": "deep-cogito",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The cogito-671b-v2.1 model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/deepcogito/cogito-671b-v2.1/blob/556104cc940a69be9417d3579041ff0009a50382/README.md",
+    "locator": "L54",
+    "sha256": "b07fd9e1d9fcf97181f411e519a0eb4612f94076dcbebf5a3f10995b5414164e"
+  },
+  {
+    "downstream": "deep-cogito",
+    "work": "vLLM",
+    "kind": "Usage example",
+    "claim": "The cogito-v2 README shows a code example that imports vLLM.",
+    "source": "https://github.com/DeepCogito/cogito-v2/blob/54f9975c1c45a5f6285355148fbd593bbbabc6af/README.md",
+    "locator": "L1098",
+    "sha256": "c2e3c465e3c8404f17b6c87de1990dbe6939009352c3a6dcf25943340a64bad5"
+  },
+  {
+    "downstream": "deepseek",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "DeepSeek-V3 imports PyTorch in inference/model.py.",
+    "source": "https://github.com/deepseek-ai/DeepSeek-V3/blob/9b4e9788e4a3a731f7567338ed15d3ec549ce03b/inference/model.py",
+    "locator": "L5",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "deepset",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "FARM imports PyTorch in farm/eval.py.",
+    "source": "https://github.com/deepset-ai/FARM/blob/5919538f721c7974ea951b322d30a3c0e84a1bc2/farm/eval.py",
+    "locator": "L2",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "deepset",
+    "work": "scikit-learn",
+    "kind": "Code",
+    "claim": "FARM imports scikit-learn (MultiLabelBinarizer) in farm/eval.py.",
+    "source": "https://github.com/deepset-ai/FARM/blob/5919538f721c7974ea951b322d30a3c0e84a1bc2/farm/eval.py",
+    "locator": "L93",
+    "sha256": "6d6bec1d821d6ef2ab70912f6971ce4ad3c8056d9d275dd37e059adeb1f6da67"
+  },
+  {
+    "downstream": "dtai",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The robbert-2023-dutch-base model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/DTAI-KULeuven/robbert-2023-dutch-base/blob/1164b2df6d3ceb1735900c839da8de9bad1a99f9/README.md",
+    "locator": "L44",
+    "sha256": "cecf29a23c6f53c931e99bf8cec38a99b1567c93531635dadd69b6cc1f580643"
+  },
+  {
+    "downstream": "ellamind",
+    "work": "Weights & Biases",
+    "kind": "Code",
+    "claim": "autorag imports Weights & Biases in autorag/evaluate.py.",
+    "source": "https://github.com/ellamind/autorag/blob/a822e880773e5cac143b5027537536a6e70fad98/autorag/evaluate.py",
+    "locator": "L8",
+    "sha256": "fe5bfa64850de2ee2d3f3f3ff89a06df72c06189c430cdbf04179f970b4ecb2d"
+  },
+  {
+    "downstream": "epoch-ai",
+    "work": "scikit-learn",
+    "kind": "Code",
+    "claim": "benchmark-stitching imports scikit-learn in analysis/software_singularity.py.",
+    "source": "https://github.com/epoch-research/benchmark-stitching/blob/f87d3cc8e8a8f8471be475ebce58fb9a73b4e756/analysis/software_singularity.py",
+    "locator": "L22",
+    "sha256": "3ea71756204dc9146ba8efb5e6132b5798b0ca8a809d341678599e53c2d294b0"
+  },
+  {
+    "downstream": "explosion",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "thinc imports PyTorch in thinc/compat.py.",
+    "source": "https://github.com/explosion/thinc/blob/232e28ad6cd25686d77fb2d17592fe786d3580b3/thinc/compat.py",
+    "locator": "L35",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "explosion",
+    "work": "TensorFlow",
+    "kind": "Code",
+    "claim": "thinc imports TensorFlow in thinc/compat.py.",
+    "source": "https://github.com/explosion/thinc/blob/232e28ad6cd25686d77fb2d17592fe786d3580b3/thinc/compat.py",
+    "locator": "L68",
+    "sha256": "430c4a7726890fe5a4989704fe0c0981ed91dd2382ae5d66b0e4a29083dd92ee"
+  },
+  {
+    "downstream": "fabryka-ai",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The bielik-1.5b-v3-matura-history-sft2 model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/SlayerLab/bielik-1.5b-v3-matura-history-sft2/blob/c39e0bd13b183cc980189c98a24c5a22a73b377f/README.md",
+    "locator": "L82",
+    "sha256": "e7ea504fcb5c716661ccf87abe822dbb78ffe6842dbd6bd34bc729a3bce0a642"
+  },
+  {
+    "downstream": "fabryka-ai",
+    "work": "Tokenizers",
+    "kind": "Usage example",
+    "claim": "The Slayer1B-1.10-Instruct-08.12 model card shows a code example that imports Tokenizers.",
+    "source": "https://huggingface.co/SlayerLab/Slayer1B-1.10-Instruct-08.12/blob/9011194c0742000d07bdafcafb2547d9eab9a3d7/README.md",
+    "locator": "L107",
+    "sha256": "69994c9352d43b8f16ea9b26e33855cc059c854960eaee18b4db2a22a47acdac"
+  },
+  {
+    "downstream": "futurehouse",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "ether0 imports Datasets (DatasetDict) in src/ether0/models.py.",
+    "source": "https://github.com/Future-House/ether0/blob/b77e0d8eb06f62c8528da72bff22d4c7fee11371/src/ether0/models.py",
+    "locator": "L6",
+    "sha256": "82b3b55d220b50560cbb079cfda61ac65a009c0ddaf5e2c90a18df36e0246625"
+  },
+  {
+    "downstream": "galsenai-lab",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "Wolof-NMT imports Transformers (AutoTokenizer) in train.py.",
+    "source": "https://github.com/Galsenaicommunity/Wolof-NMT/blob/61902214ac4fe04af60fa0d86492509f8b9f2da2/train.py",
+    "locator": "L8",
+    "sha256": "cbe3cb7ba7c5c6d0845a1831833975baa1d5cc4fa53f5bbdd6a7ee245ad7e4f3"
+  },
+  {
+    "downstream": "ghana-nlp",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "ABENA imports Transformers (BertConfig) in BERT/train_BERT.py.",
+    "source": "https://github.com/GhanaNLP/ABENA/blob/cb0d53ef1ca903bf1a59b6795772dd6f52133e1a/BERT/train_BERT.py",
+    "locator": "L1",
+    "sha256": "8837dd02f0cd749a71c1cea3fbe8e9955ff19489e65d225b45dd465124f7eab4"
+  },
+  {
+    "downstream": "gorilla",
+    "work": "Weights & Biases",
+    "kind": "Dependency",
+    "claim": "poet lists wandb in setup.py.",
+    "source": "https://github.com/ShishirPatil/poet/blob/6e630986dd1af0cb6d08971f16d89a8c51d25ae6/setup.py",
+    "locator": "L29",
+    "sha256": "22b24d580de6c8100e78cb54845fe7198c59e6e9345a0135ed5dc7f87aed67db"
+  },
+  {
+    "downstream": "gorilla",
+    "work": "Ray",
+    "kind": "Dependency",
+    "claim": "poet lists ray in setup.py.",
+    "source": "https://github.com/ShishirPatil/poet/blob/6e630986dd1af0cb6d08971f16d89a8c51d25ae6/setup.py",
+    "locator": "L24",
+    "sha256": "e28beaa003a1c877b6ffb9bf27dd727422d328352a5f87b57ef2fc8f5369a44e"
+  },
+  {
+    "downstream": "h-company",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The Holo1-3B model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/Hcompany/Holo1-3B/blob/94334a5f2f6b491c2d6ea68cf0ecaf050d28a94d/README.md",
+    "locator": "L101",
+    "sha256": "cf87922b35de34a5897528bb8e74a70d67aa4e8e2aeb6be43c2188eb7113071d"
+  },
+  {
+    "downstream": "hpc-ai-tech",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "ColossalAI imports PyTorch in colossalai/pipeline/p2p.py.",
+    "source": "https://github.com/hpcaitech/ColossalAI/blob/63b153f45c51ea09aae91bb2794127081984410a/colossalai/pipeline/p2p.py",
+    "locator": "L10",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "hplt",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The hplt_bert_base_2_0_mlt-Latn model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/HPLT/hplt_bert_base_2_0_mlt-Latn/blob/3ea44b14a353c7b514edd4df3ad81823713d58b8/README.md",
+    "locator": "L43",
+    "sha256": "e5fc2a797808dbdffafd633c29a0a26b3aaa954ac0b1ba40a86333b06225ff92"
+  },
+  {
+    "downstream": "hplt",
+    "work": "Hugging Face Hub",
+    "kind": "Usage example",
+    "claim": "The OpenLID-v3 model card shows a code example that imports Hugging Face Hub.",
+    "source": "https://huggingface.co/HPLT/OpenLID-v3/blob/6b9560483e17e42f48d86cebf22b4b58dffeaa70/README.md",
+    "locator": "L336",
+    "sha256": "8b6b49dcfae0b14e195a150cab22b415ab968b6d9904bbb52fa5cd9d92d0c8f1"
+  },
+  {
+    "downstream": "institute-for-machine-learning-jku-linz",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "hopfield-layers imports PyTorch in hflayers/__init__.py.",
+    "source": "https://github.com/ml-jku/hopfield-layers/blob/f56f929c95b77a070ae675ea4f56b6d54d36e730/hflayers/__init__.py",
+    "locator": "L1",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "institute-of-computer-science-pas",
+    "work": "Sentence Transformers",
+    "kind": "Usage example",
+    "claim": "The silver-retriever-base-v1.1 model card shows a code example that imports Sentence Transformers.",
+    "source": "https://huggingface.co/ipipan/silver-retriever-base-v1.1/blob/cf95273d495896fdff7b4f5a77ea4d1bdeaa4dda/README.md",
+    "locator": "L73",
+    "sha256": "719957b9226f8077ca9bb10eb6fd83ec603f95bc08cdf54f93b15340d034f45c"
+  },
+  {
+    "downstream": "issai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Kazakh_TTS imports PyTorch in tts1/synthesize.py.",
+    "source": "https://github.com/IS2AI/Kazakh_TTS/blob/fc906048ff5914a3528d1ae4ed6f7ccd94d71383/tts1/synthesize.py",
+    "locator": "L2",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "kblab",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The kb-whisper-large model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/KBLab/kb-whisper-large/blob/d5d5984b4d8f7c4847a8ea203f1976285fb28300/README.md",
+    "locator": "L45",
+    "sha256": "036293538c6977678280a2a6049911eeb046a4eb90861989052f93df0a17f286"
+  },
+  {
+    "downstream": "kblab",
+    "work": "Datasets",
+    "kind": "Usage example",
+    "claim": "The kb-whisper-large model card shows a code example that imports Datasets.",
+    "source": "https://huggingface.co/KBLab/kb-whisper-large/blob/d5d5984b4d8f7c4847a8ea203f1976285fb28300/README.md",
+    "locator": "L44",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "downstream": "kempelen-institute-of-intelligent-technologies",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "IMGTB imports PyTorch in methods/utils.py.",
+    "source": "https://github.com/kinit-sk/IMGTB/blob/e2cf6b3427c571384ec6782b394dc01398543e4b/methods/utils.py",
+    "locator": "L9",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "kempelen-institute-of-intelligent-technologies",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "IMGTB imports Transformers in methods/utils.py.",
+    "source": "https://github.com/kinit-sk/IMGTB/blob/e2cf6b3427c571384ec6782b394dc01398543e4b/methods/utils.py",
+    "locator": "L1",
+    "sha256": "5b294e99efe4ced3a17a354c1ad2cce6747e9e9e55592f8688109a9c9126c173"
+  },
+  {
+    "downstream": "kempelen-institute-of-intelligent-technologies",
+    "work": "scikit-learn",
+    "kind": "Code",
+    "claim": "IMGTB imports scikit-learn in methods/utils.py.",
+    "source": "https://github.com/kinit-sk/IMGTB/blob/e2cf6b3427c571384ec6782b394dc01398543e4b/methods/utils.py",
+    "locator": "L4",
+    "sha256": "02413f6c06f7101c6ada38bf15d094b8fc2c6a8e0768844d43ac3b6669865318"
+  },
+  {
+    "downstream": "klang",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "pianissimo-cli imports PyTorch in worker/pianissimo_worker.py.",
+    "source": "https://github.com/klang-ai/pianissimo-cli/blob/1325dc6d55bb664976aab728e963e5facfeb2400/worker/pianissimo_worker.py",
+    "locator": "L62",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "klang",
+    "work": "Hugging Face Hub",
+    "kind": "Code",
+    "claim": "pianissimo-cli imports Hugging Face Hub in worker/model_cache.py.",
+    "source": "https://github.com/klang-ai/pianissimo-cli/blob/1325dc6d55bb664976aab728e963e5facfeb2400/worker/model_cache.py",
+    "locator": "L5",
+    "sha256": "8b6b49dcfae0b14e195a150cab22b415ab968b6d9904bbb52fa5cd9d92d0c8f1"
+  },
+  {
+    "downstream": "klang",
+    "work": "ONNX Runtime",
+    "kind": "Code",
+    "claim": "pianissimo-chrome imports ONNX Runtime in scripts/reference.py.",
+    "source": "https://github.com/klang-ai/pianissimo-chrome/blob/02ddf276506d2d679ec41db34250953ec4d970f6/scripts/reference.py",
+    "locator": "L6",
+    "sha256": "0052dfecd2ce2b6c3217d1dd918b7615f2af96df4d1f467dac04ca351f344962"
+  },
+  {
+    "downstream": "laion",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "Open-Assistant imports Transformers in inference/worker/work.py.",
+    "source": "https://github.com/LAION-AI/Open-Assistant/blob/f1e6ed9526f5817531f3ab85441a40b3671ddccb/inference/worker/work.py",
+    "locator": "L7",
+    "sha256": "5b294e99efe4ced3a17a354c1ad2cce6747e9e9e55592f8688109a9c9126c173"
+  },
+  {
+    "downstream": "lang-uk",
+    "work": "scikit-learn",
+    "kind": "Code",
+    "claim": "ner-uk imports scikit-learn in scripts/eval_ner_models.py.",
+    "source": "https://github.com/lang-uk/ner-uk/blob/7279c5e92e73c8e9b675909af7394dcbeaeffdd7/scripts/eval_ner_models.py",
+    "locator": "L7",
+    "sha256": "bdcdd545ab09ba2a7cb31d81191ddd8ca70511a4586cbc695c97e8db5d0c778d"
+  },
+  {
+    "downstream": "language-and-voice-lab",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The wav2vec2-large-xlsr-53-icelandic-ep30-967h model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/language-and-voice-lab/wav2vec2-large-xlsr-53-icelandic-ep30-967h/blob/f8de0cdc7a09ef45362f32c3514afb2edefca68d/README.md",
+    "locator": "L134",
+    "sha256": "66a515a884fdb97152d0e06942a40ca779933011df7a427dbe80617f9a98052b"
+  },
+  {
+    "downstream": "language-and-voice-lab",
+    "work": "Datasets",
+    "kind": "Usage example",
+    "claim": "The wav2vec2-large-xlsr-53-icelandic-ep30-967h model card shows a code example that imports Datasets.",
+    "source": "https://huggingface.co/language-and-voice-lab/wav2vec2-large-xlsr-53-icelandic-ep30-967h/blob/f8de0cdc7a09ef45362f32c3514afb2edefca68d/README.md",
+    "locator": "L143",
+    "sha256": "79dde4c34e86d81846282b7a93f766084a16d6654ec64eec3268a784a2756573"
+  },
+  {
+    "downstream": "language-technologies-unit",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "docker-huggingface-stt-cy imports Transformers (Wav2Vec2ForCTC) in inference/python/models.py.",
+    "source": "https://github.com/techiaith/docker-huggingface-stt-cy/blob/36224bbb731037b701dbf516165f7dec15bce262/inference/python/models.py",
+    "locator": "L10",
+    "sha256": "a47d56ce032c474cea76745f5b15eb7dc91f8f6df40a2cc473dae326f9efd021"
+  },
+  {
+    "downstream": "language-technology-group-university-of-oslo",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "gpt-bert imports PyTorch in pretraining/lamb.py.",
+    "source": "https://github.com/ltgoslo/gpt-bert/blob/9fc15074d5e2620ea4ad0871d57454c0f35e3ff0/pretraining/lamb.py",
+    "locator": "L1",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "letta",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "sleep-time-compute imports Datasets in run_stateful_aime.py.",
+    "source": "https://github.com/letta-ai/sleep-time-compute/blob/ffdf6626178f55318e1109610fecd95f58b9ee28/run_stateful_aime.py",
+    "locator": "L19",
+    "sha256": "b9073f52689f6e69e7877931efb3d8cf390004ae6a502f32f31bd65a7fe30ae1"
+  },
+  {
+    "downstream": "lightblue",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "lb-reranker imports Transformers (AutoTokenizer) in data_prep/4_make_cont_bin_training_data.py.",
+    "source": "https://github.com/lightblue-tech/lb-reranker/blob/711b6dc6c48d13b463e689495abf6b3fa02d6f10/data_prep/4_make_cont_bin_training_data.py",
+    "locator": "L2",
+    "sha256": "cbe3cb7ba7c5c6d0845a1831833975baa1d5cc4fa53f5bbdd6a7ee245ad7e4f3"
+  },
+  {
+    "downstream": "lightblue",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "lb-reranker imports Datasets in data_prep/4_make_cont_bin_training_data.py.",
+    "source": "https://github.com/lightblue-tech/lb-reranker/blob/711b6dc6c48d13b463e689495abf6b3fa02d6f10/data_prep/4_make_cont_bin_training_data.py",
+    "locator": "L1",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "downstream": "lightning-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "pytorch-lightning imports PyTorch in src/lightning/pytorch/cli.py.",
+    "source": "https://github.com/Lightning-AI/pytorch-lightning/blob/a90b8516bb06ffc0ccb182016dc076d2deaed6de/src/lightning/pytorch/cli.py",
+    "locator": "L24",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "linagora",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The Labess-7b-chat-16bit model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/linagora/Labess-7b-chat-16bit/blob/87e0971d1b78204757316b58f24ba4ce0c62c801/README.md",
+    "locator": "L31",
+    "sha256": "b07fd9e1d9fcf97181f411e519a0eb4612f94076dcbebf5a3f10995b5414164e"
+  },
+  {
+    "downstream": "linagora",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The Labess-7b-chat-16bit model card shows a code example that imports PyTorch.",
+    "source": "https://huggingface.co/linagora/Labess-7b-chat-16bit/blob/87e0971d1b78204757316b58f24ba4ce0c62c801/README.md",
+    "locator": "L30",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "liquid-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "liquid-audio imports PyTorch in src/liquid_audio/trainer.py.",
+    "source": "https://github.com/Liquid4All/liquid-audio/blob/19e65845923a7f136442c95137884ec61eb386aa/src/liquid_audio/trainer.py",
+    "locator": "L6",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "liquid-ai",
+    "work": "Accelerate",
+    "kind": "Code",
+    "claim": "liquid-audio imports Accelerate (Accelerator) in src/liquid_audio/trainer.py.",
+    "source": "https://github.com/Liquid4All/liquid-audio/blob/19e65845923a7f136442c95137884ec61eb386aa/src/liquid_audio/trainer.py",
+    "locator": "L7",
+    "sha256": "f324fefafe21221ca11f2bbb8a50cb253b08921ec905459df5707f8fc7327150"
+  },
+  {
+    "downstream": "llm-jp",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "llm-jp-eval imports PyTorch in src/llm_jp_eval/utils.py.",
+    "source": "https://github.com/llm-jp/llm-jp-eval/blob/5a81db6c7ddcb54d55bb5442c1b23644fd1bf205/src/llm_jp_eval/utils.py",
+    "locator": "L15",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "llm-jp",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "llm-jp-eval imports Transformers in src/llm_jp_eval/utils.py.",
+    "source": "https://github.com/llm-jp/llm-jp-eval/blob/5a81db6c7ddcb54d55bb5442c1b23644fd1bf205/src/llm_jp_eval/utils.py",
+    "locator": "L16",
+    "sha256": "5b294e99efe4ced3a17a354c1ad2cce6747e9e9e55592f8688109a9c9126c173"
+  },
+  {
+    "downstream": "maincode",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The Maincoder-1B model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/Maincode/Maincoder-1B/blob/088ec98640bdeb105f46a9ef6a1370ed5d0d2ea5/README.md",
+    "locator": "L73",
+    "sha256": "e7ea504fcb5c716661ccf87abe822dbb78ffe6842dbd6bd34bc729a3bce0a642"
+  },
+  {
+    "downstream": "maincode",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The Matilda-Quokka-1-40B model card shows a code example that imports PyTorch.",
+    "source": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B/blob/8271ff85d023e3b55ec1607200610ff8739aa233/README.md",
+    "locator": "L179",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "mbzuai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Video-ChatGPT imports PyTorch in video_chatgpt/inference.py.",
+    "source": "https://github.com/mbzuai-oryx/Video-ChatGPT/blob/8d54ebfcb049cba80fb32875291868cb62ea5dba/video_chatgpt/inference.py",
+    "locator": "L3",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "mesolitica",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "llm-embedding imports PyTorch (BCEWithLogitsLoss) in modeling.py.",
+    "source": "https://github.com/mesolitica/llm-embedding/blob/830f148f469d0b72a1a5e919d838587bb35347b6/modeling.py",
+    "locator": "L6",
+    "sha256": "8dfc3e80c19835449aeff77790f6de32e24cc44a6511e2dd828f29fb69456135"
+  },
+  {
+    "downstream": "mesolitica",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "llm-embedding imports Transformers (LlamaModel) in modeling.py.",
+    "source": "https://github.com/mesolitica/llm-embedding/blob/830f148f469d0b72a1a5e919d838587bb35347b6/modeling.py",
+    "locator": "L2",
+    "sha256": "d0cbdc649809ddd9278eeebf78c55aac991fb64d6385d9eb38062f32346b0f91"
+  },
+  {
+    "downstream": "metr",
+    "work": "scikit-learn",
+    "kind": "Code",
+    "claim": "eval-analysis-public imports scikit-learn (LinearRegression) in src/horizon/plot/logistic.py.",
+    "source": "https://github.com/METR/eval-analysis-public/blob/52cb829c7a2efb2d659285c4b1768d191d97f8d2/src/horizon/plot/logistic.py",
+    "locator": "L20",
+    "sha256": "e1c79e20a9fc35244e07362e9410955debba4ef20c4d9a965ae7c8462b70c3e6"
+  },
+  {
+    "downstream": "minimax",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "MiniMax-H3 imports PyTorch in FL2VA/video_vae/conv.py.",
+    "source": "https://github.com/MiniMax-AI/MiniMax-H3/blob/199b7d0e1fd95e7b3eafa8c15eca692534142427/FL2VA/video_vae/conv.py",
+    "locator": "L3",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "mistral-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "mistral-inference imports PyTorch in src/mistral_inference/moe.py.",
+    "source": "https://github.com/mistralai/mistral-inference/blob/9eaeb91c17450e09021b6065a1d5cc69876507c8/src/mistral_inference/moe.py",
+    "locator": "L4",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "mixedbread",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "baguetter imports Datasets in benchmarks/loco-eval/eval_loco.py.",
+    "source": "https://github.com/mixedbread-ai/baguetter/blob/a6e9156613bef9f42b08e2ca3069a818284b60ba/benchmarks/loco-eval/eval_loco.py",
+    "locator": "L5",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "downstream": "mixedbread",
+    "work": "Sentence Transformers",
+    "kind": "Code",
+    "claim": "baguetter imports Sentence Transformers in baguetter/utils/model_helpers.py.",
+    "source": "https://github.com/mixedbread-ai/baguetter/blob/a6e9156613bef9f42b08e2ca3069a818284b60ba/baguetter/utils/model_helpers.py",
+    "locator": "L35",
+    "sha256": "27160e52aad65d9f9622fccc103a6ebf05f4c8a01149400de1e3761419bf9b10"
+  },
+  {
+    "downstream": "mi-eind",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The IceBERT-PoS model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/mideind/IceBERT-PoS/blob/9f03d613fdc93d599a0e52c161694f22337b2c40/README.md",
+    "locator": "L22",
+    "sha256": "1c0ad3572e5390e6b4a609b2d8939e95339dd95f09d1641233c50fff5aa485b1"
+  },
+  {
+    "downstream": "moondream",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "moondream imports PyTorch in moondream/eval/pope.py.",
+    "source": "https://github.com/m87-labs/moondream/blob/6eccfceaf1aaff804a67cd157193a6f744fa2bdc/moondream/eval/pope.py",
+    "locator": "L4",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "moondream",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "moondream imports Datasets in moondream/eval/pope.py.",
+    "source": "https://github.com/m87-labs/moondream/blob/6eccfceaf1aaff804a67cd157193a6f744fa2bdc/moondream/eval/pope.py",
+    "locator": "L2",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "downstream": "motif-technologies",
+    "work": "Hugging Face Hub",
+    "kind": "Usage example",
+    "claim": "The Motif-Video-2B-GGUF model card shows a code example that imports Hugging Face Hub.",
+    "source": "https://huggingface.co/Motif-Technologies/Motif-Video-2B-GGUF/blob/799559ab40833164e12a3f4c2b283d34765a082e/README.md",
+    "locator": "L68",
+    "sha256": "8b6b49dcfae0b14e195a150cab22b415ab968b6d9904bbb52fa5cd9d92d0c8f1"
+  },
+  {
+    "downstream": "motif-technologies",
+    "work": "Diffusers",
+    "kind": "Usage example",
+    "claim": "The Motif-VAE model card shows a code example that imports Diffusers.",
+    "source": "https://huggingface.co/Motif-Technologies/Motif-VAE/blob/8da5fb73e3220aca0e2ddbcf039e2d60ca932ced/README.md",
+    "locator": "L49",
+    "sha256": "3489d70abec4fa19c92cb40226ebfc604f3473e07b97a1e60a4ed4aa0c05a3e1"
+  },
+  {
+    "downstream": "mozilla-ai",
+    "work": "Ollama",
+    "kind": "Code",
+    "claim": "any-llm imports Ollama (AsyncClient) in src/any_llm/providers/ollama/ollama.py.",
+    "source": "https://github.com/mozilla-ai/any-llm/blob/c2bc1db7b6683bde7833a10290212ac104b06034/src/any_llm/providers/ollama/ollama.py",
+    "locator": "L17",
+    "sha256": "9be16eb1c71d7d075705970e530dc141aaba7c24af3793a4cc8a0ba9d4d6aa28"
+  },
+  {
+    "downstream": "naiss",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The hemma-qwen4-35b-a3b-v0.5 model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/naiss-se/hemma-qwen4-35b-a3b-v0.5/blob/48386e302b90a626b091d7d4dea1c9ce177dfc27/README.md",
+    "locator": "L76",
+    "sha256": "e7ea504fcb5c716661ccf87abe822dbb78ffe6842dbd6bd34bc729a3bce0a642"
+  },
+  {
+    "downstream": "naiss",
+    "work": "Sentence Transformers",
+    "kind": "Usage example",
+    "claim": "The sv-embed-saga-v2 model card shows a code example that imports Sentence Transformers.",
+    "source": "https://huggingface.co/naiss-se/sv-embed-saga-v2/blob/fa6fe69c5fa547303461cb594a2df849f52ce206/README.md",
+    "locator": "L98",
+    "sha256": "719957b9226f8077ca9bb10eb6fd83ec603f95bc08cdf54f93b15340d034f45c"
+  },
+  {
+    "downstream": "nask",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The BANonymizer-PL model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/NASK-PIB/BANonymizer-PL/blob/f903588ace7ad6dd5b49bced341be0ba8ba332b2/README.md",
+    "locator": "L21",
+    "sha256": "b07fd9e1d9fcf97181f411e519a0eb4612f94076dcbebf5a3f10995b5414164e"
+  },
+  {
+    "downstream": "nask",
+    "work": "vLLM",
+    "kind": "Usage example",
+    "claim": "The LLaVA-Bielik-11b-v2.6-instruct model card shows a code example that imports vLLM.",
+    "source": "https://huggingface.co/NASK-PIB/LLaVA-Bielik-11b-v2.6-instruct/blob/96907ce35ec613134e6579237fe5a03dbcfaa9c9/README.md",
+    "locator": "L224",
+    "sha256": "c2e3c465e3c8404f17b6c87de1990dbe6939009352c3a6dcf25943340a64bad5"
+  },
+  {
+    "downstream": "nb-ai-lab",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "notram imports Transformers in evaluation/notram_eval.py.",
+    "source": "https://github.com/NbAiLab/notram/blob/7efec822c5dc3d2227aa062ab77b155f8027aae1/evaluation/notram_eval.py",
+    "locator": "L26",
+    "sha256": "5b294e99efe4ced3a17a354c1ad2cce6747e9e9e55592f8688109a9c9126c173"
+  },
+  {
+    "downstream": "nb-ai-lab",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "notram imports Datasets in evaluation/notram_eval.py.",
+    "source": "https://github.com/NbAiLab/notram/blob/7efec822c5dc3d2227aa062ab77b155f8027aae1/evaluation/notram_eval.py",
+    "locator": "L23",
+    "sha256": "b9073f52689f6e69e7877931efb3d8cf390004ae6a502f32f31bd65a7fe30ae1"
+  },
+  {
+    "downstream": "nb-ai-lab",
+    "work": "Weights & Biases",
+    "kind": "Code",
+    "claim": "notram imports Weights & Biases in evaluation/notram_eval.py.",
+    "source": "https://github.com/NbAiLab/notram/blob/7efec822c5dc3d2227aa062ab77b155f8027aae1/evaluation/notram_eval.py",
+    "locator": "L59",
+    "sha256": "fe5bfa64850de2ee2d3f3f3ff89a06df72c06189c430cdbf04179f970b4ecb2d"
+  },
+  {
+    "downstream": "nomic-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "gpt4all imports PyTorch in gpt4all-training/data.py.",
+    "source": "https://github.com/nomic-ai/gpt4all/blob/b666d16db5aeab8b91aaf7963adcee9c643734d7/gpt4all-training/data.py",
+    "locator": "L2",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "nomic-ai",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "gpt4all imports Transformers (DefaultDataCollator) in gpt4all-training/data.py.",
+    "source": "https://github.com/nomic-ai/gpt4all/blob/b666d16db5aeab8b91aaf7963adcee9c643734d7/gpt4all-training/data.py",
+    "locator": "L6",
+    "sha256": "ed1edb2bae9cc572cf79f820636d4af50d0a2f2d64cf570a19621d46036db595"
+  },
+  {
+    "downstream": "nomic-ai",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "gpt4all imports Datasets in gpt4all-training/data.py.",
+    "source": "https://github.com/nomic-ai/gpt4all/blob/b666d16db5aeab8b91aaf7963adcee9c643734d7/gpt4all-training/data.py",
+    "locator": "L3",
+    "sha256": "db13ae6fedc54a98df059c2b000894bfbcb1a4e0a2b4a9ecca401be576bb93cc"
+  },
+  {
+    "downstream": "nous-research",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The Hermes-3-Llama-3.1-8B model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B/blob/896ea440e5a9e6070e3d8a2774daf2b481ab425b/README.md",
+    "locator": "L175",
+    "sha256": "1d0513290292a8d1c8a0176c6f6ff2bc0160c2071e7a0ee339e55743da12cf8f"
+  },
+  {
+    "downstream": "nous-research",
+    "work": "bitsandbytes",
+    "kind": "Usage example",
+    "claim": "The Hermes-3-Llama-3.1-8B model card shows a code example that imports bitsandbytes.",
+    "source": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B/blob/896ea440e5a9e6070e3d8a2774daf2b481ab425b/README.md",
+    "locator": "L176",
+    "sha256": "1a91218188c0d61c6715629a80bfae43e98abed0add07460c73befad0803e904"
+  },
+  {
+    "downstream": "nvidia",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Megatron-LM imports PyTorch in train_rl.py.",
+    "source": "https://github.com/NVIDIA/Megatron-LM/blob/a154a1fb422931110213b06c5f339aa2beb81070/train_rl.py",
+    "locator": "L9",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "nxai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "xlstm imports PyTorch in xlstm/xlstm_lm_model.py.",
+    "source": "https://github.com/NX-AI/xlstm/blob/b6ef486effc85e8160604a499c004abbd225b824/xlstm/xlstm_lm_model.py",
+    "locator": "L6",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "occiglot",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "euro-lm-evaluation-harness imports PyTorch in lm_eval/utils.py.",
+    "source": "https://github.com/occiglot/euro-lm-evaluation-harness/blob/47c39e2c4407adfd43f73fa92f9045fe9e563cf0/lm_eval/utils.py",
+    "locator": "L29",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "occiglot",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "euro-lm-evaluation-harness imports Transformers in lm_eval/utils.py.",
+    "source": "https://github.com/occiglot/euro-lm-evaluation-harness/blob/47c39e2c4407adfd43f73fa92f9045fe9e563cf0/lm_eval/utils.py",
+    "locator": "L30",
+    "sha256": "5b294e99efe4ced3a17a354c1ad2cce6747e9e9e55592f8688109a9c9126c173"
+  },
+  {
+    "downstream": "openeurollm",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The prelude-base model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/openeurollm/prelude-base/blob/d5eddb5681223f9f72d1d3ab36cb672d4d6aaf23/README.md",
+    "locator": "L196",
+    "sha256": "e7ea504fcb5c716661ccf87abe822dbb78ffe6842dbd6bd34bc729a3bce0a642"
+  },
+  {
+    "downstream": "openeurollm",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The prelude-base model card shows a code example that imports PyTorch.",
+    "source": "https://huggingface.co/openeurollm/prelude-base/blob/d5eddb5681223f9f72d1d3ab36cb672d4d6aaf23/README.md",
+    "locator": "L195",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "openllm-france",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "Lucie-Training imports Datasets in tokenization/data.py.",
+    "source": "https://github.com/OpenLLM-France/Lucie-Training/blob/2335d56217f98b2bd4a4914c6c19521c02e72dac/tokenization/data.py",
+    "locator": "L8",
+    "sha256": "b9073f52689f6e69e7877931efb3d8cf390004ae6a502f32f31bd65a7fe30ae1"
+  },
+  {
+    "downstream": "openllm-ro",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "llama-recipes imports PyTorch in train_utils.py.",
+    "source": "https://github.com/OpenLLM-Ro/llama-recipes/blob/41693243c3b9e75a839f4dc87fb8e3a894fc0427/train_utils.py",
+    "locator": "L10",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "openllm-ro",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "llama-recipes imports Transformers in train_utils.py.",
+    "source": "https://github.com/OpenLLM-Ro/llama-recipes/blob/41693243c3b9e75a839f4dc87fb8e3a894fc0427/train_utils.py",
+    "locator": "L11",
+    "sha256": "5b294e99efe4ced3a17a354c1ad2cce6747e9e9e55592f8688109a9c9126c173"
+  },
+  {
+    "downstream": "openllm-ro",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "llama-recipes imports Datasets in train_utils.py.",
+    "source": "https://github.com/OpenLLM-Ro/llama-recipes/blob/41693243c3b9e75a839f4dc87fb8e3a894fc0427/train_utils.py",
+    "locator": "L12",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "downstream": "openthoughts",
+    "work": "Hugging Face Hub",
+    "kind": "Code",
+    "claim": "open-thoughts imports Hugging Face Hub (HfApi) in open_thoughts_3/dcft/train/upload_local.py.",
+    "source": "https://github.com/open-thoughts/open-thoughts/blob/e86cf2dbbe69ae178aec302be33a3454a7183457/open_thoughts_3/dcft/train/upload_local.py",
+    "locator": "L12",
+    "sha256": "ce25e37de3e87e92454ec44796704e38b96cd86a066b668ddc133b6ffedabe19"
+  },
+  {
+    "downstream": "openthoughts",
+    "work": "Weights & Biases",
+    "kind": "Code",
+    "claim": "open-thoughts imports Weights & Biases in open_thoughts_3/dcft/train/upload_local.py.",
+    "source": "https://github.com/open-thoughts/open-thoughts/blob/e86cf2dbbe69ae178aec302be33a3454a7183457/open_thoughts_3/dcft/train/upload_local.py",
+    "locator": "L10",
+    "sha256": "fe5bfa64850de2ee2d3f3f3ff89a06df72c06189c430cdbf04179f970b4ecb2d"
+  },
+  {
+    "downstream": "opi-pib",
+    "work": "Sentence Transformers",
+    "kind": "Usage example",
+    "claim": "The EuroDense-435M model card shows a code example that imports Sentence Transformers.",
+    "source": "https://huggingface.co/OPI-PIB/EuroDense-435M/blob/f85d99364d912ea5512dc9b629b27802b7caf564/README.md",
+    "locator": "L292",
+    "sha256": "719957b9226f8077ca9bb10eb6fd83ec603f95bc08cdf54f93b15340d034f45c"
+  },
+  {
+    "downstream": "oumi",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "oumi imports PyTorch in src/oumi/train.py.",
+    "source": "https://github.com/oumi-ai/oumi/blob/66ac2216f5f23fd7b4cba69aa986529730d72a28/src/oumi/train.py",
+    "locator": "L24",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "oumi",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "oumi imports Transformers in src/oumi/train.py.",
+    "source": "https://github.com/oumi-ai/oumi/blob/66ac2216f5f23fd7b4cba69aa986529730d72a28/src/oumi/train.py",
+    "locator": "L25",
+    "sha256": "5b294e99efe4ced3a17a354c1ad2cce6747e9e9e55592f8688109a9c9126c173"
+  },
+  {
+    "downstream": "oumi",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "oumi imports Datasets in src/oumi/train.py.",
+    "source": "https://github.com/oumi-ai/oumi/blob/66ac2216f5f23fd7b4cba69aa986529730d72a28/src/oumi/train.py",
+    "locator": "L23",
+    "sha256": "44c70d1f77b61d918dc82d7b7feb04c60302d7e8b390a5dcd6a28ed67af6c202"
+  },
+  {
+    "downstream": "photoroom",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "datago imports PyTorch (DataLoader) in python/benchmark_filesystem.py.",
+    "source": "https://github.com/photoroom/datago/blob/b72e3ba6d53afaa7b7d0ca5be8bf3c8941977f41/python/benchmark_filesystem.py",
+    "locator": "L84",
+    "sha256": "4a5c3db6b6c1903bf3b6d009e0e891b0233024ea133c02d0ed345ce8d57e860c"
+  },
+  {
+    "downstream": "pko-bank-polski",
+    "work": "scikit-learn",
+    "kind": "Usage example",
+    "claim": "The embed-modernbert-395m model card shows a code example that imports scikit-learn.",
+    "source": "https://huggingface.co/PKOBP/embed-modernbert-395m/blob/b8eb3112015eb0a61a0cecdc990ed0a9530e56ef/README.md",
+    "locator": "L629",
+    "sha256": "b8e50f864dc367bae16b85ea630932150b5db2fbb7b0ea19f119184b6e0be6b4"
+  },
+  {
+    "downstream": "pko-bank-polski",
+    "work": "Sentence Transformers",
+    "kind": "Usage example",
+    "claim": "The embed-modernbert-395m model card shows a code example that imports Sentence Transformers.",
+    "source": "https://huggingface.co/PKOBP/embed-modernbert-395m/blob/b8eb3112015eb0a61a0cecdc990ed0a9530e56ef/README.md",
+    "locator": "L626",
+    "sha256": "719957b9226f8077ca9bb10eb6fd83ec603f95bc08cdf54f93b15340d034f45c"
+  },
+  {
+    "downstream": "pllum",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The PLLuM-12B-chat-2412 model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/CYFRAGOVPL/PLLuM-12B-chat-2412/blob/0594fc27c37ea330ce762a330906c751931c6e92/README.md",
+    "locator": "L84",
+    "sha256": "3ef74a5e6bcd85151eb1bb40919b1543234f5eb40c74ee50f94e4dea6ed914fd"
+  },
+  {
+    "downstream": "pllum",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The PLLuM-12B-chat-2412 model card shows a code example that imports PyTorch.",
+    "source": "https://huggingface.co/CYFRAGOVPL/PLLuM-12B-chat-2412/blob/0594fc27c37ea330ce762a330906c751931c6e92/README.md",
+    "locator": "L95",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "pln-cmm",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "clinical-ner imports PyTorch in app.py.",
+    "source": "https://github.com/plncmm/clinical-ner/blob/073c095c47808a6c76288f66d8b2ea966bb115fe/app.py",
+    "locator": "L11",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "polygl0t",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "llm-foundry imports Transformers (AutoTokenizer) in tokenizer/utils.py.",
+    "source": "https://github.com/Polygl0t/llm-foundry/blob/ce3ff7ee6c089c672062a375c9719c47732b41f1/tokenizer/utils.py",
+    "locator": "L144",
+    "sha256": "4e2ae24e93bebb528453da81a0287a6339a303bbac61ebad99bbb97b8581bbc6"
+  },
+  {
+    "downstream": "polygl0t",
+    "work": "Hugging Face Hub",
+    "kind": "Code",
+    "claim": "llm-foundry imports Hugging Face Hub (HfApi) in tokenizer/utils.py.",
+    "source": "https://github.com/Polygl0t/llm-foundry/blob/ce3ff7ee6c089c672062a375c9719c47732b41f1/tokenizer/utils.py",
+    "locator": "L186",
+    "sha256": "5879dd9e72320cfbe3da27871f7b8dd2ef28cf3619ab2a403d5c76a69a0edb85"
+  },
+  {
+    "downstream": "preferred-networks",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "pfrl imports PyTorch (SummaryWriter) in pfrl/experiments/evaluator.py.",
+    "source": "https://github.com/pfnet/pfrl/blob/3578e33e4284b582c58da9b3e7e0ec5e37c29c3f/pfrl/experiments/evaluator.py",
+    "locator": "L317",
+    "sha256": "391bbd5060f78f29e16c1d0c37edefb8754718399a5c344510b1ddc228d6f34f"
+  },
+  {
+    "downstream": "prime-intellect",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "prime-rl imports PyTorch in src/prime_rl/trainer/val.py.",
+    "source": "https://github.com/PrimeIntellect-ai/prime-rl/blob/ae84c92d64c4e56d08e7e2f25525583bda1df2ce/src/prime_rl/trainer/val.py",
+    "locator": "L15",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "prime-intellect",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "prime-rl imports Transformers (PreTrainedTokenizer) in src/prime_rl/trainer/val.py.",
+    "source": "https://github.com/PrimeIntellect-ai/prime-rl/blob/ae84c92d64c4e56d08e7e2f25525583bda1df2ce/src/prime_rl/trainer/val.py",
+    "locator": "L18",
+    "sha256": "885a57d618b8201ea8ccf5881b8c5436346f4565389b64c897b8226435677e63"
+  },
+  {
+    "downstream": "pruna-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "pruna imports PyTorch in src/pruna/evaluation/task.py.",
+    "source": "https://github.com/PrunaAI/pruna/blob/3795e6374267d18e9bc68048061d4de734dbf695/src/pruna/evaluation/task.py",
+    "locator": "L19",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "qatar-computing-research-institute",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The Fanar-1-9B-Instruct model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/QCRI/Fanar-1-9B-Instruct/blob/d30938d0efb1fd251727ee96df6987802ff84662/README.md",
+    "locator": "L70",
+    "sha256": "3ef74a5e6bcd85151eb1bb40919b1543234f5eb40c74ee50f94e4dea6ed914fd"
+  },
+  {
+    "downstream": "qatar-computing-research-institute",
+    "work": "vLLM",
+    "kind": "Usage example",
+    "claim": "The Fanar-1-9B-Instruct model card shows a code example that imports vLLM.",
+    "source": "https://huggingface.co/QCRI/Fanar-1-9B-Instruct/blob/d30938d0efb1fd251727ee96df6987802ff84662/README.md",
+    "locator": "L92",
+    "sha256": "c2e3c465e3c8404f17b6c87de1990dbe6939009352c3a6dcf25943340a64bad5"
+  },
+  {
+    "downstream": "rinna",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The japanese-gpt-neox-small model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/rinna/japanese-gpt-neox-small/blob/84d18c0fa8c9940a61cfc4e25bd9a5686898bac1/README.md",
+    "locator": "L29",
+    "sha256": "3ef74a5e6bcd85151eb1bb40919b1543234f5eb40c74ee50f94e4dea6ed914fd"
+  },
+  {
+    "downstream": "rinna",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The japanese-clip-vit-b-16 model card shows a code example that imports PyTorch.",
+    "source": "https://huggingface.co/rinna/japanese-clip-vit-b-16/blob/ce22bc39e6f5dcb449e082954211acfb00c2227b/README.md",
+    "locator": "L36",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "roboflow",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "rf-detr imports PyTorch in src/rfdetr/inference.py.",
+    "source": "https://github.com/roboflow/rf-detr/blob/9c43fe2783937b36d4d8e1d33e45b69ae1be06b3/src/rfdetr/inference.py",
+    "locator": "L17",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "robotsmali-ai4d-lab",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "sebeni imports PyTorch in beni/core/srl/plugin.py.",
+    "source": "https://github.com/RobotsMali-AI/sebeni/blob/586c8ebe02e9be319c7b99ff58b15b24b88f0d3b/beni/core/srl/plugin.py",
+    "locator": "L13",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "robotsmali-ai4d-lab",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "sebeni imports Transformers (AutoModelForCausalLM) in beni/core/srl/plugin.py.",
+    "source": "https://github.com/RobotsMali-AI/sebeni/blob/586c8ebe02e9be319c7b99ff58b15b24b88f0d3b/beni/core/srl/plugin.py",
+    "locator": "L15",
+    "sha256": "62c34736230a2e79747281f086ec8513404fc8313989b1a865f0758a3ef7d029"
+  },
+  {
+    "downstream": "robotsmali-ai4d-lab",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "sebeni imports Datasets in beni/data/datasets.py.",
+    "source": "https://github.com/RobotsMali-AI/sebeni/blob/586c8ebe02e9be319c7b99ff58b15b24b88f0d3b/beni/data/datasets.py",
+    "locator": "L15",
+    "sha256": "3a2ab0b9a7cbd7552712031e97f85af012df1004295c03cce0861c6a0e1f1bb1"
+  },
+  {
+    "downstream": "rwkv",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "rwkv.cpp imports PyTorch in python/convert_pytorch_to_ggml.py.",
+    "source": "https://github.com/RWKV/rwkv.cpp/blob/14663c83b6aba4885a47c1fba91204efc74a49d3/python/convert_pytorch_to_ggml.py",
+    "locator": "L8",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "rwkv",
+    "work": "Tokenizers",
+    "kind": "Code",
+    "claim": "rwkv.cpp imports Tokenizers in python/tokenizer_util.py.",
+    "source": "https://github.com/RWKV/rwkv.cpp/blob/14663c83b6aba4885a47c1fba91204efc74a49d3/python/tokenizer_util.py",
+    "locator": "L34",
+    "sha256": "ef55239e15eb853c00a5602301182d1063c0c7d05fe6923e671db7300b9d0b08"
+  },
+  {
+    "downstream": "sakana-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "AI-Scientist imports PyTorch in templates/tensorf/models/sh.py.",
+    "source": "https://github.com/SakanaAI/AI-Scientist/blob/22eb79b747d6df6cef821d495b5e99996c9771ee/templates/tensorf/models/sh.py",
+    "locator": "L1",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "sapienza-nlp",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "relik imports PyTorch in relik/inference/utils.py.",
+    "source": "https://github.com/SapienzaNLP/relik/blob/850da1c62a922e8e1866c935369c518c70f4dccb/relik/inference/utils.py",
+    "locator": "L4",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "sarvam-ai",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The sarvam-1 model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/sarvamai/sarvam-1/blob/e9607337286ddf496d4a2562b194e489dcf3feea/README.md",
+    "locator": "L64",
+    "sha256": "e7ea504fcb5c716661ccf87abe822dbb78ffe6842dbd6bd34bc729a3bce0a642"
+  },
+  {
+    "downstream": "sarvam-ai",
+    "work": "vLLM",
+    "kind": "Usage example",
+    "claim": "The sarvam-30b model card shows a code example that imports vLLM.",
+    "source": "https://huggingface.co/sarvamai/sarvam-30b/blob/c4565384b0c451d85d6edc1ec799d960210f97b7/README.md",
+    "locator": "L237",
+    "sha256": "c2e3c465e3c8404f17b6c87de1990dbe6939009352c3a6dcf25943340a64bad5"
+  },
+  {
+    "downstream": "shanghai-ai-laboratory",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "InternLM imports PyTorch in agent/pal_inference.py.",
+    "source": "https://github.com/internlm/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/agent/pal_inference.py",
+    "locator": "L30",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "shanghai-ai-laboratory",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "InternLM imports Transformers (AutoModelForCausalLM) in agent/pal_inference.py.",
+    "source": "https://github.com/internlm/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/agent/pal_inference.py",
+    "locator": "L34",
+    "sha256": "e7ea504fcb5c716661ccf87abe822dbb78ffe6842dbd6bd34bc729a3bce0a642"
+  },
+  {
+    "downstream": "shanghai-ai-laboratory",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "InternLM imports Datasets in agent/pal_inference.py.",
+    "source": "https://github.com/internlm/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/agent/pal_inference.py",
+    "locator": "L32",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "downstream": "softcatala",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "open-dubbing imports Transformers in open_dubbing/main.py.",
+    "source": "https://github.com/Softcatala/open-dubbing/blob/bff534d3accafb02a84f1356dd02585929e436fd/open_dubbing/main.py",
+    "locator": "L20",
+    "sha256": "5b294e99efe4ced3a17a354c1ad2cce6747e9e9e55592f8688109a9c9126c173"
+  },
+  {
+    "downstream": "speakleash",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "Bielik-how-to-start imports Transformers (AutoTokenizer) in contract_enhancer/interface.py.",
+    "source": "https://github.com/speakleash/Bielik-how-to-start/blob/abf4d5a44bdf175e6f2f63ab93bf5c1ba0e647c2/contract_enhancer/interface.py",
+    "locator": "L5",
+    "sha256": "cbe3cb7ba7c5c6d0845a1831833975baa1d5cc4fa53f5bbdd6a7ee245ad7e4f3"
+  },
+  {
+    "downstream": "speakleash",
+    "work": "vLLM",
+    "kind": "Code",
+    "claim": "Bielik-how-to-start imports vLLM (LLM) in contract_enhancer/interface.py.",
+    "source": "https://github.com/speakleash/Bielik-how-to-start/blob/abf4d5a44bdf175e6f2f63ab93bf5c1ba0e647c2/contract_enhancer/interface.py",
+    "locator": "L6",
+    "sha256": "c2e3c465e3c8404f17b6c87de1990dbe6939009352c3a6dcf25943340a64bad5"
+  },
+  {
+    "downstream": "speakleash",
+    "work": "Gradio",
+    "kind": "Code",
+    "claim": "Bielik-how-to-start imports Gradio in contract_enhancer/interface.py.",
+    "source": "https://github.com/speakleash/Bielik-how-to-start/blob/abf4d5a44bdf175e6f2f63ab93bf5c1ba0e647c2/contract_enhancer/interface.py",
+    "locator": "L4",
+    "sha256": "3d2dde17d64ad0bfbd874286946f9a68e3254380cc3b1a389ed5441dc9e271e8"
+  },
+  {
+    "downstream": "sprakbanken-text",
+    "work": "PyTorch",
+    "kind": "Dependency",
+    "claim": "sparv lists torch in pyproject.toml.",
+    "source": "https://github.com/spraakbanken/sparv/blob/7e8e8c763b560f56013e7dbf3d4e34c924a48567/pyproject.toml",
+    "locator": "L36",
+    "sha256": "8eae8924fedff83e3f62217d58d64159d699616f2adac43888b5edeee5cd2a3c"
+  },
+  {
+    "downstream": "stability-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "generative-models imports PyTorch in sgm/models/diffusion.py.",
+    "source": "https://github.com/Stability-AI/generative-models/blob/e8cd657656fa5d61688191730d0e03242bf4ed44/sgm/models/diffusion.py",
+    "locator": "L6",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "stability-ai",
+    "work": "Safetensors",
+    "kind": "Code",
+    "claim": "generative-models imports Safetensors in sgm/models/diffusion.py.",
+    "source": "https://github.com/Stability-AI/generative-models/blob/e8cd657656fa5d61688191730d0e03242bf4ed44/sgm/models/diffusion.py",
+    "locator": "L8",
+    "sha256": "a475ba67aa4f16c84d0db9e5d152ba1afa05b141b41e00d9995b558853909655"
+  },
+  {
+    "downstream": "stability-ai",
+    "work": "PyTorch Lightning",
+    "kind": "Code",
+    "claim": "generative-models imports PyTorch Lightning in sgm/models/diffusion.py.",
+    "source": "https://github.com/Stability-AI/generative-models/blob/e8cd657656fa5d61688191730d0e03242bf4ed44/sgm/models/diffusion.py",
+    "locator": "L5",
+    "sha256": "f102a703c7a9209728ff502dd32c95d4b37eaf844b96b3f505774ae4ab6fb942"
+  },
+  {
+    "downstream": "stepfun",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Step-Video-T2V imports PyTorch in benchmark/evaluation.py.",
+    "source": "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/evaluation.py",
+    "locator": "L2",
+    "sha256": "351342126f31e208e1adcf735c881366eb1e89852fe393bef4da661bb787facd"
+  },
+  {
+    "downstream": "stockmark",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The bart-base-japanese-news model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/stockmark/bart-base-japanese-news/blob/5b111ef80900000215e159410cda378d441d14f4/README.md",
+    "locator": "L36",
+    "sha256": "c8830a7135888b6651bcc0e6d9673eaa3708885ae10da28298d95845ec0eb583"
+  },
+  {
+    "downstream": "stockmark",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The bart-base-japanese-news model card shows a code example that imports PyTorch.",
+    "source": "https://huggingface.co/stockmark/bart-base-japanese-news/blob/5b111ef80900000215e159410cda378d441d14f4/README.md",
+    "locator": "L51",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "sunbird-ai",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "african-language-frontier-eval imports Datasets in salt68/data.py.",
+    "source": "https://github.com/SunbirdAI/african-language-frontier-eval/blob/fbcac1e0e9a7664899e5a09b32c7e96b5341a15f/salt68/data.py",
+    "locator": "L46",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "downstream": "swap-research-group",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "ClayRS imports PyTorch in clayrs/content_analyzer/embeddings/embedding_loader/transformer.py.",
+    "source": "https://github.com/swapUniba/ClayRS/blob/6df4fbe6849d720cad45f5f7a58ef95d440e6888/clayrs/content_analyzer/embeddings/embedding_loader/transformer.py",
+    "locator": "L6",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "swap-research-group",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "ClayRS imports Transformers in clayrs/content_analyzer/embeddings/embedding_loader/transformer.py.",
+    "source": "https://github.com/swapUniba/ClayRS/blob/6df4fbe6849d720cad45f5f7a58ef95d440e6888/clayrs/content_analyzer/embeddings/embedding_loader/transformer.py",
+    "locator": "L7",
+    "sha256": "5b294e99efe4ced3a17a354c1ad2cce6747e9e9e55592f8688109a9c9126c173"
+  },
+  {
+    "downstream": "swap-research-group",
+    "work": "Sentence Transformers",
+    "kind": "Code",
+    "claim": "ClayRS imports Sentence Transformers (SentenceTransformer) in clayrs/content_analyzer/embeddings/embedding_loader/sbert.py.",
+    "source": "https://github.com/swapUniba/ClayRS/blob/6df4fbe6849d720cad45f5f7a58ef95d440e6888/clayrs/content_analyzer/embeddings/embedding_loader/sbert.py",
+    "locator": "L1",
+    "sha256": "719957b9226f8077ca9bb10eb6fd83ec603f95bc08cdf54f93b15340d034f45c"
+  },
+  {
+    "downstream": "syv-ai",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The hviske-v5.3 model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/syvai/hviske-v5.3/blob/5d1a09822018702dc51d763e3a867b62d26b3501/README.md",
+    "locator": "L116",
+    "sha256": "7a38119045f0956dceb309f3b95454d3aa2c89e75b48fc76b960fa248c934f7c"
+  },
+  {
+    "downstream": "syv-ai",
+    "work": "Hugging Face Hub",
+    "kind": "Usage example",
+    "claim": "The edda-v0.2-large-hurtig model card shows a code example that imports Hugging Face Hub.",
+    "source": "https://huggingface.co/syvai/edda-v0.2-large-hurtig/blob/e51b9e9bc1d9e8028f45f154473d65b96955758b/README.md",
+    "locator": "L58",
+    "sha256": "49d644c580f840587a1cffb8330bf8d16a183e9c0d7e8bed50a897e819eaa8eb"
+  },
+  {
+    "downstream": "tabbyml",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "tabby imports PyTorch in python/tabby/trainer.py.",
+    "source": "https://github.com/TabbyML/tabby/blob/21b29048d7bcf6b94f9f482f2d0fd05efadfd19f/python/tabby/trainer.py",
+    "locator": "L7",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "tabbyml",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "tabby imports Transformers in python/tabby/trainer.py.",
+    "source": "https://github.com/TabbyML/tabby/blob/21b29048d7bcf6b94f9f482f2d0fd05efadfd19f/python/tabby/trainer.py",
+    "locator": "L8",
+    "sha256": "e0ac684d1c2989f4c76d27970640377507ca2b1276804a3498239923abdf1290"
+  },
+  {
+    "downstream": "tabbyml",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "tabby imports Datasets (Dataset) in python/tabby/trainer.py.",
+    "source": "https://github.com/TabbyML/tabby/blob/21b29048d7bcf6b94f9f482f2d0fd05efadfd19f/python/tabby/trainer.py",
+    "locator": "L15",
+    "sha256": "d4c514c2b4f35c1248a963c59e65afb0c5c4b766163d9138eb46dec0005ac662"
+  },
+  {
+    "downstream": "taltech-language-technology",
+    "work": "Datasets",
+    "kind": "Usage example",
+    "claim": "The whisper-large-v3-turbo-et-verbatim-2604 model card shows a code example that imports Datasets.",
+    "source": "https://huggingface.co/TalTechNLP/whisper-large-v3-turbo-et-verbatim-2604/blob/310c550922fc1d1bebf3fad41f9b33ede6652bdc/README.md",
+    "locator": "L38",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "downstream": "tartunlp",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "m2m-100-finetune imports Transformers (M2M100Tokenizer) in tok.py.",
+    "source": "https://github.com/TartuNLP/m2m-100-finetune/blob/cc45c6e65e530b0af62102efd59cabfd12096c87/tok.py",
+    "locator": "L3",
+    "sha256": "174e1c3d34d747c3576a37920e34b5b53db86f0b68fc58da5b9cc4bfcaa0f1e1"
+  },
+  {
+    "downstream": "technology-innovation-institute",
+    "work": "scikit-learn",
+    "kind": "Code",
+    "claim": "jamrf imports scikit-learn (LogisticRegression) in HackRF/lib/models/ML_main.py.",
+    "source": "https://github.com/tiiuae/jamrf/blob/54d69b90eab4a18096e35bbf2b6018a28e73091f/HackRF/lib/models/ML_main.py",
+    "locator": "L4",
+    "sha256": "baffb35fb379991fc03054db5e0feb48715d8380c128f3cd5d786b3728228ba4"
+  },
+  {
+    "downstream": "together-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "OpenChatKit imports PyTorch in inference/bot.py.",
+    "source": "https://github.com/togethercomputer/OpenChatKit/blob/a7094aa583d4ac9ecbe700f0c5b11e6bb28cb454/inference/bot.py",
+    "locator": "L10",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "together-ai",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "OpenChatKit imports Transformers (AutoTokenizer) in inference/bot.py.",
+    "source": "https://github.com/togethercomputer/OpenChatKit/blob/a7094aa583d4ac9ecbe700f0c5b11e6bb28cb454/inference/bot.py",
+    "locator": "L14",
+    "sha256": "7f0dcc7025d262ecaaa4f081cc28a5d0bcbbd79761b6a68388494e1fd86e3577"
+  },
+  {
+    "downstream": "together-ai",
+    "work": "Accelerate",
+    "kind": "Code",
+    "claim": "OpenChatKit imports Accelerate in inference/bot.py.",
+    "source": "https://github.com/togethercomputer/OpenChatKit/blob/a7094aa583d4ac9ecbe700f0c5b11e6bb28cb454/inference/bot.py",
+    "locator": "L15",
+    "sha256": "f4e5f89d5ef784ef746417a9f1f420079153c354bffa6845ddfe500b433dc9af"
+  },
+  {
+    "downstream": "trillion-labs",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "gWorld imports PyTorch in src/eval_kapps.py.",
+    "source": "https://github.com/trillion-labs/gWorld/blob/35f4112736b8646a08bc6d7eef74cbd20493ab69/src/eval_kapps.py",
+    "locator": "L138",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "trillion-labs",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "gWorld imports Transformers (AutoProcessor) in src/eval_kapps.py.",
+    "source": "https://github.com/trillion-labs/gWorld/blob/35f4112736b8646a08bc6d7eef74cbd20493ab69/src/eval_kapps.py",
+    "locator": "L43",
+    "sha256": "bffe71ff3111bb412b497b398e61030279bbdf8927f01a82ce4df9a0ed56231c"
+  },
+  {
+    "downstream": "turkunlp",
+    "work": "Keras",
+    "kind": "Code",
+    "claim": "Turku-neural-parser-pipeline imports Keras in tokenizer_mod.py.",
+    "source": "https://github.com/TurkuNLP/Turku-neural-parser-pipeline/blob/b1edc773a70462613914ef2e7119d38d2e5f24a5/tokenizer_mod.py",
+    "locator": "L16",
+    "sha256": "e63ece39365d94b483edb867e34908e9dc0110c1ce6dca31d068948d06d9e2ab"
+  },
+  {
+    "downstream": "fal",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "whisper_streaming imports PyTorch in silero_vad_iterator.py.",
+    "source": "https://github.com/ufal/whisper_streaming/blob/6da90b44b7e50d79695e68166d2a2c7609c75abb/silero_vad_iterator.py",
+    "locator": "L1",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "ukp-lab",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "EasyNMT imports PyTorch in easynmt/models/OpusMT.py.",
+    "source": "https://github.com/UKPLab/EasyNMT/blob/d9db97fbd780cd8c607769e048d7bcdcff6eb709/easynmt/models/OpusMT.py",
+    "locator": "L3",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "ukp-lab",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "EasyNMT imports Transformers (MarianMTModel) in easynmt/models/OpusMT.py.",
+    "source": "https://github.com/UKPLab/EasyNMT/blob/d9db97fbd780cd8c607769e048d7bcdcff6eb709/easynmt/models/OpusMT.py",
+    "locator": "L2",
+    "sha256": "ce1f255e6250a9a961c820a0faca3d9801ced8738befc4c8d7cf82f6f53678ff"
+  },
+  {
+    "downstream": "ultralytics",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "ultralytics imports PyTorch in ultralytics/engine/model.py.",
+    "source": "https://github.com/ultralytics/ultralytics/blob/231f9d6b5e3386e9c927d19716929568edc7994b/ultralytics/engine/model.py",
+    "locator": "L12",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "unicamp-deep-learning",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "rag-368 imports PyTorch in data/ROCOv2_train.py.",
+    "source": "https://github.com/unicamp-dl/rag-368/blob/efe8eef38065b16e190b92b5721735c8bf01030a/data/ROCOv2_train.py",
+    "locator": "L5",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "unicamp-deep-learning",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "rag-368 imports Datasets in data/ROCOv2_train.py.",
+    "source": "https://github.com/unicamp-dl/rag-368/blob/efe8eef38065b16e190b92b5721735c8bf01030a/data/ROCOv2_train.py",
+    "locator": "L7",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "downstream": "unicamp-deep-learning",
+    "work": "spaCy",
+    "kind": "Code",
+    "claim": "ia025_machado_livros imports spaCy in machado_livros.py.",
+    "source": "https://github.com/unicamp-dl/ia025_machado_livros/blob/99d731288132087b7654575a29f3049e87e8cacb/machado_livros.py",
+    "locator": "L139",
+    "sha256": "0e2cde0dabf2f6943a0ae903aaea8b125db419961b612a5b20e56952a5b22b2d"
+  },
+  {
+    "downstream": "unsloth",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "unsloth imports PyTorch in unsloth/trainer.py.",
+    "source": "https://github.com/unslothai/unsloth/blob/144b3803e957fbd2dccd43896a21084cfc0d9488/unsloth/trainer.py",
+    "locator": "L181",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "unsloth",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "unsloth imports Transformers in unsloth/trainer.py.",
+    "source": "https://github.com/unslothai/unsloth/blob/144b3803e957fbd2dccd43896a21084cfc0d9488/unsloth/trainer.py",
+    "locator": "L725",
+    "sha256": "33bbebfb9c08608e9465f32d0b7146646a3e47b76110841f058d766ccc88ef24"
+  },
+  {
+    "downstream": "unsloth",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "unsloth imports Datasets (Dataset) in unsloth/trainer.py.",
+    "source": "https://github.com/unslothai/unsloth/blob/144b3803e957fbd2dccd43896a21084cfc0d9488/unsloth/trainer.py",
+    "locator": "L273",
+    "sha256": "34b9664c3ff263499125d68a4c453b4323c7416ceffce31734ed4fba7d366277"
+  },
+  {
+    "downstream": "upstage",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The SOLAR-0-70b-16bit model card shows a code example that imports PyTorch.",
+    "source": "https://huggingface.co/upstage/SOLAR-0-70b-16bit/blob/43ff16100b9aec3c4d0c56116796149c1c455efc/README.md",
+    "locator": "L56",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "vistec-depa-ai-research-institute-of-thailand",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "thai2transformers imports Transformers in scripts/train_tokenizer.py.",
+    "source": "https://github.com/vistec-AI/thai2transformers/blob/458fcd28911cc1d433a820907e468b66e7751ae3/scripts/train_tokenizer.py",
+    "locator": "L4",
+    "sha256": "e0ac684d1c2989f4c76d27970640377507ca2b1276804a3498239923abdf1290"
+  },
+  {
+    "downstream": "vistec-depa-ai-research-institute-of-thailand",
+    "work": "Tokenizers",
+    "kind": "Code",
+    "claim": "thai2transformers imports Tokenizers (Tokenizer) in scripts/train_tokenizer.py.",
+    "source": "https://github.com/vistec-AI/thai2transformers/blob/458fcd28911cc1d433a820907e468b66e7751ae3/scripts/train_tokenizer.py",
+    "locator": "L7",
+    "sha256": "c0c3dbd14b1f46555b4385b814f36ee8ce7975251802217d5b93eb744735258c"
+  },
+  {
+    "downstream": "visual-geometry-group",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "vgg_face2 imports PyTorch in standard_evaluation/pytorch_feature_extractor.py.",
+    "source": "https://github.com/ox-vgg/vgg_face2/blob/921df0a400f599d0b1a201fbfbb9117e6d794e0d/standard_evaluation/pytorch_feature_extractor.py",
+    "locator": "L4",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "vllm",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "vllm-torchtpu imports PyTorch in src/vllm_torchtpu/utils.py.",
+    "source": "https://github.com/vllm-project/vllm-torchtpu/blob/6df35c0bd9ea01ad4e2247d377a7524d5003d245/src/vllm_torchtpu/utils.py",
+    "locator": "L23",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "vllm",
+    "work": "JAX",
+    "kind": "Code",
+    "claim": "vllm-torchtpu imports JAX in src/vllm_torchtpu/utils.py.",
+    "source": "https://github.com/vllm-project/vllm-torchtpu/blob/6df35c0bd9ea01ad4e2247d377a7524d5003d245/src/vllm_torchtpu/utils.py",
+    "locator": "L22",
+    "sha256": "7092dc714ea0a1135ffe0a20496c8bc78a9411dac6f7d463e755e4edf7b555dc"
+  },
+  {
+    "downstream": "voicelab-ai",
+    "work": "Transformers",
+    "kind": "Usage example",
+    "claim": "The herbert-base-cased-sentiment model card shows a code example that imports Transformers.",
+    "source": "https://huggingface.co/Voicelab/herbert-base-cased-sentiment/blob/ca028e48c7bae75f348e1d2a04d7a7beafb800cd/README.md",
+    "locator": "L17",
+    "sha256": "cecf29a23c6f53c931e99bf8cec38a99b1567c93531635dadd69b6cc1f580643"
+  },
+  {
+    "downstream": "voicelab-ai",
+    "work": "PyTorch",
+    "kind": "Usage example",
+    "claim": "The trurl-2-13b-academic model card shows a code example that imports PyTorch.",
+    "source": "https://huggingface.co/Voicelab/trurl-2-13b-academic/blob/cdbd008db827f27831b736289d543e12fe17eb2e/README.md",
+    "locator": "L94",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "z-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "ChatGLM-6B imports PyTorch in ptuning/trainer.py.",
+    "source": "https://github.com/zai-org/ChatGLM-6B/blob/401bf3a8a7dd8a26fba189551dccfc61a7079b4e/ptuning/trainer.py",
+    "locator": "L59",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "z-ai",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "ChatGLM-6B imports Transformers in ptuning/trainer.py.",
+    "source": "https://github.com/zai-org/ChatGLM-6B/blob/401bf3a8a7dd8a26fba189551dccfc61a7079b4e/ptuning/trainer.py",
+    "locator": "L41",
+    "sha256": "29dd64d78bdd45e8d181f2e4de33ef96e7dfe6a45b8da8d67adf99196903bec4"
+  },
+  {
+    "downstream": "z-ai",
+    "work": "Accelerate",
+    "kind": "Code",
+    "claim": "ChatGLM-6B imports Accelerate in ptuning/trainer.py.",
+    "source": "https://github.com/zai-org/ChatGLM-6B/blob/401bf3a8a7dd8a26fba189551dccfc61a7079b4e/ptuning/trainer.py",
+    "locator": "L202",
+    "sha256": "c09d0b905c32dc6b1e08b56549f24a18cdcd3e1cd3460a0327514781b0e6bf95"
+  },
+  {
+    "downstream": "zyphra",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Zonos imports PyTorch in zonos/model.py.",
+    "source": "https://github.com/Zyphra/Zonos/blob/bc40d98e1e1ab54fc65c483be127a90e3c7c0645/zonos/model.py",
+    "locator": "L5",
+    "sha256": "cf1070d3a16f24b230d83777452aa96250d11504c641f4eb878cc10f347d1afa"
+  },
+  {
+    "downstream": "zyphra",
+    "work": "Hugging Face Hub",
+    "kind": "Code",
+    "claim": "Zonos imports Hugging Face Hub in zonos/model.py.",
+    "source": "https://github.com/Zyphra/Zonos/blob/bc40d98e1e1ab54fc65c483be127a90e3c7c0645/zonos/model.py",
+    "locator": "L7",
+    "sha256": "8b6b49dcfae0b14e195a150cab22b415ab968b6d9904bbb52fa5cd9d92d0c8f1"
+  },
+  {
+    "downstream": "zyphra",
+    "work": "Safetensors",
+    "kind": "Code",
+    "claim": "Zonos imports Safetensors in zonos/model.py.",
+    "source": "https://github.com/Zyphra/Zonos/blob/bc40d98e1e1ab54fc65c483be127a90e3c7c0645/zonos/model.py",
+    "locator": "L4",
+    "sha256": "acddb502cb06a8b4e988a8f905af2343a4c0e7d97ca165db1d141e2a9a3b53d5"
+  },
+  {
+    "downstream": "epoch-ai",
+    "work": "Inspect AI",
+    "kind": "Code",
+    "claim": "MirrorCode imports Inspect AI’s task and epoch definitions.",
+    "source": "https://github.com/epoch-research/MirrorCode/blob/5c9d7b00b0c6d7609003e33896cd41d28f092fcb/mc/task.py",
+    "locator": "L8",
+    "sha256": "ac67ae18cff59ecfd06899f9548dc48e96fb8f169190b8ad29a5672d068a2513"
+  },
+  {
+    "downstream": "gorilla",
+    "work": "llama.cpp",
+    "kind": "Code",
+    "claim": "Gorilla reports using llama.cpp for its OpenFunctions v2 quantization.",
+    "source": "https://huggingface.co/gorilla-llm/gorilla-openfunctions-v2-gguf/blob/bab1cf50a4dd54be06c5ea16fd00e60e872bcd9a/README.md",
+    "locator": "L26",
+    "sha256": "6ffa7185e9597cfcc47369eb223a217eb3f7537ff8c02ce7bbeae5c02a961335"
+  },
+  {
+    "downstream": "openeurollm",
+    "work": "Weights & Biases",
+    "kind": "Code",
+    "claim": "OpenEuroLLM tracked Prelude training loss and throughput in Weights & Biases.",
+    "source": "https://huggingface.co/openeurollm/prelude-base/blob/d5eddb5681223f9f72d1d3ab36cb672d4d6aaf23/README.md",
+    "locator": "L94",
+    "sha256": "29378857bc2a6a72cec9f99b393213cb1a1c47308a103a2b7db30909c8ac2b37"
+  },
+  {
+    "downstream": "upstage",
+    "work": "DeepSpeed",
+    "kind": "Code",
+    "claim": "Upstage lists DeepSpeed in the fine-tuning stack for SOLAR-0-70B.",
+    "source": "https://huggingface.co/upstage/SOLAR-0-70b-16bit/blob/43ff16100b9aec3c4d0c56116796149c1c455efc/README.md",
+    "locator": "L80",
+    "sha256": "151ed74c1dd953102e1bfb8769307a40d61b480dd7242cb8da221bf049cca85e"
+  },
+  {
+    "downstream": "upstage",
+    "work": "Accelerate",
+    "kind": "Code",
+    "claim": "Upstage lists Accelerate in the fine-tuning stack for SOLAR-0-70B.",
+    "source": "https://huggingface.co/upstage/SOLAR-0-70b-16bit/blob/43ff16100b9aec3c4d0c56116796149c1c455efc/README.md",
+    "locator": "L80",
+    "sha256": "151ed74c1dd953102e1bfb8769307a40d61b480dd7242cb8da221bf049cca85e"
+  },
+  {
+    "downstream": "upstage",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "Upstage lists Transformers in the fine-tuning stack for SOLAR-0-70B.",
+    "source": "https://huggingface.co/upstage/SOLAR-0-70b-16bit/blob/43ff16100b9aec3c4d0c56116796149c1c455efc/README.md",
+    "locator": "L80",
+    "sha256": "151ed74c1dd953102e1bfb8769307a40d61b480dd7242cb8da221bf049cca85e"
+  },
+  {
+    "downstream": "voicelab-ai",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "The vlt5-base-keywords training data was tokenized with a 50,000-token SentencePiece unigram model.",
+    "source": "https://huggingface.co/Voicelab/vlt5-base-keywords/blob/89a069b6626ad817ceaddf1f08271cd1aadb138a/README.md",
+    "locator": "L76",
+    "sha256": "882e216c79b7090d903b2399c1d66272142afda06231e2c324460f8544d6415c"
+  },
+  {
+    "downstream": "hplt",
+    "work": "Weights & Biases",
+    "kind": "Code",
+    "claim": "The HPLT Maltese BERT card links training statistics on Weights & Biases.",
+    "source": "https://huggingface.co/HPLT/hplt_bert_base_2_0_mlt-Latn/blob/3ea44b14a353c7b514edd4df3ad81823713d58b8/README.md",
+    "locator": "L35",
+    "sha256": "481eed3b9d1432947103657fc7d7f4d00ae67146ba3d8b2a56b27e7bb1b99875"
+  },
+  {
+    "downstream": "rinna",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "Rinna trained its Japanese GPT-2 vocabulary with SentencePiece on Japanese Wikipedia.",
+    "source": "https://huggingface.co/rinna/japanese-gpt2-medium/blob/8ce2399c33e99013a593ea9389378fd86662b9c7/README.md",
+    "locator": "L41",
+    "sha256": "9b51761d47d1e839fef1df9f8e069ff0cdef2450df2c4725e0a2f1e7e3f30651"
+  },
+  {
+    "downstream": "stockmark",
+    "work": "SentencePiece",
+    "kind": "Code",
+    "claim": "Stockmark used SentencePiece to train the Japanese news BART vocabulary.",
+    "source": "https://huggingface.co/stockmark/bart-base-japanese-news/blob/5b111ef80900000215e159410cda378d441d14f4/README.md",
+    "locator": "L125",
+    "sha256": "6a2945038a23108c9c47aebd4f7d8ad858dec960b28830b64a37867c760188c9"
+  },
+  {
+    "downstream": "institute-of-computer-science-pas",
+    "work": "DeepSpeed",
+    "kind": "Code",
+    "claim": "The Bielik-11B-IPIS-Translator card lists DeepSpeed in its LoRA instruction-tuning stack.",
+    "source": "https://huggingface.co/ipipan/Bielik-11B-IPIS-Translator/blob/5e0ecad6c02f98f1458896492f2d6e03ae294f07/README.md",
+    "locator": "L104",
+    "sha256": "ab56276b3d072138d9c1465ad767a2c70aad27fb4e1ffee665ca2f59d870ec61"
+  },
+  {
+    "downstream": "institute-of-computer-science-pas",
+    "work": "FlashAttention",
+    "kind": "Code",
+    "claim": "The Bielik-11B-IPIS-Translator card lists FlashAttention in its LoRA instruction-tuning stack.",
+    "source": "https://huggingface.co/ipipan/Bielik-11B-IPIS-Translator/blob/5e0ecad6c02f98f1458896492f2d6e03ae294f07/README.md",
+    "locator": "L104",
+    "sha256": "ab56276b3d072138d9c1465ad767a2c70aad27fb4e1ffee665ca2f59d870ec61"
+  },
+  {
+    "downstream": "institute-of-computer-science-pas",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "The Bielik-11B-IPIS-Translator card lists Transformers in its LoRA instruction-tuning stack.",
+    "source": "https://huggingface.co/ipipan/Bielik-11B-IPIS-Translator/blob/5e0ecad6c02f98f1458896492f2d6e03ae294f07/README.md",
+    "locator": "L104",
+    "sha256": "ab56276b3d072138d9c1465ad767a2c70aad27fb4e1ffee665ca2f59d870ec61"
+  },
+  {
+    "downstream": "institute-of-computer-science-pas",
+    "work": "TRL",
+    "kind": "Code",
+    "claim": "The Bielik-11B-IPIS-Translator card lists TRL in its LoRA instruction-tuning stack.",
+    "source": "https://huggingface.co/ipipan/Bielik-11B-IPIS-Translator/blob/5e0ecad6c02f98f1458896492f2d6e03ae294f07/README.md",
+    "locator": "L104",
+    "sha256": "ab56276b3d072138d9c1465ad767a2c70aad27fb4e1ffee665ca2f59d870ec61"
+  },
+  {
+    "downstream": "institute-of-computer-science-pas",
+    "work": "PEFT",
+    "kind": "Code",
+    "claim": "The Bielik-11B-IPIS-Translator card lists PEFT in its LoRA instruction-tuning stack.",
+    "source": "https://huggingface.co/ipipan/Bielik-11B-IPIS-Translator/blob/5e0ecad6c02f98f1458896492f2d6e03ae294f07/README.md",
+    "locator": "L104",
+    "sha256": "ab56276b3d072138d9c1465ad767a2c70aad27fb4e1ffee665ca2f59d870ec61"
+  },
+  {
+    "downstream": "institute-of-computer-science-pas",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "The Bielik-11B-IPIS-Translator card lists Datasets in its LoRA instruction-tuning stack.",
+    "source": "https://huggingface.co/ipipan/Bielik-11B-IPIS-Translator/blob/5e0ecad6c02f98f1458896492f2d6e03ae294f07/README.md",
+    "locator": "L104",
+    "sha256": "ab56276b3d072138d9c1465ad767a2c70aad27fb4e1ffee665ca2f59d870ec61"
+  },
+  {
+    "downstream": "linagora",
+    "work": "Unsloth",
+    "kind": "Code",
+    "claim": "The Labess-7b-chat team reports training with Unsloth.",
+    "source": "https://huggingface.co/linagora/Labess-7b-chat/blob/0bcf64e9622d267c2b26edb25948f0d4a0db3262/README.md",
+    "locator": "L91",
+    "sha256": "0f8b877c937d703a64ed0af25dc9abf634d7a563926377ea2e6b14236828110a"
+  },
+  {
+    "downstream": "linagora",
+    "work": "TRL",
+    "kind": "Code",
+    "claim": "The Labess-7b-chat team reports training with TRL.",
+    "source": "https://huggingface.co/linagora/Labess-7b-chat/blob/0bcf64e9622d267c2b26edb25948f0d4a0db3262/README.md",
+    "locator": "L91",
+    "sha256": "0f8b877c937d703a64ed0af25dc9abf634d7a563926377ea2e6b14236828110a"
+  },
+  {
+    "downstream": "naiss",
+    "work": "MLX",
+    "kind": "Code",
+    "claim": "The NAISS-hosted Prelude 9B Swedish Hemma v0.2 card reports four-bit QLoRA fine-tuning with MLX.",
+    "source": "https://huggingface.co/naiss-se/prelude-9b-sv-hemma-v0.2/blob/9f714f799e46fe29285d85fb182bdd7e707885cf/README.md",
+    "locator": "L43",
+    "sha256": "f322353266e93708dbe45b6a218b039697327ee8970a3cc32f5845850807ed99"
+  },
+  {
+    "downstream": "opi-pib",
+    "work": "Common Crawl",
+    "kind": "Data",
+    "claim": "The Polish ModernBERT pretraining mixture included the CC-MAIN-2019-43 crawl.",
+    "source": "https://huggingface.co/OPI-PIB/pl-ModernBERT-512-large/blob/0f3942edfabbd73f11d014784c5709ecf4026a94/README.md",
+    "locator": "L39",
+    "sha256": "447da9a37313b224298a195e5dc17e800283ddde6e2fa388a24411f6ff6a77d3"
+  },
+  {
+    "downstream": "mi-eind",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Miðeind reports training its Icelandic ByT5 correction model with PyTorch.",
+    "source": "https://huggingface.co/mideind/yfirlestur-icelandic-correction-byt5/blob/d628a9359dd021051c8d49a099fd04ee2865ef86/README.md",
+    "locator": "L14",
+    "sha256": "6e06a37d543defd8b42cf6cb5935b4c2d7b556665587b6fdec93f182fcbaaeb1"
+  },
+  {
+    "downstream": "motif-technologies",
+    "work": "PyTorch",
+    "kind": "Evaluation",
+    "claim": "Motif’s activation benchmark compares a PyTorch reference, a compiled version and a CUDA kernel.",
+    "source": "https://huggingface.co/Motif-Technologies/activation/blob/133a8b1024be3314937c76d177f293915535c45d/README.md",
+    "locator": "L245",
+    "sha256": "51402fd37949aa0346471c00c3f7847f6147baf7bff4efc2732c8b8d7ec95f30"
+  },
+  {
+    "downstream": "moonshot-ai",
+    "work": "vLLM",
+    "kind": "Code",
+    "claim": "Moonshot reports submitting a vLLM integration for Kimi-VL. This documents integration work only.",
+    "source": "https://huggingface.co/moonshotai/Kimi-VL-A3B-Thinking/blob/7d99e220af610d8624fcba22b2c076c7ed528f14/README.md",
+    "locator": "L136",
+    "sha256": "10721f702db4262b9357258502084c8613fdb9b66c6a43fb6c065381c828190c"
+  },
+  {
+    "downstream": "taltech-language-technology",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "The Estonian Whisper card documents conversion to Transformers format after fine-tuning in ESPnet.",
+    "source": "https://huggingface.co/TalTechNLP/whisper-medium-et/blob/6759493aaee22750e935b2c8cf4fb0eff00909d6/README.md",
+    "locator": "L86",
+    "sha256": "018ecb1312830674d688ea2764a5d27a5b4af431699b09722ef1effe69c4eb60"
   }
 ]

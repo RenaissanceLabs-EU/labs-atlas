@@ -22,7 +22,12 @@ def slug(name):
 def extra_rows(names):
     rows = json.loads(EXTRA.read_text())
     # Independent projects need no invented creator lab. Reuse source validation.
+    seen = set()
     for r in rows:
+        key = (r['downstream'], r['work'], r['source'], r['locator'])
+        if key in seen or r['kind'] == 'Model':
+            raise ValueError(f'Invalid or repeated Stack evidence: {key}')
+        seen.add(key)
         validate([dict(r, upstream='@project')], set(names) | {'@project'})
     return rows
 
@@ -76,8 +81,12 @@ class Stack:
         cards = []
         for name in sorted(self.profiles[lab], key=lambda n: (CATEGORIES.index(self.catalog[n]["category"]), n.casefold())):
             cat = self.catalog[name]['category']
+            kinds = {r['kind'] for r in self.index[name][lab]}
+            label = cat
+            if kinds <= {'Usage example', 'Dependency'}:
+                label += ' · ' + ('Dependency only' if kinds == {'Dependency'} else 'Example only' if kinds == {'Usage example'} else 'Examples and dependencies')
             cards.append(f"""<details class="peer" id="tech-{slug(name)}">
-              <summary class="nb">{symbol(name)}<span><b>{esc(name)}</b><small>{esc(cat)}</small></span></summary>
+              <summary class="nb">{symbol(name)}<span><b>{esc(name)}</b><small>{esc(label)}</small></span></summary>
               <div class="peer-body">{self.proof(name, lab)}
                 <a href="/stack/#{slug(name)}">Explore {esc(name)} →</a></div></details>""")
         return f"""<section class="wrap nearby peer-section" id="stack">
@@ -123,5 +132,5 @@ class Stack:
           <button type="reset">Reset</button></form>
           <div class="stack-meta"><span role="status">{len(self.catalog)} technologies · {len(self.profiles)} labs</span>
           <details><summary>How to read the evidence</summary>
-          <p>Counts include labs with a cited project, paper, package dependency or example. A dependency lists a package. An example shows a possible setup. Neither proves training use. Each claim is limited to the work described in its source. Icons identify projects or their organizations. Coverage is selective.</p></details></div>
+          <p>Counts include labs with a cited project, paper, package dependency or example. A dependency lists a package. An example shows a possible setup. Neither proves training use. Each claim is limited to the work described in its source. Icons identify projects or their organizations. A code import shows a project reference, not necessarily execution. Coverage is selective.</p></details></div>
           {''.join(sections)}</div></main>"""

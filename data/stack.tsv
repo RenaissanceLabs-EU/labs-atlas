@@ -69,3 +69,7 @@ Experiment tracking	Weights & Biases	Log metrics and compare training runs.	http
 Experiment tracking	TensorBoard	Visualize training curves and model graphs.	https://github.com/tensorflow/tensorboard
 Experiment tracking	MLflow	Record parameters, metrics and experiment artifacts.	https://github.com/mlflow/mlflow
 Experiment tracking	Optuna	Search hyperparameter configurations across trials.	https://github.com/optuna/optuna
+Data preparation	Apache Spark	Process large datasets across a cluster with distributed jobs.	https://spark.apache.org/
+Training	MLX	Train and run models on Apple silicon.	https://github.com/ml-explore/mlx
+Post-training	Unsloth	Fine-tune language models with memory-efficient kernels.	https://github.com/unslothai/unsloth
+Evaluation	Inspect AI	Define evaluation tasks, agents and scoring functions.	https://github.com/UKGovernmentBEIS/inspect_ai

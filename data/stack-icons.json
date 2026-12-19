@@ -3,6 +3,10 @@
     "path": "stack/hf.svg",
     "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
   },
+  "Apache Spark": {
+    "path": "stack/spark.ico",
+    "source": "https://spark.apache.org/favicon.ico"
+  },
   "Arena-Hard-Auto": {
     "path": "logos/lmarena.png",
     "source": "Atlas lab logo"
@@ -87,6 +91,10 @@
     "path": "stack/hf.svg",
     "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
   },
+  "Inspect AI": {
+    "path": "stack/inspect-ai.jpg",
+    "source": "https://github.com/UKGovernmentBEIS.png?size=96"
+  },
   "JAX": {
     "path": "stack/jax.png",
     "source": "https://docs.jax.dev/en/latest/_static/favicon.png"
@@ -106,6 +114,10 @@
   "Levanter": {
     "path": "logos/marin.png",
     "source": "Atlas lab logo"
+  },
+  "MLX": {
+    "path": "stack/mlx.png",
+    "source": "https://github.com/ml-explore.png?size=96"
   },
   "MLflow": {
     "path": "stack/mlflow.ico",
@@ -237,6 +249,10 @@
   },
   "UltraFeedback": {
     "path": "logos/openbmb-modelbest.png",
+    "source": "Atlas lab logo"
+  },
+  "Unsloth": {
+    "path": "logos/unsloth.png",
     "source": "Atlas lab logo"
   },
   "Weights & Biases": {

@@ -103,6 +103,13 @@ class EvidenceTests(unittest.TestCase):
                     self.assertIn(citation(record), profile)
                     self.assertIn(citation(record), page)
 
+    def test_stack_supporting_evidence_is_visible_before_expansion(self):
+        stack = Stack(self.graph, lambda lab, cls: '')
+        self.assertIn('Example only</small>', stack.profile('bioptimus'))
+        self.assertIn('Dependency only</small>', stack.profile('sprakbanken-text'))
+        self.assertIn('href="/stack/#mlx"', stack.profile('naiss'))
+        self.assertNotIn('href="/stack/#mlx"', stack.profile('renaissance-labs'))
+
     def test_stack_icons_are_local(self):
         stack = Stack(self.graph, lambda lab, cls: '')
         for name, icon in MARKS.items():
