@@ -80,33 +80,134 @@ def hf_licence(tags):
 
 
 def huggingface(org):
-    ov = http_json(f"https://huggingface.co/api/organizations/{urllib.parse.quote(org)}/overview")
-    time.sleep(0.5)
-    if ov is None:
-        ov = http_json(f"https://huggingface.co/api/users/{urllib.parse.quote(org)}/overview")
-        time.sleep(0.5)
-    if ov is None: return None
-    out = {"org": org, "models": ov.get("numModels"), "datasets": ov.get("numDatasets"), "spaces": ov.get("numSpaces")}
     q = urllib.parse.quote(org)
-    top = http_json(f"https://huggingface.co/api/models?author={q}&sort=downloads&direction=-1&limit=25&full=true") or []
-    time.sleep(0.5)
+    ov = http_json(f"https://huggingface.co/api/organizations/{q}/overview")
+    time.sleep(0.4)
+    if ov is None:
+        ov = http_json(f"https://huggingface.co/api/users/{q}/overview")
+        time.sleep(0.4)
+    if ov is None: return None
+    num_models = ov.get("numModels") or 0
+    num_datasets = ov.get("numDatasets") or 0
+    num_spaces = ov.get("numSpaces") or 0
+    out = {
+        "org": org,
+        "models": num_models,
+        "datasets": num_datasets,
+        "spaces": num_spaces,
+    }
+    if isinstance(ov.get("numFollowers"), int):
+        out["followers"] = ov["numFollowers"]
+
+    expand = (
+        "expand[]=downloads&expand[]=downloadsAllTime&expand[]=likes"
+        "&expand[]=tags&expand[]=createdAt&expand[]=lastModified"
+    )
+    models = http_json(
+        f"https://huggingface.co/api/models?author={q}&sort=downloads&direction=-1&limit=100&{expand}"
+    ) or []
+    time.sleep(0.4)
     lic = {}
-    for m in top: lic[hf_licence(m.get("tags"))] = lic.get(hf_licence(m.get("tags")), 0) + 1
+    for m in models[:25]:
+        lic[hf_licence(m.get("tags"))] = lic.get(hf_licence(m.get("tags")), 0) + 1
     out["model_licenses"] = lic
-    new = http_json(f"https://huggingface.co/api/models?author={q}&sort=createdAt&direction=-1&limit=2") or []
-    time.sleep(0.5)
-    if new:
-        out["latest_model"] = {"name": new[0].get("id"), "url": f"https://huggingface.co/{new[0].get('id')}", "created": new[0].get("createdAt")}
-    dl = http_json(f"https://huggingface.co/api/datasets?author={q}&sort=createdAt&direction=-1&limit=20&full=true") or []
-    time.sleep(0.5)
-    dlic = {}
-    for d in dl: dlic[hf_licence(d.get("tags"))] = dlic.get(hf_licence(d.get("tags")), 0) + 1
-    out["dataset_licenses"] = dlic
-    if dl:
-        out["latest_dataset"] = {"name": dl[0].get("id"), "url": f"https://huggingface.co/datasets/{dl[0].get('id')}", "created": dl[0].get("createdAt")}
-    mod = http_json(f"https://huggingface.co/api/models?author={q}&sort=lastModified&direction=-1&limit=1") or []
-    time.sleep(0.5)
-    if mod: out["last_modified"] = mod[0].get("lastModified")
+
+    m_dl_30d = sum(int(m.get("downloads") or 0) for m in models)
+    m_dl_all = sum(int(m.get("downloadsAllTime") or m.get("downloads") or 0) for m in models)
+    m_likes = sum(int(m.get("likes") or 0) for m in models)
+    out["model_downloads_30d"] = m_dl_30d
+    out["model_downloads_all_time"] = m_dl_all
+    out["model_likes"] = m_likes
+    out["models_sampled"] = len(models)
+    out["top_models"] = [
+        {
+            "id": m.get("id"),
+            "url": f"https://huggingface.co/{m.get('id')}",
+            "downloads_30d": int(m.get("downloads") or 0),
+            "downloads_all_time": int(m.get("downloadsAllTime") or m.get("downloads") or 0),
+            "likes": int(m.get("likes") or 0),
+        }
+        for m in models[:5]
+        if m.get("id")
+    ]
+
+    if num_models <= len(models) and models:
+        newest_m = max(models, key=lambda m: m.get("createdAt") or "")
+        if newest_m.get("id"):
+            out["latest_model"] = {
+                "name": newest_m["id"],
+                "url": f"https://huggingface.co/{newest_m['id']}",
+                "created": newest_m.get("createdAt"),
+            }
+        last_mod = max((m.get("lastModified") or "" for m in models), default="")
+        if last_mod:
+            out["last_modified"] = last_mod
+    else:
+        new = http_json(f"https://huggingface.co/api/models?author={q}&sort=createdAt&direction=-1&limit=2") or []
+        time.sleep(0.4)
+        if new:
+            out["latest_model"] = {
+                "name": new[0].get("id"),
+                "url": f"https://huggingface.co/{new[0].get('id')}",
+                "created": new[0].get("createdAt"),
+            }
+        mod = http_json(f"https://huggingface.co/api/models?author={q}&sort=lastModified&direction=-1&limit=1") or []
+        time.sleep(0.4)
+        if mod:
+            out["last_modified"] = mod[0].get("lastModified")
+
+    datasets = http_json(
+        f"https://huggingface.co/api/datasets?author={q}&sort=downloads&direction=-1&limit=100&{expand}"
+    ) or []
+    time.sleep(0.4)
+    d_dl_30d = sum(int(d.get("downloads") or 0) for d in datasets)
+    d_dl_all = sum(int(d.get("downloadsAllTime") or d.get("downloads") or 0) for d in datasets)
+    d_likes = sum(int(d.get("likes") or 0) for d in datasets)
+    out["dataset_downloads_30d"] = d_dl_30d
+    out["dataset_downloads_all_time"] = d_dl_all
+    out["dataset_likes"] = d_likes
+    out["datasets_sampled"] = len(datasets)
+    out["top_datasets"] = [
+        {
+            "id": d.get("id"),
+            "url": f"https://huggingface.co/datasets/{d.get('id')}",
+            "downloads_30d": int(d.get("downloads") or 0),
+            "downloads_all_time": int(d.get("downloadsAllTime") or d.get("downloads") or 0),
+            "likes": int(d.get("likes") or 0),
+        }
+        for d in datasets[:5]
+        if d.get("id") and (d.get("downloads") or d.get("downloadsAllTime") or d.get("likes"))
+    ]
+
+    if num_datasets <= len(datasets) and datasets:
+        by_new = sorted(datasets, key=lambda d: d.get("createdAt") or "", reverse=True)
+        dlic = {}
+        for d in by_new[:20]:
+            dlic[hf_licence(d.get("tags"))] = dlic.get(hf_licence(d.get("tags")), 0) + 1
+        out["dataset_licenses"] = dlic
+        if by_new and by_new[0].get("id"):
+            out["latest_dataset"] = {
+                "name": by_new[0]["id"],
+                "url": f"https://huggingface.co/datasets/{by_new[0]['id']}",
+                "created": by_new[0].get("createdAt"),
+            }
+    else:
+        dl = http_json(f"https://huggingface.co/api/datasets?author={q}&sort=createdAt&direction=-1&limit=20&full=true") or []
+        time.sleep(0.4)
+        dlic = {}
+        for d in dl:
+            dlic[hf_licence(d.get("tags"))] = dlic.get(hf_licence(d.get("tags")), 0) + 1
+        out["dataset_licenses"] = dlic
+        if dl:
+            out["latest_dataset"] = {
+                "name": dl[0].get("id"),
+                "url": f"https://huggingface.co/datasets/{dl[0].get('id')}",
+                "created": dl[0].get("createdAt"),
+            }
+
+    out["total_downloads_30d"] = m_dl_30d + d_dl_30d
+    out["total_downloads_all_time"] = m_dl_all + d_dl_all
+    out["total_likes"] = m_likes + d_likes
     return out
 
 

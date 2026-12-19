@@ -369,12 +369,20 @@ def ago(days):
     return f"{y} year{'s' if y > 1 else ''} ago"
 
 
+def fmt_count(n):
+    if n is None: return "0"
+    n = int(n)
+    if n >= 1_000_000: return f"{n / 1_000_000:.1f}M"
+    if n >= 10_000: return f"{n / 1_000:.1f}k"
+    return f"{n:,}"
+
+
 def lab_openness(lid):
-    """Licence status and freshness from data/openness/<id>.json (fetched by tools/fetch_openness.py)."""
+    """Licence status, freshness, and HF metrics from data/openness/<id>.json (fetched by tools/fetch_openness.py)."""
     p = f"data/openness/{lid}.json"
-    if not os.path.exists(p): return None, None
+    if not os.path.exists(p): return None, None, None
     try: d = json.load(open(p, encoding="utf-8"))
-    except Exception: return None, None
+    except Exception: return None, None, None
     g, h = d.get("github") or {}, d.get("hf") or {}
     lic = {}
     if h.get("models"):
@@ -395,7 +403,30 @@ def lab_openness(lid):
         fresh = {"last_activity": last[:10], "days": days, "status": "active" if (days is not None and days <= 90) else "quiet" if (days is not None and days <= 365) else "dormant",
                  "latest": ({"name": latest["name"], "url": latest["url"], "date": latest["created"][:10], "kind": latest["kind"], "days": days_since(latest["created"])} if latest else None),
                  "recent_repos_90d": g.get("recent_repos_90d"), "latest_repo": g.get("latest_repo")}
-    return lic, fresh
+    hf_stats = None
+    if h.get("org") and (h.get("models") or h.get("datasets") or h.get("spaces") or h.get("total_downloads_30d") is not None):
+        hf_stats = {
+            "org": h.get("org"),
+            "as_of": d.get("fetched"),
+            "models": int(h.get("models") or 0),
+            "datasets": int(h.get("datasets") or 0),
+            "spaces": int(h.get("spaces") or 0),
+            "followers": h.get("followers") if isinstance(h.get("followers"), int) else None,
+            "model_downloads_30d": h.get("model_downloads_30d"),
+            "model_downloads_all_time": h.get("model_downloads_all_time"),
+            "model_likes": h.get("model_likes"),
+            "models_sampled": h.get("models_sampled"),
+            "dataset_downloads_30d": h.get("dataset_downloads_30d"),
+            "dataset_downloads_all_time": h.get("dataset_downloads_all_time"),
+            "dataset_likes": h.get("dataset_likes"),
+            "datasets_sampled": h.get("datasets_sampled"),
+            "total_downloads_30d": h.get("total_downloads_30d"),
+            "total_downloads_all_time": h.get("total_downloads_all_time"),
+            "total_likes": h.get("total_likes"),
+            "top_models": h.get("top_models") or [],
+            "top_datasets": h.get("top_datasets") or [],
+        }
+    return lic, fresh, hf_stats
 
 
 def esc(s):
@@ -551,6 +582,9 @@ def lab_page(l, labs):
     stats.append(("Type", TYPES[l["type"]]))
     stats.append(("Based in", loc or l["region"]))
     if l.get("fresh"): stats.append(("Last activity", ago(l["fresh"]["days"]).capitalize(), l["fresh"]["last_activity"]))
+    hfs = l.get("hf_stats")
+    if hfs and (hfs.get("total_downloads_30d") or 0) > 0:
+        stats.append(("HF downloads (30d)", fmt_count(hfs["total_downloads_30d"])))
     if l["papers"]: stats.append(("Key papers", str(len(l["papers"]))))
     feat = len(l["github_highlights"]) + len(l["hf_highlights"])
     if feat: stats.append(("Featured projects", str(feat)))
@@ -608,6 +642,8 @@ def lab_page(l, labs):
     hf = panel("hf", "hf", "Hugging Face", l["huggingface"], l["hf_highlights"], kinds=True)
     fr = fresh_section(l)
     if fr: add("activity", "Recent activity", fr)
+    hfm = hf_metrics_section(l)
+    if hfm: add("hf-metrics", "Hugging Face metrics", hfm)
     if gh or hf:
         add("open-source", "Open source", f'<div class="panels">{gh}{hf}</div>')
 
@@ -761,7 +797,61 @@ def fresh_section(l):
     if f.get("recent_repos_90d") is not None:
         cards.append(f'<div class="fcard"><span class="eyebrow">Repos updated, last 90 days</span><b class="fbig">{f["recent_repos_90d"]}</b><small>public GitHub repositories with new commits</small></div>')
     head = f'<p class="fstate f-{f["status"]}"><span class="fdot f-{f["status"]}"></span>{FRESH_LABEL[f["status"]]}: last public activity {ago_span(f["last_activity"], f["days"])} ({esc(f["last_activity"])})</p>'
-    return head + f'<div class="fgrid">{"".join(cards)}</div><p class="fine">Based on public GitHub pushes and Hugging Face uploads, refreshed weekly.</p>'
+    return head + f'<div class="fgrid">{"".join(cards)}</div><p class="fine">Based on public GitHub pushes and Hugging Face uploads, refreshed daily.</p>'
+
+
+def hf_metrics_section(l):
+    h = l.get("hf_stats")
+    if not h or h.get("total_downloads_30d") is None:
+        return ""
+    dl_30d = int(h.get("total_downloads_30d") or 0)
+    dl_all = int(h.get("total_downloads_all_time") or dl_30d)
+    m_30d = int(h.get("model_downloads_30d") or 0)
+    d_30d = int(h.get("dataset_downloads_30d") or 0)
+    m_all = int(h.get("model_downloads_all_time") or m_30d)
+    d_all = int(h.get("dataset_downloads_all_time") or d_30d)
+    likes = int(h.get("total_likes") or 0)
+    models = int(h.get("models") or 0)
+    datasets = int(h.get("datasets") or 0)
+    spaces = int(h.get("spaces") or 0)
+    total_releases = models + datasets + spaces
+
+    sampled_note = ""
+    if (h.get("models_sampled") and models > h["models_sampled"]) or (h.get("datasets_sampled") and datasets > h["datasets_sampled"]):
+        sampled_note = " (top 100 models & datasets)"
+
+    cards = [
+        f'<div class="fcard"><span class="eyebrow">Downloads · 30 days</span><b class="fbig" title="{dl_30d:,}">{esc(fmt_count(dl_30d))}</b><small>{esc(fmt_count(m_30d))} models · {esc(fmt_count(d_30d))} datasets</small></div>',
+        f'<div class="fcard"><span class="eyebrow">All-time downloads</span><b class="fbig" title="{dl_all:,}">{esc(fmt_count(dl_all))}</b><small>{esc(fmt_count(m_all))} models · {esc(fmt_count(d_all))} datasets</small></div>',
+        f'<div class="fcard"><span class="eyebrow">Public releases</span><b class="fbig">{esc(fmt_count(total_releases))}</b><small>{models:,} models · {datasets:,} datasets · {spaces:,} spaces</small></div>',
+        f'<div class="fcard"><span class="eyebrow">Community likes</span><b class="fbig">{esc(fmt_count(likes))}</b><small>' + (f'{h["followers"]:,} org followers on HF' if isinstance(h.get("followers"), int) else 'across public models &amp; datasets') + '</small></div>',
+    ]
+
+    def _top_list(title, rows, org):
+        if not rows: return ""
+        items_html = []
+        for r in rows[:5]:
+            rid = r.get("id") or ""
+            short_id = rid.split("/", 1)[1] if "/" in rid and rid.lower().startswith(org.lower() + "/") else rid
+            url = clean_url(r.get("url"))
+            link = ext(url, esc(short_id), "hf-mname") if url else f'<span class="hf-mname">{esc(short_id)}</span>'
+            r30 = int(r.get("downloads_30d") or 0)
+            rall = int(r.get("downloads_all_time") or r30)
+            rlk = int(r.get("likes") or 0)
+            meta = f'<span class="hf-mstat" title="{r30:,} in last 30 days">{esc(fmt_count(r30))} <i>30d</i></span>'
+            if rall > r30:
+                meta += f'<span class="hf-mstat" title="{rall:,} all time">{esc(fmt_count(rall))} <i>all</i></span>'
+            if rlk > 0:
+                meta += f'<span class="hf-mstat hf-mlike" title="{rlk:,} likes">♥ {esc(fmt_count(rlk))}</span>'
+            items_html.append(f'<li>{link}<span class="hf-mmeta">{meta}</span></li>')
+        return f'<div class="hf-top"><span class="eyebrow">{esc(title)}</span><ul class="hf-top-list">{"".join(items_html)}</ul></div>'
+
+    top_m = _top_list("Most downloaded models", h.get("top_models") or [], h["org"])
+    top_d = _top_list("Most downloaded datasets", (h.get("top_datasets") or [])[:3], h["org"])
+    top_grid = f'<div class="hf-top-grid">{top_m}{top_d}</div>' if (top_m or top_d) else ""
+    org_link = ext(f'https://huggingface.co/{h["org"]}', esc(h["org"]))
+    fine = f'<p class="fine">Public Hugging Face Hub metrics for {org_link}{sampled_note}, synced daily via GitHub Actions (checked {esc(h.get("as_of") or TODAY)}).</p>'
+    return f'<div class="fgrid">{"".join(cards)}</div>{top_grid}{fine}'
 
 
 def ago_span(iso, days=None):
@@ -1369,16 +1459,23 @@ def main():
             l["mlon"] = round(l["lon"] + r * math.cos(ang) / max(0.2, math.cos(math.radians(l["lat"]))), 5)
     for l in labs:
         l["logo"] = os.path.exists(f"assets/logos/{l['id']}.png")
-        l["lic"], l["fresh"] = lab_openness(l["id"])
+        l["lic"], l["fresh"], l["hf_stats"] = lab_openness(l["id"])
     global DATA_VER
     write("data/labs.json", json.dumps({"generated": TODAY, "count": len(labs), "labs": labs}, ensure_ascii=False, indent=1))
     DATA_VER = asset_ver("data/labs.json")
     cols = ["id", "name", "type", "founded", "country", "city", "region", "lat", "lon", "website", "huggingface", "github", "x", "discord", "linkedin", "contact_email", "summary", "focus", "openness",
-            "weights_licences", "code_licences", "data_licences", "activity_status", "last_activity"]
+            "weights_licences", "code_licences", "data_licences", "activity_status", "last_activity",
+            "hf_models", "hf_datasets", "hf_downloads_30d", "hf_downloads_all_time", "hf_likes"]
     def derived(l):
-        lic, f = l.get("lic") or {}, l.get("fresh") or {}
+        lic, f, hfs = l.get("lic") or {}, l.get("fresh") or {}, l.get("hf_stats") or {}
         pick = lambda k: (f'{(lic.get(k) or {}).get("status") or ""}: ' + ", ".join(c["name"] for c in (lic.get(k) or {}).get("chips", []))) if lic.get(k) else ""
-        return {"weights_licences": pick("weights"), "code_licences": pick("code"), "data_licences": pick("data"), "activity_status": f.get("status", ""), "last_activity": f.get("last_activity", "")}
+        return {
+            "weights_licences": pick("weights"), "code_licences": pick("code"), "data_licences": pick("data"),
+            "activity_status": f.get("status", ""), "last_activity": f.get("last_activity", ""),
+            "hf_models": hfs.get("models", ""), "hf_datasets": hfs.get("datasets", ""),
+            "hf_downloads_30d": hfs.get("total_downloads_30d", ""), "hf_downloads_all_time": hfs.get("total_downloads_all_time", ""),
+            "hf_likes": hfs.get("total_likes", ""),
+        }
     with open("labs.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(cols)

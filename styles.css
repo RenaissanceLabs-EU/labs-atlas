@@ -600,6 +600,19 @@ a.fname:hover { color: var(--gold); }
 .fbadge.f-quiet { background: #f6edd6; color: #7a5c22; }
 .fbadge.f-dormant { background: var(--paper-deep); color: var(--ink-faint); }
 
+/* Hugging Face top models & datasets */
+.hf-top-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 14px; }
+.hf-top { padding: 16px 18px; border: 1px solid var(--rule); border-radius: 14px; background: #fffdf8; min-width: 0; }
+.hf-top .eyebrow { display: block; font-size: 11px; margin-bottom: 10px; }
+.hf-top-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.hf-top-list li { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding-top: 8px; border-top: 1px solid var(--rule); font-size: 13.5px; }
+.hf-top-list li:first-child { padding-top: 0; border-top: 0; }
+.hf-mname { font-weight: 500; text-decoration: none; overflow-wrap: anywhere; color: var(--ink); }
+a.hf-mname:hover { color: var(--gold); }
+.hf-mmeta { display: inline-flex; align-items: center; gap: 8px; flex: none; font-variant-numeric: tabular-nums; color: var(--ink-soft); font-size: 12.5px; }
+.hf-mstat i { font-style: normal; color: var(--ink-faint); font-size: 11px; margin-left: 2px; }
+.hf-mlike { color: #9a5b3b; }
+
 /* recently released strip */
 .recent { padding-top: clamp(22px, 3.6vh, 36px); padding-bottom: 4px; }
 .rtitle { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }

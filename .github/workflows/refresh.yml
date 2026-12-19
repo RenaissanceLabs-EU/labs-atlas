@@ -1,8 +1,8 @@
-name: Refresh licences and activity
+name: Refresh licences, HF metrics and activity
 
 on:
   schedule:
-    - cron: "17 4 * * 1"   # Mondays 04:17 UTC
+    - cron: "17 4 * * *"   # Daily 04:17 UTC
   workflow_dispatch:
 
 permissions:
@@ -31,6 +31,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Weekly refresh: licences and activity"
+            git commit -m "Daily refresh: licences, HF metrics and activity"
             git push
           fi
