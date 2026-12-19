@@ -1,0 +1,70 @@
+import json
+import unittest
+from unittest.mock import patch
+from reuse_candidates import metadata, confirm, fingerprint
+from check_relationships import check
+from relationships import DATA, Relationships, citation, validate
+
+
+class EvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        labs = json.loads((DATA.parent / 'labs.json').read_text())['labs']
+        cls.graph = Relationships(labs)
+
+    def test_invalid_claims_fail_closed(self):
+        row = self.graph.rows[0]
+        for patch in [{'upstream': row['downstream']}, {'downstream':'missing'},
+                      {'source':'https://github.com/random/repo'}, {'locator':'L12-L4'},
+                      {'sha256':''}, {'claim':' '}, {'source':'javascript:void(0)'}]:
+            with self.subTest(patch=patch), self.assertRaises(ValueError):
+                validate([{**row, **patch}], self.graph.names)
+        with self.assertRaises(ValueError):
+            validate([row, row], self.graph.names)
+
+    def test_every_claim_is_cited_on_both_profiles_and_in_index(self):
+        directory = self.graph.directory()
+        self.assertEqual(directory.count('class="evidence"'), len(self.graph.rows))
+        for row in self.graph.rows:
+            src, dst = row['upstream'], row['downstream']
+            for page in [directory, self.graph.profile(src), self.graph.profile(dst)]:
+                self.assertIn(citation(row), page)
+            self.assertIn(self.graph.lab(dst), self.graph.profile(src))
+            self.assertIn(self.graph.lab(src), self.graph.profile(dst))
+        self.assertFalse(self.graph.profile('unlisted'))
+
+    def test_model_requires_exact_upstream_and_pinned_declaration(self):
+        item = ['hf', 'deepseek', 'unsloth', 'base_model', 'deepseek-ai/R1', 'unsloth/R1', 'a'*40]
+        api = b'{"id":"deepseek-ai/R1","sha":"abc"}'
+        with patch('reuse_candidates.get', side_effect=[api,b'---\nbase_model: deepseek-ai/R1-extra\n---']):
+            self.assertIsNone(confirm(item))
+        with patch('reuse_candidates.get', side_effect=[api,b'---\nbase_model:\n- deepseek-ai/R1\n---']):
+            self.assertEqual(confirm(item)['locator'],'L2-L3')
+        with patch('reuse_candidates.get', return_value=b'{"id":"other/R1","sha":"abc"}'):
+            self.assertIsNone(confirm(item))
+
+    def test_namespace_and_self_links(self):
+        model = dict(id='unsloth/model',sha='a'*40,cardData={'base_model':'unsloth/other'})
+        self.assertFalse(list(metadata([model],'unsloth')))
+        self.assertFalse(list(metadata([model],'deepseek')))
+        model['cardData']['base_model']='deepseek-ai/lookalike'
+        self.assertEqual(len(list(metadata([model],'unsloth'))),1)
+
+    def test_source_drift(self):
+        row = dict(source='mock',locator='L2',sha256=fingerprint('before'))
+        with patch('check_relationships.fetch',return_value=['','after']):
+            with self.assertRaises(ValueError):
+                check(row)
+
+    def test_lab_coverage(self):
+        page = self.graph.directory()
+        self.assertEqual(page.count('data-logo="'),len(self.graph.names))
+        self.assertIn('id="network"',page)
+
+    def test_directions(self):
+        self.assertIn('Builds on', self.graph.profile('naiss'))
+        self.assertIn('Used by', self.graph.profile('openeurollm'))
+
+
+if __name__ == '__main__':
+    unittest.main()

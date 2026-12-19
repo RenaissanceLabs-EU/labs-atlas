@@ -8,6 +8,7 @@ Everything user-visible is HTML-escaped; only http(s) URLs are emitted as links.
 """
 import csv, glob, hashlib, html, json, math, os, re, sys, datetime, shutil, unicodedata
 from urllib.parse import urlparse
+from relationships import Relationships
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -567,7 +568,10 @@ def short(u):
     return (domain(u) + p.path.rstrip("/"))[:60]
 
 
-def lab_page(l, labs):
+REUSE_CSS = f'<link rel="stylesheet" href="/assets/connections.css?v={asset_ver("assets/connections.css")}">'
+
+
+def lab_page(l, labs, relationships):
     loc = ", ".join(x for x in (l["city"], l["country"]) if x)
     near = sorted((o for o in labs if o["id"] != l["id"]), key=lambda o: hav(l, o))[:4]
     tagline = l["tagline"] or l["summary"]
@@ -617,6 +621,10 @@ def lab_page(l, labs):
 
     if l["known_for"]:
         add("known-for", "Known for", '<ol class="famous">' + "".join(f'<li><span class="n">{i:02d}</span><p>{esc(k)}</p></li>' for i, k in enumerate(l["known_for"], 1)) + "</ol>")
+
+    reuse = relationships.profile(l["id"])
+    if reuse:
+        add("relationships", "Research connections", reuse)
 
     if l["contributions"]:
         lis = ""
@@ -727,6 +735,7 @@ def lab_page(l, labs):
           "sameAs": [u for u in (l["huggingface"], l["github"], l["x"], l["linkedin"]) if u]}
     if l["founded"]: ld["foundingDate"] = str(l["founded"])
     extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c") + "</script>\n"
+    if reuse: extra += REUSE_CSS
     alias = f'<span class="alias">{esc(l["alias"])}</span>' if l["alias"] else ""
     notice_html = f'<div class="wrap"><p class="notice"><b>Update</b> {esc(l["notice"])}</p></div>' if l["notice"] else ""
 
@@ -925,7 +934,7 @@ def index_page(labs):
   <section class="intro">
     <p class="eyebrow">Open Labs Atlas</p>
     <h1>The open frontier of intelligence.</h1>
-    <p class="lede">A world map of independent labs releasing open weights, open code and open data, with a page for each.</p>
+    <p class="lede">A world map of independent labs releasing open weights, open code and open data, with a page for each. <a href="/connections/">See how labs build on each other →</a></p>
     <div class="stats">
       <div class="stat"><b>{len(labs)}</b><span>labs</span></div>
       <div class="stat"><b>{countries}</b><span>countries</span></div>
@@ -1102,6 +1111,7 @@ def impact_page(labs):
     <h1>Shared open impact.</h1>
     <p class="lede">Models, datasets, and community downloads shared openly on Hugging Face by the labs in the Atlas — from national infrastructure and university groups to small independent collectives.</p>
     {summary}
+    <p class="fine"><a href="/connections/">Explore documented reuse across labs →</a></p>
   </section>
   <div class="toolbar">
     <div class="wrap">
@@ -1558,6 +1568,7 @@ def main():
     labs, skipped = load()
     if not labs:
         print("no labs found in data/regions/*.json"); sys.exit(1)
+    relationships = Relationships(labs)
     shutil.rmtree("labs", ignore_errors=True)
     shutil.rmtree("people", ignore_errors=True)
     LAB_NAMES_BY_ID.clear(); LAB_NAMES_BY_ID.update({l["id"]: l["name"] for l in labs})
@@ -1602,6 +1613,11 @@ def main():
             w.writerow([("; ".join(l[c]) if c == "focus" else (dv[c] if c in dv else l[c])) for c in cols])
     write("index.html", index_page(labs))
     write("impact/index.html", impact_page(labs))
+    connection_js = f'<script defer src="/assets/reuse-graph.js?v={asset_ver("assets/reuse-graph.js")}"></script>'
+    connection_js += f'<script defer src="/assets/connections.js?v={asset_ver("assets/connections.js")}"></script>'
+    write("connections/index.html", head("Research connections · Open Labs Atlas",
+          "Explore documented examples of how AI labs reuse models, data and software.",
+          "/connections/", REUSE_CSS + connection_js) + relationships.directory() + foot())
     write("about/index.html", about_page(labs))
     write("community/index.html", community_page(labs))
     write("map/index.html", map_page(labs))
@@ -1611,8 +1627,8 @@ def main():
         for p in PEOPLE.values():
             write(f"people/{p['id']}/index.html", person_page(p, labs_by_id))
     for l in labs:
-        write(f"labs/{l['id']}/index.html", lab_page(l, labs))
-    urls = ["/", "/map/", "/impact/", "/community/", "/about/", "/privacy/"] + (["/people/"] + [f"/people/{i}/" for i in PEOPLE] if PEOPLE else []) + [f"/labs/{l['id']}/" for l in labs]
+        write(f"labs/{l['id']}/index.html", lab_page(l, labs, relationships))
+    urls = ["/", "/map/", "/connections/", "/impact/", "/community/", "/about/", "/privacy/"] + (["/people/"] + [f"/people/{i}/" for i in PEOPLE] if PEOPLE else []) + [f"/labs/{l['id']}/" for l in labs]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")

@@ -3,3 +3,5 @@ data/batches/
 data/cache/
 data/people-candidates.json
 data/people-resolved.json
+
+__pycache__/

@@ -1,0 +1,47 @@
+name: Discover and check research connections
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 5 * * 2"
+permissions:
+  contents: read
+concurrency:
+  group: atlas-evidence
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PDF extraction
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Check published claims
+        id: evidence
+        continue-on-error: true
+        run: |
+          python3 tools/test_relationships.py
+          python3 tools/check_relationships.py
+      - name: Discover public sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/discover_relationships.py
+      - name: Prepare review queue
+        run: python3 tools/reuse_candidates.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: connections-review
+          retention-days: 14
+          path: |
+            data/cache/reuse/candidates.json
+            data/cache/reuse/confirmed.json
+            data/cache/reuse/coverage.json
+            data/cache/reuse/missing.json
+      - name: Report evidence failures
+        if: steps.evidence.outcome == 'failure'
+        run: exit 1

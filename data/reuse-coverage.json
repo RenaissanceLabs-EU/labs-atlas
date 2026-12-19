@@ -1,0 +1,1327 @@
+{
+  "aalto-speech-recognition": {
+    "models": 0,
+    "readmes": 2,
+    "papers": 0
+  },
+  "adapterhub": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 2
+  },
+  "agentica": {
+    "models": 5,
+    "readmes": 3,
+    "papers": 0
+  },
+  "ai-singapore": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 1
+  },
+  "ai-sweden": {
+    "models": 42,
+    "readmes": 0,
+    "papers": 1
+  },
+  "ai21-labs": {
+    "models": 17,
+    "readmes": 3,
+    "papers": 4
+  },
+  "ai4bharat": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 3
+  },
+  "ailab": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 0
+  },
+  "aiml-lab": {
+    "models": 20,
+    "readmes": 3,
+    "papers": 3
+  },
+  "aleph-alpha": {
+    "models": 36,
+    "readmes": 3,
+    "papers": 2
+  },
+  "alexandra-institute": {
+    "models": 70,
+    "readmes": 3,
+    "papers": 1
+  },
+  "ai2": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "almanach": {
+    "models": 92,
+    "readmes": 0,
+    "papers": 2
+  },
+  "answer-ai": {
+    "models": 37,
+    "readmes": 3,
+    "papers": 1
+  },
+  "apollo-research": {
+    "models": 2,
+    "readmes": 3,
+    "papers": 2
+  },
+  "arc-institute": {
+    "models": 28,
+    "readmes": 3,
+    "papers": 0
+  },
+  "arc-prize-foundation": {
+    "models": 1,
+    "readmes": 2,
+    "papers": 1
+  },
+  "arcee-ai": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 1
+  },
+  "atlasia": {
+    "models": 23,
+    "readmes": 3,
+    "papers": 0
+  },
+  "audeering": {
+    "models": 4,
+    "readmes": 2,
+    "papers": 1
+  },
+  "automl-groups": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 2
+  },
+  "baai": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 3
+  },
+  "berget-ai": {
+    "models": 3,
+    "readmes": 3,
+    "papers": 0
+  },
+  "bespoke-labs": {
+    "models": 33,
+    "readmes": 3,
+    "papers": 3
+  },
+  "bethge-lab": {
+    "models": 7,
+    "readmes": 2,
+    "papers": 3
+  },
+  "bharatgen": {
+    "models": 15,
+    "readmes": 3,
+    "papers": 0
+  },
+  "bigcode": {
+    "models": 69,
+    "readmes": 3,
+    "papers": 4
+  },
+  "bigscience": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "bioptimus": {
+    "models": 3,
+    "readmes": 3,
+    "papers": 1
+  },
+  "black-forest-labs": {
+    "models": 44,
+    "readmes": 3,
+    "papers": 1
+  },
+  "boltz": {
+    "models": 2,
+    "readmes": 2,
+    "papers": 0
+  },
+  "browser-use": {
+    "models": 1,
+    "readmes": 2,
+    "papers": 0
+  },
+  "bsc-language-technologies-lab": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 1
+  },
+  "buet-cse-nlp-group": {
+    "models": 20,
+    "readmes": 3,
+    "papers": 4
+  },
+  "but-speech-fit": {
+    "models": 58,
+    "readmes": 3,
+    "papers": 1
+  },
+  "c4ai-usp": {
+    "models": 5,
+    "readmes": 3,
+    "papers": 0
+  },
+  "canopy-labs": {
+    "models": 14,
+    "readmes": 1,
+    "papers": 0
+  },
+  "cardiff-nlp": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 3
+  },
+  "cartesia": {
+    "models": 22,
+    "readmes": 3,
+    "papers": 1
+  },
+  "ceia-ufg": {
+    "models": 16,
+    "readmes": 3,
+    "papers": 0
+  },
+  "center-for-ai-safety": {
+    "models": 8,
+    "readmes": 3,
+    "papers": 4
+  },
+  "center-for-humanities-computing": {
+    "models": 14,
+    "readmes": 3,
+    "papers": 4
+  },
+  "chai-discovery": {
+    "models": 1,
+    "readmes": 1,
+    "papers": 0
+  },
+  "cis-lmu-munich": {
+    "models": 5,
+    "readmes": 3,
+    "papers": 3
+  },
+  "cjvt": {
+    "models": 43,
+    "readmes": 3,
+    "papers": 2
+  },
+  "ckip-lab": {
+    "models": 30,
+    "readmes": 1,
+    "papers": 0
+  },
+  "clarin-pl": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 1
+  },
+  "classla": {
+    "models": 31,
+    "readmes": 3,
+    "papers": 1
+  },
+  "clips": {
+    "models": 19,
+    "readmes": 3,
+    "papers": 1
+  },
+  "cltl": {
+    "models": 22,
+    "readmes": 3,
+    "papers": 0
+  },
+  "common-crawl-foundation": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 0
+  },
+  "compvis": {
+    "models": 28,
+    "readmes": 3,
+    "papers": 4
+  },
+  "contextual-ai": {
+    "models": 97,
+    "readmes": 3,
+    "papers": 2
+  },
+  "crane-ai-labs": {
+    "models": 26,
+    "readmes": 0,
+    "papers": 0
+  },
+  "danish-foundation-models": {
+    "models": 43,
+    "readmes": 3,
+    "papers": 3
+  },
+  "data-science-for-social-impact": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 0
+  },
+  "dcc-uchile": {
+    "models": 100,
+    "readmes": 2,
+    "papers": 0
+  },
+  "deep-cogito": {
+    "models": 12,
+    "readmes": 1,
+    "papers": 0
+  },
+  "deep-learning-indaba": {
+    "models": 0,
+    "readmes": 2,
+    "papers": 0
+  },
+  "deepseek": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "deepset": {
+    "models": 47,
+    "readmes": 2,
+    "papers": 1
+  },
+  "dfki": {
+    "models": 86,
+    "readmes": 3,
+    "papers": 0
+  },
+  "dicta-israel-center-for-text-analysis": {
+    "models": 66,
+    "readmes": 3,
+    "papers": 4
+  },
+  "digital-umuganda": {
+    "models": 39,
+    "readmes": 0,
+    "papers": 0
+  },
+  "dtai": {
+    "models": 12,
+    "readmes": 0,
+    "papers": 2
+  },
+  "edinburghnlp": {
+    "models": 2,
+    "readmes": 3,
+    "papers": 2
+  },
+  "eleutherai": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "ellamind": {
+    "models": 15,
+    "readmes": 3,
+    "papers": 1
+  },
+  "ellis-alicante": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 0
+  },
+  "epfl-llm-team": {
+    "models": 2,
+    "readmes": 3,
+    "papers": 1
+  },
+  "epoch-ai": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 3
+  },
+  "essential-ai": {
+    "models": 5,
+    "readmes": 3,
+    "papers": 2
+  },
+  "ethionlp": {
+    "models": 13,
+    "readmes": 3,
+    "papers": 0
+  },
+  "eurollm": {
+    "models": 45,
+    "readmes": 3,
+    "papers": 2
+  },
+  "explosion": {
+    "models": 30,
+    "readmes": 3,
+    "papers": 0
+  },
+  "fabryka-ai": {
+    "models": 100,
+    "readmes": 0,
+    "papers": 0
+  },
+  "far-ai": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 3
+  },
+  "fast-ai": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 2
+  },
+  "fbk-machine-translation-unit": {
+    "models": 10,
+    "readmes": 3,
+    "papers": 4
+  },
+  "flag-lab-uniandes": {
+    "models": 21,
+    "readmes": 3,
+    "papers": 0
+  },
+  "flowers": {
+    "models": 0,
+    "readmes": 2,
+    "papers": 0
+  },
+  "futurehouse": {
+    "models": 1,
+    "readmes": 3,
+    "papers": 3
+  },
+  "galsenai-lab": {
+    "models": 18,
+    "readmes": 3,
+    "papers": 0
+  },
+  "genmo": {
+    "models": 0,
+    "readmes": 0,
+    "papers": 0
+  },
+  "gensyn": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 4
+  },
+  "ghana-nlp": {
+    "models": 11,
+    "readmes": 3,
+    "papers": 1
+  },
+  "giskard": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 1
+  },
+  "goodfire": {
+    "models": 8,
+    "readmes": 3,
+    "papers": 0
+  },
+  "gorilla": {
+    "models": 17,
+    "readmes": 1,
+    "papers": 3
+  },
+  "gpt-nl": {
+    "models": 2,
+    "readmes": 0,
+    "papers": 0
+  },
+  "gronlp": {
+    "models": 28,
+    "readmes": 0,
+    "papers": 2
+  },
+  "h-company": {
+    "models": 39,
+    "readmes": 0,
+    "papers": 1
+  },
+  "hausanlp": {
+    "models": 11,
+    "readmes": 2,
+    "papers": 0
+  },
+  "hazy-research": {
+    "models": 54,
+    "readmes": 3,
+    "papers": 4
+  },
+  "heidelberg-nlp": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 2
+  },
+  "helsinki-nlp": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 2
+  },
+  "hitz-basque-center-for-language-technology": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "hooshvare-research-lab": {
+    "models": 27,
+    "readmes": 3,
+    "papers": 1
+  },
+  "hpc-ai-tech": {
+    "models": 22,
+    "readmes": 3,
+    "papers": 2
+  },
+  "hplt": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 1
+  },
+  "hugging-face": {
+    "models": 19,
+    "readmes": 3,
+    "papers": 4
+  },
+  "hungarian-research-centre-for-linguistics": {
+    "models": 42,
+    "readmes": 3,
+    "papers": 0
+  },
+  "idiap-research-institute": {
+    "models": 60,
+    "readmes": 1,
+    "papers": 4
+  },
+  "illuin-technology": {
+    "models": 12,
+    "readmes": 3,
+    "papers": 2
+  },
+  "ilsp-athena-research-center": {
+    "models": 56,
+    "readmes": 0,
+    "papers": 1
+  },
+  "inria-chile": {
+    "models": 1,
+    "readmes": 3,
+    "papers": 0
+  },
+  "insait": {
+    "models": 81,
+    "readmes": 3,
+    "papers": 1
+  },
+  "institute-for-machine-learning-jku-linz": {
+    "models": 3,
+    "readmes": 3,
+    "papers": 4
+  },
+  "institute-of-computer-science-pas": {
+    "models": 49,
+    "readmes": 0,
+    "papers": 2
+  },
+  "institute-of-foundation-models": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 2
+  },
+  "intron-health": {
+    "models": 3,
+    "readmes": 2,
+    "papers": 0
+  },
+  "issai": {
+    "models": 42,
+    "readmes": 3,
+    "papers": 2
+  },
+  "jerteh": {
+    "models": 4,
+    "readmes": 3,
+    "papers": 0
+  },
+  "kblab": {
+    "models": 75,
+    "readmes": 0,
+    "papers": 3
+  },
+  "kempelen-institute-of-intelligent-technologies": {
+    "models": 52,
+    "readmes": 3,
+    "papers": 2
+  },
+  "klang": {
+    "models": 23,
+    "readmes": 3,
+    "papers": 0
+  },
+  "kotoba-technologies": {
+    "models": 16,
+    "readmes": 3,
+    "papers": 0
+  },
+  "kyutai": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 3
+  },
+  "laion": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "lang-uk": {
+    "models": 24,
+    "readmes": 3,
+    "papers": 0
+  },
+  "language-and-voice-lab": {
+    "models": 17,
+    "readmes": 0,
+    "papers": 0
+  },
+  "language-technologies-unit": {
+    "models": 20,
+    "readmes": 3,
+    "papers": 0
+  },
+  "language-technology-group-university-of-oslo": {
+    "models": 78,
+    "readmes": 3,
+    "papers": 3
+  },
+  "latam-gpt": {
+    "models": 2,
+    "readmes": 3,
+    "papers": 0
+  },
+  "lelapa-ai": {
+    "models": 4,
+    "readmes": 3,
+    "papers": 1
+  },
+  "letta": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 1
+  },
+  "lightblue": {
+    "models": 60,
+    "readmes": 3,
+    "papers": 1
+  },
+  "lightly": {
+    "models": 17,
+    "readmes": 3,
+    "papers": 0
+  },
+  "lightning-ai": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 0
+  },
+  "lighton": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 2
+  },
+  "linagora": {
+    "models": 9,
+    "readmes": 3,
+    "papers": 1
+  },
+  "liquid-ai": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 2
+  },
+  "liu-nlp": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 0
+  },
+  "llm-jp": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 1
+  },
+  "lmarena": {
+    "models": 20,
+    "readmes": 3,
+    "papers": 2
+  },
+  "machinekind": {
+    "models": 6,
+    "readmes": 3,
+    "papers": 0
+  },
+  "maincode": {
+    "models": 23,
+    "readmes": 0,
+    "papers": 0
+  },
+  "mainlp": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 0
+  },
+  "makerere-ai-lab": {
+    "models": 3,
+    "readmes": 3,
+    "papers": 0
+  },
+  "marin": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 0
+  },
+  "masakhane": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 2
+  },
+  "mbzuai": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "mdz-digital-library-team": {
+    "models": 69,
+    "readmes": 3,
+    "papers": 0
+  },
+  "mesolitica": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 2
+  },
+  "metr": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 2
+  },
+  "mila-quebec-ai-institute": {
+    "models": 0,
+    "readmes": 1,
+    "papers": 2
+  },
+  "minimax": {
+    "models": 24,
+    "readmes": 3,
+    "papers": 2
+  },
+  "mistral-ai": {
+    "models": 88,
+    "readmes": 3,
+    "papers": 4
+  },
+  "mit-media-lab": {
+    "models": 4,
+    "readmes": 3,
+    "papers": 0
+  },
+  "mit-oasys-lab": {
+    "models": 2,
+    "readmes": 0,
+    "papers": 0
+  },
+  "mixedbread": {
+    "models": 12,
+    "readmes": 3,
+    "papers": 1
+  },
+  "mi-eind": {
+    "models": 16,
+    "readmes": 3,
+    "papers": 1
+  },
+  "mlcommons": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 2
+  },
+  "mlrs": {
+    "models": 25,
+    "readmes": 0,
+    "papers": 1
+  },
+  "moondream": {
+    "models": 14,
+    "readmes": 1,
+    "papers": 0
+  },
+  "moonshot-ai": {
+    "models": 20,
+    "readmes": 3,
+    "papers": 3
+  },
+  "motif-technologies": {
+    "models": 17,
+    "readmes": 0,
+    "papers": 1
+  },
+  "mozilla-ai": {
+    "models": 81,
+    "readmes": 3,
+    "papers": 0
+  },
+  "music-technology-group": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 0
+  },
+  "naiss": {
+    "models": 32,
+    "readmes": 3,
+    "papers": 0
+  },
+  "nask": {
+    "models": 6,
+    "readmes": 0,
+    "papers": 0
+  },
+  "nb-ai-lab": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 1
+  },
+  "ncair": {
+    "models": 5,
+    "readmes": 3,
+    "papers": 0
+  },
+  "neuphonic": {
+    "models": 24,
+    "readmes": 3,
+    "papers": 0
+  },
+  "neuronpedia": {
+    "models": 8,
+    "readmes": 2,
+    "papers": 0
+  },
+  "nilc-usp": {
+    "models": 50,
+    "readmes": 2,
+    "papers": 0
+  },
+  "nlx-group": {
+    "models": 21,
+    "readmes": 0,
+    "papers": 2
+  },
+  "nomic-ai": {
+    "models": 73,
+    "readmes": 3,
+    "papers": 2
+  },
+  "norwai": {
+    "models": 8,
+    "readmes": 0,
+    "papers": 1
+  },
+  "nous-research": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "novasky": {
+    "models": 16,
+    "readmes": 3,
+    "papers": 2
+  },
+  "nvidia": {
+    "models": 100,
+    "readmes": 2,
+    "papers": 4
+  },
+  "nxai": {
+    "models": 12,
+    "readmes": 3,
+    "papers": 4
+  },
+  "oatml": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 2
+  },
+  "occiglot": {
+    "models": 10,
+    "readmes": 3,
+    "papers": 0
+  },
+  "open-climate-fix": {
+    "models": 22,
+    "readmes": 3,
+    "papers": 0
+  },
+  "openbmb-modelbest": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 3
+  },
+  "opencsg": {
+    "models": 51,
+    "readmes": 3,
+    "papers": 1
+  },
+  "openeurollm": {
+    "models": 100,
+    "readmes": 0,
+    "papers": 0
+  },
+  "opengpt-x": {
+    "models": 4,
+    "readmes": 3,
+    "papers": 2
+  },
+  "openhands": {
+    "models": 10,
+    "readmes": 1,
+    "papers": 1
+  },
+  "openllm-france": {
+    "models": 38,
+    "readmes": 3,
+    "papers": 1
+  },
+  "openllm-ro": {
+    "models": 55,
+    "readmes": 3,
+    "papers": 3
+  },
+  "openmoss": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 2
+  },
+  "openthoughts": {
+    "models": 17,
+    "readmes": 3,
+    "papers": 1
+  },
+  "opi-pib": {
+    "models": 11,
+    "readmes": 3,
+    "papers": 0
+  },
+  "oumi": {
+    "models": 17,
+    "readmes": 2,
+    "papers": 0
+  },
+  "part-ai": {
+    "models": 9,
+    "readmes": 2,
+    "papers": 1
+  },
+  "photoroom": {
+    "models": 12,
+    "readmes": 3,
+    "papers": 0
+  },
+  "physical-intelligence": {
+    "models": 1,
+    "readmes": 3,
+    "papers": 3
+  },
+  "pko-bank-polski": {
+    "models": 4,
+    "readmes": 0,
+    "papers": 0
+  },
+  "pleias": {
+    "models": 39,
+    "readmes": 2,
+    "papers": 1
+  },
+  "pllum": {
+    "models": 37,
+    "readmes": 0,
+    "papers": 0
+  },
+  "pln-cmm": {
+    "models": 10,
+    "readmes": 3,
+    "papers": 0
+  },
+  "pluralis-research": {
+    "models": 0,
+    "readmes": 2,
+    "papers": 1
+  },
+  "polygl0t": {
+    "models": 69,
+    "readmes": 1,
+    "papers": 2
+  },
+  "polymathic-ai": {
+    "models": 75,
+    "readmes": 3,
+    "papers": 4
+  },
+  "preferred-networks": {
+    "models": 61,
+    "readmes": 3,
+    "papers": 2
+  },
+  "prime-intellect": {
+    "models": 63,
+    "readmes": 3,
+    "papers": 3
+  },
+  "princeton-nlp-group": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "prior-labs": {
+    "models": 7,
+    "readmes": 3,
+    "papers": 3
+  },
+  "probabl": {
+    "models": 2,
+    "readmes": 3,
+    "papers": 0
+  },
+  "projecte-aina": {
+    "models": 71,
+    "readmes": 3,
+    "papers": 1
+  },
+  "proxecto-nos": {
+    "models": 63,
+    "readmes": 3,
+    "papers": 1
+  },
+  "pruna-ai": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 0
+  },
+  "pyannoteai": {
+    "models": 17,
+    "readmes": 3,
+    "papers": 3
+  },
+  "pysentimiento": {
+    "models": 26,
+    "readmes": 3,
+    "papers": 0
+  },
+  "qatar-computing-research-institute": {
+    "models": 39,
+    "readmes": 3,
+    "papers": 1
+  },
+  "reka": {
+    "models": 5,
+    "readmes": 3,
+    "papers": 1
+  },
+  "renaissance-labs": {
+    "models": 12,
+    "readmes": 3,
+    "papers": 0
+  },
+  "rinna": {
+    "models": 61,
+    "readmes": 0,
+    "papers": 1
+  },
+  "roboflow": {
+    "models": 15,
+    "readmes": 3,
+    "papers": 2
+  },
+  "robotsmali-ai4d-lab": {
+    "models": 27,
+    "readmes": 3,
+    "papers": 0
+  },
+  "rwkv": {
+    "models": 67,
+    "readmes": 3,
+    "papers": 1
+  },
+  "sakana-ai": {
+    "models": 49,
+    "readmes": 3,
+    "papers": 4
+  },
+  "sapienza-nlp": {
+    "models": 57,
+    "readmes": 3,
+    "papers": 2
+  },
+  "sarvam-ai": {
+    "models": 17,
+    "readmes": 3,
+    "papers": 0
+  },
+  "sesame": {
+    "models": 1,
+    "readmes": 3,
+    "papers": 0
+  },
+  "sglang": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 0
+  },
+  "shanghai-ai-laboratory": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 2
+  },
+  "softcatala": {
+    "models": 28,
+    "readmes": 3,
+    "papers": 0
+  },
+  "speakleash": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 3
+  },
+  "sprakbanken-text": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 0
+  },
+  "sri-lab": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 1
+  },
+  "stability-ai": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "stanford-crfm": {
+    "models": 24,
+    "readmes": 3,
+    "papers": 3
+  },
+  "stanford-nlp-group": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 2
+  },
+  "stepfun": {
+    "models": 54,
+    "readmes": 3,
+    "papers": 3
+  },
+  "stockmark": {
+    "models": 15,
+    "readmes": 3,
+    "papers": 0
+  },
+  "sunbird-ai": {
+    "models": 53,
+    "readmes": 3,
+    "papers": 0
+  },
+  "swallow-llm": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 3
+  },
+  "swap-research-group": {
+    "models": 54,
+    "readmes": 3,
+    "papers": 1
+  },
+  "swiss-ai-initiative": {
+    "models": 39,
+    "readmes": 3,
+    "papers": 1
+  },
+  "syv-ai": {
+    "models": 39,
+    "readmes": 3,
+    "papers": 0
+  },
+  "tabbyml": {
+    "models": 1,
+    "readmes": 3,
+    "papers": 0
+  },
+  "taide": {
+    "models": 13,
+    "readmes": 1,
+    "papers": 0
+  },
+  "takelab": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 0
+  },
+  "taltech-language-technology": {
+    "models": 24,
+    "readmes": 0,
+    "papers": 0
+  },
+  "tartunlp": {
+    "models": 84,
+    "readmes": 3,
+    "papers": 2
+  },
+  "te-hiku-media": {
+    "models": 0,
+    "readmes": 2,
+    "papers": 0
+  },
+  "technology-innovation-institute": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "the-alan-turing-institute": {
+    "models": 18,
+    "readmes": 3,
+    "papers": 0
+  },
+  "tilde": {
+    "models": 8,
+    "readmes": 2,
+    "papers": 1
+  },
+  "tng-technology-consulting": {
+    "models": 9,
+    "readmes": 0,
+    "papers": 1
+  },
+  "together-ai": {
+    "models": 40,
+    "readmes": 3,
+    "papers": 4
+  },
+  "transluce": {
+    "models": 15,
+    "readmes": 3,
+    "papers": 2
+  },
+  "trillion-labs": {
+    "models": 37,
+    "readmes": 3,
+    "papers": 1
+  },
+  "turing-inc": {
+    "models": 32,
+    "readmes": 3,
+    "papers": 2
+  },
+  "turkunlp": {
+    "models": 92,
+    "readmes": 3,
+    "papers": 3
+  },
+  "fal": {
+    "models": 40,
+    "readmes": 3,
+    "papers": 2
+  },
+  "ukp-lab": {
+    "models": 21,
+    "readmes": 3,
+    "papers": 4
+  },
+  "ultralytics": {
+    "models": 4,
+    "readmes": 3,
+    "papers": 0
+  },
+  "unicamp-deep-learning": {
+    "models": 42,
+    "readmes": 2,
+    "papers": 0
+  },
+  "unsloth": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 0
+  },
+  "upstage": {
+    "models": 27,
+    "readmes": 3,
+    "papers": 1
+  },
+  "vector-institute": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 0
+  },
+  "vistec-depa-ai-research-institute-of-thailand": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 1
+  },
+  "visual-geometry-group": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 2
+  },
+  "vita": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 1
+  },
+  "vllm": {
+    "models": 0,
+    "readmes": 3,
+    "papers": 0
+  },
+  "voicelab-ai": {
+    "models": 8,
+    "readmes": 0,
+    "papers": 0
+  },
+  "voxel51": {
+    "models": 2,
+    "readmes": 3,
+    "papers": 0
+  },
+  "ytu-cosmos-ai-research-group": {
+    "models": 54,
+    "readmes": 0,
+    "papers": 0
+  },
+  "z-ai": {
+    "models": 100,
+    "readmes": 3,
+    "papers": 4
+  },
+  "zyphra": {
+    "models": 44,
+    "readmes": 3,
+    "papers": 2
+  }
+}

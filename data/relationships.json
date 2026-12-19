@@ -1,0 +1,2032 @@
+[
+  {
+    "upstream": "openeurollm",
+    "downstream": "renaissance-labs",
+    "kind": "Model",
+    "work": "Prelude 9B",
+    "claim": "The Hemma v0.1 card lists OpenEuroLLM’s Prelude SFT Propella Excellent v0.2 as its base.",
+    "source": "https://huggingface.co/RenaissanceLabsEU/prelude-9b-sv-hemma-v0.1/blob/777cc4742b17072a15f4fc7a46a354d724343d77/README.md",
+    "locator": "L3",
+    "sha256": "e13bab879d2c800e57f065a939596cb738074828c7f9b97c7bf6c81985f4fb0f"
+  },
+  {
+    "upstream": "openeurollm",
+    "downstream": "naiss",
+    "kind": "Model",
+    "work": "Prelude 9B",
+    "claim": "The Hemma v0.2 release hosted by NAISS lists the Prelude SFT Propella Excellent v0.2 base and credits Renaissance Labs for the series.",
+    "source": "https://huggingface.co/naiss-se/prelude-9b-sv-hemma-v0.2/blob/9f714f799e46fe29285d85fb182bdd7e707885cf/README.md",
+    "locator": "L3-L25",
+    "sha256": "7400ab824dcf51fd91138c234a8a44273cfdd663f37da4e8024d9c480c95bf50"
+  },
+  {
+    "upstream": "renaissance-labs",
+    "downstream": "naiss",
+    "kind": "Data",
+    "work": "Hemma Swedish SFT v0.2",
+    "claim": "The NAISS-hosted Prelude 9B v0.2 card identifies Renaissance Labs’ 27,119-row mixture of Swedish, code and reasoning examples.",
+    "source": "https://huggingface.co/naiss-se/prelude-9b-sv-hemma-v0.2/blob/9f714f799e46fe29285d85fb182bdd7e707885cf/README.md",
+    "locator": "L25",
+    "sha256": "575867017051727c8fe350dfe455eb87619257d80c97d508b222aefd2b3d303f"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "hugging-face",
+    "kind": "Model",
+    "work": "Mistral 7B v0.1",
+    "claim": "Hugging Face’s Zephyr 7B β lists this checkpoint as its base.",
+    "source": "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta/blob/892b3d7a7b1cf10c7a701c60881cd93df615734c/README.md",
+    "locator": "L10",
+    "sha256": "72fba5a6b3a79367dcc639fbdc652c0b5060e7a43e34aad6114b047bf8996a53"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "nous-research",
+    "kind": "Model",
+    "work": "Mistral 7B v0.1",
+    "claim": "Nous Hermes 2 Mistral 7B DPO starts from this checkpoint.",
+    "source": "https://huggingface.co/NousResearch/Nous-Hermes-2-Mistral-7B-DPO/blob/ebec0a691037d38955727d6949798429a63929dd/README.md",
+    "locator": "L2",
+    "sha256": "72fba5a6b3a79367dcc639fbdc652c0b5060e7a43e34aad6114b047bf8996a53"
+  },
+  {
+    "upstream": "openbmb-modelbest",
+    "downstream": "hugging-face",
+    "kind": "Data",
+    "work": "UltraFeedback",
+    "claim": "The Zephyr team used OpenBMB’s preference data for the DPO stage of Zephyr 7B β.",
+    "source": "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta/blob/892b3d7a7b1cf10c7a701c60881cd93df615734c/README.md",
+    "locator": "L247",
+    "sha256": "f3c41fbd945e522308de2d87f4d966beadef3a918610facc20b9e40ad930554c"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "unsloth",
+    "kind": "Model",
+    "work": "DeepSeek-R1",
+    "claim": "Unsloth distributes quantized GGUF versions of R1.",
+    "source": "https://huggingface.co/unsloth/DeepSeek-R1-GGUF/blob/4dab99fdb3fea560e5a402b49c6ef11e025321a8/README.md",
+    "locator": "L2-L19",
+    "sha256": "98dcd6b36b5182e53e196a2d703f8f8c003a13e75a3f3f6a58d2e5512cfa137e"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "openthoughts",
+    "kind": "Data",
+    "work": "DeepSeek-R1",
+    "claim": "OpenThoughts distilled R1 outputs into the 114k-example training set for OpenThinker 7B. Qwen supplied the base weights.",
+    "source": "https://huggingface.co/open-thoughts/OpenThinker-7B/blob/4ba9dee9b7e6e4796c6bccf6e15c2f5b60843e1e/README.md",
+    "locator": "L25-L28",
+    "sha256": "6e41bac2d2c8405f284056929118a5b47e93333aad00b9a84c2a46c7e31df861"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "tng-technology-consulting",
+    "kind": "Model",
+    "work": "DeepSeek-R1",
+    "claim": "TNG merged R1 with DeepSeek-V3-0324 to produce R1T Chimera.",
+    "source": "https://huggingface.co/tngtech/DeepSeek-R1T-Chimera/blob/3128bdb2b5235b876d612eafc53698c6a901c847/README.md",
+    "locator": "L32",
+    "sha256": "cfd7ba86b3bde7b6afb394ca2f34bb27724ea0507308b869accdcfab07b0de27"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "agentica",
+    "kind": "Model",
+    "work": "DeepSeek-R1-Distill",
+    "claim": "Agentica lists R1-Distill-Qwen-1.5B among the starting checkpoints for its reasoning models.",
+    "source": "https://github.com/Agentica-project/rllm/blob/7b47687f6a9ef1bf5cbd56dd1af61fff08c4b0e4/README.md",
+    "locator": "L81",
+    "sha256": "1f9e553e3f0abd88eff8ad9f118c21ce2b9d17212fd6a4873fadc37995afc097"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "nomic-ai",
+    "kind": "Model",
+    "work": "GPT-J 6B",
+    "claim": "Nomic fine-tuned GPT-J on assistant interactions to produce GPT4All-J.",
+    "source": "https://huggingface.co/nomic-ai/gpt4all-j/blob/5000faf803b3edcbeff9bdb6fdbbabd1a42addd0/README.md",
+    "locator": "L20-L23",
+    "sha256": "dc2a61907046dfe5123b422b33362ab1ee70caa47006ac37bbc079c6c493f73f"
+  },
+  {
+    "upstream": "common-crawl-foundation",
+    "downstream": "kyutai",
+    "kind": "Data",
+    "work": "Common Crawl",
+    "claim": "Kyutai processed web crawl data with dactory to train Helium-1.",
+    "source": "https://huggingface.co/kyutai/helium-1-2b/blob/5764947fc2e782982c24f363eacd9baea3e821f8/README.md",
+    "locator": "L111",
+    "sha256": "133acd3c34d3d8bcc458549a3058976f462a53a2d5c4504eaefe162bf43e7dfd"
+  },
+  {
+    "upstream": "laion",
+    "downstream": "compvis",
+    "kind": "Data",
+    "work": "LAION-5B",
+    "claim": "CompVis trained Stable Diffusion on a subset of LAION-5B at 512 × 512 resolution.",
+    "source": "https://github.com/CompVis/stable-diffusion/blob/21f890f9da3cfbeaba8e2ac3c425ee9e998d5229/README.md",
+    "locator": "L16",
+    "sha256": "5f6ef37fd620249ccabcc758cb769ea3948d7ffd6733951b4548e3f30904e97d"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "eleutherai",
+    "kind": "Code",
+    "work": "Megatron-LM",
+    "claim": "EleutherAI based the GPT-NeoX training framework on NVIDIA’s Megatron-LM.",
+    "source": "https://github.com/EleutherAI/gpt-neox/blob/f75b29dcea221f8a79f10efcf2902442a2882056/README.md",
+    "locator": "L6",
+    "sha256": "9dfa55c52d8d0b0e0d93c9b12c7fd2a142bdff332b62dc1653c9b4af46424dbd"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "sglang",
+    "kind": "Code",
+    "work": "vLLM",
+    "claim": "SGLang credits vLLM among the projects whose design and code it reused.",
+    "source": "https://github.com/sgl-project/sglang/blob/f59a2acd91f96bb14f9012778069b1b86379ae4b/README.md",
+    "locator": "L122",
+    "sha256": "e78a1bf37e6621b9ebc79479c3080054232d286072d5812230cc615821c71f4b"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "ai2",
+    "kind": "Code",
+    "work": "vLLM",
+    "claim": "Open Instruct supports GRPO training with vLLM alongside DeepSpeed.",
+    "source": "https://github.com/allenai/open-instruct/blob/0e0b022eb54dd645c6e9c35c57fb7ba4950dea02/README.md",
+    "locator": "L76-L77",
+    "sha256": "456dc708dc30693ee6eefcca8b22fbf00ac5eb3eecf474f43b4dc40d16ef06ff"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "hugging-face",
+    "kind": "Code",
+    "work": "vLLM",
+    "claim": "TRL’s asynchronous GRPO trainer uses a vLLM server to generate rollouts while weights update.",
+    "source": "https://github.com/huggingface/trl/blob/24adb7d592e11892f7bb333fd958e5dcefee2ff7/README.md",
+    "locator": "L113",
+    "sha256": "b62769991dfde20e0f7b5b35cb4df67c41238f63c1830bf3e66b78f6003f3621"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "novasky",
+    "kind": "Evaluation",
+    "work": "Language Model Evaluation Harness",
+    "claim": "SkyThought reports MMLU and ARC-C results with EleutherAI’s lm-eval harness.",
+    "source": "https://github.com/NovaSky-AI/SkyThought/blob/0d190f11fd8e885bbe113aeccacba5ccde5b1102/README.md",
+    "locator": "L116-L118",
+    "sha256": "846d6f9795ddd7c1af836425fab7181de4da77a228642ef50cfdd98788bd03a2"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "renaissance-labs",
+    "kind": "Evaluation",
+    "work": "Language Model Evaluation Harness",
+    "claim": "Renaissance Labs’ metabench runs lm-eval alongside EuroEval and combines their results.",
+    "source": "https://github.com/RenaissanceLabs-EU/skills/blob/64e36af451411ae0a890f735cb4a69dd598e8642/README.md",
+    "locator": "L10",
+    "sha256": "a143dc3fb7c202d48b9221b2b49421b52e07e950d578e1da5fb9f80d8bd4b0ec"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "ai2",
+    "kind": "Tokenizer",
+    "work": "GPT-NeoX-20B tokenizer",
+    "claim": "OLMo adapted the tokenizer with extra tokens for masking personal information.",
+    "source": "https://arxiv.org/pdf/2402.00838v4",
+    "locator": "page=3",
+    "sha256": "ebf54a07dd1b8e0c5ac0289ae3741e7d039201b78c92c92da599d1502bd1c9d8"
+  },
+  {
+    "upstream": "common-crawl-foundation",
+    "downstream": "ai2",
+    "kind": "Data",
+    "work": "Common Crawl",
+    "claim": "Table 2 of the OLMo paper lists web pages from Common Crawl in the Dolma pretraining corpus.",
+    "source": "https://arxiv.org/pdf/2402.00838v4",
+    "locator": "page=3",
+    "sha256": "ebf54a07dd1b8e0c5ac0289ae3741e7d039201b78c92c92da599d1502bd1c9d8"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "bigcode",
+    "kind": "Code",
+    "work": "Megatron-LM",
+    "claim": "BigCode used Megatron-LM’s distributed optimizer to train StarCoder.",
+    "source": "https://arxiv.org/pdf/2305.06161v2",
+    "locator": "page=17",
+    "sha256": "1b46e655a919039cbc03eb3fcff8d89b77a2a8ae7da689cf2eaa7748f08e93b9"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "bigcode",
+    "kind": "Tokenizer",
+    "work": "Tokenizers",
+    "claim": "BigCode trained StarCoder’s byte-level BPE tokenizer with the Hugging Face library.",
+    "source": "https://arxiv.org/pdf/2305.06161v2",
+    "locator": "page=16",
+    "sha256": "f0da6d9ec7c25f95f96271ee0430fc02c613d6b0030d20e3ef93ce9940738d34"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "bigscience",
+    "kind": "Code",
+    "work": "Megatron-LM",
+    "claim": "BLOOM used Megatron-LM through Megatron-DeepSpeed for tensor parallelism and data loading.",
+    "source": "https://arxiv.org/pdf/2211.05100v4",
+    "locator": "page=19",
+    "sha256": "53f49f1cb385cf2a029d5bace4e3f178c3b2de421fb98268a7793389ef42b7d4"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "ai21-labs",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "AI21’s in-context retrieval code builds on Transformers and Pyserini.",
+    "source": "https://github.com/AI21Labs/in-context-ralm/blob/d39d329673c007fc9a5dc3b61a22f6bc853df84f/README.md",
+    "locator": "L5",
+    "sha256": "a1b5f218fdb229692c057a35939a9468e73ae9ab9d88c278a583c2bfc3830624"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "aiml-lab",
+    "kind": "Code",
+    "work": "Diffusers",
+    "claim": "The semantic image editing pipeline builds on Hugging Face Diffusers.",
+    "source": "https://github.com/ml-research/semantic-image-editing/blob/d284e44077cc6d94389693e1db6b1e5495f9e0b8/README.md",
+    "locator": "L32",
+    "sha256": "d6b23289619218e92b3f8ce7d1019310d0f0527dc1bcf2f97da7e302587487b9"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "arcee-ai",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "Arcee’s DistillKit builds on Transformers, TRL and Accelerate.",
+    "source": "https://github.com/arcee-ai/DistillKit/blob/59573b8bfe3e3800bf7f92ae803fbf7971cd07ec/README.md",
+    "locator": "L393",
+    "sha256": "f82d1a8d02f9ea88bfd4fa64a7ae7b6b421e84f652ec24bb622e3093acdd91f2"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "cis-lmu-munich",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "Glot500 builds on Transformers and XTREME.",
+    "source": "https://github.com/cisnlp/Glot500/blob/d5eb3d386a9e5bd1f56c9d8fd034685ae6c47269/README.md",
+    "locator": "L289",
+    "sha256": "12e646a134268df41e07f37f62530f65e26d0b7f52ec62cd13b8088543c3c3f1"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "inria-chile",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "Planktonzilla uses Transformers for plankton identification experiments.",
+    "source": "https://github.com/Inria-Chile/planktonzilla/blob/30302750c01f848f5b71735e0ba5eb4fd7d9439a/README.md",
+    "locator": "L23",
+    "sha256": "dc65a9c77039eb2c3660d885b556a1f4ffd558d04cbccb36a9ab57e16abcb1a1"
+  },
+  {
+    "upstream": "cis-lmu-munich",
+    "downstream": "latam-gpt",
+    "kind": "Code",
+    "work": "GlotLID",
+    "claim": "The Latam-GPT language identifier builds on GlotLID’s work and data.",
+    "source": "https://github.com/latam-gpt/language_identifier/blob/9a01c56c350886ae5c5134f224eab996332efe3b/README.md",
+    "locator": "L4",
+    "sha256": "0b18460bf485f37b2a1eb0892179582a80171aac8dcb31d64f064863e9ac0d64"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "princeton-nlp-group",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "Princeton implemented MeZO by adapting the Transformers Trainer.",
+    "source": "https://github.com/princeton-nlp/MeZO/blob/552cb1b710767f9a6e1dc8f9645d7640376f9941/README.md",
+    "locator": "L32",
+    "sha256": "ae92e51b588a4c44f8346f73570566cc712db86250441e22378a0d9bf8873293"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "projecte-aina",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "The lm-catalan repository credits Transformers as the basis for its code.",
+    "source": "https://github.com/projecte-aina/lm-catalan/blob/a7ef6bd839e6deb7d38ca188c3adbd443a44a843/README.md",
+    "locator": "L131",
+    "sha256": "d2dea4d8e2f32180da2f55534f9eec77d2d51d498452f4059da690d2b71cc2ff"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "swiss-ai-initiative",
+    "kind": "Code",
+    "work": "DataTrove",
+    "claim": "The Apertus v1 and v1.5 pretraining data pipelines build on DataTrove.",
+    "source": "https://github.com/swiss-ai/pretrain-data/blob/edfa79ba7cd236307aab4c26898bc620b26c423e/README.md",
+    "locator": "L2",
+    "sha256": "4d4999439e708d879cd8e39d7a2ca1e1bca6fbbabe51d7bb691865f4bbe3a09c"
+  },
+  {
+    "upstream": "sglang",
+    "downstream": "zyphra",
+    "kind": "Code",
+    "work": "Mini-SGLang",
+    "claim": "Zyphra built its ZONOS2 text-to-speech inference server on Mini-SGLang.",
+    "source": "https://github.com/Zyphra/ZONOS2/blob/a5b2ee802301bd4ed8737a4911882d8ff84681bc/README.md",
+    "locator": "L32",
+    "sha256": "d73478304b17612f37d52d816dde952737c62758c92f65c53864fa791b903c4d"
+  },
+  {
+    "upstream": "common-crawl-foundation",
+    "downstream": "aleph-alpha",
+    "kind": "Data",
+    "work": "Common Crawl",
+    "claim": "The organic subset of Aleph-Alpha-GermanWeb draws 78 billion words from Common Crawl.",
+    "source": "https://arxiv.org/pdf/2505.00022v3",
+    "locator": "page=1",
+    "sha256": "4526e36bd853d83b6653e9df2f302f12f12da2a389667effd2b6840ff49a989d"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "eurollm",
+    "kind": "Data",
+    "work": "FineWeb-Edu",
+    "claim": "EuroLLM-9B selected English documents with education scores above two from FineWeb-Edu.",
+    "source": "https://arxiv.org/pdf/2506.04079v2",
+    "locator": "page=4",
+    "sha256": "b4b7afc4624b437e6e2af5e035391e1c6a9cec1066549bea87388917aa7a93c5"
+  },
+  {
+    "upstream": "ai2",
+    "downstream": "hitz-basque-center-for-language-technology",
+    "kind": "Code",
+    "work": "Dolma toolkit",
+    "claim": "Latxa used the Dolma toolkit alongside Corpus Cleaner to normalize, deduplicate and filter its data.",
+    "source": "https://arxiv.org/pdf/2403.20266v2",
+    "locator": "page=3",
+    "sha256": "85b6d695723f664fe1f4a937b60a737a68cd43ad744cf6371eb7c0f5ae7f60d1"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "hitz-basque-center-for-language-technology",
+    "kind": "Data",
+    "work": "The Pile",
+    "claim": "Latxa included 500,000 English documents sampled from The Pile during continued pretraining.",
+    "source": "https://arxiv.org/pdf/2403.20266v2",
+    "locator": "page=4",
+    "sha256": "378ba1f4cf558f8c88b840b342a8538267faf1890b3f0d44781b60e0bb2e295b"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "hitz-basque-center-for-language-technology",
+    "kind": "Code",
+    "work": "GPT-NeoX",
+    "claim": "The Latxa team used the GPT-NeoX library to train its Basque models.",
+    "source": "https://arxiv.org/pdf/2403.20266v2",
+    "locator": "page=4",
+    "sha256": "378ba1f4cf558f8c88b840b342a8538267faf1890b3f0d44781b60e0bb2e295b"
+  },
+  {
+    "upstream": "swiss-ai-initiative",
+    "downstream": "ai-singapore",
+    "kind": "Model",
+    "work": "Apertus-8B-Instruct-2509",
+    "claim": "The model card for aisingapore/Apertus-SEA-LION-v4-8B-IT lists swiss-ai/Apertus-8B-Instruct-2509 as a base model.",
+    "source": "https://huggingface.co/aisingapore/Apertus-SEA-LION-v4-8B-IT/blob/3cb02025474d0e3f57be2e95278f0e3f31c8dba0/README.md",
+    "locator": "L3-L4",
+    "sha256": "03db00d817dafd5ab96b792dda28b202201ca499238cb5a0722f81675632cad3"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "ai-singapore",
+    "kind": "Model",
+    "work": "NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+    "claim": "The model card for aisingapore/Nemotron-SEA-LION-v5-E4B lists nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16 as a base model.",
+    "source": "https://huggingface.co/aisingapore/Nemotron-SEA-LION-v5-E4B/blob/2a0c16a598926b3ba0da0b65c5c6517f4e722a95/README.md",
+    "locator": "L16-L17",
+    "sha256": "d6910199857dc0ed372d03abb59fa3adfefb6cf146b8d3f100e914b7195d2aef"
+  },
+  {
+    "upstream": "unsloth",
+    "downstream": "ai-singapore",
+    "kind": "Model",
+    "work": "Qwen3.5-4B",
+    "claim": "The model card for aisingapore/Qwen-SEA-LION-OCR-4B lists unsloth/Qwen3.5-4B as a base model.",
+    "source": "https://huggingface.co/aisingapore/Qwen-SEA-LION-OCR-4B/blob/e686ea0a37ced6f45c62ebb5d97e1daed0a516ba/README.md",
+    "locator": "L5",
+    "sha256": "7d9ea7be6bda161e5ed7313c556993909d4b28d049f0936ea26769b654ec4e35"
+  },
+  {
+    "upstream": "answer-ai",
+    "downstream": "ai-sweden",
+    "kind": "Model",
+    "work": "ModernBERT-large",
+    "claim": "The model card for AI-Sweden-Models/ModernBERT-large lists answerdotai/ModernBERT-large as a base model.",
+    "source": "https://huggingface.co/AI-Sweden-Models/ModernBERT-large/blob/0a09cfa4497b5bd27de448bdfee168f300dea96d/README.md",
+    "locator": "L16",
+    "sha256": "4d1fef2b29919f31b67196397255928ac8f00daf97b45718e9a9bf7b3a4c8a67"
+  },
+  {
+    "upstream": "sarvam-ai",
+    "downstream": "ai4bharat",
+    "kind": "Model",
+    "work": "sarvam-translate",
+    "claim": "The model card for ai4bharat/sarvam_bhili_english lists sarvamai/sarvam-translate as a base model.",
+    "source": "https://huggingface.co/ai4bharat/sarvam_bhili_english/blob/40b317e5bb6008719f5825888718b33ebe9f106f/README.md",
+    "locator": "L4",
+    "sha256": "fd5bb20b6761cdd0a210d5841cb6e7db970a4f4a85766793eb1604254a1d277d"
+  },
+  {
+    "upstream": "ai2",
+    "downstream": "aiml-lab",
+    "kind": "Model",
+    "work": "Olmo-3-7B-Think-DPO",
+    "claim": "The model card for AIML-TUDA/OlmoLogic-7B-Think lists allenai/Olmo-3-7B-Think-DPO as a base model.",
+    "source": "https://huggingface.co/AIML-TUDA/OlmoLogic-7B-Think/blob/14fd5244cea7d71bc3b304b9d38f4a53ed918608/README.md",
+    "locator": "L3",
+    "sha256": "6dd3c62c01834266c06b307c959fba4d8da47b235dade88541c2d3ea9b10304e"
+  },
+  {
+    "upstream": "nb-ai-lab",
+    "downstream": "alexandra-institute",
+    "kind": "Model",
+    "work": "nb-bert-large",
+    "claim": "The model card for alexandrainst/scandi-nli-large lists NbAiLab/nb-bert-large as a base model.",
+    "source": "https://huggingface.co/alexandrainst/scandi-nli-large/blob/0dd119b11f28ce7cf780429ea4ca86e5c0faa7f9/README.md",
+    "locator": "L28",
+    "sha256": "ada5e8bf6e9b45078a9ab467dec15912cee2ebf7303c03fa7975fcbdfe12d93d"
+  },
+  {
+    "upstream": "ai-sweden",
+    "downstream": "alexandra-institute",
+    "kind": "Model",
+    "work": "roberta-large-1160k",
+    "claim": "The model card for alexandrainst/scandi-nli-large-v2 lists AI-Sweden-Models/roberta-large-1160k as a base model.",
+    "source": "https://huggingface.co/alexandrainst/scandi-nli-large-v2/blob/6172daba8d0b47341488abdad4e8e375b1d18956/README.md",
+    "locator": "L31-L32",
+    "sha256": "3ae3afa8668935ce418d1a60e1b032d1096b69a0f5e92fbe9db3c60ba1515807"
+  },
+  {
+    "upstream": "answer-ai",
+    "downstream": "almanach",
+    "kind": "Model",
+    "work": "ModernBERT-base",
+    "claim": "The model card for almanach/ModernBERT-bio-base lists answerdotai/ModernBERT-base as a base model.",
+    "source": "https://huggingface.co/almanach/ModernBERT-bio-base/blob/ee044b78afd30bfcb6dbb190c44d5472e535bce9/README.md",
+    "locator": "L14-L15",
+    "sha256": "1d41299b2ac99749ccbd3eb72850de25265255c8d40d4983faa8379d37cb41f4"
+  },
+  {
+    "upstream": "lighton",
+    "downstream": "answer-ai",
+    "kind": "Model",
+    "work": "LateOn-regularized",
+    "claim": "The model card for answerdotai/LateOn-regularized-onnx lists lightonai/LateOn-regularized as a base model.",
+    "source": "https://huggingface.co/answerdotai/LateOn-regularized-onnx/blob/ae6b1d1f155b9721d8c1103e10aa7454b74d0cea/README.md",
+    "locator": "L3",
+    "sha256": "aa3407e2b13942bbfb1b5ee2078edc42afc3930f2d6d9caf80a5ef1972bfc26f"
+  },
+  {
+    "upstream": "technology-innovation-institute",
+    "downstream": "arcee-ai",
+    "kind": "Model",
+    "work": "Falcon3-10B-Base",
+    "claim": "The model card for arcee-ai/Virtuoso-Lite-GGUF lists tiiuae/Falcon3-10B-Base as a base model.",
+    "source": "https://huggingface.co/arcee-ai/Virtuoso-Lite-GGUF/blob/8bca42dfb19868b021e16a1bc961d312840f027f/README.md",
+    "locator": "L2-L3",
+    "sha256": "2f8f3313ab7d058d0bdb3c7a28693e9218abccd47899d20e291da92601d5a69e"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "arcee-ai",
+    "kind": "Model",
+    "work": "DeepSeek-R1-Distill-Qwen-7B",
+    "claim": "The model card for arcee-ai/Arcee-Maestro-7B-Preview lists deepseek-ai/DeepSeek-R1-Distill-Qwen-7B as a base model.",
+    "source": "https://huggingface.co/arcee-ai/Arcee-Maestro-7B-Preview/blob/dc3ee7b5dd2be00e7d2f5aaedb3212a5c183176b/README.md",
+    "locator": "L2-L3",
+    "sha256": "5ca25dcc8109aeee1d5f558e5489d27f0b64d7a9a9303bb25cc9380792a554e7"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "arcee-ai",
+    "kind": "Model",
+    "work": "Mistral-Small-24B-Instruct-2501",
+    "claim": "The model card for arcee-ai/Arcee-Blitz lists mistralai/Mistral-Small-24B-Instruct-2501 as a base model.",
+    "source": "https://huggingface.co/arcee-ai/Arcee-Blitz/blob/d8f23453c26d933fc31792fc6e408548418406e9/README.md",
+    "locator": "L2-L3",
+    "sha256": "fa72f0c3ceaefc4c0ebf3fd8930ad04eb0954e54f8a6004956df8a6b3f626e26"
+  },
+  {
+    "upstream": "liquid-ai",
+    "downstream": "atlasia",
+    "kind": "Model",
+    "work": "LFM2.5-230M",
+    "claim": "The model card for atlasia/edge-device-darija-translator lists LiquidAI/LFM2.5-230M as a base model.",
+    "source": "https://huggingface.co/atlasia/edge-device-darija-translator/blob/9e429c4c266d541dfedd033ed11760d988b7e5ca/README.md",
+    "locator": "L2",
+    "sha256": "afc837523d3d18a692dd6779e61039b51820c11bb39cf2e08a5182a676334ce2"
+  },
+  {
+    "upstream": "openbmb-modelbest",
+    "downstream": "berget-ai",
+    "kind": "Model",
+    "work": "VoxCPM2",
+    "claim": "The model card for bergetai/ingmar lists openbmb/VoxCPM2 as a base model.",
+    "source": "https://huggingface.co/bergetai/ingmar/blob/1896b5c8fa0c56c7e8409ddf59c5d101c9d40f85/README.md",
+    "locator": "L3",
+    "sha256": "4dd2e79c9c0888ce45a483d397dc5a014667039135cb53997820a2567148b260"
+  },
+  {
+    "upstream": "openthoughts",
+    "downstream": "bsc-language-technologies-lab",
+    "kind": "Model",
+    "work": "OpenThinker3-7B",
+    "claim": "The model card for BSC-LT/SwitchXL-Think-OpenThinker3-7B lists open-thoughts/OpenThinker3-7B as a base model.",
+    "source": "https://huggingface.co/BSC-LT/SwitchXL-Think-OpenThinker3-7B/blob/1fb89eea1b984958325a05c893903200f867ed27/README.md",
+    "locator": "L10",
+    "sha256": "e26058fea20696bcf604623fe96aed67680f09920e2be0c8c1704a24093ede7e"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "bsc-language-technologies-lab",
+    "kind": "Model",
+    "work": "stt_es_conformer_transducer_large",
+    "claim": "The model card for BSC-LT/stt_los_conformer_transducer_large_punctuated lists nvidia/stt_es_conformer_transducer_large as a base model.",
+    "source": "https://huggingface.co/BSC-LT/stt_los_conformer_transducer_large_punctuated/blob/1a081bd1a18382e83557a228c832ab41ec24ba52/README.md",
+    "locator": "L8-L9",
+    "sha256": "1dd89482849c72057d68a06750d76e4f500d4e282cafb661472dbca4c7a26aaf"
+  },
+  {
+    "upstream": "projecte-aina",
+    "downstream": "bsc-language-technologies-lab",
+    "kind": "Model",
+    "work": "FLOR-6.3B",
+    "claim": "The model card for BSC-LT/Flor-6.3B-Instruct lists projecte-aina/FLOR-6.3B as a base model.",
+    "source": "https://huggingface.co/BSC-LT/Flor-6.3B-Instruct/blob/e5c32ac812c94755f1d688fb2a015b16e1295460/README.md",
+    "locator": "L7-L8",
+    "sha256": "58110d6306a972c007c32eaabdb20ec10f46731afb3a4975032a9fbb9a9f4789"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "but-speech-fit",
+    "kind": "Model",
+    "work": "parakeet-tdt-0.6b-v3",
+    "claim": "The model card for BUT-FIT/Pandemonium lists nvidia/parakeet-tdt-0.6b-v3 as a base model.",
+    "source": "https://huggingface.co/BUT-FIT/Pandemonium/blob/92909594c6e3d47e1a98c261eaaf045b907bb1b1/README.md",
+    "locator": "L12",
+    "sha256": "1836ea921a49a939df36ffbc4983d49e104c790f244d917b471623fd88ba3ee6"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "but-speech-fit",
+    "kind": "Model",
+    "work": "Voxtral-Mini-3B-2507",
+    "claim": "The model card for BUT-FIT/Dixtral lists mistralai/Voxtral-Mini-3B-2507 as a base model.",
+    "source": "https://huggingface.co/BUT-FIT/Dixtral/blob/88245e49c18ad3a54ce327773cfdfe25686e925f/README.md",
+    "locator": "L17",
+    "sha256": "a056282b2c83043bfdecea97e6dd1692e4cc77692510b46a7538caa44c1282eb"
+  },
+  {
+    "upstream": "unsloth",
+    "downstream": "but-speech-fit",
+    "kind": "Model",
+    "work": "Qwen3.5-2B",
+    "claim": "The model card for BUT-FIT/metakat-article-toc-qwen lists unsloth/Qwen3.5-2B as a base model.",
+    "source": "https://huggingface.co/BUT-FIT/metakat-article-toc-qwen/blob/54522b49e934c5116af1fa2fc0c41df669761559/README.md",
+    "locator": "L3",
+    "sha256": "af41acc9d0d03006bce9067b366a962163fd2b98f2777381fa228e772c743529"
+  },
+  {
+    "upstream": "ai2",
+    "downstream": "but-speech-fit",
+    "kind": "Model",
+    "work": "OLMo-2-0425-1B-Instruct",
+    "claim": "The model card for BUT-FIT/orca-olmo-2-1b-multinomial lists allenai/OLMo-2-0425-1B-Instruct as a base model.",
+    "source": "https://huggingface.co/BUT-FIT/orca-olmo-2-1b-multinomial/blob/ad2a16b362c332e690f1e339e9325df6773609fd/README.md",
+    "locator": "L2",
+    "sha256": "eac3d00b4c2933ae575767d18d1adba1dabbddd0f08dca4d883fc252da266ac1"
+  },
+  {
+    "upstream": "unsloth",
+    "downstream": "cjvt",
+    "kind": "Model",
+    "work": "gemma-3-27b-it-unsloth-bnb-4bit",
+    "claim": "The model card for cjvt/gemma-3-27b-it-dassle-gec lists unsloth/gemma-3-27b-it-unsloth-bnb-4bit as a base model.",
+    "source": "https://huggingface.co/cjvt/gemma-3-27b-it-dassle-gec/blob/c89dcc0e3f3458cdcb5d624fc55eb681dcd56ba9/README.md",
+    "locator": "L2",
+    "sha256": "177db40783492169d8eed9c9e213b2c1d9d00ce655124ab5053846653278735f"
+  },
+  {
+    "upstream": "dtai",
+    "downstream": "clips",
+    "kind": "Model",
+    "work": "robbert-2023-dutch-base",
+    "claim": "The model card for clips/robbert-2023-base-ft lists DTAI-KULeuven/robbert-2023-dutch-base as a base model.",
+    "source": "https://huggingface.co/clips/robbert-2023-base-ft/blob/ec031d07513e67ce9a4c52abd510585a0b942779/README.md",
+    "locator": "L3-L4",
+    "sha256": "0dfc62367f59f3d50aa6dd83b7dbfa7eeb1319c016cb349508a7d8b5019abc0e"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "compvis",
+    "kind": "Model",
+    "work": "Cosmos-Predict2.5-2B",
+    "claim": "The model card for CompVis/vimo-tracker lists nvidia/Cosmos-Predict2.5-2B as a base model.",
+    "source": "https://huggingface.co/CompVis/vimo-tracker/blob/5489fdd2cdc1f7c1dcaa03b9982c88889425333f/README.md",
+    "locator": "L12-L14",
+    "sha256": "5ec6a2e6e238857a369a03368b28a425df569f81384c8d6e03a077405df871f9"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "crane-ai-labs",
+    "kind": "Model",
+    "work": "NVIDIA-Nemotron-3-Nano-4B-BF16",
+    "claim": "The model card for CraneAILabs/crane-nemotron-nano-4b lists nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16 as a base model.",
+    "source": "https://huggingface.co/CraneAILabs/crane-nemotron-nano-4b/blob/16d74876601c8c5acf05407400311f2b0df22fa3/README.md",
+    "locator": "L5",
+    "sha256": "bf254e2de95e0739c1437793ea6088083abe4fc87f5076cc825c626ee5490734"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "danish-foundation-models",
+    "kind": "Model",
+    "work": "Mistral-7B-v0.1",
+    "claim": "The model card for danish-foundation-models/munin-7b-alpha lists mistralai/Mistral-7B-v0.1 as a base model.",
+    "source": "https://huggingface.co/danish-foundation-models/munin-7b-alpha/blob/52dfaa51e4a19c3215e61b3ea6b4dc2150dadf10/README.md",
+    "locator": "L13",
+    "sha256": "72fba5a6b3a79367dcc639fbdc652c0b5060e7a43e34aad6114b047bf8996a53"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "danish-foundation-models",
+    "kind": "Model",
+    "work": "NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16",
+    "claim": "The model card for danish-foundation-models/munin-2.0-sft lists nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16 as a base model.",
+    "source": "https://huggingface.co/danish-foundation-models/munin-2.0-sft/blob/5a344e21d454b8c54642c54df5e3406154597764/README.md",
+    "locator": "L7",
+    "sha256": "c2fc653847146e23ba248086095dbf7af1f5ebe4b85a4279efee2dd623579332"
+  },
+  {
+    "upstream": "swiss-ai-initiative",
+    "downstream": "danish-foundation-models",
+    "kind": "Model",
+    "work": "Apertus-8B-2509",
+    "claim": "The model card for danish-foundation-models/munin-apertus-8b lists swiss-ai/Apertus-8B-2509 as a base model.",
+    "source": "https://huggingface.co/danish-foundation-models/munin-apertus-8b/blob/52a0820be2e8dc11a746644046f64834c67d666d/README.md",
+    "locator": "L4",
+    "sha256": "cc0867f2b2f25582bdb2f974dbee69ed7d4d5aba6aac97dfd6e543361f45aafb"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "data-science-for-social-impact",
+    "kind": "Model",
+    "work": "Mistral-7B-v0.1",
+    "claim": "The model card for dsfsi/OMT-LR-Mistral7b lists mistralai/Mistral-7B-v0.1 as a base model.",
+    "source": "https://huggingface.co/dsfsi/OMT-LR-Mistral7b/blob/7c2697a0ee5df669de97e3c3b8833710d6821809/README.md",
+    "locator": "L17-L18",
+    "sha256": "449dbe6109a7603e92b7fca1dfee162718fa5b873442afcc716ff499d1aaa52c"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "deep-cogito",
+    "kind": "Model",
+    "work": "DeepSeek-V3-Base",
+    "claim": "The model card for deepcogito/cogito-671b-v2.1 lists deepseek-ai/DeepSeek-V3-Base as a base model.",
+    "source": "https://huggingface.co/deepcogito/cogito-671b-v2.1/blob/556104cc940a69be9417d3579041ff0009a50382/README.md",
+    "locator": "L4-L5",
+    "sha256": "bd40eb43fc6bdbeb5b61e0770f698f4ebe6c863214b90801b038e09c4d42bf9c"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "ellamind",
+    "kind": "Model",
+    "work": "Mistral-Small-3.2-24B-Instruct-2506",
+    "claim": "The model card for ellamind/sui-1-24b lists mistralai/Mistral-Small-3.2-24B-Instruct-2506 as a base model.",
+    "source": "https://huggingface.co/ellamind/sui-1-24b/blob/2a570278af05e3855d0e8a54e5d77d1c72c67236/README.md",
+    "locator": "L3",
+    "sha256": "701ea3049e97da8c0713c0e0525b392f2c01148134d1e2037d3e92906b5d591e"
+  },
+  {
+    "upstream": "speakleash",
+    "downstream": "fabryka-ai",
+    "kind": "Model",
+    "work": "Bielik-1.5B-v3.0-Instruct",
+    "claim": "The model card for SlayerLab/bielik-1.5b-v3-matura-history-sft2 lists speakleash/Bielik-1.5B-v3.0-Instruct as a base model.",
+    "source": "https://huggingface.co/SlayerLab/bielik-1.5b-v3-matura-history-sft2/blob/c39e0bd13b183cc980189c98a24c5a22a73b377f/README.md",
+    "locator": "L5",
+    "sha256": "312d7f86b52d531bb53cc56be1243acf67f067158a4b35ca53d0892b5c543cd1"
+  },
+  {
+    "upstream": "liquid-ai",
+    "downstream": "fabryka-ai",
+    "kind": "Model",
+    "work": "LFM3-1.7B-Base",
+    "claim": "The model card for SlayerLab/Wrobel-1.7B-Preview lists LiquidAI/LFM3-1.7B-Base as a base model.",
+    "source": "https://huggingface.co/SlayerLab/Wrobel-1.7B-Preview/blob/4177e4621878eb893ff796aa1ed006c2aa1455e4/README.md",
+    "locator": "L20",
+    "sha256": "5b6f840c2f8057d4ccb475a80858182e9e822204087f6001d06f71532b41dfca"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "futurehouse",
+    "kind": "Model",
+    "work": "Mistral-Small-24B-Instruct-2501",
+    "claim": "The model card for futurehouse/ether0 lists mistralai/Mistral-Small-24B-Instruct-2501 as a base model.",
+    "source": "https://huggingface.co/futurehouse/ether0/blob/d2155a6a6c992d0da6f6c49234f0a7cb4d780e94/README.md",
+    "locator": "L5-L6",
+    "sha256": "fa72f0c3ceaefc4c0ebf3fd8930ad04eb0954e54f8a6004956df8a6b3f626e26"
+  },
+  {
+    "upstream": "unsloth",
+    "downstream": "galsenai-lab",
+    "kind": "Model",
+    "work": "Meta-Llama-3.1-8B-bnb-4bit",
+    "claim": "The model card for galsenai/FineLlama-3.1-8B lists unsloth/Meta-Llama-3.1-8B-bnb-4bit as a base model.",
+    "source": "https://huggingface.co/galsenai/FineLlama-3.1-8B/blob/7191c5763e88dfc328cf5e6e26319a2ad3343f94/README.md",
+    "locator": "L2",
+    "sha256": "de1b7c991e0e483a5ea3967d6bc8ef29a5b164f80b0668ee42bd2480e6b81de9"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "h-company",
+    "kind": "Model",
+    "work": "Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+    "claim": "The model card for Hcompany/Holotron-3-Nano lists nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16 as a base model.",
+    "source": "https://huggingface.co/Hcompany/Holotron-3-Nano/blob/525e05a4b21747ea5c32b09a5969bfc425d5e95c/README.md",
+    "locator": "L12-L13",
+    "sha256": "0856e0e16e0640bfc8bdc8a567892ebad4970d82a6d0e01400f16b677aba0fa3"
+  },
+  {
+    "upstream": "answer-ai",
+    "downstream": "hazy-research",
+    "kind": "Model",
+    "work": "ModernBERT-large",
+    "claim": "The model card for hazyresearch/Weaver_Distilled_ModernBERT_Large_for_MMLU-Pro lists answerdotai/ModernBERT-large as a base model.",
+    "source": "https://huggingface.co/hazyresearch/Weaver_Distilled_ModernBERT_Large_for_MMLU-Pro/blob/b2eed2333e072ca61d39c86a31422e6625b81613/README.md",
+    "locator": "L5",
+    "sha256": "4d1fef2b29919f31b67196397255928ac8f00daf97b45718e9a9bf7b3a4c8a67"
+  },
+  {
+    "upstream": "bsc-language-technologies-lab",
+    "downstream": "hitz-basque-center-for-language-technology",
+    "kind": "Model",
+    "work": "MrBERT",
+    "claim": "The model card for HiTZ/JaunBERT lists BSC-LT/MrBERT as a base model.",
+    "source": "https://huggingface.co/HiTZ/JaunBERT/blob/c813934ab2edb09b4b123a0e02f5dd36e0fd2243/README.md",
+    "locator": "L4-L5",
+    "sha256": "bb03df9e8bd4cb13fd4d8cfdeeebf39eeda7c865d8be9902c630e29e403aa8e9"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "hpc-ai-tech",
+    "kind": "Model",
+    "work": "Cosmos3-Edge",
+    "claim": "The model card for hpcai-tech/ColossalAI-Cosmos3-Edge-Policy-DROID-Ascend lists nvidia/Cosmos3-Edge as a base model.",
+    "source": "https://huggingface.co/hpcai-tech/ColossalAI-Cosmos3-Edge-Policy-DROID-Ascend/blob/d66c7afaf1fc616e6ad7c4ed1a87331a8d1d7d73/README.md",
+    "locator": "L5",
+    "sha256": "86e9faaf9b9be295043171b88074267aa56f5b510d3a2ab74fac3e339ca9fb9d"
+  },
+  {
+    "upstream": "ai2",
+    "downstream": "hplt",
+    "kind": "Model",
+    "work": "OLMo-2-1124-13B",
+    "claim": "The model card for HPLT/NorOLMo-13B lists allenai/OLMo-2-1124-13B as a base model.",
+    "source": "https://huggingface.co/HPLT/NorOLMo-13B/blob/e0d4c3c9ef0c64d403b2a4ba7a22c9bf729fd6ab/README.md",
+    "locator": "L18-L19",
+    "sha256": "cd3e492d9d3895a65452be7075490f9165b4769716e90bd8a2f516a26dadd8e2"
+  },
+  {
+    "upstream": "ultralytics",
+    "downstream": "idiap-research-institute",
+    "kind": "Model",
+    "work": "YOLO11",
+    "claim": "The model card for Idiap/HeadTracking lists Ultralytics/YOLO11 as a base model.",
+    "source": "https://huggingface.co/Idiap/HeadTracking/blob/d30913475b327cb6f08165ce070213730eedcf55/README.md",
+    "locator": "L3-L4",
+    "sha256": "62ddd4f639eecaba3c0d4c4d974f27a7c189ab6131c78a10ace019b9278c2e7c"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "insait",
+    "kind": "Model",
+    "work": "Mistral-7B-v0.1",
+    "claim": "The model card for INSAIT-Institute/BgGPT-7B-Instruct-v0.2 lists mistralai/Mistral-7B-v0.1 as a base model.",
+    "source": "https://huggingface.co/INSAIT-Institute/BgGPT-7B-Instruct-v0.2/blob/27d7711b0afb0aa2d5edb6a0b5780aff371b662a/README.md",
+    "locator": "L2",
+    "sha256": "72fba5a6b3a79367dcc639fbdc652c0b5060e7a43e34aad6114b047bf8996a53"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "insait",
+    "kind": "Model",
+    "work": "DeepSeek-R1-0528-Qwen3-8B",
+    "claim": "The model card for INSAIT-Institute/OPC-R1-8B lists deepseek-ai/DeepSeek-R1-0528-Qwen3-8B as a base model.",
+    "source": "https://huggingface.co/INSAIT-Institute/OPC-R1-8B/blob/f69e30e0c4184ce763f511cdd16f24bcf8e9ab10/README.md",
+    "locator": "L5-L6",
+    "sha256": "fe7bda6f39610a75cd3c0b0fac6615057e5f43e0d0a7f05d283f4143b6a81990"
+  },
+  {
+    "upstream": "speakleash",
+    "downstream": "institute-of-computer-science-pas",
+    "kind": "Model",
+    "work": "Bielik-11B-v2.3-Instruct",
+    "claim": "The model card for ipipan/Bielik-11B-IPIS-Proofreader lists speakleash/Bielik-11B-v2.3-Instruct as a base model.",
+    "source": "https://huggingface.co/ipipan/Bielik-11B-IPIS-Proofreader/blob/aaa23eed98c5b3c3e5785623988aa98c228348bf/README.md",
+    "locator": "L5",
+    "sha256": "ce8c1a1d860f69a46b332b29ff4dd6c5e3f150d10ea02dfa1c78d07a3f5dcd8e"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "issai",
+    "kind": "Model",
+    "work": "Voxtral-Small-24B-2507",
+    "claim": "The model card for issai/Safe-Contextual-ASR lists mistralai/Voxtral-Small-24B-2507 as a base model.",
+    "source": "https://huggingface.co/issai/Safe-Contextual-ASR/blob/ad84f5318bd95e9bec8ea910d8fbfdc0c5d233ab/README.md",
+    "locator": "L11-L14",
+    "sha256": "3e12040c2863d554550204439f7233dd6cce5ad86736ac6c59768c575bde8bdc"
+  },
+  {
+    "upstream": "moonshot-ai",
+    "downstream": "issai",
+    "kind": "Model",
+    "work": "Kimi-Audio-7B-Instruct",
+    "claim": "The model card for issai/Safe-Contextual-ASR lists moonshotai/Kimi-Audio-7B-Instruct as a base model.",
+    "source": "https://huggingface.co/issai/Safe-Contextual-ASR/blob/ad84f5318bd95e9bec8ea910d8fbfdc0c5d233ab/README.md",
+    "locator": "L11-L14",
+    "sha256": "3e12040c2863d554550204439f7233dd6cce5ad86736ac6c59768c575bde8bdc"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "kempelen-institute-of-intelligent-technologies",
+    "kind": "Model",
+    "work": "parakeet-tdt-0.6b-v3",
+    "claim": "The model card for kinit/parakeet-tdt-0.6b-v3-sk lists nvidia/parakeet-tdt-0.6b-v3 as a base model.",
+    "source": "https://huggingface.co/kinit/parakeet-tdt-0.6b-v3-sk/blob/cd1ee3b325b9140abcba7b83048f20ebcfffffad/README.md",
+    "locator": "L5-L6",
+    "sha256": "51d2bbd122cd2044869b9c5c3172cc4c0101ab288bed296c768d067cb976dcf1"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "klang",
+    "kind": "Model",
+    "work": "parakeet-tdt-0.6b-v3",
+    "claim": "The model card for KlangAI/pianissimo-sv lists nvidia/parakeet-tdt-0.6b-v3 as a base model.",
+    "source": "https://huggingface.co/KlangAI/pianissimo-sv/blob/b087ed21fd3d0e8bf8aee4495b7352b03ce23c29/README.md",
+    "locator": "L7",
+    "sha256": "1836ea921a49a939df36ffbc4983d49e104c790f244d917b471623fd88ba3ee6"
+  },
+  {
+    "upstream": "marin",
+    "downstream": "laion",
+    "kind": "Model",
+    "work": "marin-32b-base",
+    "claim": "The model card for laion/marin-32b-base-GGUF lists marin-community/marin-32b-base as a base model.",
+    "source": "https://huggingface.co/laion/marin-32b-base-GGUF/blob/e425040b5063ba59e073f05d3c9e68bc2666b658/README.md",
+    "locator": "L3",
+    "sha256": "3d3642de88a5df4fa80f76b5d623c43cb7f8d8ea2d16efaec6c0b73188c5e69d"
+  },
+  {
+    "upstream": "openmoss",
+    "downstream": "laion",
+    "kind": "Model",
+    "work": "MOSS-Audio-8B-Thinking",
+    "claim": "The model card for laion/timestamped-audio-captioning lists OpenMOSS-Team/MOSS-Audio-8B-Thinking as a base model.",
+    "source": "https://huggingface.co/laion/timestamped-audio-captioning/blob/eb1584d630669a9ed1836525a8aa02293a382aa4/README.md",
+    "locator": "L5",
+    "sha256": "79ba111783ac49382d1d94d39c85414fc04aef6a0e0337c46d17ff96cc5d3fac"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "lang-uk",
+    "kind": "Model",
+    "work": "Mistral-7B-v0.1",
+    "claim": "The model card for lang-uk/dragoman lists mistralai/Mistral-7B-v0.1 as a base model.",
+    "source": "https://huggingface.co/lang-uk/dragoman/blob/12220ff7948754ad87699bae32e9334ba058c99b/README.md",
+    "locator": "L13",
+    "sha256": "72fba5a6b3a79367dcc639fbdc652c0b5060e7a43e34aad6114b047bf8996a53"
+  },
+  {
+    "upstream": "laion",
+    "downstream": "lang-uk",
+    "kind": "Model",
+    "work": "CLIP-ViT-H-14-frozen-xlm-roberta-large-laion5B-s13B-b90k",
+    "claim": "The model card for lang-uk/ukr-clip-vit-h-14-frozen-xlm-roberta-large-laion5B-s13B-b90k lists laion/CLIP-ViT-H-14-frozen-xlm-roberta-large-laion5B-s13B-b90k as a base model.",
+    "source": "https://huggingface.co/lang-uk/ukr-clip-vit-h-14-frozen-xlm-roberta-large-laion5B-s13B-b90k/blob/5906e1b018884854c327eddf158a04f70d5294eb/README.md",
+    "locator": "L5-L6",
+    "sha256": "da0c9e77dd2392dd71375a40dc7257bdb5aa104b5762cd1275576b78a0b2b36a"
+  },
+  {
+    "upstream": "unsloth",
+    "downstream": "language-technologies-unit",
+    "kind": "Model",
+    "work": "llama-3.2-1b-unsloth-bnb-4bit",
+    "claim": "The model card for techiaith/llama-3.2-1b-welsh-sft lists unsloth/llama-3.2-1b-unsloth-bnb-4bit as a base model.",
+    "source": "https://huggingface.co/techiaith/llama-3.2-1b-welsh-sft/blob/a601ec4938962a744da56b6a1f83f33c0353f728/README.md",
+    "locator": "L2",
+    "sha256": "6fa54597af89fd6d810deac56e0296ec5e88bf2ec89b95113e3ce6a5aa6107a4"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "language-technologies-unit",
+    "kind": "Model",
+    "work": "parakeet-tdt_ctc-110m",
+    "claim": "The model card for techiaith/stt_cy_parakeet_tdt_ctc_110m lists nvidia/parakeet-tdt_ctc-110m as a base model.",
+    "source": "https://huggingface.co/techiaith/stt_cy_parakeet_tdt_ctc_110m/blob/0f7d1f331fd9294e59d1e0b2f795eb5819560d4f/README.md",
+    "locator": "L16",
+    "sha256": "295f6bbfb6f592598ad6ba72f32caa7d9d5ef2628a97f76f4f7ff2f0b97f27d5"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "language-technology-group-university-of-oslo",
+    "kind": "Model",
+    "work": "Mistral-Nemo-Base-2407",
+    "claim": "The model card for ltg/normistral-11b-warm lists mistralai/Mistral-Nemo-Base-2407 as a base model.",
+    "source": "https://huggingface.co/ltg/normistral-11b-warm/blob/ce720d4885119c59c7208fe1a911c72d85763faa/README.md",
+    "locator": "L13-L14",
+    "sha256": "e660dee685b221226a5721ddb103ec0fc6f9b6fa5fcca8fbdbdc45f8cb6185cf"
+  },
+  {
+    "upstream": "bigscience",
+    "downstream": "language-technology-group-university-of-oslo",
+    "kind": "Model",
+    "work": "mt0-xl",
+    "claim": "The model card for ltg/mt0-definition-sv-xl-dbnary lists bigscience/mt0-xl as a base model.",
+    "source": "https://huggingface.co/ltg/mt0-definition-sv-xl-dbnary/blob/cde221ab2d92356d27222048843099937a1838ef/README.md",
+    "locator": "L2",
+    "sha256": "3a30560f814f27dcf67f29d17a926f677f008972daa43c6a36667154b72ed36a"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "lightblue",
+    "kind": "Model",
+    "work": "DeepSeek-R1-Distill-Qwen-7B",
+    "claim": "The model card for lightblue/DeepSeek-R1-Distill-Qwen-7B-Japanese lists deepseek-ai/DeepSeek-R1-Distill-Qwen-7B as a base model.",
+    "source": "https://huggingface.co/lightblue/DeepSeek-R1-Distill-Qwen-7B-Japanese/blob/f5f497038d5da4221631058ff1e9b9563fe539d2/README.md",
+    "locator": "L4",
+    "sha256": "27ad13880fcf35b0164bf2c2fa572861b6446759a0a58db7a9b744dbbddaa345"
+  },
+  {
+    "upstream": "ai21-labs",
+    "downstream": "lightblue",
+    "kind": "Model",
+    "work": "Jamba-v0.1",
+    "claim": "The model card for lightblue/Jamba-v0.1-chat-multilingual lists ai21labs/Jamba-v0.1 as a base model.",
+    "source": "https://huggingface.co/lightblue/Jamba-v0.1-chat-multilingual/blob/38a2d5d2301ba642d1a48be1251a825022f78730/README.md",
+    "locator": "L4",
+    "sha256": "579640993e7e0cfd0ec3b60867c625d026a09c6b1a1aa8145aaf6b04237c82d4"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "lightblue",
+    "kind": "Model",
+    "work": "Mistral-7B-Instruct-v0.1",
+    "claim": "The model card for lightblue/mistral_chat_jsquad lists mistralai/Mistral-7B-Instruct-v0.1 as a base model.",
+    "source": "https://huggingface.co/lightblue/mistral_chat_jsquad/blob/80193525977ebd3936a13afec832a8a059646ac0/README.md",
+    "locator": "L3",
+    "sha256": "be6560161a708033204d6f32a536fb72784672d40a6b7d2b6e25de1a7b429e25"
+  },
+  {
+    "upstream": "answer-ai",
+    "downstream": "lighton",
+    "kind": "Model",
+    "work": "ModernBERT-large",
+    "claim": "The model card for lightonai/modernbert-embed-large lists answerdotai/ModernBERT-large as a base model.",
+    "source": "https://huggingface.co/lightonai/modernbert-embed-large/blob/95a19bff4963b66d3c14fd4a20d147ebb4aaccfc/README.md",
+    "locator": "L2899-L2901",
+    "sha256": "3248a7963549870b1495111c0a785b7ac247b00981d83184ee30a545d6f5c32b"
+  },
+  {
+    "upstream": "mixedbread",
+    "downstream": "lighton",
+    "kind": "Model",
+    "work": "mxbai-edge-colbert-v0-17m",
+    "claim": "The model card for lightonai/LateOn-Code-edge-pretrain lists mixedbread-ai/mxbai-edge-colbert-v0-17m as a base model.",
+    "source": "https://huggingface.co/lightonai/LateOn-Code-edge-pretrain/blob/4ca3a44b3093e72d48461aa6a67cfd5c0025c007/README.md",
+    "locator": "L15",
+    "sha256": "8d59c297f50c4ea3a061d31e5638d57cc3ecf347da8be6d01915bd20ecf6e0ed"
+  },
+  {
+    "upstream": "liquid-ai",
+    "downstream": "lighton",
+    "kind": "Model",
+    "work": "LFM2.5-1.2B-Instruct",
+    "claim": "The model card for lightonai/SASS-LFM2.5-1.2B-Weighted-SFT-ColGREP lists LiquidAI/LFM2.5-1.2B-Instruct as a base model.",
+    "source": "https://huggingface.co/lightonai/SASS-LFM2.5-1.2B-Weighted-SFT-ColGREP/blob/2ff105690b4d2fd235ba8baa9d3b4afd51c782dd/README.md",
+    "locator": "L4",
+    "sha256": "e954cda28a1dd6fe463f9e0a67a957862a9612d8f861060ab1040bb1f2f649c6"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "lighton",
+    "kind": "Model",
+    "work": "Mistral-Small-3.1-24B-Instruct-2503",
+    "claim": "The model card for lightonai/OriOn-Mistral lists mistralai/Mistral-Small-3.1-24B-Instruct-2503 as a base model.",
+    "source": "https://huggingface.co/lightonai/OriOn-Mistral/blob/f62574e1d1de98be9c503c0aced4a62b5e01ea69/README.md",
+    "locator": "L3-L4",
+    "sha256": "4b85163cb8bcff35489fc1fdaf74f6c9327381d6b22abeb0209b9be0114b51e6"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "linagora",
+    "kind": "Model",
+    "work": "stt_fr_fastconformer_hybrid_large_pc",
+    "claim": "The model card for linagora/linto_stt_fr_fastconformer lists nvidia/stt_fr_fastconformer_hybrid_large_pc as a base model.",
+    "source": "https://huggingface.co/linagora/linto_stt_fr_fastconformer/blob/6e50f8e93adb43427c2c0765d342c3881a4a8d6a/README.md",
+    "locator": "L19-L20",
+    "sha256": "8a79ff0424d65dedd946fd0e4e691f85cbea7261e8a95f577a598cb54438f23b"
+  },
+  {
+    "upstream": "kyutai",
+    "downstream": "llm-jp",
+    "kind": "Model",
+    "work": "moshiko-pytorch-bf16",
+    "claim": "The model card for llm-jp/llm-jp-moshi-v1 lists kyutai/moshiko-pytorch-bf16 as a base model.",
+    "source": "https://huggingface.co/llm-jp/llm-jp-moshi-v1/blob/1b5ccfae9cb4f9e981af7538c55671175236af40/README.md",
+    "locator": "L8-L9",
+    "sha256": "5e655c6fb84812faa975ce2bcb9e5fc0ed818aa889cc939885c1804d517b1a64"
+  },
+  {
+    "upstream": "moonshot-ai",
+    "downstream": "maincode",
+    "kind": "Model",
+    "work": "Kimi-K3.1-Pro",
+    "claim": "The model card for Maincode/Matilda-K3.1-Pro lists moonshotai/Kimi-K3.1-Pro as a base model.",
+    "source": "https://huggingface.co/Maincode/Matilda-K3.1-Pro/blob/38366fa98e547fec92c745891b62acb0e73bd03f/README.md",
+    "locator": "L3",
+    "sha256": "a9c882bcffd0cf30279d4daf55f62ec026c9ea6fbbc7ba7a01d5d10ba7cd8514"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "makerere-ai-lab",
+    "kind": "Model",
+    "work": "mit-b0",
+    "claim": "The model card for AI-Lab-Makerere/mit-b0_corm lists nvidia/mit-b0 as a base model.",
+    "source": "https://huggingface.co/AI-Lab-Makerere/mit-b0_corm/blob/6b59769cac80f7ddd8bfc77359743e9cf8fa788d/README.md",
+    "locator": "L4",
+    "sha256": "bcc5a3a1bb6fade3856f9a9d9174afe10e3a87ef1ecf9ba2a390064795e378db"
+  },
+  {
+    "upstream": "ai2",
+    "downstream": "mbzuai",
+    "kind": "Model",
+    "work": "Molmo-7B-D-0924",
+    "claim": "The model card for MBZUAI/CoME-VL lists allenai/Molmo-7B-D-0924 as a base model.",
+    "source": "https://huggingface.co/MBZUAI/CoME-VL/blob/d51072c8d4c9e55aac453900bfa04cf79c8b2257/README.md",
+    "locator": "L6-L10",
+    "sha256": "f6b70684d91e7567924b2705364bd8826b0f90e7b780a5b603c1cafa2624f7c4"
+  },
+  {
+    "upstream": "kyutai",
+    "downstream": "mi-eind",
+    "kind": "Model",
+    "work": "stt-1b-en_fr",
+    "claim": "The model card for mideind/kyutai-stt-1b-is-en lists kyutai/stt-1b-en_fr as a base model.",
+    "source": "https://huggingface.co/mideind/kyutai-stt-1b-is-en/blob/f5ce5ef80cf94aaa8bb61e5c9def4f8f14e646f1/README.md",
+    "locator": "L6",
+    "sha256": "31bd85997ef978422d75e211ffa75289e3b09dd7c1eb27b0f088a8c16cef0633"
+  },
+  {
+    "upstream": "ai-sweden",
+    "downstream": "mi-eind",
+    "kind": "Model",
+    "work": "gpt-sw3-6.7b",
+    "claim": "The model card for mideind/icelandic-gpt-sw3-6.7b-gec lists AI-Sweden-Models/gpt-sw3-6.7b as a base model.",
+    "source": "https://huggingface.co/mideind/icelandic-gpt-sw3-6.7b-gec/blob/00b9c831a7e1e377303d892c76a580841c391d20/README.md",
+    "locator": "L5",
+    "sha256": "8a898e423d50ca3e52aa9a88db0e3beb3a02e6d2a59e5d702065f72569202b6b"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "mozilla-ai",
+    "kind": "Model",
+    "work": "Mistral-7B-Instruct-v0.2",
+    "claim": "The model card for mozilla-ai/Mistral-7B-Instruct-v0.2-llamafile lists mistralai/Mistral-7B-Instruct-v0.2 as a base model.",
+    "source": "https://huggingface.co/mozilla-ai/Mistral-7B-Instruct-v0.2-llamafile/blob/772507f9981f04bca0b745027b9a9cf585cb490c/README.md",
+    "locator": "L2",
+    "sha256": "4e013170c86dea7847f08029a988a98527eef40f169fde5506f8ae511dce5de4"
+  },
+  {
+    "upstream": "ultralytics",
+    "downstream": "mozilla-ai",
+    "kind": "Model",
+    "work": "YOLO11",
+    "claim": "The model card for mozilla-ai/swimming-pool-detector lists Ultralytics/YOLO11 as a base model.",
+    "source": "https://huggingface.co/mozilla-ai/swimming-pool-detector/blob/2e02a9fe2c3a71fab1641fcfca816e9d466f42cc/README.md",
+    "locator": "L4",
+    "sha256": "b25d8bfe42b30f9887db3c23b239259092bf87c94652f8bee1ce8a1cacd52cdf"
+  },
+  {
+    "upstream": "mixedbread",
+    "downstream": "mozilla-ai",
+    "kind": "Model",
+    "work": "mxbai-embed-large-v1",
+    "claim": "The model card for mozilla-ai/mxbai-embed-large-v1-llamafile lists mixedbread-ai/mxbai-embed-large-v1 as a base model.",
+    "source": "https://huggingface.co/mozilla-ai/mxbai-embed-large-v1-llamafile/blob/f61fec45ce73df64cd44e339fc64751b560b8a06/README.md",
+    "locator": "L12",
+    "sha256": "791c7852647eedb5f309d8276941d88e484874c2d342fc93bced8c23d9ba25ea"
+  },
+  {
+    "upstream": "answer-ai",
+    "downstream": "mozilla-ai",
+    "kind": "Model",
+    "work": "ModernBERT-base",
+    "claim": "The model card for mozilla-ai/embedding-modernbert-encoderfile lists answerdotai/ModernBERT-base as a base model.",
+    "source": "https://huggingface.co/mozilla-ai/embedding-modernbert-encoderfile/blob/807a9de23cfc9d9899d3541be045684ce99ccc2c/README.md",
+    "locator": "L3",
+    "sha256": "9d43c04ec45ce0b26bc80703b63736f8242727a80fb5f5ce039c21ffb0b6934a"
+  },
+  {
+    "upstream": "deepset",
+    "downstream": "mozilla-ai",
+    "kind": "Model",
+    "work": "deberta-v3-base-injection",
+    "claim": "The model card for mozilla-ai/deepset-deberta-v3-base-injection-encoderfile lists deepset/deberta-v3-base-injection as a base model.",
+    "source": "https://huggingface.co/mozilla-ai/deepset-deberta-v3-base-injection-encoderfile/blob/db751071ec33993f0a1117471391afd633659279/README.md",
+    "locator": "L3",
+    "sha256": "1f67b60913c000e7b7ca3d35d1a820c26fd692147b5ccd8357058c28d2f264ab"
+  },
+  {
+    "upstream": "openeurollm",
+    "downstream": "naiss",
+    "kind": "Model",
+    "work": "prelude-long",
+    "claim": "The model card for naiss-se/hemma-prelude-9b-v0.4 lists openeurollm/prelude-long as a base model.",
+    "source": "https://huggingface.co/naiss-se/hemma-prelude-9b-v0.4/blob/8bcaee782379d9fa2452b0fd56253d55fce7c974/README.md",
+    "locator": "L2",
+    "sha256": "3a27810021a779c6b60b265fdac846292d247d6e6f5221bacce43ba244a7ffac"
+  },
+  {
+    "upstream": "kblab",
+    "downstream": "naiss",
+    "kind": "Model",
+    "work": "kb-whisper-large",
+    "claim": "The model card for naiss-se/snabbast-tillsammans-8l lists KBLab/kb-whisper-large as a base model.",
+    "source": "https://huggingface.co/naiss-se/snabbast-tillsammans-8l/blob/8bfc69f6f5e3ee2caf19e0285db0102823e90379/README.md",
+    "locator": "L19-L20",
+    "sha256": "3781af21dc16f585691296386289551bcd1778855f6175e8a8742bde522b12c0"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "naiss",
+    "kind": "Model",
+    "work": "NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+    "claim": "The model card for naiss-se/ting-nemotron35-8b-v1 lists nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 as a base model.",
+    "source": "https://huggingface.co/naiss-se/ting-nemotron35-8b-v1/blob/bcd71670f5f84a3d46920f66403e35f3d2e77b73/README.md",
+    "locator": "L2",
+    "sha256": "23eb57371d07631658728d476f095d82e05c5e26f6de6b4002ff02d20f261913"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "naiss",
+    "kind": "Model",
+    "work": "NemoChonk-Nano-95B-A7B-Preview",
+    "claim": "The model card for naiss-se/borta-bra-nemochonk-nano-95b-v0.2-flow lists mistralai/NemoChonk-Nano-95B-A7B-Preview as a base model.",
+    "source": "https://huggingface.co/naiss-se/borta-bra-nemochonk-nano-95b-v0.2-flow/blob/a85c10b8d4818f0eaa8d8d1ffcc5d8e50b5f2e10/README.md",
+    "locator": "L8",
+    "sha256": "4a4c16f7a7aab69663db34a2324db778fe35ea0cd56342590b562c884cb9c666"
+  },
+  {
+    "upstream": "klang",
+    "downstream": "naiss",
+    "kind": "Model",
+    "work": "pianissimo-sv",
+    "claim": "The model card for naiss-se/tillsammans lists KlangAI/pianissimo-sv as a base model.",
+    "source": "https://huggingface.co/naiss-se/tillsammans/blob/6f78628df19fef214d589107c7e630127cd61cc1/README.md",
+    "locator": "L20-L24",
+    "sha256": "d4af741f45ec2a30f885427993e7eee3a477732acdfc293062a191aeae36b524"
+  },
+  {
+    "upstream": "speakleash",
+    "downstream": "nask",
+    "kind": "Model",
+    "work": "Bielik-11B-v2.6-Instruct",
+    "claim": "The model card for NASK-PIB/LLaVA-Bielik-11b-v2.6-instruct lists speakleash/Bielik-11B-v2.6-Instruct as a base model.",
+    "source": "https://huggingface.co/NASK-PIB/LLaVA-Bielik-11b-v2.6-instruct/blob/96907ce35ec613134e6579237fe5a03dbcfaa9c9/README.md",
+    "locator": "L8-L10",
+    "sha256": "88adf444145da1a10ffebdb80aba8e9a1f0cadc1b2445216185000e64ed559a8"
+  },
+  {
+    "upstream": "unsloth",
+    "downstream": "nb-ai-lab",
+    "kind": "Model",
+    "work": "gemma-4-31B-it",
+    "claim": "The model card for NbAiLab/borealis2-31b-preview lists unsloth/gemma-4-31B-it as a base model.",
+    "source": "https://huggingface.co/NbAiLab/borealis2-31b-preview/blob/6961983466723024cb7d7aa9c80a6d14acae73d0/README.md",
+    "locator": "L12-L13",
+    "sha256": "564bc8f8395aecff1191cd9edcdd8ee1789cde227336539f0b501c6bdad01941"
+  },
+  {
+    "upstream": "kblab",
+    "downstream": "nb-ai-lab",
+    "kind": "Model",
+    "work": "wav2vec2-large-voxrex",
+    "claim": "The model card for NbAiLab/wav2vec2-large-voxrex-npsc-nst lists KBLab/wav2vec2-large-voxrex as a base model.",
+    "source": "https://huggingface.co/NbAiLab/wav2vec2-large-voxrex-npsc-nst/blob/3dc48e86ad46fb394e0ee060aa0bf376b4f11e08/README.md",
+    "locator": "L5",
+    "sha256": "4385dc4b970e6ee9964b7580de17b71c08f2eac4e01ea5aa2bfb5288ca0cd354"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "nb-ai-lab",
+    "kind": "Model",
+    "work": "mit-b0",
+    "claim": "The model card for NbAiLab/autocrop-bilder lists nvidia/mit-b0 as a base model.",
+    "source": "https://huggingface.co/NbAiLab/autocrop-bilder/blob/3e343901f756ce9d8e90a26e3507c2fd047d7757/README.md",
+    "locator": "L4",
+    "sha256": "bcc5a3a1bb6fade3856f9a9d9174afe10e3a87ef1ecf9ba2a390064795e378db"
+  },
+  {
+    "upstream": "answer-ai",
+    "downstream": "nomic-ai",
+    "kind": "Model",
+    "work": "ModernBERT-base",
+    "claim": "The model card for nomic-ai/modernbert-embed-base lists answerdotai/ModernBERT-base as a base model.",
+    "source": "https://huggingface.co/nomic-ai/modernbert-embed-base/blob/d556a88e332558790b210f7bdbe87da2fa94a8d8/README.md",
+    "locator": "L2899-L2901",
+    "sha256": "670fb328a989e8b3b6ef252126b3aca2328a30fc638d75d305a9fa60eb27ba3f"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "nous-research",
+    "kind": "Model",
+    "work": "Mixtral-8x7B-v0.1",
+    "claim": "The model card for NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO lists mistralai/Mixtral-8x7B-v0.1 as a base model.",
+    "source": "https://huggingface.co/NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO/blob/286ae6737d048ad1d965c2e830864df02db50f2f/README.md",
+    "locator": "L2",
+    "sha256": "6fd69e0af8e2f5eca6e807867fe24e766a92f6341adfdf3d2d428e647e30b6ee"
+  },
+  {
+    "upstream": "upstage",
+    "downstream": "nous-research",
+    "kind": "Model",
+    "work": "SOLAR-10.7B-v1.0",
+    "claim": "The model card for NousResearch/Nous-Hermes-2-SOLAR-10.7B lists upstage/SOLAR-10.7B-v1.0 as a base model.",
+    "source": "https://huggingface.co/NousResearch/Nous-Hermes-2-SOLAR-10.7B/blob/14c1fbe2f71acdcd58247b30d5439bd572d52386/README.md",
+    "locator": "L2",
+    "sha256": "ac7976fa40325f9ebd6beaa7f2d8853825f97ce0ac0008cf27694914b1e70616"
+  },
+  {
+    "upstream": "answer-ai",
+    "downstream": "nous-research",
+    "kind": "Model",
+    "work": "ModernBERT-large",
+    "claim": "The model card for NousResearch/Minos-v1 lists answerdotai/ModernBERT-large as a base model.",
+    "source": "https://huggingface.co/NousResearch/Minos-v1/blob/edb1e8b7cc80a86cc356534948cca0ef4c46f8e2/README.md",
+    "locator": "L3-L4",
+    "sha256": "7846d8be927d57cd94d93a4e21a5e9e0f5789400ffd915669428b4afe766165b"
+  },
+  {
+    "upstream": "moonshot-ai",
+    "downstream": "nvidia",
+    "kind": "Model",
+    "work": "Kimi-K2-Thinking",
+    "claim": "The model card for nvidia/Kimi-K2-Thinking-NVFP4 lists moonshotai/Kimi-K2-Thinking as a base model.",
+    "source": "https://huggingface.co/nvidia/Kimi-K2-Thinking-NVFP4/blob/fdb56e078abe797d1710b102d0acf62bb8aee90b/README.md",
+    "locator": "L3-L4",
+    "sha256": "b33243839dbed358179f90eb67390314d281ce4d486eca403215e05ccdc7a635"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "nvidia",
+    "kind": "Model",
+    "work": "DeepSeek-V4-Flash",
+    "claim": "The model card for nvidia/DeepSeek-V4-Flash-NVFP4 lists deepseek-ai/DeepSeek-V4-Flash as a base model.",
+    "source": "https://huggingface.co/nvidia/DeepSeek-V4-Flash-NVFP4/blob/e3cd60e7de98e9867116860d522499a728de1cf9/README.md",
+    "locator": "L3-L4",
+    "sha256": "747d649a7251867caa8ff213fd2841301f3d0f5566838ccb5fc0dd66e11d4069"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "nvidia",
+    "kind": "Model",
+    "work": "Ministral-3-3B-Instruct-2512",
+    "claim": "The model card for nvidia/Nemotron-3-Embed-1B-BF16 lists mistralai/Ministral-3-3B-Instruct-2512 as a base model.",
+    "source": "https://huggingface.co/nvidia/Nemotron-3-Embed-1B-BF16/blob/0cdc5d16d358570653f9cbc2cff1f15cdf47cbdb/README.md",
+    "locator": "L6-L7",
+    "sha256": "04ff797053e63a8f48a9b4144a7849dcded49b51a10fbfd01821768614eba47b"
+  },
+  {
+    "upstream": "z-ai",
+    "downstream": "nvidia",
+    "kind": "Model",
+    "work": "GLM-5.3-Flash",
+    "claim": "The model card for nvidia/GLM-5.3-Flash-NVFP4 lists zai-org/GLM-5.3-Flash as a base model.",
+    "source": "https://huggingface.co/nvidia/GLM-5.3-Flash-NVFP4/blob/1d00738646cbb0c6d0a9eb403dac5f366f1473a7/README.md",
+    "locator": "L3-L4",
+    "sha256": "53b2b438a0b0b6af6872b83c99e4ab69daf501673772b84daaedd07173605168"
+  },
+  {
+    "upstream": "minimax",
+    "downstream": "nvidia",
+    "kind": "Model",
+    "work": "MiniMax-M3",
+    "claim": "The model card for nvidia/MiniMax-M3-NVFP4 lists MiniMaxAI/MiniMax-M3 as a base model.",
+    "source": "https://huggingface.co/nvidia/MiniMax-M3-NVFP4/blob/901464083161bf8612a29ff7ad29914cd4ab4a85/README.md",
+    "locator": "L3-L4",
+    "sha256": "e608828113db08f470be9ba6161ed60e3a3ff61bd49e70c755acf04ec402e82f"
+  },
+  {
+    "upstream": "bigcode",
+    "downstream": "opencsg",
+    "kind": "Model",
+    "work": "starcoder2-15b",
+    "claim": "The model card for opencsg/opencsg-starcoder2-15b-v0.1 lists bigcode/starcoder2-15b as a base model.",
+    "source": "https://huggingface.co/opencsg/opencsg-starcoder2-15b-v0.1/blob/ac5fc8b378e04349b6dbef565512a6fdedb38165/README.md",
+    "locator": "L12-L13",
+    "sha256": "33dc0373a4dcdefb7ba885ecdd61281313f3f12d570f4adafe1a7160edee6399"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "opencsg",
+    "kind": "Model",
+    "work": "deepseek-coder-6.7b-instruct",
+    "claim": "The model card for opencsg/opencsg-deepseek-coder-6.7b-pr-review-v0.1 lists deepseek-ai/deepseek-coder-6.7b-instruct as a base model.",
+    "source": "https://huggingface.co/opencsg/opencsg-deepseek-coder-6.7b-pr-review-v0.1/blob/34d7fb18b2f77a79656b43063882398443400edc/README.md",
+    "locator": "L3",
+    "sha256": "81a08a1f19d131156849a0509fb841a50ae5c45f5da2d9e52a518845d16fa9a7"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "openllm-france",
+    "kind": "Model",
+    "work": "parakeet-tdt-0.6b-v3",
+    "claim": "The model card for OpenLLM-France/Luciole-8B-Audio-1.0 lists nvidia/parakeet-tdt-0.6b-v3 as a base model.",
+    "source": "https://huggingface.co/OpenLLM-France/Luciole-8B-Audio-1.0/blob/dd3ac90dce65cb0ce2761fe33978b798da5811be/README.md",
+    "locator": "L19-L21",
+    "sha256": "f605abef994cdbf46697b874c80d6aebf9bf4885e9da34741ccea0be35084d89"
+  },
+  {
+    "upstream": "technology-innovation-institute",
+    "downstream": "openllm-france",
+    "kind": "Model",
+    "work": "falcon-7b",
+    "claim": "The model card for OpenLLM-France/Claire-7B-0.1 lists tiiuae/falcon-7b as a base model.",
+    "source": "https://huggingface.co/OpenLLM-France/Claire-7B-0.1/blob/21565d51478a453724d3851e564c1bbb61aadfd7/README.md",
+    "locator": "L6",
+    "sha256": "1041145f47cedc4e5b38abd38d6418d06a760ec80e35cbd6a28c5240440cdf60"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "openllm-france",
+    "kind": "Model",
+    "work": "Mistral-7B-v0.1",
+    "claim": "The model card for OpenLLM-France/Claire-Mistral-7B-0.1 lists mistralai/Mistral-7B-v0.1 as a base model.",
+    "source": "https://huggingface.co/OpenLLM-France/Claire-Mistral-7B-0.1/blob/32a4fc6d10ca83de28729a11638a0056762ec508/README.md",
+    "locator": "L6",
+    "sha256": "72fba5a6b3a79367dcc639fbdc652c0b5060e7a43e34aad6114b047bf8996a53"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "openllm-ro",
+    "kind": "Model",
+    "work": "Mistral-7B-v0.1",
+    "claim": "The model card for OpenLLM-Ro/RoMistral-7b-Instruct-2024-05-17 lists mistralai/Mistral-7B-v0.1 as a base model.",
+    "source": "https://huggingface.co/OpenLLM-Ro/RoMistral-7b-Instruct-2024-05-17/blob/0b97c1302935e814fa88c32f27be8f99e6330e9a/README.md",
+    "locator": "L5-L6",
+    "sha256": "449dbe6109a7603e92b7fca1dfee162718fa5b873442afcc716ff499d1aaa52c"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "oumi",
+    "kind": "Model",
+    "work": "DeepSeek-R1-Distill-Qwen-1.5B",
+    "claim": "The model card for oumi-ai/MiniMath-R1-1.5B lists deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B as a base model.",
+    "source": "https://huggingface.co/oumi-ai/MiniMath-R1-1.5B/blob/9fcff43e7b6739a86f1e443e3b8d8b85fb00a998/README.md",
+    "locator": "L11-L12",
+    "sha256": "41d655d1f68a78d2a86b543c00408abbbe34e5f2aff03eb37e6d47951808ce58"
+  },
+  {
+    "upstream": "black-forest-labs",
+    "downstream": "photoroom",
+    "kind": "Model",
+    "work": "FLUX.2-klein-4B",
+    "claim": "The model card for Photoroom/FLUX.2-klein-4b-fp8-diffusers lists black-forest-labs/FLUX.2-klein-4B as a base model.",
+    "source": "https://huggingface.co/Photoroom/FLUX.2-klein-4b-fp8-diffusers/blob/408c457f3589e17a1be1dae5bf0dcaf09cd4985f/README.md",
+    "locator": "L13",
+    "sha256": "a382df1636e6ca45f72e1685e8df9e51f579baea2c098b3e83af883a8a52d6f1"
+  },
+  {
+    "upstream": "dcc-uchile",
+    "downstream": "pln-cmm",
+    "kind": "Model",
+    "work": "bert-base-spanish-wwm-uncased",
+    "claim": "The model card for plncmm/beto-clinical-wl-es lists dccuchile/bert-base-spanish-wwm-uncased as a base model.",
+    "source": "https://huggingface.co/plncmm/beto-clinical-wl-es/blob/e8e499c332e9b8181e16d7d6f4da197ac15b3647/README.md",
+    "locator": "L12",
+    "sha256": "76629be98b12aaa43608e7e9147b9729c5fdedd15b28a2660d80d3b8ab64a763"
+  },
+  {
+    "upstream": "buet-cse-nlp-group",
+    "downstream": "polygl0t",
+    "kind": "Model",
+    "work": "banglabert_generator",
+    "claim": "The model card for Polygl0t/bengali-banglabert-toxicity-classifier lists csebuetnlp/banglabert_generator as a base model.",
+    "source": "https://huggingface.co/Polygl0t/bengali-banglabert-toxicity-classifier/blob/9f44514dd4ed5d18511eda311d4295798a5ae5ed/README.md",
+    "locator": "L3",
+    "sha256": "65a9449219fe4cb53b5c16688e4f956e174f8007597b34ce8d52744e20dc7f81"
+  },
+  {
+    "upstream": "unsloth",
+    "downstream": "preferred-networks",
+    "kind": "Model",
+    "work": "Qwen3-32B",
+    "claim": "The model card for pfnet/Preferred-MedRECT-32B lists unsloth/Qwen3-32B as a base model.",
+    "source": "https://huggingface.co/pfnet/Preferred-MedRECT-32B/blob/b992f1dbf7fb27d28cb0e3696f8225cb2ddaed81/README.md",
+    "locator": "L2",
+    "sha256": "0b3fcdf6b0b93aa1a2dab88c2c58a8bec8a270e381afff95eb838ba6de59570d"
+  },
+  {
+    "upstream": "z-ai",
+    "downstream": "prime-intellect",
+    "kind": "Model",
+    "work": "GLM-4.5-Air-Base",
+    "claim": "The model card for PrimeIntellect/INTELLECT-3 lists zai-org/GLM-4.5-Air-Base as a base model.",
+    "source": "https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md",
+    "locator": "L14-L15",
+    "sha256": "0a941597110986d25a6455245cae1bd2ec5d3380e1f521db157d215c9841d62b"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "prime-intellect",
+    "kind": "Model",
+    "work": "DeepSeek-V4-Flash-0731",
+    "claim": "The model card for PrimeIntellect/DeepSeek-V4-Flash-0731-bf16 lists deepseek-ai/DeepSeek-V4-Flash-0731 as a base model.",
+    "source": "https://huggingface.co/PrimeIntellect/DeepSeek-V4-Flash-0731-bf16/blob/c2c8e6760fbb0b85f3a11f244eeb8cbbb4d4c50d/README.md",
+    "locator": "L3",
+    "sha256": "f117f3fb393d8e04d0a8792a8d1f47563a95575e0b0ae4cd07faae3252b7435c"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "projecte-aina",
+    "kind": "Model",
+    "work": "stt_es_conformer_transducer_large",
+    "claim": "The model card for projecte-aina/stt_ca-es_conformer_transducer_large lists nvidia/stt_es_conformer_transducer_large as a base model.",
+    "source": "https://huggingface.co/projecte-aina/stt_ca-es_conformer_transducer_large/blob/1443963569fb64b5f24b758a6106b9279f9d4aed/README.md",
+    "locator": "L6-L7",
+    "sha256": "1dd89482849c72057d68a06750d76e4f500d4e282cafb661472dbca4c7a26aaf"
+  },
+  {
+    "upstream": "bsc-language-technologies-lab",
+    "downstream": "proxecto-nos",
+    "kind": "Model",
+    "work": "salamandra-7b-instruct",
+    "claim": "The model card for proxectonos/Carballo-Science lists BSC-LT/salamandra-7b-instruct as a base model.",
+    "source": "https://huggingface.co/proxectonos/Carballo-Science/blob/9171df17aa5b35dcc04339c8ac6176d65d5a5230/README.md",
+    "locator": "L7-L8",
+    "sha256": "7857f4bf5fd683a05d51c0ca7d0ca5bc3d7330a2449448e4d97b2e0a0057f90b"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "proxecto-nos",
+    "kind": "Model",
+    "work": "stt_es_conformer_ctc_large",
+    "claim": "The model card for proxectonos/stt_gl_conformer_ctc_large_v1.0 lists nvidia/stt_es_conformer_ctc_large as a base model.",
+    "source": "https://huggingface.co/proxectonos/stt_gl_conformer_ctc_large_v1.0/blob/6cf0945afea7eb4ccb88facbfdb96133dfe36bcc/README.md",
+    "locator": "L10-L11",
+    "sha256": "5153fd06cb8552e8723be784d3920cad319724e2ae8ea855ae75c2d434dbdb56"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "pruna-ai",
+    "kind": "Model",
+    "work": "Llama3-ChatQA-1.5-8B",
+    "claim": "The model card for PrunaAI/nvidia-Llama3-ChatQA-1.5-8B-GGUF-smashed lists nvidia/Llama3-ChatQA-1.5-8B as a base model.",
+    "source": "https://huggingface.co/PrunaAI/nvidia-Llama3-ChatQA-1.5-8B-GGUF-smashed/blob/2666dd3d83d61a913876def795bd8ce574d0f823/README.md",
+    "locator": "L3",
+    "sha256": "6cfbce8bc1478c656dcb6e914a1c700c1ba0e964a0bab565fcff86b3dab15d56"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "pruna-ai",
+    "kind": "Model",
+    "work": "DeepSeek-R1-Distill-Llama-8B",
+    "claim": "The model card for PrunaAI/deepseek-ai-DeepSeek-R1-Distill-Llama-8B-GGUF-smashed lists deepseek-ai/DeepSeek-R1-Distill-Llama-8B as a base model.",
+    "source": "https://huggingface.co/PrunaAI/deepseek-ai-DeepSeek-R1-Distill-Llama-8B-GGUF-smashed/blob/bb07672d831a37fa91a47fae73d6ddb28a1fee23/README.md",
+    "locator": "L3",
+    "sha256": "e66bd03c2ed3579fff9be16c0ca962e855ebdc3bd02c39d4d1f4515b0e358e06"
+  },
+  {
+    "upstream": "minimax",
+    "downstream": "pruna-ai",
+    "kind": "Model",
+    "work": "MiniMax-H3",
+    "claim": "The model card for PrunaAI/P-Image-OSS lists MiniMaxAI/MiniMax-H3 as a base model.",
+    "source": "https://huggingface.co/PrunaAI/P-Image-OSS/blob/e6030847022639fea1ca0a52cf7f945ba5ae8d07/README.md",
+    "locator": "L5",
+    "sha256": "03a5debc9789d1e8bd84586f8204b55796c1d58fcba56cddc8688564f132adf0"
+  },
+  {
+    "upstream": "black-forest-labs",
+    "downstream": "pruna-ai",
+    "kind": "Model",
+    "work": "FLUX.2-klein-4B",
+    "claim": "The model card for PrunaAI/P-Flux-2-Klein-4B-DWD lists black-forest-labs/FLUX.2-klein-4B as a base model.",
+    "source": "https://huggingface.co/PrunaAI/P-Flux-2-Klein-4B-DWD/blob/422a06d2e52a4373ba459d4f430ce55fe1d48836/README.md",
+    "locator": "L3",
+    "sha256": "a382df1636e6ca45f72e1685e8df9e51f579baea2c098b3e83af883a8a52d6f1"
+  },
+  {
+    "upstream": "black-forest-labs",
+    "downstream": "qatar-computing-research-institute",
+    "kind": "Model",
+    "work": "FLUX.1-schnell",
+    "claim": "The model card for QCRI/Fanar-2-Oryx-IG lists black-forest-labs/FLUX.1-schnell as a base model.",
+    "source": "https://huggingface.co/QCRI/Fanar-2-Oryx-IG/blob/096e612b769b2f73f85b530bbaa06469b44fe306/README.md",
+    "locator": "L13",
+    "sha256": "9b0cf9cf72e4808c365ce080f77612146bc229b42a02b4f04f7c9199b7b67210"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "qatar-computing-research-institute",
+    "kind": "Model",
+    "work": "Ministral-8B-Instruct-2410",
+    "claim": "The model card for QCRI/TechniqueRAG-FS-Ministral-8B lists mistralai/Ministral-8B-Instruct-2410 as a base model.",
+    "source": "https://huggingface.co/QCRI/TechniqueRAG-FS-Ministral-8B/blob/67ebbe52defdf314a3938f4fd9ec2d42bbf80d6d/README.md",
+    "locator": "L7-L8",
+    "sha256": "7a0f203ba8316e40a20c55b3417aed5b4f2ab8898369164e01b4bf904275cb9f"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "rinna",
+    "kind": "Model",
+    "work": "DeepSeek-R1-Distill-Qwen-32B",
+    "claim": "The model card for rinna/deepseek-r1-distill-qwen2.5-bakeneko-32b lists deepseek-ai/DeepSeek-R1-Distill-Qwen-32B as a base model.",
+    "source": "https://huggingface.co/rinna/deepseek-r1-distill-qwen2.5-bakeneko-32b/blob/b547e5e661166c317785f9e1263cffc2df045ecf/README.md",
+    "locator": "L9-L12",
+    "sha256": "d0c106ef7a614bc3d6104c1c52341d619dfb2b3c358ccb3d7d244e571044e8d8"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "robotsmali-ai4d-lab",
+    "kind": "Model",
+    "work": "parakeet-tdt_ctc-110m",
+    "claim": "The model card for RobotsMali/soloni-114m-tdt-ctc-v0 lists nvidia/parakeet-tdt_ctc-110m as a base model.",
+    "source": "https://huggingface.co/RobotsMali/soloni-114m-tdt-ctc-v0/blob/3aef5c40e8e1a1af44c37895a9b045b94d2b2d2c/README.md",
+    "locator": "L21",
+    "sha256": "295f6bbfb6f592598ad6ba72f32caa7d9d5ef2628a97f76f4f7ff2f0b97f27d5"
+  },
+  {
+    "upstream": "ai2",
+    "downstream": "sakana-ai",
+    "kind": "Model",
+    "work": "OLMo-2-0425-1B",
+    "claim": "The model card for SakanaAI/RePo-OLMo2-1B-stage2-L5 lists allenai/OLMo-2-0425-1B as a base model.",
+    "source": "https://huggingface.co/SakanaAI/RePo-OLMo2-1B-stage2-L5/blob/d3464f92552185e2c87cbc6b4b33ced763102846/README.md",
+    "locator": "L2-L3",
+    "sha256": "dc088c6fcb463c498c08c3323059e4f67fe92221cd1552c3ea339ebe874aa77b"
+  },
+  {
+    "upstream": "baai",
+    "downstream": "sapienza-nlp",
+    "kind": "Model",
+    "work": "bge-small-en-v1.5",
+    "claim": "The model card for sapienzanlp/ape-bge-small lists BAAI/bge-small-en-v1.5 as a base model.",
+    "source": "https://huggingface.co/sapienzanlp/ape-bge-small/blob/97ba0047b9a2c0b19dcc02ec19764d4a7cdbdc9a/README.md",
+    "locator": "L2-L3",
+    "sha256": "4b96679b2b829bcbff00f6d69ef4b6e02896860f45357bae7adac61d2ca128d4"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "sarvam-ai",
+    "kind": "Model",
+    "work": "Mistral-Small-3.1-24B-Base-2503",
+    "claim": "The model card for sarvamai/sarvam-m lists mistralai/Mistral-Small-3.1-24B-Base-2503 as a base model.",
+    "source": "https://huggingface.co/sarvamai/sarvam-m/blob/01534a53c46f2788e392dbb3d994e0fa8f04d3fd/README.md",
+    "locator": "L16-L17",
+    "sha256": "c221474bb7c88b082a1afa47e84bc5aef7978a98eaaf593a1aef074a4c977260"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "shanghai-ai-laboratory",
+    "kind": "Model",
+    "work": "DeepSeek-R1-Distill-Qwen-7B",
+    "claim": "The model card for internlm/OREAL-DeepSeek-R1-Distill-Qwen-7B lists deepseek-ai/DeepSeek-R1-Distill-Qwen-7B as a base model.",
+    "source": "https://huggingface.co/internlm/OREAL-DeepSeek-R1-Distill-Qwen-7B/blob/09bea68ae8dcac865d2af87cbfd86fe077f04564/README.md",
+    "locator": "L5-L6",
+    "sha256": "5ca25dcc8109aeee1d5f558e5489d27f0b64d7a9a9303bb25cc9380792a554e7"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "stepfun",
+    "kind": "Model",
+    "work": "DeepSeek-R1-Distill-Qwen-7B",
+    "claim": "The model card for stepfun-ai/StepFun-Formalizer-7B lists deepseek-ai/DeepSeek-R1-Distill-Qwen-7B as a base model.",
+    "source": "https://huggingface.co/stepfun-ai/StepFun-Formalizer-7B/blob/fb0dc612761fecd64ebbc489c2a3417e9ea01968/README.md",
+    "locator": "L4",
+    "sha256": "27ad13880fcf35b0164bf2c2fa572861b6446759a0a58db7a9b744dbbddaa345"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "stockmark",
+    "kind": "Model",
+    "work": "Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+    "claim": "The model card for stockmark/Stockmark-Nemotron-3-Nano-Omni-JapanDocReader lists nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16 as a base model.",
+    "source": "https://huggingface.co/stockmark/Stockmark-Nemotron-3-Nano-Omni-JapanDocReader/blob/6d694bb4f103f5f3d3f3d5a17764809820def7ca/README.md",
+    "locator": "L8-L9",
+    "sha256": "0856e0e16e0640bfc8bdc8a567892ebad4970d82a6d0e01400f16b677aba0fa3"
+  },
+  {
+    "upstream": "unsloth",
+    "downstream": "sunbird-ai",
+    "kind": "Model",
+    "work": "orpheus-3b-0.1-pretrained",
+    "claim": "The model card for Sunbird/orpheus-3b-tts-multilingual lists unsloth/orpheus-3b-0.1-pretrained as a base model.",
+    "source": "https://huggingface.co/Sunbird/orpheus-3b-tts-multilingual/blob/c44496fdfa162c4ecd15c846fcbcac15bba28951/README.md",
+    "locator": "L40",
+    "sha256": "e49547da23cd85c82aff948e5bee3964cb3d57a1a37fc22fe327411c9608664f"
+  },
+  {
+    "upstream": "unsloth",
+    "downstream": "swap-research-group",
+    "kind": "Model",
+    "work": "Meta-Llama-3.1-8B-Instruct",
+    "claim": "The model card for swap-uniba/Llama-3.1-8B-Instruct-DIGESTO-Lat-Ita lists unsloth/Meta-Llama-3.1-8B-Instruct as a base model.",
+    "source": "https://huggingface.co/swap-uniba/Llama-3.1-8B-Instruct-DIGESTO-Lat-Ita/blob/6e79e7c0219bc977c5958ac745feacdd06ce74e3/README.md",
+    "locator": "L2",
+    "sha256": "e39bc06fe74a5d42c38f55084f74acab3e805f44d3e3e2dae945c164abf909fc"
+  },
+  {
+    "upstream": "bigscience",
+    "downstream": "swap-research-group",
+    "kind": "Model",
+    "work": "bloom-1b7",
+    "claim": "The model card for swap-uniba/bloom-1b7-dolly lists bigscience/bloom-1b7 as a base model.",
+    "source": "https://huggingface.co/swap-uniba/bloom-1b7-dolly/blob/5ac2b46d049ad3411dc7889bda4ebe2f4c12e9cd/README.md",
+    "locator": "L3",
+    "sha256": "559e9e0b88efa2589888698559f2d33d599f31d03d8afcccdb93bdf93252d8d8"
+  },
+  {
+    "upstream": "danish-foundation-models",
+    "downstream": "syv-ai",
+    "kind": "Model",
+    "work": "edda-v0.2-large",
+    "claim": "The model card for syvai/edda-v0.2-large-hurtig lists danish-foundation-models/edda-v0.2-large as a base model.",
+    "source": "https://huggingface.co/syvai/edda-v0.2-large-hurtig/blob/e51b9e9bc1d9e8028f45f154473d65b96955758b/README.md",
+    "locator": "L7",
+    "sha256": "26ea37e37753499161699a69bbf08dd41b92f413b3c51c70a3f546a204c45b5e"
+  },
+  {
+    "upstream": "pyannoteai",
+    "downstream": "syv-ai",
+    "kind": "Model",
+    "work": "segmentation-3.0",
+    "claim": "The model card for syvai/speaker-segmentation lists pyannote/segmentation-3.0 as a base model.",
+    "source": "https://huggingface.co/syvai/speaker-segmentation/blob/3afa161bb07b8436bf43e60bbceacbad5cf0285c/README.md",
+    "locator": "L4",
+    "sha256": "b8a28417c192324cad0c2827ef0796be93beecd1ba3dc08954a8f240d2c52aa0"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "taltech-language-technology",
+    "kind": "Model",
+    "work": "Voxtral-Mini-4B-Realtime-2602",
+    "claim": "The model card for TalTechNLP/Voxtral-Mini-4B-Realtime-estonian-2609 lists mistralai/Voxtral-Mini-4B-Realtime-2602 as a base model.",
+    "source": "https://huggingface.co/TalTechNLP/Voxtral-Mini-4B-Realtime-estonian-2609/blob/e50b2a549d6334abb71cb5b168352ecb87f81346/README.md",
+    "locator": "L7-L8",
+    "sha256": "c75c0531e1781c750a46c23f311fc0e42b7b07cdf12d3dd7ecb82c45835c742a"
+  },
+  {
+    "upstream": "swiss-ai-initiative",
+    "downstream": "tartunlp",
+    "kind": "Model",
+    "work": "Apertus-8B-2509",
+    "claim": "The model card for tartuNLP/Apertus-EstLLM-8B-1125 lists swiss-ai/Apertus-8B-2509 as a base model.",
+    "source": "https://huggingface.co/tartuNLP/Apertus-EstLLM-8B-1125/blob/aa38f240799e1b9cf5ac4ea3366d99f63a2ee21c/README.md",
+    "locator": "L7-L8",
+    "sha256": "4fdd3887c278190c5072da3ec0879507d2af5b8dfab6d68b3b86a6bcc87480fc"
+  },
+  {
+    "upstream": "taltech-language-technology",
+    "downstream": "tartunlp",
+    "kind": "Model",
+    "work": "xls-r-300m-et",
+    "claim": "The model card for tartuNLP/xls-r-300m-et-children lists TalTechNLP/xls-r-300m-et as a base model.",
+    "source": "https://huggingface.co/tartuNLP/xls-r-300m-et-children/blob/35e024d206fedc0b876783af6af8ae943523336a/README.md",
+    "locator": "L13-L14",
+    "sha256": "ef8d22e6cf0bf124dab99268f17ad9138af19dbf80e0171b9d2ab22784e29153"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "tng-technology-consulting",
+    "kind": "Model",
+    "work": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+    "claim": "The model card for tngtech/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4-GGUF lists nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4 as a base model.",
+    "source": "https://huggingface.co/tngtech/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4-GGUF/blob/2e2e7a2c6775d95718d986328235e9537ba056f3/README.md",
+    "locator": "L5",
+    "sha256": "80ac0993858774428b6474d001e084586586648bb44e5e9310b2b15333ebf5c7"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "tng-technology-consulting",
+    "kind": "Model",
+    "work": "DeepSeek-R1-0528",
+    "claim": "The model card for tngtech/DeepSeek-TNG-R1T2-Chimera lists deepseek-ai/DeepSeek-R1-0528 as a base model.",
+    "source": "https://huggingface.co/tngtech/DeepSeek-TNG-R1T2-Chimera/blob/748c3e0469acd9e7ac6abfafe4acf4e04119f6fb/README.md",
+    "locator": "L4-L7",
+    "sha256": "477b8003d3f531de6bec3ef48f20da1b823b8edf2845ced6269ed1ab0fa862ed"
+  },
+  {
+    "upstream": "ai2",
+    "downstream": "tng-technology-consulting",
+    "kind": "Model",
+    "work": "OLMo-2-0325-32B-Instruct",
+    "claim": "The model card for tngtech/OLMo-2-Instruct-Math-32B lists allenai/OLMo-2-0325-32B-Instruct as a base model.",
+    "source": "https://huggingface.co/tngtech/OLMo-2-Instruct-Math-32B/blob/a56b4594c7a3aa5c72c893519d962607be46db5e/README.md",
+    "locator": "L7-L8",
+    "sha256": "227babc9687547e6930be8a217d19b52ca1b01467a92f52830f1bdfdfcf3d8f9"
+  },
+  {
+    "upstream": "minimax",
+    "downstream": "together-ai",
+    "kind": "Model",
+    "work": "MiniMax-M2.5",
+    "claim": "The model card for togethercomputer/Aurora-Spec-Minimax-M2.5 lists MiniMaxAI/MiniMax-M2.5 as a base model.",
+    "source": "https://huggingface.co/togethercomputer/Aurora-Spec-Minimax-M2.5/blob/3026b0cbc64476d743270f845b6cce4c045acd12/README.md",
+    "locator": "L11-L12",
+    "sha256": "7ff0d31bffde61bfc5fe4763c0581e2719084f8fab0549c1f954fb8b2a708609"
+  },
+  {
+    "upstream": "z-ai",
+    "downstream": "trillion-labs",
+    "kind": "Model",
+    "work": "GLM-OCR",
+    "claim": "The model card for trillionlabs/GravityOCR lists zai-org/GLM-OCR as a base model.",
+    "source": "https://huggingface.co/trillionlabs/GravityOCR/blob/bdbe9aba830dd899c397d982b8db688bc6db5a15/README.md",
+    "locator": "L3",
+    "sha256": "fb0aa3a4c5396eb3457cec9714ebde54c08f7cdf77c74aa7cbc2b9d04127d3b2"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "trillion-labs",
+    "kind": "Model",
+    "work": "NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+    "claim": "The model card for trillionlabs/NemoSlides lists nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16 as a base model.",
+    "source": "https://huggingface.co/trillionlabs/NemoSlides/blob/01857fd0b0dab3412b81ef7fd2986ef023074dff/README.md",
+    "locator": "L5-L6",
+    "sha256": "c7f6a2fdec59bb52dafc2a47b31d9a1aa85df16ea824d239aea02742a5711de7"
+  },
+  {
+    "upstream": "baai",
+    "downstream": "turkunlp",
+    "kind": "Model",
+    "work": "bge-m3-retromae",
+    "claim": "The model card for TurkuNLP/web-register-classification-multilingual-bge lists BAAI/bge-m3-retromae as a base model.",
+    "source": "https://huggingface.co/TurkuNLP/web-register-classification-multilingual-bge/blob/992a46777fcc496d8158d69ebdad3da36b9651b3/README.md",
+    "locator": "L14",
+    "sha256": "38adfd4454a88358e837d1aeafe253bf9e3ae490eda967de5ea6f26980d0394d"
+  },
+  {
+    "upstream": "eurollm",
+    "downstream": "fal",
+    "kind": "Model",
+    "work": "EuroLLM-9B-Instruct",
+    "claim": "The model card for ufal/wmt25-cuni-sft lists utter-project/EuroLLM-9B-Instruct as a base model.",
+    "source": "https://huggingface.co/ufal/wmt25-cuni-sft/blob/6935ef188ecab4024463a7b9e42eebd2cdcce976/README.md",
+    "locator": "L2",
+    "sha256": "8eea574d6b5be62057fa1a7a23c1ca6af4a50420e074516af97bde5b3ce3f541"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "ukp-lab",
+    "kind": "Model",
+    "work": "Mistral-7B-v0.1",
+    "claim": "The model card for UKPLab/GritHopper-7B lists mistralai/Mistral-7B-v0.1 as a base model.",
+    "source": "https://huggingface.co/UKPLab/GritHopper-7B/blob/50e0d9ba2b092b2d3568a1415d446f8c0c0317f0/README.md",
+    "locator": "L10-L12",
+    "sha256": "9c2218fb0e1280d2a4abd943e0e775794e4c5a2defd52cdc4004bbb3ce1e1043"
+  },
+  {
+    "upstream": "unsloth",
+    "downstream": "unicamp-deep-learning",
+    "kind": "Model",
+    "work": "Qwen3-4B-Base",
+    "claim": "The model card for unicamp-dl/RAISE-SYNTHESIZE-Base lists unsloth/Qwen3-4B-Base as a base model.",
+    "source": "https://huggingface.co/unicamp-dl/RAISE-SYNTHESIZE-Base/blob/3d96cd85ab1c8a951368546148042a9a9efb3a5e/README.md",
+    "locator": "L2",
+    "sha256": "f810db9388a04aa9a3c598afa1b7cb0a75e09dde52f4df8a7f51206708ebc82e"
+  },
+  {
+    "upstream": "minimax",
+    "downstream": "unsloth",
+    "kind": "Model",
+    "work": "MiniMax-H3",
+    "claim": "The model card for unsloth/MiniMax-H3-GGUF lists MiniMaxAI/MiniMax-H3 as a base model.",
+    "source": "https://huggingface.co/unsloth/MiniMax-H3-GGUF/blob/babc040eff0084465460ead58fdb8ec44296f8dd/README.md",
+    "locator": "L5-L6",
+    "sha256": "c10313cb2450404b497ef62a844f6b47d2a8425f04c51ae86cc99fad1dca262b"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "unsloth",
+    "kind": "Model",
+    "work": "DeepSeek-V4.1-Flash-1214",
+    "claim": "The model card for unsloth/DeepSeek-V4.1-Flash-1214-GGUF lists deepseek-ai/DeepSeek-V4.1-Flash-1214 as a base model.",
+    "source": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF/blob/d84dcdef7b153330554f89c54070152486b12b8f/README.md",
+    "locator": "L4-L5",
+    "sha256": "c58454d7a4ad7dee082560ab460bca50e4e9d3ef3590200a7df3d2da9d905b23"
+  },
+  {
+    "upstream": "z-ai",
+    "downstream": "unsloth",
+    "kind": "Model",
+    "work": "GLM-5.3-Flash",
+    "claim": "The model card for unsloth/GLM-5.3-Flash-GGUF lists zai-org/GLM-5.3-Flash as a base model.",
+    "source": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF/blob/a38483c8cd5df544f53d70fb281afe97369d5ab6/README.md",
+    "locator": "L7-L8",
+    "sha256": "53b2b438a0b0b6af6872b83c99e4ab69daf501673772b84daaedd07173605168"
+  },
+  {
+    "upstream": "liquid-ai",
+    "downstream": "unsloth",
+    "kind": "Model",
+    "work": "LFM2.5-24B-A2B",
+    "claim": "The model card for unsloth/LFM2.5-24B-A2B-GGUF lists LiquidAI/LFM2.5-24B-A2B as a base model.",
+    "source": "https://huggingface.co/unsloth/LFM2.5-24B-A2B-GGUF/blob/aacc77834f6aa568c93b4dbd6d295059736be98c/README.md",
+    "locator": "L30",
+    "sha256": "75c7d90b74f4f0c50848e607c8660c217b942f819d40f3ffe049a7363a31e02f"
+  },
+  {
+    "upstream": "black-forest-labs",
+    "downstream": "unsloth",
+    "kind": "Model",
+    "work": "flux-3-image-klein",
+    "claim": "The model card for unsloth/flux-3-image-klein-GGUF lists black-forest-labs/flux-3-image-klein as a base model.",
+    "source": "https://huggingface.co/unsloth/flux-3-image-klein-GGUF/blob/12ef13ce920d53f45fe805093910c899668b9e76/README.md",
+    "locator": "L2-L3",
+    "sha256": "cb4f637be84b4db1b4f4a43212f13186bcb11b4af585e3af7b78ad1c7b8f83ec"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "unsloth",
+    "kind": "Model",
+    "work": "NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+    "claim": "The model card for unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF lists nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16 as a base model.",
+    "source": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF/blob/b738967d6da3441a7d1c71fcec15e49e32e16ecd/README.md",
+    "locator": "L46",
+    "sha256": "7ea807aec7f1009c8b5c65970a3d75b4717a581faf36825699e806a3d9d168c8"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "unsloth",
+    "kind": "Model",
+    "work": "NemoChonk-Nano-95B-A7B-Preview",
+    "claim": "The model card for unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF lists mistralai/NemoChonk-Nano-95B-A7B-Preview as a base model.",
+    "source": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF/blob/230bd63684ec5070de38c6feecec8ce2767de429/README.md",
+    "locator": "L58-L59",
+    "sha256": "b7be50534cc5d70394430e71ab21c5530feb523d721b5cb330a463398848bbd9"
+  },
+  {
+    "upstream": "openmoss",
+    "downstream": "unsloth",
+    "kind": "Model",
+    "work": "MOSS-Image-SFT",
+    "claim": "The model card for unsloth/MOSS-Image-SFT-GGUF lists OpenMOSS-Team/MOSS-Image-SFT as a base model.",
+    "source": "https://huggingface.co/unsloth/MOSS-Image-SFT-GGUF/blob/40d3b35cea314e6069cd09bd5ac9a4005760b3b1/README.md",
+    "locator": "L2-L3",
+    "sha256": "6de7065e84713279dba951104209b9d1eabb578e70a20c078fa2747f4dd169ee"
+  },
+  {
+    "upstream": "baai",
+    "downstream": "vistec-depa-ai-research-institute-of-thailand",
+    "kind": "Model",
+    "work": "bge-m3",
+    "claim": "The model card for airesearch/WangchanX-Legal-ThaiCCL-Retriever lists BAAI/bge-m3 as a base model.",
+    "source": "https://huggingface.co/airesearch/WangchanX-Legal-ThaiCCL-Retriever/blob/2a0337195e9ceedab71f48c18971a6db55caf0eb/README.md",
+    "locator": "L12-L13",
+    "sha256": "81aeec750089d079901ddd0a7972dfff82680bf9cbd489a470051c42e18a8c31"
+  },
+  {
+    "upstream": "ai-singapore",
+    "downstream": "vistec-depa-ai-research-institute-of-thailand",
+    "kind": "Model",
+    "work": "Llama-SEA-LION-v2-8B",
+    "claim": "The model card for airesearch/llama3-8b-cpt-sea-lionv2-base-alpaca-th-30k lists aisingapore/Llama-SEA-LION-v2-8B as a base model.",
+    "source": "https://huggingface.co/airesearch/llama3-8b-cpt-sea-lionv2-base-alpaca-th-30k/blob/cc21d7f48b21372a41382f1a915a6360094dd2f3/README.md",
+    "locator": "L2",
+    "sha256": "b1a7051e8b0dabbb1330de9731dcd2fb107ad47765dc2c3624a97f23cf4e1c2e"
+  },
+  {
+    "upstream": "opi-pib",
+    "downstream": "voicelab-ai",
+    "kind": "Model",
+    "work": "pl-ModernBERT-base",
+    "claim": "The model card for Voicelab/WERdict-pl lists OPI-PIB/pl-ModernBERT-base as a base model.",
+    "source": "https://huggingface.co/Voicelab/WERdict-pl/blob/e00dc8777a363fffc804910d20efbfd0709d3a74/README.md",
+    "locator": "L4",
+    "sha256": "4ab2a5b94daa283398617e346c316029ecec0954677069480d81262087004aed"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "zyphra",
+    "kind": "Model",
+    "work": "DeepSeek-R1-Distill-Qwen-1.5B",
+    "claim": "The model card for Zyphra/ZR1-1.5B lists deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B as a base model.",
+    "source": "https://huggingface.co/Zyphra/ZR1-1.5B/blob/6108a26d0cd7f378704e281ee4d842c4a055cb4a/README.md",
+    "locator": "L6-L7",
+    "sha256": "41d655d1f68a78d2a86b543c00408abbbe34e5f2aff03eb37e6d47951808ce58"
+  },
+  {
+    "upstream": "sglang",
+    "downstream": "lmarena",
+    "kind": "Evaluation",
+    "work": "SGLang",
+    "claim": "RouteLLM used SGLang to compute MMLU and GSM8K results for model pairs.",
+    "source": "https://github.com/lm-sys/RouteLLM/blob/0b64fdafe049e596a3f5657c219329f24af24198/README.md",
+    "locator": "L167",
+    "sha256": "a480ca3e7c2b78f8abad41dae64413dc9aa2783d90e8b9f9ba40bfd2ce8f5fc5"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "neuronpedia",
+    "kind": "Code",
+    "work": "Delphi",
+    "claim": "Neuronpedia’s interpretation server uses Delphi to generate and score explanations of neural network features.",
+    "source": "https://github.com/hijohnnylin/neuronpedia/blob/7d3f8e3ce7be2c337a0e52498beb86b181255056/README.md",
+    "locator": "L258",
+    "sha256": "d6c6434673f504dd97c565c516950b8c97123386f290d3eb3d2ee657863e78ee"
+  },
+  {
+    "upstream": "institute-for-machine-learning-jku-linz",
+    "downstream": "nxai",
+    "kind": "Code",
+    "work": "MIM-Refiner",
+    "claim": "The Vision-LSTM authors adapted the MIM-Refiner codebase.",
+    "source": "https://github.com/NX-AI/vision-lstm/blob/857be8766a8867d8a5a56ea25cb47871cffda326/README.md",
+    "locator": "L149",
+    "sha256": "63d4c3068807e58c2e6d8413e6cf5a19d0af77cda939d3d11315a239e815b74a"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "vector-institute",
+    "kind": "Code",
+    "work": "Datasets",
+    "claim": "Cyclops uses Hugging Face Datasets to load and slice multiple data modalities.",
+    "source": "https://github.com/VectorInstitute/cyclops/blob/e39538938ca1ae960b92b22737f653d47aaf7bf3/README.md",
+    "locator": "L15",
+    "sha256": "28a493060c5080222b3daaf94836cb988edf7890a01df8c1b0cc8f3f9be6f1d6"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "dicta-israel-center-for-text-analysis",
+    "kind": "Code",
+    "work": "vLLM",
+    "claim": "Dicta-LM 3.0 used vLLM as the generation backend for its NeMo-RL setup.",
+    "source": "https://arxiv.org/pdf/2602.02104v1",
+    "locator": "page=10",
+    "sha256": "29919f8103c459dd61b3ebfde25546931d11e0fb8407958c9fce282549397e16"
+  },
+  {
+    "upstream": "together-ai",
+    "downstream": "epfl-llm-team",
+    "kind": "Data",
+    "work": "RedPajama",
+    "claim": "The Meditron team sampled 420 million RedPajama tokens for general-domain replay.",
+    "source": "https://arxiv.org/pdf/2311.16079v1",
+    "locator": "page=5",
+    "sha256": "15a27f2e18a7611427e1da1d8acc3837c4647cd9d22b85a4d2b45ae94aaa751f"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "far-ai",
+    "kind": "Data",
+    "work": "The Pile",
+    "claim": "The Tuned Lens paper, coauthored by FAR AI researchers, used The Pile’s validation set for BLOOM and GPT-2.",
+    "source": "https://arxiv.org/pdf/2303.08112v6",
+    "locator": "page=4",
+    "sha256": "f7da59a8a4d022fcd80f8f09ed716b436f106d8934e3b08f07197f816ed97710"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "gronlp",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "The HateBERT researchers obtained their pretrained model through Transformers.",
+    "source": "https://arxiv.org/pdf/2010.12472v2",
+    "locator": "page=3",
+    "sha256": "bf99566419e1b2a97bdbf57ebee755ded0cc7589ce400c810cf5386f45f5386b"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "swallow-llm",
+    "kind": "Code",
+    "work": "Megatron-LM",
+    "claim": "The Swallow team used Megatron-LM for continual pretraining in its study of rewritten math and code data.",
+    "source": "https://arxiv.org/pdf/2505.02881v4",
+    "locator": "page=4",
+    "sha256": "a7f11c46832282de7585fa62a3e9ac58ffad7313e03c598ce5322e815cf8a57d"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "tilde",
+    "kind": "Code",
+    "work": "GPT-NeoX",
+    "claim": "Tilde trained TildeOpen with GPT-NeoX on 768 AMD MI250X GPUs on LUMI.",
+    "source": "https://arxiv.org/pdf/2603.08182v2",
+    "locator": "page=3",
+    "sha256": "c7999b17c861f00d56bead0abd072ec626fe1dd0198c7b643c768192a37ade30"
+  }
+]

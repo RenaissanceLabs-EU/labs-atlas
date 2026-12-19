@@ -61,3 +61,64 @@ The engineering feeds in `tools/feed/sources.json` watch vLLM and PyTorch
 directly. Reviewed engineering stories should state what changed, what was
 measured (with the hardware, workload, or baseline), and any condition
 that materially changes how the result should be interpreted.
+
+## Research connections
+
+The source of truth is `data/relationships.json`. One record describes one documented
+use of a named work. The upstream ID identifies its source, and the downstream ID
+identifies the user or release publisher. For hosted work, name the publisher and
+credit the actual team in the claim. Check both identities against the lab profiles.
+Shared affiliations, bare citations, dependencies of dependencies and benchmark
+comparisons alone do not qualify. Review new entries manually.
+
+Pin a public GitHub or Hugging Face README to a full commit and line range, or
+an arXiv PDF to a version and page. Record the SHA-256 of the UTF-8 passage after
+collapsing whitespace with Python's `" ".join(text.split())`. PDF pages use Poppler
+pdftotext default output, counted from the first PDF page. Extraction changes can
+require manual review. A matching fingerprint confirms the passage, not its interpretation.
+
+Run `python3 tools/check_relationships.py` with curl and pdftotext to recheck the
+public sources. Run `python3 tools/test_relationships.py` for offline checks and
+`python3 tools/build.py` to regenerate the directory and both sides of each claim.
+The build validates the schema offline. Commit generated HTML along with the data.
+
+### Discovery and review
+
+The Connections page renders a directed network from the same reviewed rows as the list.
+An arrow can represent multiple works. Selecting a lab filters the list and the graph.
+Everyone in the Atlas can be selected. A lab with no documented reuse has an empty result.
+
+Run these from the repository root with Python 3, curl, Poppler and authenticated GitHub CLI.
+
+    python3 tools/discover_relationships.py --refresh
+    python3 tools/reuse_candidates.py
+    python3 tools/test_relationships.py
+    python3 tools/check_relationships.py
+
+Omit --refresh to resume from cache. Pass hf, gh or papers to restrict discovery.
+The Tuesday GitHub Actions workflow runs on a clean checkout and exports only the
+review files. It cannot change the site. Its evidence check fails on missing sources or
+changed passages. Investigate extraction differences across Poppler versions manually.
+
+The scanner visits up to 100 models by downloads per Hugging Face account, up to three
+highlighted GitHub repositories (or recent public non-forks when highlights are absent),
+and the arXiv papers attached to profiles. Non-arXiv papers and unlisted accounts are
+outside this scan. Local results are under data/cache/reuse and ignored by Git.
+
+- coverage.json has counts by lab. Zero can mean no public material or failed retrieval.
+  Check missing.json for failed fetches. Copy coverage.json to data/reuse-coverage.json
+  only after reviewing the run. Papers attached to several profiles count once per profile.
+- candidates.json contains possible links. For models the fields are channel, source lab,
+  downstream lab, metadata field, referenced work, model, revision. The queue retains one
+  example per pair and field. For papers and code the last three fields are source ID,
+  page or line, and the surrounding text. These are leads, including false positives.
+- confirmed.json contains model card proposals where both account IDs match the Atlas,
+  the upstream model ID resolves and the pinned base_model field names that exact work.
+  Check for duplicates and misleading account attribution before adding a proposal.
+- For GitHub and arXiv, inspect the original passage, the author affiliations, repository
+  ownership and forks. Confirm the team actually used the work. Pin the version and
+  write the narrowly supported claim. Never infer training from a datasets tag.
+
+Keep cached texts and review files out of the public tree. Only approved records belong
+in data/relationships.json. Rebuild after review. Evidence fingerprints verify source
+passages, while domain and ownership judgments remain editorial.
