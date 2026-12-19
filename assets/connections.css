@@ -103,3 +103,21 @@
 @media (prefers-reduced-motion:reduce) {
   .network-node, .network-link { transition:none; }
 }
+
+/* Lab profiles */
+.peer-section { scroll-margin-top: 96px; overflow-wrap: anywhere; }
+.peer-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 20px; }
+.peer-heading h2 { margin: 0; }
+.peer-section a { text-decoration-color: var(--gold-bright); text-underline-offset: 3px; }
+.peer-section .nb-grid { align-items: start; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); }
+.peer summary { cursor: pointer; list-style: none; gap: 12px; }
+.peer summary::-webkit-details-marker { display: none; }
+.peer summary::after { content: "+"; margin-left: auto; font-size: 20px; color: var(--gold); }
+.peer[open] summary::after { content: "−"; }
+.peer[open] summary { border-radius: 12px 12px 0 0; transform: none; border-color: var(--gold); }
+.peer-body { background: #fffdf8; padding: 0 16px 16px; border: 1px solid var(--gold); border-top: 0; border-radius: 0 0 12px 12px; font-size: 14px; }
+.peer-body .reuse-line { margin: 0 0 14px; padding-top: 12px; }
+.peer-body small, .peer-body strong { display: block; }
+.peer-body small { color: var(--ink-soft); font-size: 13px; margin-bottom: 4px; }
+.peer-body p { margin: 6px 0 0; line-height: 1.5; color: var(--ink-soft); }
+.more-peers > summary { cursor: pointer; width: fit-content; margin: 18px auto; }

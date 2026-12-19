@@ -622,10 +622,6 @@ def lab_page(l, labs, relationships):
     if l["known_for"]:
         add("known-for", "Known for", '<ol class="famous">' + "".join(f'<li><span class="n">{i:02d}</span><p>{esc(k)}</p></li>' for i, k in enumerate(l["known_for"], 1)) + "</ol>")
 
-    reuse = relationships.profile(l["id"])
-    if reuse:
-        add("relationships", "Research connections", reuse)
-
     if l["contributions"]:
         lis = ""
         for c in l["contributions"]:
@@ -727,6 +723,9 @@ def lab_page(l, labs, relationships):
     srcs = "".join(ext(s, esc(s)) for s in l["sources"])
     add("sources", "Sources", f'<div class="srcs">{srcs}</div><p class="fine">Compiled from the lab\'s public pages, Hugging Face and GitHub. Last checked {TODAY}. Something wrong or out of date? <a href="{CORRECT_URL}" target="_blank" rel="noopener">Open a GitHub issue</a> or tell us on <a href="https://discord.gg/6JUezWZbAm" target="_blank" rel="noopener">Discord</a>.</p>')
 
+    reuse = relationships.profile(l["id"], logo_html)
+    if reuse:
+        toc.append(("relationships", "Research connections"))
     toc_html = "".join(f'<a href="#{i}">{esc(t)}</a>' for i, t in toc)
     nearby = "".join(f'<a class="nb" href="/labs/{esc(o["id"])}/">{logo_html(o, "logo sm")}<span><b>{esc(o["name"])}</b><small>{esc(o["city"])}, {esc(o["country"])} · {int(hav(l, o)):,} km away</small></span></a>' for o in near)
 
@@ -763,6 +762,7 @@ def lab_page(l, labs, relationships):
     <nav class="toc" aria-label="On this page"><span class="eyebrow">On this page</span>{toc_html}</nav>
     <div class="lab-body">{"".join(sections)}</div>
   </div>
+  {reuse}
   <section class="wrap nearby"><h2>Labs nearby</h2><div class="nb-grid">{nearby}</div></section>
 </main>
 """ + foot()

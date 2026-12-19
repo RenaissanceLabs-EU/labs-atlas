@@ -54,6 +54,7 @@ def citation(r):
 
 class Relationships:
     def __init__(self, labs):
+        self.labs = {lab["id"]: lab for lab in labs}
         self.names = {lab['id']: lab['name'] for lab in labs}
         self.coverage = json.loads((DATA.parent / 'reuse-coverage.json').read_text())
         self.logos = {lab['id'] for lab in labs if (DATA.parents[1]/'assets/logos'/(lab['id']+'.png')).is_file()}
@@ -68,20 +69,37 @@ class Relationships:
     def lab(self, lid):
         return f'<a href="/labs/{lid}/#relationships">{escape(self.names[lid])}</a>'
 
-    def profile(self, lid):
+    def profile(self, lid, logo=None):
         if lid not in self.peers:
             return ''
-        parts = ['<div class="reuse">']
-        for field, peer, title in [('downstream', 'upstream', 'Builds on'),
-                                   ('upstream', 'downstream', 'Used by')]:
-            rows = [r for r in self.rows if r[field] == lid]
-            if not rows:
-                continue
-            parts.append(f'<h3 class="eyebrow">{title}</h3>')
-            for r in rows:
-                parts.append(f"""<div class="reuse-line"><strong>{self.lab(r[peer])}</strong>
-                    · {escape(r['work'])}<p>{escape(r['claim'])} {citation(r)}</p></div>""")
-        return ''.join(parts) + f'<a href="/connections/?lab={lid}">Explore these connections →</a></div>'
+        grouped = defaultdict(list)
+        for row in self.rows:
+            if row['downstream'] == lid:
+                grouped[row['upstream']].append(('Builds on', row))
+            elif row['upstream'] == lid:
+                grouped[row['downstream']].append(('Used by', row))
+
+        cards = []
+        for peer, entries in sorted(grouped.items(), key=lambda item: (-len(item[1]), self.names[item[0]].casefold())):
+            icon = logo(self.labs[peer], 'logo sm') if logo else ''
+            direction = entries[0][0] if len({d for d, _ in entries}) == 1 else 'Both directions'
+            count = f' · {len(entries)} connections' if len(entries) > 1 else ''
+            lines = ''.join(f"""<div class="reuse-line">
+                <small>{label} · {escape(row['kind'])}</small>
+                <strong>{escape(row['work'])}</strong>
+                <p>{escape(row['claim'])} {citation(row)}</p></div>""" for label, row in entries)
+            cards.append(f"""<details class="peer"><summary class="nb">{icon}
+                <span><b>{escape(self.names[peer])}</b><small>{direction}{count}</small></span></summary>
+                <div class="peer-body">{lines}View {self.lab(peer)} →</div></details>""")
+
+        more = ''
+        if len(cards) > 8:
+            more = f"""<details class="more-peers"><summary>{len(cards)-8} more labs</summary>
+                <div class="nb-grid">{''.join(cards[8:])}</div></details>"""
+        return f"""<section class="wrap nearby peer-section" id="relationships">
+          <div class="peer-heading"><h2>Research connections</h2>
+          <a href="/connections/?lab={lid}">Explore graph →</a></div>
+          <div class="nb-grid">{''.join(cards[:8])}</div>{more}</section>"""
 
     def directory(self):
         sections = []
