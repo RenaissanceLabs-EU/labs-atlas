@@ -372,6 +372,7 @@ def ago(days):
 def fmt_count(n):
     if n is None: return "0"
     n = int(n)
+    if n >= 1_000_000_000: return f"{n / 1_000_000_000:.1f}B"
     if n >= 1_000_000: return f"{n / 1_000_000:.1f}M"
     if n >= 10_000: return f"{n / 1_000:.1f}k"
     return f"{n:,}"
@@ -525,6 +526,7 @@ def head(title, desc, path, extra="", image_id="home", image_alt=None, body_clas
   <nav aria-label="Main">
     <a href="/">Atlas</a>
     <a href="/map/">Full map</a>
+    <a href="/impact/">Impact</a>
     <a href="/people/">People</a>
     <a href="/community/">Community</a>
     <a href="/about/">About</a>
@@ -1015,6 +1017,122 @@ def map_page(labs):
 """ + scripts()
 
 
+def impact_page(labs):
+    hf_labs = [l for l in labs if (l.get("hf_stats") or {}).get("total_downloads_30d") is not None]
+    hf_labs.sort(key=lambda l: (
+        -(l["hf_stats"].get("total_downloads_30d") or 0),
+        -(l["hf_stats"].get("total_downloads_all_time") or 0),
+        sort_name_key(l["name"]),
+    ))
+
+    tot_30d = sum(int(l["hf_stats"].get("total_downloads_30d") or 0) for l in hf_labs)
+    tot_all = sum(int(l["hf_stats"].get("total_downloads_all_time") or 0) for l in hf_labs)
+    tot_models = sum(int(l["hf_stats"].get("models") or 0) for l in hf_labs)
+    tot_datasets = sum(int(l["hf_stats"].get("datasets") or 0) for l in hf_labs)
+    tot_spaces = sum(int(l["hf_stats"].get("spaces") or 0) for l in hf_labs)
+    tot_likes = sum(int(l["hf_stats"].get("total_likes") or 0) for l in hf_labs)
+    max_log = max((math.log10((l["hf_stats"].get("total_downloads_30d") or 0) + 1) for l in hf_labs), default=1.0) or 1.0
+
+    regions = sorted({l["region"] for l in hf_labs})
+    order = ["Europe", "North America", "Latin America", "Asia", "Middle East", "Africa", "Oceania", "Other"]
+    regions.sort(key=lambda r: order.index(r) if r in order else 99)
+    ropts = '<option value="all">All regions</option>' + "".join(
+        f'<option value="{esc(r)}">{esc(r)} ({sum(1 for l in hf_labs if l["region"] == r)})</option>' for r in regions
+    )
+    type_counts = {t: sum(1 for l in hf_labs if l["type"] == t) for t in TYPES}
+    chips = '<button type="button" class="chip" data-imp-type="all" aria-pressed="true">All</button>' + "".join(
+        f'<button type="button" class="chip" data-imp-type="{t}" aria-pressed="false"><span class="dot" style="background:{TYPE_COLOR[t]}"></span>{esc(TYPES[t])} <i>{type_counts[t]}</i></button>'
+        for t in TYPES if type_counts[t]
+    )
+
+    rows_html = []
+    for l in hf_labs:
+        h = l["hf_stats"]
+        dl30 = int(h.get("total_downloads_30d") or 0)
+        dlall = int(h.get("total_downloads_all_time") or dl30)
+        m_cnt = int(h.get("models") or 0)
+        d_cnt = int(h.get("datasets") or 0)
+        s_cnt = int(h.get("spaces") or 0)
+        rels = m_cnt + d_cnt + s_cnt
+        likes = int(h.get("total_likes") or 0)
+        org = h.get("org") or ""
+        loc = ", ".join(x for x in (l["city"], l["country"]) if x)
+        top_m = (h.get("top_models") or [None])[0]
+        top_html = ""
+        if top_m and top_m.get("id"):
+            tid = top_m["id"]
+            short_tid = tid.split("/", 1)[1] if "/" in tid and tid.lower().startswith(org.lower() + "/") else tid
+            top_html = f'<span class="imp-top">Top: {ext(top_m["url"], esc(short_tid))}</span>'
+        pct = round(100.0 * math.log10(dl30 + 1) / max_log, 1) if dl30 > 0 else 0
+        hay = " ".join([l["name"], l["alias"] or "", l["country"], l["city"], l["region"], org, TYPES[l["type"]], (top_m or {}).get("id") or ""]).lower()
+        rows_html.append(
+            f'<article class="imp-row" data-id="{esc(l["id"])}" data-name="{esc(l["name"].lower())}" data-type="{esc(l["type"])}" '
+            f'data-region="{esc(l["region"])}" data-search="{esc(hay)}" '
+            f'data-dl30="{dl30}" data-dlall="{dlall}" data-rels="{rels}" data-likes="{likes}">'
+            f'<div class="imp-main">'
+            f'<a class="imp-lab" href="/labs/{esc(l["id"])}/">{logo_html(l, "logo sm")}'
+            f'<span><b>{esc(l["name"])}</b><small><span class="dot" style="background:{TYPE_COLOR[l["type"]]}"></span>{esc(TYPES[l["type"]])} · {esc(loc or l["region"])}</small></span></a>'
+            f'<div class="imp-bar-wrap"><div class="imp-bar" style="width:{pct}%" aria-hidden="true"></div>{top_html}</div>'
+            f'</div>'
+            f'<div class="imp-metrics">'
+            f'<div class="imp-m" title="{dl30:,} downloads in last 30 days"><b>{esc(fmt_count(dl30))}</b><small>30 days</small></div>'
+            f'<div class="imp-m" title="{dlall:,} all-time downloads"><b>{esc(fmt_count(dlall))}</b><small>All time</small></div>'
+            f'<div class="imp-m" title="{m_cnt:,} models · {d_cnt:,} datasets · {s_cnt:,} spaces"><b>{esc(fmt_count(rels))}</b><small>{m_cnt:,}m · {d_cnt:,}d</small></div>'
+            f'<div class="imp-m" title="{likes:,} community likes"><b>{esc(fmt_count(likes))}</b><small>Likes</small></div>'
+            f'</div>'
+            f'</article>'
+        )
+
+    summary = (
+        f'<div class="fgrid imp-summary">'
+        f'<div class="fcard"><span class="eyebrow">Community downloads · 30d</span><b class="fbig" title="{tot_30d:,}">{esc(fmt_count(tot_30d))}</b><small>shared openly across {len(hf_labs)} labs</small></div>'
+        f'<div class="fcard"><span class="eyebrow">All-time downloads</span><b class="fbig" title="{tot_all:,}">{esc(fmt_count(tot_all))}</b><small>cumulative Hugging Face reach</small></div>'
+        f'<div class="fcard"><span class="eyebrow">Open releases</span><b class="fbig">{esc(fmt_count(tot_models + tot_datasets + tot_spaces))}</b><small>{tot_models:,} models · {tot_datasets:,} datasets · {tot_spaces:,} spaces</small></div>'
+        f'<div class="fcard"><span class="eyebrow">Community appreciation</span><b class="fbig" title="{tot_likes:,}">{esc(fmt_count(tot_likes))}</b><small>likes across open models &amp; datasets</small></div>'
+        f'</div>'
+    )
+
+    return head(
+        "Open Impact · Open Labs Atlas",
+        "Shared open-source impact: models, datasets, and Hugging Face downloads across independent AI labs worldwide.",
+        "/impact/",
+    ) + f"""<main id="main" data-impact-page="1">
+  <section class="hero wrap">
+    <p class="eyebrow">Open Impact · Community Pulse</p>
+    <h1>Shared open impact.</h1>
+    <p class="lede">Models, datasets, and community downloads shared openly on Hugging Face by the labs in the Atlas — from national infrastructure and university groups to small independent collectives.</p>
+    {summary}
+  </section>
+  <div class="toolbar">
+    <div class="wrap">
+      <div class="tb-main">
+        <div class="search"><input id="imp-q" type="search" placeholder="Search labs, countries, top models" aria-label="Search labs"></div>
+        <select class="sel" id="imp-region" aria-label="Region">{ropts}</select>
+        <select class="sel" id="imp-sort" aria-label="Sort by">
+          <option value="dl30" selected>Sort: 30-day downloads</option>
+          <option value="dlall">Sort: All-time downloads</option>
+          <option value="rels">Sort: Public releases</option>
+          <option value="likes">Sort: Community likes</option>
+          <option value="name">Sort: A to Z</option>
+        </select>
+        <button class="chip clear-btn" id="imp-clear" type="button" hidden>Clear filters</button>
+        <span class="count" id="imp-count" aria-live="polite">{len(hf_labs)} labs</span>
+      </div>
+      <div class="chips" role="group" aria-label="Type">{chips}</div>
+    </div>
+  </div>
+  <section class="wrap imp-wrap">
+    <div class="imp-list" id="imp-list">{"".join(rows_html)}</div>
+    <div class="empty" id="imp-empty" hidden>
+      <p>No labs match your current filters.</p>
+      <div class="empty-actions"><button class="btn small" id="imp-empty-clear" type="button">Clear filters</button></div>
+    </div>
+    <p class="fine imp-note">Every open release counts — whether a regional language model, a national benchmark, or a widely adopted foundation model. Metrics reflect public Hugging Face Hub downloads (up to the top 100 models and datasets per organization), synced daily via GitHub Actions (last checked {TODAY}).</p>
+  </section>
+</main>
+""" + foot() + scripts()
+
+
 def community_page(labs):
     discord_labs = sorted(
         [l for l in labs if l.get("discord")],
@@ -1483,6 +1601,7 @@ def main():
             dv = derived(l)
             w.writerow([("; ".join(l[c]) if c == "focus" else (dv[c] if c in dv else l[c])) for c in cols])
     write("index.html", index_page(labs))
+    write("impact/index.html", impact_page(labs))
     write("about/index.html", about_page(labs))
     write("community/index.html", community_page(labs))
     write("map/index.html", map_page(labs))
@@ -1493,7 +1612,7 @@ def main():
             write(f"people/{p['id']}/index.html", person_page(p, labs_by_id))
     for l in labs:
         write(f"labs/{l['id']}/index.html", lab_page(l, labs))
-    urls = ["/", "/map/", "/community/", "/about/", "/privacy/"] + (["/people/"] + [f"/people/{i}/" for i in PEOPLE] if PEOPLE else []) + [f"/labs/{l['id']}/" for l in labs]
+    urls = ["/", "/map/", "/impact/", "/community/", "/about/", "/privacy/"] + (["/people/"] + [f"/people/{i}/" for i in PEOPLE] if PEOPLE else []) + [f"/labs/{l['id']}/" for l in labs]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")

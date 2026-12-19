@@ -557,5 +557,68 @@
         });
       });
     }
+
+    /* Open Impact community page (/impact/) */
+    var impList = document.getElementById('imp-list');
+    if (impList) {
+      var impRows = Array.from(impList.querySelectorAll('.imp-row'));
+      var impQ = document.getElementById('imp-q');
+      var impRegion = document.getElementById('imp-region');
+      var impSort = document.getElementById('imp-sort');
+      var impClear = document.getElementById('imp-clear');
+      var impEmptyClear = document.getElementById('imp-empty-clear');
+      var impCount = document.getElementById('imp-count');
+      var impEmpty = document.getElementById('imp-empty');
+      var impBtns = Array.from(document.querySelectorAll('[data-imp-type]'));
+      var impType = 'all';
+
+      function applyImpact() {
+        var term = (impQ ? impQ.value : '').trim().toLowerCase();
+        var reg = impRegion ? impRegion.value : 'all';
+        var sortBy = impSort ? impSort.value : 'dl30';
+
+        impRows.sort(function (a, b) {
+          if (sortBy === 'name') return (a.dataset.name || '').localeCompare(b.dataset.name || '');
+          var av = Number(a.dataset[sortBy] || 0);
+          var bv = Number(b.dataset[sortBy] || 0);
+          return bv - av || (a.dataset.name || '').localeCompare(b.dataset.name || '');
+        });
+        var frag = document.createDocumentFragment();
+        var vis = 0;
+        impRows.forEach(function (r) {
+          var ok = (impType === 'all' || r.dataset.type === impType) &&
+            (reg === 'all' || r.dataset.region === reg) &&
+            (!term || (r.dataset.search || '').indexOf(term) > -1);
+          r.hidden = !ok;
+          if (ok) vis++;
+          frag.appendChild(r);
+        });
+        impList.appendChild(frag);
+        if (impCount) impCount.textContent = vis + (vis === 1 ? ' lab' : ' labs');
+        if (impEmpty) impEmpty.hidden = vis !== 0;
+        if (impClear) impClear.hidden = !(term || reg !== 'all' || impType !== 'all');
+      }
+
+      function clearImpact() {
+        if (impQ) impQ.value = '';
+        if (impRegion) impRegion.value = 'all';
+        impType = 'all';
+        impBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.impType === 'all' ? 'true' : 'false'); });
+        applyImpact();
+      }
+
+      if (impQ) impQ.addEventListener('input', applyImpact);
+      if (impRegion) impRegion.addEventListener('change', applyImpact);
+      if (impSort) impSort.addEventListener('change', applyImpact);
+      if (impClear) impClear.addEventListener('click', clearImpact);
+      if (impEmptyClear) impEmptyClear.addEventListener('click', clearImpact);
+      impBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          impType = b.dataset.impType;
+          impBtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+          applyImpact();
+        });
+      });
+    }
   })();
 })();
