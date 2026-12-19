@@ -2028,5 +2028,1105 @@
     "source": "https://arxiv.org/pdf/2603.08182v2",
     "locator": "page=3",
     "sha256": "c7999b17c861f00d56bead0abd072ec626fe1dd0198c7b643c768192a37ade30"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "adapterhub",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "CPGAdapters documents adapter-transformers as an extension of Hugging Face Transformers.",
+    "source": "https://github.com/adapter-hub/CPGAdapters/blob/3a2735704668a4c3860f5add2e244231557a5440/README.md",
+    "locator": "L16",
+    "sha256": "d63efbeb53dcdeb526d9f511fc1b10a50dd22b08b0cce761338e0e9ab5c97143"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "arc-institute",
+    "kind": "Code",
+    "work": "Transformer Engine",
+    "claim": "The Evo 2 installation instructions require NVIDIA Transformer Engine.",
+    "source": "https://github.com/ArcInstitute/evo2/blob/53f195997257c56c00e5ef8d33a54f5baad143a6/README.md",
+    "locator": "L69",
+    "sha256": "a193a9b1cc5466c27ac3e83280ecccec7e9476d3ee5ccf407c98f897b035f263"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "bharatgen",
+    "kind": "Evaluation",
+    "work": "Language Model Evaluation Harness",
+    "claim": "BhashaBench uses EleutherAI’s harness to evaluate language models on BBK.",
+    "source": "https://github.com/Bharatgen-Tech/BhashaBench/blob/babd1e1d97d5361da53fe1f11b941400399206e0/README.md",
+    "locator": "L9",
+    "sha256": "edaf6ace9d22bcc4fdcce9ab10516900a8b6428574f4f83817ac8a96fa510afb"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "canopy-labs",
+    "kind": "Code",
+    "work": "vLLM",
+    "claim": "Orpheus-TTS uses vLLM for fast speech inference.",
+    "source": "https://github.com/canopyai/Orpheus-TTS/blob/e64661fe6d02c414fc77c53578c9d64082614861/README.md",
+    "locator": "L56",
+    "sha256": "27d8a8a411f04924c8f72c03ac2938a9f8d00f0e603347f97642e61b2a47860a"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "classla",
+    "kind": "Code",
+    "work": "NeMo",
+    "claim": "The Slovene speech recognition service implements an API for NeMo Conformer CTC BPE models.",
+    "source": "https://github.com/clarinsi/Slovene_ASR_e2e/blob/6d5301ddc2d32ee67f600a9516c4ce7f09031d69/README.md",
+    "locator": "L3",
+    "sha256": "2ff288ec1bce284ca0e9b80c2fc8307d69bbf8dc76b6a68066e7aff1d330c73c"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "contextual-ai",
+    "kind": "Model",
+    "work": "Mistral 7B",
+    "claim": "The GritLM team fine-tuned Mistral 7B to produce GritLM-7B.",
+    "source": "https://github.com/ContextualAI/gritlm/blob/971068105a8508bca421841c59fddba7f6596402/README.md",
+    "locator": "L283",
+    "sha256": "4bd82a3588df7c87117195d4766e17f4b93349619d16235b99f0224def475add"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "edinburghnlp",
+    "kind": "Evaluation",
+    "work": "vLLM",
+    "claim": "MMLongBench v1.1 added vLLM support for its evaluation workflow.",
+    "source": "https://github.com/EdinburghNLP/MMLongBench/blob/4e415ee0927fc3cf85a37f94011191d5d4977d62/README.md",
+    "locator": "L33",
+    "sha256": "36b1c5802a4c6fe0edbf01188f438b1e85b9b66bb5136b3fd8ce4f67e16ebc93"
+  },
+  {
+    "upstream": "metr",
+    "downstream": "epoch-ai",
+    "kind": "Evaluation",
+    "work": "Hawk",
+    "claim": "Epoch AI used METR’s Hawk to obtain the results in MirrorCode.",
+    "source": "https://github.com/epoch-research/MirrorCode/blob/5c9d7b00b0c6d7609003e33896cd41d28f092fcb/README.md",
+    "locator": "L18",
+    "sha256": "48383fd4681ce568bb6f74d48717610cd55e051c9d35dac0d28eeaa93018c5b8"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "ethionlp",
+    "kind": "Evaluation",
+    "work": "Language Model Evaluation Harness",
+    "claim": "EthioProverbEval supplies ProverbEval configurations for EleutherAI’s evaluation harness.",
+    "source": "https://github.com/EthioNLP/EthioProverbEval/blob/8c6e92671f7fb59afdf7cd8295efca71b2120a10/README.md",
+    "locator": "L3",
+    "sha256": "60f71cee5e03c0f5f0e8796fa6d16413ec908b1afc855d40fd26d21ac882a72c"
+  },
+  {
+    "upstream": "stanford-nlp-group",
+    "downstream": "explosion",
+    "kind": "Code",
+    "work": "GloVe",
+    "claim": "The sense2vec pipeline uses GloVe to build vocabulary and counts in its GloVe training path.",
+    "source": "https://github.com/explosion/sense2vec/blob/72129b83ead7299df060df0e8ebc52df7766ae9a/README.md",
+    "locator": "L741",
+    "sha256": "59aae831364ce6b126648bb70e1389c3e66ef70491a568268f2bd018b5a09c54"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "fbk-machine-translation-unit",
+    "kind": "Code",
+    "work": "NCCL",
+    "claim": "FBK-fairseq lists NVIDIA NCCL as a requirement for training new models.",
+    "source": "https://github.com/hlt-mt/FBK-fairseq/blob/4cd7c6dcda7b5e7714f611d99a5d216bbdfc20f4/README.md",
+    "locator": "L195",
+    "sha256": "a88c4de51626cc7727d6e02afee7973df3e643700fd7fb6ff4198174abf34d45"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "ghana-nlp",
+    "kind": "Code",
+    "work": "vLLM-Omni",
+    "claim": "GhanaNLP’s speech data generator targets a vLLM-Omni text-to-speech server.",
+    "source": "https://github.com/GhanaNLP/ghana-speech-datagen/blob/7444b13cc012f980f9cebe615c1ca039009e38b1/README.md",
+    "locator": "L3",
+    "sha256": "bfa6928e6b0e01c68064de489e98e24439a1e581ff94d17e1b771bfd956640ba"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "hungarian-research-centre-for-linguistics",
+    "kind": "Evaluation",
+    "work": "vLLM",
+    "claim": "A HuGME evaluation task requires a vLLM server for its tokenizer endpoints.",
+    "source": "https://github.com/nytud/hugme/blob/2b3b62db3b432daf295831c8cf9231a95bd47374/README.md",
+    "locator": "L225",
+    "sha256": "9913d233b4332c326a8efafaed974e90a6518f887ad5a4ee3b17ebb14bb16d9d"
+  },
+  {
+    "upstream": "common-crawl-foundation",
+    "downstream": "institute-of-foundation-models",
+    "kind": "Data",
+    "work": "Common Crawl",
+    "claim": "MegaMath extracted mathematical documents from Common Crawl with math-specific HTML processing.",
+    "source": "https://github.com/LLM360/MegaMath/blob/52471d65673c784868629e2165470cd05f6c8975/README.md",
+    "locator": "L17",
+    "sha256": "e7b974b97659e27698bb53b21f32284ca1989327e6e2a29a9ace4fc9c65be06a"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "liu-nlp",
+    "kind": "Code",
+    "work": "Nanotron",
+    "claim": "SIFT publishes the Nanotron configurations used for each experiment condition.",
+    "source": "https://github.com/liu-nlp/SIFT/blob/731372d427d132fb303c0c64b30e33372efa36e7/README.md",
+    "locator": "L48",
+    "sha256": "990ddf8d8b3a836feea6c60c96cbb5cea0e878e373297fd01bbea59e032a62a1"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "masakhane",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "Lafand-MT documents fine-tuning mT5, M2M100 and ByT5 with Transformers.",
+    "source": "https://github.com/masakhane-io/lafand-mt/blob/c1a423500753a28b2fae8f5d5e1634de768cd89b/README.md",
+    "locator": "L57",
+    "sha256": "418a41d8812502967060decb637337436d4c19254e3d590b2058922780ff165c"
+  },
+  {
+    "upstream": "baai",
+    "downstream": "mesolitica",
+    "kind": "Model",
+    "work": "BGE Large EN",
+    "claim": "The llm-embedding project uses BGE Large EN to mine positive and negative text pairs.",
+    "source": "https://github.com/mesolitica/llm-embedding/blob/830f148f469d0b72a1a5e919d838587bb35347b6/README.md",
+    "locator": "L19",
+    "sha256": "f3769ed50ec5e51d9bd4cbcfac27e6b2118a846917412f15954f9c4baac902d2"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "neuphonic",
+    "kind": "Evaluation",
+    "work": "vLLM",
+    "claim": "NeuTTS used vLLM to benchmark throughput on an RTX 4090.",
+    "source": "https://github.com/neuphonic/neutts/blob/ac69851f28fc63a487917e7c2e27f0d75c759cba/README.md",
+    "locator": "L80",
+    "sha256": "05de0e03851fc61c841bb5cc69e8ecc6204227c6017ae4fc0fe692e7e09150a4"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "pleias",
+    "kind": "Code",
+    "work": "vLLM",
+    "claim": "The Pleias RAG library uses vLLM for GPU inference.",
+    "source": "https://github.com/Pleias/Pleias-RAG-Library/blob/2459a74ba4d1e09301e196aca7670d0060a890af/README.md",
+    "locator": "L29",
+    "sha256": "86dca5a43c21e401df479426127cdcffbe6665acaf2c46c703d56e3d53e7e28b"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "reka",
+    "kind": "Code",
+    "work": "vLLM",
+    "claim": "Reka’s plugin serves the multimodal Reka Edge model through vLLM.",
+    "source": "https://github.com/reka-ai/vllm-reka/blob/de1c791a831310debe8d077dee0530608f7e5eb8/README.md",
+    "locator": "L5",
+    "sha256": "15af70eeaa8a7372e61bb027f67a28ff0c728fe6d5837d7106c0ff82924776ac"
+  },
+  {
+    "upstream": "ultralytics",
+    "downstream": "roboflow",
+    "kind": "Code",
+    "work": "YOLOv5",
+    "claim": "Roboflow’s 100-dataset benchmark documents a YOLOv5 fine-tuning path.",
+    "source": "https://github.com/roboflow/roboflow-100-benchmark/blob/45226420a600bf7fd6eaecb140cd73f5b379f7c3/README.md",
+    "locator": "L170",
+    "sha256": "2a489ed19d4a09d7fdf86ef2a359dbce10a0e6e81db834ae1acf8b2932691ac8"
+  },
+  {
+    "upstream": "technology-innovation-institute",
+    "downstream": "stability-ai",
+    "kind": "Data",
+    "work": "RefinedWeb",
+    "claim": "StableLM Alpha v2 used RefinedWeb and C4 in its revised web data mixture.",
+    "source": "https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/README.md",
+    "locator": "L110",
+    "sha256": "c71959ea7f716d65043886dae4aa8a8e184c0404c39fad2490eac9e5d1545673"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "stanford-crfm",
+    "kind": "Code",
+    "work": "Megatron-LM",
+    "claim": "HELM Efficiency documents autoregressive generation with Megatron-LM.",
+    "source": "https://github.com/stanford-crfm/helm-efficiency/blob/c31b8fcc2b990b629173d7c898f1cdfae929c9a4/README.md",
+    "locator": "L29",
+    "sha256": "9efef8498c935e05f80c6c82686b8cf3d1b3a89238107827bc84d8e6449254f1"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "stanford-nlp-group",
+    "kind": "Code",
+    "work": "PEFT",
+    "claim": "PyReFT supports joint LoRA and ReFT training using Hugging Face PEFT.",
+    "source": "https://github.com/stanfordnlp/pyreft/blob/dafd0995a366d7b47160a337dcc388eda7431821/README.md",
+    "locator": "L145",
+    "sha256": "cc5524790204be8ee85ecd839d2c18c21c505aa86d6a911bf680612a9a7f5503"
+  },
+  {
+    "upstream": "unsloth",
+    "downstream": "tabbyml",
+    "kind": "Model",
+    "work": "Qwen3.5 0.8B GGUF",
+    "claim": "Tabby’s weight-space playground references the Unsloth GGUF weights for Qwen3.5-0.8B.",
+    "source": "https://github.com/TabbyML/weight-space-playground/blob/bdf8b63d9168360696b64e07d0897325625d7b68/README.md",
+    "locator": "L4",
+    "sha256": "c5c6bb588d2579b404f2044f1a8e58e5b476b34880c634d4e688ee2b99483e7c"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "bespoke-labs",
+    "kind": "Code",
+    "work": "vLLM",
+    "claim": "The MiniCheck team used vLLM to accelerate inference for Bespoke-MiniCheck-7B.",
+    "source": "https://huggingface.co/bespokelabs/Bespoke-MiniCheck-7B/blob/1ed7786bcda3fa1dc35f7c4ed9e3f36b785d33b8/README.md",
+    "locator": "L82",
+    "sha256": "cb0c1e90dc22854ff2f41527dbdd5b0f670e877f0827cc9b0fad3532c5fc0d8f"
+  },
+  {
+    "upstream": "ai2",
+    "downstream": "cartesia",
+    "kind": "Tokenizer",
+    "work": "OLMo 1B",
+    "claim": "Cartesia’s 4-bit MLX release of Rene v0.1 uses AI2’s OLMo-1B-hf tokenizer.",
+    "source": "https://huggingface.co/cartesia-ai/Rene-v0.1-1.3b-4bit-mlx/blob/8695fc1aebef7e9015927f38ff71e404acd42b6e/README.md",
+    "locator": "L15",
+    "sha256": "070889a5cac2c2d51f1b04abc588b319aad2a6cb2eff6df1e432a93991007fc8"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "ceia-ufg",
+    "kind": "Code",
+    "work": "TRL",
+    "claim": "The energy-exp1-dpo-offline model was trained using Hugging Face TRL.",
+    "source": "https://huggingface.co/CEIA-RL/energy-exp1-dpo-offline/blob/7b215ad6b7170c9d8b51636f71095e9ac49f7b43/README.md",
+    "locator": "L15",
+    "sha256": "95ee6cb64f0bf5c5a29fc0ce4ddad51c629e0cb6d4b2573825ee685ece95a1dd"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "cltl",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "The gm-ner-xlmrbase card identifies the Transformers token classification script used for fine-tuning.",
+    "source": "https://huggingface.co/CLTL/gm-ner-xlmrbase/blob/120252d7c808f3997ca6423a57087077273f79e0/README.md",
+    "locator": "L56",
+    "sha256": "a36ecb5dce0421c8aa1d8304f9fdee38fb31ea17552c7ad1a41cfe4cd0c7d435"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "digital-umuganda",
+    "kind": "Code",
+    "work": "NeMo",
+    "claim": "Digital Umuganda trained its Kinyarwanda Conformer-CTC speech recognizer with NVIDIA NeMo.",
+    "source": "https://huggingface.co/DigitalUmuganda/mbaza_noise_robust_asr_rw_v1/blob/308c211652459616d1565e7ef60492e82fbc87f1/README.md",
+    "locator": "L25",
+    "sha256": "bde8734469b16b60b73c34073f0708792682bbae4a13f0cbf709a37d82a3b5d7"
+  },
+  {
+    "upstream": "common-crawl-foundation",
+    "downstream": "essential-ai",
+    "kind": "Data",
+    "work": "Common Crawl",
+    "claim": "Essential AI generated synthetic training tokens for eai-distill-0.5b from 104 million Common Crawl documents.",
+    "source": "https://huggingface.co/EssentialAI/eai-distill-0.5b/blob/39f51ea6e8f1e959961feea0403c69ecfcc8b342/README.md",
+    "locator": "L21",
+    "sha256": "21571767807865d6f29bff606b99f4b87af1fc2d60ff0b4bf1691f9281c603ef"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "gorilla",
+    "kind": "Model",
+    "work": "DeepSeek Coder",
+    "claim": "Gorilla OpenFunctions v2 builds on DeepSeek Coder 7B Instruct v1.5.",
+    "source": "https://huggingface.co/gorilla-llm/gorilla-openfunctions-v2/blob/1f6ac3b8bb09e347a875f5ff08cd66798706341e/README.md",
+    "locator": "L50",
+    "sha256": "50a4dda1e14d11f73212b1a34f3d866500210827d883869ba94933d222fe4e7e"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "hungarian-research-centre-for-linguistics",
+    "kind": "Code",
+    "work": "GPT-NeoX",
+    "claim": "PULI-GPTrio was trained with EleutherAI’s GPT-NeoX.",
+    "source": "https://huggingface.co/NYTK/PULI-GPTrio/blob/186b03329681ac45d06bdfd9bc3e76a33204d64d/README.md",
+    "locator": "L19",
+    "sha256": "49ddcf111406fa71bf72ada0c727c35671b92c21027ef95da524be7b879bf799"
+  },
+  {
+    "upstream": "lmarena",
+    "downstream": "ilsp-athena-research-center",
+    "kind": "Evaluation",
+    "work": "Arena-Hard-Auto",
+    "claim": "The Krikri team used Arena-Hard-Auto and a post-edited Greek translation.",
+    "source": "https://huggingface.co/ilsp/Llama-Krikri-8B-Instruct/blob/5b6f2625e9b329ec70ab8cb6cbea7a06629b431f/README.md",
+    "locator": "L179",
+    "sha256": "43d60d8a24ee37bdef45a15288152586d9591d63d408eb74a27192d5988d0400"
+  },
+  {
+    "upstream": "bigscience",
+    "downstream": "language-and-voice-lab",
+    "kind": "Model",
+    "work": "BLOOM 560M",
+    "claim": "The Icelandic bloom560ftrmh model was fine-tuned from BLOOM 560M.",
+    "source": "https://huggingface.co/language-and-voice-lab/bloom560ftrmh/blob/fbf8f9f49474911edd387e84a5e38c978d4a17c2/README.md",
+    "locator": "L11",
+    "sha256": "7748dca766a95e719081abd4c089c18cf3e18675210966d0896451a7d202dc85"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "liu-nlp",
+    "kind": "Data",
+    "work": "FineWeb-2",
+    "claim": "The HyperLlama team used language-specific subsets of FineWeb-2 for adaptation.",
+    "source": "https://huggingface.co/liu-nlp/hyperllama-572m-english-1x-cloned/blob/b74fe9f45acef4e844f6c8f2d44d86b591349b9b/README.md",
+    "locator": "L29",
+    "sha256": "20d35037337bde88c049ba37edcf9a466add7bc61011f9fe3c035b312a2f3b9d"
+  },
+  {
+    "upstream": "prime-intellect",
+    "downstream": "mit-oasys-lab",
+    "kind": "Code",
+    "work": "Prime-RL",
+    "claim": "The RLM training harness uses Prime Intellect’s verifiers and prime-rl.",
+    "source": "https://huggingface.co/mit-oasys/rlm-qwen3-30b-a3b-v0.1/blob/7d72253525f47b1a8c3c4e1059ff88e40232dd2f/README.md",
+    "locator": "L62",
+    "sha256": "f3420fea4180097a9aa64164fea4ff67a2bc743ef4e43a6b368c02dc055f7a55"
+  },
+  {
+    "upstream": "nvidia",
+    "downstream": "moondream",
+    "kind": "Model",
+    "work": "Parakeet TDT 0.6B v3",
+    "claim": "Moondream’s Parakeet Redux card identifies NVIDIA’s Parakeet TDT v3 as its starting point.",
+    "source": "https://huggingface.co/moondream/parakeet-redux/blob/2bf128600aac4b16946f7ed8372e56117fe5e23b/README.md",
+    "locator": "L206",
+    "sha256": "4e2208f590e7261514297209e1f62c787716a38d1993e7f85acc2e7b31bdd800"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "motif-technologies",
+    "kind": "Code",
+    "work": "Kernels",
+    "claim": "The Motif 2 12.7B Instruct setup instructs users to install Hugging Face Kernels.",
+    "source": "https://huggingface.co/Motif-Technologies/Motif-2-12.7B-Instruct/blob/110289b97f7e85311262608a0e454cdc5faf20fa/README.md",
+    "locator": "L70",
+    "sha256": "9c1bb6fd0682437c47a8d767d1554c4ee08f13d150c503379d4b90705e1c0670"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "occiglot",
+    "kind": "Model",
+    "work": "Mistral 7B v0.1",
+    "claim": "Occiglot continued training Mistral on 114 billion multilingual and code tokens.",
+    "source": "https://huggingface.co/occiglot/occiglot-7b-de-en/blob/38ade6647746e49e5ac9c1075dda757f19bdb5f0/README.md",
+    "locator": "L17",
+    "sha256": "953a88b13ad1cab71bcb0ad55904848449cd6c4593464875f3135eb29d42a1f7"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "opengpt-x",
+    "kind": "Code",
+    "work": "vLLM",
+    "claim": "The Teuken 7B commercial release documents serving its multilingual chat template with vLLM.",
+    "source": "https://huggingface.co/openGPT-X/Teuken-7B-instruct-commercial-v0.4/blob/e91cc26f0a5b1082c1375fd161ccb8cc0a05b291/README.md",
+    "locator": "L139",
+    "sha256": "0b2f48be229add4aa94269f89259881604998102cf4828704859c8e050367e9a"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "openhands",
+    "kind": "Evaluation",
+    "work": "vLLM",
+    "claim": "OpenHands describes using a modified vLLM server to evaluate its 32B critic.",
+    "source": "https://huggingface.co/OpenHands/openhands-critic-32b-exp-20250417/blob/3b786f2f6e7bad8c9a406435b29c7e0146bda9ff/README.md",
+    "locator": "L73",
+    "sha256": "1c0c1fde5e17e07cad5314851f7e946d49cd180e2cb59e05fc6df64d41a680fa"
+  },
+  {
+    "upstream": "answer-ai",
+    "downstream": "pko-bank-polski",
+    "kind": "Model",
+    "work": "ModernBERT Large",
+    "claim": "PKO’s embedding team initialized its student from Answer.AI’s ModernBERT Large.",
+    "source": "https://huggingface.co/PKOBP/embed-modernbert-395m/blob/b8eb3112015eb0a61a0cecdc990ed0a9530e56ef/README.md",
+    "locator": "L33",
+    "sha256": "92b0e4acd5c49069c051fbb691a22e88629903364f07c996b087314dec419d6a"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "stanford-crfm",
+    "kind": "Data",
+    "work": "The Pile",
+    "claim": "BioMedLM 2.7B was trained on biomedical abstracts and papers from The Pile.",
+    "source": "https://huggingface.co/stanford-crfm/BioMedLM/blob/3e1a0abb814b8398bc34b4b6680ecf2c26d6a66f/README.md",
+    "locator": "L15",
+    "sha256": "58032a9b494b4ac8f7c374ecf5ab357e1b0eda12bfdb76d6f955ec0fe1c334b3"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "the-alan-turing-institute",
+    "kind": "Code",
+    "work": "TRL",
+    "claim": "The Turing Institute’s t0-s1-3B card documents supervised fine-tuning with TRL.",
+    "source": "https://huggingface.co/alan-turing-institute/t0-s1-3B/blob/e25d8e2a75f9442515bd45d7786b89890e3c70a3/README.md",
+    "locator": "L114",
+    "sha256": "0d570b8fdc9503b6396fcac201388dbe4332e24f889de225978ff759040afa93"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "cardiff-nlp",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "The TweetEval researchers used the Transformers library in their Twitter language model experiments.",
+    "source": "https://arxiv.org/pdf/2010.12421v2",
+    "locator": "page=3",
+    "sha256": "31fb8dab2cd0f57c15638e5497272f69e1a4cc5c08e03b22e00fd039f2ec7597"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "cartesia",
+    "kind": "Data",
+    "work": "FineWeb-Edu",
+    "claim": "Llamba’s distillation data included FineWeb-Edu-4.0, a derivative of FineWeb-Edu.",
+    "source": "https://arxiv.org/pdf/2502.14458v2",
+    "locator": "page=6",
+    "sha256": "cf77bf8c0b08c3cbf0a3d131ed36a6bcbeaea3d453e6c4088c936f718552dd77"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "center-for-ai-safety",
+    "kind": "Evaluation",
+    "work": "Language Model Evaluation Harness",
+    "claim": "The WMDP authors used EleutherAI’s harness to standardize evaluation prompts.",
+    "source": "https://arxiv.org/pdf/2403.03218v8",
+    "locator": "page=11",
+    "sha256": "4c8655397f75544187a99ccddb8330cede5f1b625caf5479ee209d4b5b9f7c99"
+  },
+  {
+    "upstream": "explosion",
+    "downstream": "center-for-humanities-computing",
+    "kind": "Code",
+    "work": "spaCy",
+    "claim": "DaCy builds its Danish NLP pipeline on spaCy.",
+    "source": "https://arxiv.org/pdf/2107.05295v1",
+    "locator": "page=1",
+    "sha256": "24754de5fc82befeb38b646c39fa1d44e96f2100e9395755c77b2d204377370d"
+  },
+  {
+    "upstream": "lightning-ai",
+    "downstream": "clarin-pl",
+    "kind": "Code",
+    "work": "PyTorch Lightning",
+    "claim": "The LEPISZCZE paper identifies PyTorch Lightning as part of the clarinpl-embeddings stack.",
+    "source": "https://arxiv.org/pdf/2211.13112v1",
+    "locator": "page=5",
+    "sha256": "f8ec51c9377cec463b4c64fa4cdc103d9cf437cf9e917167fb02f9f08271933c"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "ilsp-athena-research-center",
+    "kind": "Model",
+    "work": "Mistral 7B",
+    "claim": "The Meltemi team continued pretraining Mistral 7B on Greek, English and parallel texts.",
+    "source": "https://arxiv.org/pdf/2407.20743v1",
+    "locator": "page=2",
+    "sha256": "523ff78124b9b626077ba1dd61810f9f605590480c372ac40e59556a9441932d"
+  },
+  {
+    "upstream": "eleutherai",
+    "downstream": "lelapa-ai",
+    "kind": "Evaluation",
+    "work": "Language Model Evaluation Harness",
+    "claim": "InkubaLM used EleutherAI’s harness for its evaluation of low-resource African languages.",
+    "source": "https://arxiv.org/pdf/2408.17024v2",
+    "locator": "page=7",
+    "sha256": "ca6c2c88700ff866a27e41dff044fdec777d47ac50267be5a397a9760d54a1a5"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "mesolitica",
+    "kind": "Model",
+    "work": "Mistral 7B",
+    "claim": "Mesolitica adapted Mistral 7B through additional pretraining for Malaysian language understanding.",
+    "source": "https://arxiv.org/pdf/2401.13565v3",
+    "locator": "page=1",
+    "sha256": "55523a95fb7eafffd7113bac94b0030f1b223a3d100bd273449761ceaa6c248d"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "norwai",
+    "kind": "Model",
+    "work": "Mistral architecture",
+    "claim": "NorwAI’s 7B family used Mistral’s sliding-window architecture, including a variant trained from scratch.",
+    "source": "https://arxiv.org/pdf/2601.03034v2",
+    "locator": "page=2",
+    "sha256": "ecd5d58d15d27a91319b40f16141d086f8d59013cdf0bd0a79b4a0eea44a878b"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "sri-lab",
+    "kind": "Code",
+    "work": "Transformers",
+    "claim": "The LMQL experiments instantiated their language models through Transformers with a PyTorch backend.",
+    "source": "https://arxiv.org/pdf/2212.06094v3",
+    "locator": "page=16",
+    "sha256": "19f27864ef9e80d474139d380bedd9079bced9b4023afcb7c23ae09693a248f6"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "transluce",
+    "kind": "Data",
+    "work": "FineWeb",
+    "claim": "The investigator agents study sampled 64-token prefixes from FineWeb to construct reference pairs.",
+    "source": "https://arxiv.org/pdf/2502.01236v1",
+    "locator": "page=7",
+    "sha256": "449c9c80a02ec0fdd10baff3bd0b0c36d9808bbeb25bc020d3f605d4fb48fb12"
+  },
+  {
+    "upstream": "canopy-labs",
+    "downstream": "mesolitica",
+    "kind": "Model",
+    "work": "orpheus-3b-0.1-ft",
+    "claim": "The model card for mesolitica/Malaysian-orpheus-3b-0.1-ft lists canopylabs/orpheus-3b-0.1-ft as a base model.",
+    "source": "https://huggingface.co/mesolitica/Malaysian-orpheus-3b-0.1-ft/blob/90717d1aaf503757f1f8dd1e0b408d75d182d64d/README.md",
+    "locator": "L3-L4",
+    "sha256": "1dc4ac13bbb0782fe9e310e54dfa8f23fa57154a4c7313e691edc600e760f8a6"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "apollo-research",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "deception-detection lists transformers in pyproject.toml.",
+    "source": "https://github.com/ApolloResearch/deception-detection/blob/f8ec4010e74927394709dffa22b97bdf8cd5a62f/pyproject.toml",
+    "locator": "L18",
+    "sha256": "af80076aa87e71c682f1d80c274e139fd9dc173671507c8004e7c3e178ca6c07"
+  },
+  {
+    "upstream": "lightning-ai",
+    "downstream": "boltz",
+    "kind": "Dependency",
+    "work": "PyTorch Lightning",
+    "claim": "boltz lists pytorch-lightning in pyproject.toml.",
+    "source": "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/pyproject.toml",
+    "locator": "L15",
+    "sha256": "138e2a2e25fd0c9f1783b6552929c946de35bd743fac3106c561808ed3f7b88c"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "c4ai-usp",
+    "kind": "Dependency",
+    "work": "Datasets",
+    "claim": "token-counter lists datasets in pyproject.toml.",
+    "source": "https://github.com/C4AI/token-counter/blob/54ba0450a957d512333378db89c3cb951fbb1e84/pyproject.toml",
+    "locator": "L10",
+    "sha256": "9926851f8867d66fdd77f8f8c6245757df5146f065cf1bf834580daeddd6cd33"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "ckip-lab",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "ckip-transformers lists transformers in requirements.txt.",
+    "source": "https://github.com/ckiplab/ckip-transformers/blob/0ac59256949ac3baa853dc9056c070d5e93fe878/requirements.txt",
+    "locator": "L3",
+    "sha256": "68d0c1fd9c735617decd30442c7ab55dd0b7fd9871216ce4cf77df0e01858d35"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "flowers",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "Grounding_LLMs_with_online_RL lists transformers in requirements.txt.",
+    "source": "https://github.com/flowersteam/Grounding_LLMs_with_online_RL/blob/31847fb8c1db58bc8f595bea8f8cbaf26fb79dc2/requirements.txt",
+    "locator": "L9",
+    "sha256": "ad9b0702bc418499b1f2fb4eea3f87e9aaf24aeb315f12b79dd2e9efaa9bda20"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "gensyn",
+    "kind": "Dependency",
+    "work": "Datasets",
+    "claim": "blockassist lists datasets in pyproject.toml.",
+    "source": "https://github.com/gensyn-ai/blockassist/blob/93cc34b167e836d5423e19a06857570b197cc6e9/pyproject.toml",
+    "locator": "L17",
+    "sha256": "2dd842e8648af60605e45eb81d8008869c59fff7a19ea24ca7cebd15653d8f4b"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "goodfire",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "causalab lists transformers in pyproject.toml.",
+    "source": "https://github.com/goodfire-ai/causalab/blob/07cf9b9671e8feeee8f3ee2337ae4572018ff9e8/pyproject.toml",
+    "locator": "L20",
+    "sha256": "08d5cdadd62e2b269a8d7bcd7a2291ad82c75e92d7b0f0e8735b011bb1f2ff6a"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "heidelberg-nlp",
+    "kind": "Dependency",
+    "work": "Datasets",
+    "claim": "GraphLanguageModels lists datasets in requirements.txt.",
+    "source": "https://github.com/Heidelberg-NLP/GraphLanguageModels/blob/a7a47d6fc81787ec2b3cbfde2b29f9d495fa3221/requirements.txt",
+    "locator": "L12",
+    "sha256": "89f3dbd383eda3d10376d23ec258eec48ed1a50ff3e168039150a3729e24e3b8"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "helsinki-nlp",
+    "kind": "Dependency",
+    "work": "Datasets",
+    "claim": "OpusFilter lists datasets in pyproject.toml.",
+    "source": "https://github.com/Helsinki-NLP/OpusFilter/blob/6f896a006cb0c490d84a0e6c60341e23fbb20562/pyproject.toml",
+    "locator": "L101",
+    "sha256": "a60074780ccc30063e33a193fca2afa04d8dfc306d66ac5af75d1748073d2cb6"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "hooshvare-research-lab",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "parsbert lists transformers in requirements.txt.",
+    "source": "https://github.com/hooshvare/parsbert/blob/a99d91d1e16250a0122b0bb5a96dfb2c8f193060/requirements.txt",
+    "locator": "L1",
+    "sha256": "11d6efd839c9fb29c5b7b2dc5ae6d0b1070d0d2f4162b32e76ad51cc67e94bd1"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "illuin-technology",
+    "kind": "Dependency",
+    "work": "PEFT",
+    "claim": "colpali lists peft in pyproject.toml.",
+    "source": "https://github.com/illuin-tech/colpali/blob/97487f8871ff4d5d2284411fe61bdcd2cfe99894/pyproject.toml",
+    "locator": "L37",
+    "sha256": "cf0dd430baf6454f7f53de993b693ed61f6c4ac10ae26a712efadda55c0b9326"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "intron-health",
+    "kind": "Dependency",
+    "work": "Accelerate",
+    "claim": "AfriMed-QA lists accelerate in requirements.txt.",
+    "source": "https://github.com/intron-innovation/AfriMed-QA/blob/9bb0ffc03ef41a0568c3f47223a23997922afb52/requirements.txt",
+    "locator": "L1",
+    "sha256": "2e18ce80351fddf8baf4e56e29ed3c5df9e12539a3e97816a28283d8516dbb3e"
+  },
+  {
+    "upstream": "explosion",
+    "downstream": "jerteh",
+    "kind": "Dependency",
+    "work": "spaCy",
+    "claim": "BEaSTagger lists spacy in requirements.txt.",
+    "source": "https://github.com/jerteh/BEaSTagger/blob/cbcbbbe309d3d8f137746a33bb036ae86a21077c/requirements.txt",
+    "locator": "L2",
+    "sha256": "ef60fa1c1d39cb28ac67604fe8b84fc74b7cb3838cc54211c8e5a172378b778d"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "kotoba-technologies",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "kotoba-recipes lists transformers in requirements.txt.",
+    "source": "https://github.com/kotoba-tech/kotoba-recipes/blob/66dea2b7ad2b107b4cc19d1a63c9ff838283a035/requirements.txt",
+    "locator": "L5",
+    "sha256": "3823c536061b8ead7e50e874fc008aac3132bdc760af87365c4ba2efaaf83642"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "lightly",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "lightly-train lists transformers in pyproject.toml.",
+    "source": "https://github.com/lightly-ai/lightly-train/blob/a28369e88a866380ef8ed2df6501be247583d512/pyproject.toml",
+    "locator": "L47",
+    "sha256": "8f71017440a0b591d47df26b56e1969c1f5a0122e667e708f62e1f81f371f506"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "mainlp",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "CrossRE lists transformers in requirements.txt.",
+    "source": "https://github.com/mainlp/CrossRE/blob/a58885fa760559d2dc9e176e730fe731f020d6f3/requirements.txt",
+    "locator": "L4",
+    "sha256": "706cc15a1d13be92acd5135559d46876b4d695644f2eaa6134444a21bcc87c27"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "mit-media-lab",
+    "kind": "Dependency",
+    "work": "Datasets",
+    "claim": "medical_hallucination lists datasets in requirements.txt.",
+    "source": "https://github.com/mitmedialab/medical_hallucination/blob/9d696a626a02d1f5e152f810ca1ace899ca62056/requirements.txt",
+    "locator": "L22",
+    "sha256": "1ecba31d184a583a8713ffc7a4bc9b75935c7209a80ffbe674c79343ce58cfed"
+  },
+  {
+    "upstream": "lightning-ai",
+    "downstream": "oatml",
+    "kind": "Dependency",
+    "work": "PyTorch Lightning",
+    "claim": "RHO-Loss lists pytorch-lightning in pyproject.toml.",
+    "source": "https://github.com/OATML/RHO-Loss/blob/4c88851742ce5397153f4fef80abd4682958ac56/pyproject.toml",
+    "locator": "L22",
+    "sha256": "a08eb4ae8db49f6ceb3c6500b2f922417250fd8f0469b47aaa0aa3d61f3b08dc"
+  },
+  {
+    "upstream": "lightning-ai",
+    "downstream": "open-climate-fix",
+    "kind": "Dependency",
+    "work": "Lightning",
+    "claim": "graph_weather lists lightning in pyproject.toml.",
+    "source": "https://github.com/openclimatefix/graph_weather/blob/a25f24b2681813e2ed3f536e6d060f7f23153e52/pyproject.toml",
+    "locator": "L58",
+    "sha256": "c4950968dbf08c04d9e8c3d892c3afb505bc836f294776664c4e8cef42383ece"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "physical-intelligence",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "openpi lists transformers in pyproject.toml.",
+    "source": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/pyproject.toml",
+    "locator": "L38",
+    "sha256": "4f6ac5e6b0834897390afe175144cdae1eada478593fb07828f193eb57e5249f"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "pluralis-research",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "AsyncPP lists transformers in requirements.txt.",
+    "source": "https://github.com/PluralisResearch/AsyncPP/blob/584658e6769ad3e2058ef1b5a28b9ea7df51de17/requirements.txt",
+    "locator": "L9",
+    "sha256": "ad9b0702bc418499b1f2fb4eea3f87e9aaf24aeb315f12b79dd2e9efaa9bda20"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "polymathic-ai",
+    "kind": "Dependency",
+    "work": "Datasets",
+    "claim": "AstroCLIP lists datasets in requirements.txt.",
+    "source": "https://github.com/PolymathicAI/AstroCLIP/blob/e129576a16bccd25a2794be21fab34d05c608661/requirements.txt",
+    "locator": "L2",
+    "sha256": "714284abfa95a1447d7c34554c2d65b16fcfb1af22a44fc15489d13b76e951e5"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "prior-labs",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "tabpfn-extensions lists transformers in pyproject.toml.",
+    "source": "https://github.com/PriorLabs/tabpfn-extensions/blob/a42dd3e2b26c82c39f9bfed88bc3d5cb2c0e171a/pyproject.toml",
+    "locator": "L89",
+    "sha256": "c1b88ac47c9412f86675b99be1a8b03069b73288b4e17b5ba58f049fa849aa21"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "pysentimiento",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "pysentimiento lists transformers in pyproject.toml.",
+    "source": "https://github.com/pysentimiento/pysentimiento/blob/60822acfd805ad5d95437c695daa33c18dbda060/pyproject.toml",
+    "locator": "L12",
+    "sha256": "c5515a2f0daa44ad0cade8768048e01bc8a81a83b8ca7845e0de213ed83baa6c"
+  },
+  {
+    "upstream": "lightning-ai",
+    "downstream": "rwkv",
+    "kind": "Dependency",
+    "work": "Lightning",
+    "claim": "RWKV-infctx-trainer lists lightning in requirements.txt.",
+    "source": "https://github.com/RWKV/RWKV-infctx-trainer/blob/70d02c4997578a027d110e3acb03a523d3986448/requirements.txt",
+    "locator": "L4",
+    "sha256": "223b3eed5cdc0f3367e1559889ac48ceb8089c28317e7e06762dca3e275b607d"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "sesame",
+    "kind": "Dependency",
+    "work": "Tokenizers",
+    "claim": "csm lists tokenizers in requirements.txt.",
+    "source": "https://github.com/SesameAILabs/csm/blob/daed31e6d42cf71873999075de204fa37d2acec3/requirements.txt",
+    "locator": "L3",
+    "sha256": "302264274fed787fcf4d11d22ac0d857b0325144a4e28c3481e8e1bf601611a1"
+  },
+  {
+    "upstream": "pyannoteai",
+    "downstream": "softcatala",
+    "kind": "Dependency",
+    "work": "pyannote.audio",
+    "claim": "open-dubbing lists pyannote.audio in requirements.txt.",
+    "source": "https://github.com/Softcatala/open-dubbing/blob/bff534d3accafb02a84f1356dd02585929e436fd/requirements.txt",
+    "locator": "L6",
+    "sha256": "78af7355226c943d71a87048fec3f1ec52cffb0ee3036e8ba2db9342ae1820fc"
+  },
+  {
+    "upstream": "explosion",
+    "downstream": "takelab",
+    "kind": "Dependency",
+    "work": "spaCy",
+    "claim": "podium lists spacy in setup.py.",
+    "source": "https://github.com/TakeLab/podium/blob/11ef32d889e483d4d77a44b61e0b5da956ee3a54/setup.py",
+    "locator": "L56",
+    "sha256": "2a17d1ef4a0a725e96f7e0e5dc07baada587aa77136e92435e14b06c53fe4429"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "turing-inc",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "One-D-Piece lists transformers in requirements.txt.",
+    "source": "https://github.com/turingmotors/One-D-Piece/blob/473665d1ec5d4f96e07f1c379166f668ee17b961/requirements.txt",
+    "locator": "L5",
+    "sha256": "ad9b0702bc418499b1f2fb4eea3f87e9aaf24aeb315f12b79dd2e9efaa9bda20"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "vita",
+    "kind": "Dependency",
+    "work": "Transformers",
+    "claim": "Stable-Video-Infinity lists transformers in requirements.txt.",
+    "source": "https://github.com/vita-epfl/Stable-Video-Infinity/blob/557afca50d5766514c67ae39000b03e0dd66d6e5/requirements.txt",
+    "locator": "L4",
+    "sha256": "4b3867e1e2a9f2480dc4869fb6c8dda16207d3cdbdbfe2bae866fd9ce83a716e"
+  },
+  {
+    "upstream": "explosion",
+    "downstream": "bethge-lab",
+    "kind": "Code",
+    "work": "spaCy",
+    "claim": "Bethge Lab’s frequency study processes documents in a spaCy pipeline.",
+    "source": "https://github.com/bethgelab/frequency_determines_performance/blob/11ef009f9d0d9c0d190b4ede58e07d378ef79d32/README.md",
+    "locator": "L32",
+    "sha256": "be0effeba6e5b1091de5a3ec036e18f935001b89db45c443d2579101adb71355"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "dfki",
+    "kind": "Evaluation",
+    "work": "vLLM",
+    "claim": "The SLM Efficiency suite runs inference through vLLM and records runtime and energy measurements.",
+    "source": "https://github.com/DFKI/SLM-Efficiency-EvalSuite/blob/be547549c98ba656a2e478cf67286ed816e160a3/README.md",
+    "locator": "L34",
+    "sha256": "0d76ae2c454340e0b2a3bb76e90bcea67aaf5a33ee30fb5c947aaf85e75d29f0"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "hausanlp",
+    "kind": "Usage example",
+    "work": "Transformers",
+    "claim": "The AfriLID example imports the Transformers pipeline for language identification.",
+    "source": "https://github.com/hausanlp/AfriLID/blob/0622de26e099216dfb7e334ffd0d0a3198864599/README.md",
+    "locator": "L23",
+    "sha256": "b07fd9e1d9fcf97181f411e519a0eb4612f94076dcbebf5a3f10995b5414164e"
+  },
+  {
+    "upstream": "explosion",
+    "downstream": "mdz-digital-library-team",
+    "kind": "Code",
+    "work": "spaCy",
+    "claim": "The German BERT team used spaCy to split sentences during preprocessing.",
+    "source": "https://github.com/dbmdz/berts/blob/74a0428e803724ac7f05057edc9088b4b4e71973/README.md",
+    "locator": "L46",
+    "sha256": "0f3967bfd17baa4131a809feb0dd56e4cea773b79f9fa515b9a3c464ca6f3124"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "taide",
+    "kind": "Usage example",
+    "work": "Transformers",
+    "claim": "The TAIDE benchmark documents response generation using the Transformers chat template.",
+    "source": "https://github.com/taide-taiwan/taide-bench-eval/blob/25466afbfa22a55ecd773ef7aa4f7e31dabf8ce4/README.md",
+    "locator": "L39",
+    "sha256": "f66c14041a4d2da1958c596f970bc2913d6f386cf01ef3252f036aa41e00508a"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "voxel51",
+    "kind": "Code",
+    "work": "vLLM",
+    "claim": "The FiftyOne plugin directory describes a Gemma 4 monitor that reads the vLLM metrics endpoint.",
+    "source": "https://github.com/voxel51/fiftyone-plugins/blob/d57bb9548382621cdef24766ecf82f1122e11bad/README.md",
+    "locator": "L819",
+    "sha256": "cc2ae32d26bc8c06590366b96365a051f5cf12f3a2bc81b38238ea08dbae4bbd"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "audeering",
+    "kind": "Usage example",
+    "work": "Transformers",
+    "claim": "The wav2small card imports Wav2Vec2PreTrainedModel and PretrainedConfig from Transformers.",
+    "source": "https://huggingface.co/audeering/wav2small/blob/6ea3fe5be073ba13083bb60d14af2736dc258de9/README.md",
+    "locator": "L24",
+    "sha256": "4bb47478348dd019e128ad7621f82218c11c0e4dcc3d4cb0ede0c91903f7fd4e"
+  },
+  {
+    "upstream": "vllm",
+    "downstream": "browser-use",
+    "kind": "Usage example",
+    "work": "vLLM",
+    "claim": "Browser Use recommends vLLM in the BU 30B preview quickstart.",
+    "source": "https://huggingface.co/browser-use/bu-30b-a3b-preview/blob/28f795cd9ec73aedf2970a8914bbbf0d18accd82/README.md",
+    "locator": "L52",
+    "sha256": "8bd3ea54e1dcba1850fbd0b9b6b256f7520cd517ec9150ab0f4f157dd999941c"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "flag-lab-uniandes",
+    "kind": "Usage example",
+    "work": "Transformers",
+    "claim": "The ESNLIR-RoBERTa example uses the Transformers sequence classification API.",
+    "source": "https://huggingface.co/Flaglab/ESNLIR-RoBERTa/blob/4d8f87173eeba82585971b1c3132cad87bb06236/README.md",
+    "locator": "L82",
+    "sha256": "cecf29a23c6f53c931e99bf8cec38a99b1567c93531635dadd69b6cc1f580643"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "nilc-usp",
+    "kind": "Usage example",
+    "work": "Transformers",
+    "claim": "The distilled Whisper CORAA-MUPE card lists Transformers 4.41.2.",
+    "source": "https://huggingface.co/nilc-nlp/distil-whisper-coraa-mupe-asr/blob/2b4d2b41889a45b45626f4c1085a452507019bfa/README.md",
+    "locator": "L80",
+    "sha256": "87e13eeaab58cd58164431137dee2256ae6862f60c107dbcabbb6f8e6e80cff1"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "nlx-group",
+    "kind": "Usage example",
+    "work": "Transformers",
+    "claim": "The Albertina Portuguese encoder example imports the Transformers pipeline.",
+    "source": "https://huggingface.co/PORTULAN/albertina-100m-portuguese-ptbr-encoder/blob/d2a39d3d82408cc2a2618beb57a4fe908ee44b27/README.md",
+    "locator": "L143",
+    "sha256": "75920a22cc7587af201bf9d08c2f64320e2035bdd590694266ec4dc3b92e2781"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "part-ai",
+    "kind": "Usage example",
+    "work": "Transformers",
+    "claim": "The TookaBERT example loads a masked language model through Transformers.",
+    "source": "https://huggingface.co/PartAI/TookaBERT-Base/blob/fa5ca89df5670700d9325b8872ac65c17cb24582/README.md",
+    "locator": "L26",
+    "sha256": "e5fc2a797808dbdffafd633c29a0a26b3aaa954ac0b1ba40a86333b06225ff92"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "pllum",
+    "kind": "Data",
+    "work": "DeepSeek-V3",
+    "claim": "The PLLuM 70B chat card names DeepSeek V3 among the models used to generate synthetic instructions.",
+    "source": "https://huggingface.co/CYFRAGOVPL/Llama-PLLuM-70B-chat-2512/blob/8ee09f2c389504c873f784450fd2b587b352846a/README.md",
+    "locator": "L58",
+    "sha256": "bf73328766c03784c7e2a06de69850aa730041ed5216a4e8c6b8aedef0951298"
+  },
+  {
+    "upstream": "mistral-ai",
+    "downstream": "pllum",
+    "kind": "Data",
+    "work": "Mixtral 8×22B",
+    "claim": "The PLLuM 70B chat card names Mixtral 8×22B among the generators for its synthetic instructions.",
+    "source": "https://huggingface.co/CYFRAGOVPL/Llama-PLLuM-70B-chat-2512/blob/8ee09f2c389504c873f784450fd2b587b352846a/README.md",
+    "locator": "L58",
+    "sha256": "bf73328766c03784c7e2a06de69850aa730041ed5216a4e8c6b8aedef0951298"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "ytu-cosmos-ai-research-group",
+    "kind": "Usage example",
+    "work": "Transformers",
+    "claim": "The Turkish Gemma 9B T1 example loads its tokenizer and causal language model through Transformers.",
+    "source": "https://huggingface.co/ytu-ce-cosmos/Turkish-Gemma-9b-T1/blob/bc2e3064994eefab3c9043ff58c5b3c7cbfc6c40/README.md",
+    "locator": "L98",
+    "sha256": "3ef74a5e6bcd85151eb1bb40919b1543234f5eb40c74ee50f94e4dea6ed914fd"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "giskard",
+    "kind": "Code",
+    "work": "Hugging Face Hub",
+    "claim": "The Phare download script imports snapshot_download from Hugging Face Hub.",
+    "source": "https://github.com/Giskard-AI/phare/blob/6f1a1c64f121c093f60edbc0bca134261c093ea4/download_phare.py",
+    "locator": "L9",
+    "sha256": "49d644c580f840587a1cffb8330bf8d16a183e9c0d7e8bed50a897e819eaa8eb"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "mlcommons",
+    "kind": "Code",
+    "work": "Datasets",
+    "claim": "The MLCommons Llama 2 LoRA training script imports the Datasets loader.",
+    "source": "https://github.com/mlcommons/training/blob/e309244f7f81ecb00da434cae98355a73fc50ff0/llama2_70b_lora/scripts/train.py",
+    "locator": "L19",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "upstream": "stanford-nlp-group",
+    "downstream": "sprakbanken-text",
+    "kind": "Code",
+    "work": "Stanza",
+    "claim": "Sparv imports Stanford’s Stanza in its language model module.",
+    "source": "https://github.com/spraakbanken/sparv/blob/a671e20207dc17ba89adf61a818c2b9252265d57/sparv/modules/stanza/models.py",
+    "locator": "L95",
+    "sha256": "7e84b7ea85453cb8cfd40b714ddd954d4b7f33b4d9cd74e543f3207fd09101ea"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "ellis-alicante",
+    "kind": "Code",
+    "work": "Datasets",
+    "claim": "The crisis study’s data loader imports load_dataset from Hugging Face Datasets.",
+    "source": "https://github.com/ellisalicante/LLMs-Mental-Health-Crisis/blob/f4a70c1fd4ea6f7e09d50721065db4a4039e9fac/src/load_datasets.py",
+    "locator": "L2",
+    "sha256": "abb9848788ec1a3fcfa7b489b489fd2437c8f8f64b808202e7abd352812f5e86"
+  },
+  {
+    "upstream": "answer-ai",
+    "downstream": "fast-ai",
+    "kind": "Code",
+    "work": "nbdev",
+    "claim": "The nbdev maintainers list fastai among the libraries they developed with nbdev.",
+    "source": "https://github.com/AnswerDotAI/nbdev/blob/691c7e5a04c37fb5d755a65710912f6223b45e80/README.md",
+    "locator": "L131",
+    "sha256": "119c2b8dac6b242c542734f325f64faa5e7ed31b17043c4dff8995d7dc37e4af"
+  },
+  {
+    "upstream": "mlcommons",
+    "downstream": "hugging-face",
+    "kind": "Code",
+    "work": "Algorithmic Efficiency",
+    "claim": "The timm optimizer notes credit MLCommons Algorithmic Efficiency for the simplified nadamw implementation.",
+    "source": "https://github.com/huggingface/pytorch-image-models/blob/70962d05fb5ad43aeadf73364f8fd53aae7fad0c/README.md",
+    "locator": "L448",
+    "sha256": "927a98a2591c48ae2c67b18c72a2ca769d53142d0dece113c6336d4702dcbda4"
+  },
+  {
+    "upstream": "hugging-face",
+    "downstream": "gpt-nl",
+    "kind": "Usage example",
+    "work": "Sentence Transformers",
+    "claim": "GPT-NL’s RobBERT 2026 beta card shows how to load its encoder with Sentence Transformers.",
+    "source": "https://huggingface.co/GPT-NL/GPT-NL-fine-tuned-RobBERT-2026-beta-release/blob/6afc858ae90a6a9a7879ff5fc55e7bd102ed756c/README.md",
+    "locator": "L50",
+    "sha256": "719957b9226f8077ca9bb10eb6fd83ec603f95bc08cdf54f93b15340d034f45c"
+  },
+  {
+    "upstream": "deepseek",
+    "downstream": "goodfire",
+    "kind": "Model",
+    "work": "DeepSeek-R1",
+    "claim": "Goodfire released sparse autoencoders for interpreting general reasoning and mathematics in R1.",
+    "source": "https://huggingface.co/Goodfire/DeepSeek-R1-SAE-l37/blob/effa77ba1aefb296d711521fd4ba97c5ab4c6427/README.md",
+    "locator": "L5-L22",
+    "sha256": "833fe3356b407b360dfde000cdd310c2bf4111353943f1e1243a8e44cfe39a1b"
   }
 ]

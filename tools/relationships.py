@@ -7,7 +7,7 @@ import re
 from urllib.parse import urlparse
 
 DATA = Path(__file__).resolve().parents[1] / 'data/relationships.json'
-KINDS = ('Code', 'Data', 'Evaluation', 'Model', 'Tokenizer')
+KINDS = ('Code', 'Data', 'Evaluation', 'Model', 'Tokenizer', 'Dependency', 'Usage example')
 HOSTS = {'github.com': 'GitHub', 'huggingface.co': 'Hugging Face', 'arxiv.org': 'Paper'}
 
 
@@ -22,7 +22,13 @@ def validate(rows, ids):
         if r['kind'] not in KINDS or not r['claim'].strip() or not r['work'].strip():
             raise ValueError(f'Missing claim or category for {key}')
         paper = re.fullmatch(r'https://arxiv\.org/pdf/\d{4}\.\d{4,5}v[1-9]\d*', r['source'])
-        repo = re.fullmatch(r'https://(github\.com|huggingface\.co)/[\w.-]+/[\w.-]+/blob/[0-9a-f]{40}/README\.md', r['source'])
+        repo = re.fullmatch(r'https://(github\.com|huggingface\.co)/[\w.-]+/[\w.-]+/blob/[0-9a-f]{40}/(?:README\.md|pyproject\.toml|requirements\.txt|setup\.py|(?:[\w-]+/)*[\w-]+\.py)', r['source'])
+        if r['kind']=='Dependency' and (not repo or repo[1]!='github.com' or r['source'].endswith('/README.md')):
+            raise ValueError(f'Expected a pinned GitHub dependency file for {key}')
+        if repo and not r['source'].endswith('/README.md'):
+            manifest = r['source'].endswith(('/requirements.txt','/pyproject.toml','/setup.py'))
+            if repo[1]!='github.com' or r['kind'] != ('Dependency' if manifest else 'Code'):
+                raise ValueError(f'File type does not support claim for {key}')
         loc = re.fullmatch(r'L([1-9]\d*)(?:-L([1-9]\d*))?', r['locator'])
         if not ((paper and re.fullmatch(r'page=[1-9]\d*', r['locator'])) or
                 (repo and loc and int(loc[2] or loc[1]) >= int(loc[1]))):
@@ -97,7 +103,11 @@ class Relationships:
                     n = counts[key]
                     if n:
                         details.append(f"{n} {label}" + ('s' if n != 1 else ''))
-                coverage = ('The scan covered ' + ', '.join(details) + '.') if details else 'The listed accounts returned no usable sources.'
+                coverage = ('The initial scan covered ' + ', '.join(details) + '.') if details else 'The listed accounts returned no usable sources.'
+                if counts.get('follow_up'):
+                    extra=counts['follow_up']
+                    coverage += (f" Follow-up scan covered {extra['model_cards']} model cards "
+                                 f"and {extra['project_readmes']} project READMEs.")
             return (f'<option value="{i}" data-logo="{int(i in self.logos)}" '
                     f'data-linked="{int(i in self.peers)}" data-coverage="{escape(coverage)}">{escape(self.names[i])}</option>')
 
@@ -112,12 +122,12 @@ class Relationships:
         </section>
         <div class="wrap reuse">
           <details><summary>How we check connections</summary>
-          <p>The Atlas checked {len(self.coverage)} lab profiles and found evidence for {len(self.peers)}. The scan covers up to 100 models and three repositories per account, plus linked arXiv papers. Model cards establish declared ancestry. They do not independently establish a training method. Each entry describes a specific use documented in a model card, repository or paper. Links point to the reviewed revision and lines or page. A release under a lab’s account can include work credited to another team.</p>
+          <p>The Atlas checked {len(self.coverage)} lab profiles and found evidence for {len(self.peers)}. The initial scan covered up to 100 models and three repositories per account, plus linked arXiv papers. A second pass checked up to 500 models and ten repositories for each of the 119 initially unconnected labs. A dependency identifies a declared package. A usage example identifies a documented way to run a tool. Neither establishes that the lab trained a model with it. Model cards establish declared ancestry. They do not independently establish a training method. Each entry describes a specific use documented in a model card, repository or paper. Links point to the reviewed revision and lines or page. A release under a lab’s account can include work credited to another team.</p>
           <p>Shared topics, citations alone and benchmark comparisons are excluded. Reuse does not imply a partnership. Missing entries mean we haven’t documented a connection here.</p>
           <a href="/data/reuse-coverage.json">Scan coverage (JSON)</a> · <a href="/data/relationships.json">Download evidence records (JSON)</a></details>
         </div>
         <div class="toolbar" hidden id="connection-tools"><div class="wrap">
-          <form class="tb-main" role="search">
+          <form class="tb-main" role="search" id="connection-search">
             <div class="search"><input type="search" name="q" placeholder="Search labs or work" aria-label="Search labs or work"></div>
             <select class="sel" name="lab" aria-label="Lab"><option value="">All labs</option>{labs}</select>
             <select class="sel" name="direction" aria-label="Direction for selected lab" disabled>
@@ -128,20 +138,25 @@ class Relationships:
             <a href="/connections/">Clear filters</a>
           </form>
         </div></div>
-        <div class="wrap reuse">
+        <div class="wrap reuse network-wrap">
         <section id="network" hidden aria-label="Interactive graph of documented reuse">
           <div class="graph-bar">
             <span class="graph-stats"></span>
+            <label class="graph-switch"><input type="checkbox" name="support" form="connection-search" checked> Include dependencies &amp; examples</label>
+            <button type="button" class="graph-expand" aria-pressed="false">Expand ⤢</button>
             <button type="button" class="graph-all" hidden>All labs</button>
             <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
             <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
             <button type="button" data-zoom="fit">Fit</button>
             <a href="#matches">List ↓</a>
           </div>
+          <div class="graph-canvas">
+          <div class="graph-tooltip" hidden></div>
           <svg role="img" aria-label="Lab network. Use the filters above or the equivalent list below.">
-            <defs><marker id="direction" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-              <path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#987337"/></marker></defs>
+            <defs></defs>
           </svg>
+          <div class="graph-key"><span>Models &amp; data</span><span>Tools &amp; evaluation</span><span>Dependencies &amp; examples</span></div>
+          </div>
           <div class="graph-proof" aria-live="polite"></div>
-        </section><p id="matches" role="status">{len(self.rows)} documented connections</p>
+        </section></div><div class="wrap reuse"><p id="matches" role="status">{len(self.rows)} documented connections</p>
         {''.join(sections)}</div></main>"""

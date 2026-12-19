@@ -61,6 +61,20 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(page.count('data-logo="'),len(self.graph.names))
         self.assertIn('id="network"',page)
 
+    def test_dependency_has_separate_evidence_class(self):
+        row = next(r for r in self.graph.rows if r['kind']=='Dependency')
+        with self.assertRaises(ValueError):
+            validate([{**row, 'kind':'Code'}], self.graph.names)
+        with self.assertRaises(ValueError):
+            validate([{**row, 'source':row['source'].rsplit('/',1)[0]+'/README.md'}], self.graph.names)
+        self.assertIn('name="support"', self.graph.directory())
+
+    def test_python_locations_stay_inside_repo(self):
+        row = next(r for r in self.graph.rows if r['source'].endswith('.py') and r['kind']=='Code')
+        unsafe=row['source'].rsplit('/',1)[0]+'/../file.py'
+        with self.assertRaises(ValueError):
+            validate([{**row,'source':unsafe}],self.graph.names)
+
     def test_directions(self):
         self.assertIn('Builds on', self.graph.profile('naiss'))
         self.assertIn('Used by', self.graph.profile('openeurollm'))

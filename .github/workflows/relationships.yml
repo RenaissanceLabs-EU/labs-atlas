@@ -33,6 +33,10 @@ jobs:
         run: python3 tools/discover_relationships.py
       - name: Prepare review queue
         run: python3 tools/reuse_candidates.py
+      - name: Follow up on labs without verified connections
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/deep_reuse.py
       - uses: actions/upload-artifact@v4
         with:
           name: connections-review
@@ -42,6 +46,7 @@ jobs:
             data/cache/reuse/confirmed.json
             data/cache/reuse/coverage.json
             data/cache/reuse/missing.json
+            data/cache/reuse/deep/review.json
       - name: Report evidence failures
         if: steps.evidence.outcome == 'failure'
         run: exit 1

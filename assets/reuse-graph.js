@@ -4,15 +4,40 @@ function reuseGraph(form, groups) {
   const panel = box.querySelector('.graph-proof');
   const status = box.querySelector('.graph-stats');
   const svg = d3.select('#network svg');
+  const tip=box.querySelector('.graph-tooltip');
+  const expand=box.querySelector('.graph-expand');
+  const canvas=box.querySelector('.graph-canvas');
+  function enlarge(full){
+    box.classList.toggle('expanded',full);
+    document.documentElement.classList.toggle('network-open',full);
+    expand.textContent=full?'Exit ⤡':'Expand ⤢';
+    expand.setAttribute('aria-pressed',String(full));
+    draw();
+  }
+  expand.onclick=()=>enlarge(!box.classList.contains('expanded'));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape' && box.classList.contains('expanded'))enlarge(false)});
+  box.querySelector('a[href="#matches"]').onclick=()=>{if(box.classList.contains('expanded'))enlarge(false)};
+  function tooltip(event,heading,detail) {
+    tip.replaceChildren();
+    const title=document.createElement('b');
+    title.textContent=heading;
+    tip.append(title,document.createTextNode(detail));
+    tip.hidden=false;
+    const rect=canvas.getBoundingClientRect();
+    const x=event.clientX-rect.left, y=event.clientY-rect.top;
+    tip.style.left=Math.max(6,Math.min(x+15,rect.width-tip.offsetWidth-7))+'px';
+    tip.style.top=Math.max(5,y+tip.offsetHeight+18>rect.height?y-tip.offsetHeight-12:y+14)+'px';
+  }
   const scene = svg.append('g');
   const fields = form.elements;
   const names = new Map([...fields.lab.options].map(o => [o.value, o.text]));
   const short = new Map([['ai2','AI2'],['common-crawl-foundation','Common Crawl'],
     ['technology-innovation-institute','TII'],['openbmb-modelbest','OpenBMB'],
     ['bsc-language-technologies-lab','BSC'],['swiss-ai-initiative','Swiss AI']]);
+  let zoomLabels=()=>{};
   const zoom = d3.zoom().scaleExtent([0.6, 8])
     .filter(e => e.type === 'wheel' ? e.ctrlKey || e.metaKey : !e.button)
-    .on('zoom', e => scene.attr('transform', e.transform));
+    .on('zoom', e => {scene.attr('transform', e.transform); zoomLabels(e.transform.k);});
   svg.call(zoom).on('dblclick.zoom', null);
   box.querySelector('[data-zoom="in"]').onclick = () => svg.call(zoom.scaleBy, 1.4);
   box.querySelector('[data-zoom="out"]').onclick = () => svg.call(zoom.scaleBy, 1/1.4);
@@ -35,6 +60,7 @@ function reuseGraph(form, groups) {
     }
   }
   function draw() {
+    tip.hidden=true;
     const links = new Map(), nodes = new Map();
     for (const group of groups) {
       if (group.hidden) continue;
@@ -55,19 +81,29 @@ function reuseGraph(form, groups) {
     const edges = [...links.values()];
     const current = fields.lab.value;
     box.hidden = !labs.length;
+    zoomLabels=()=>{};
     scene.selectAll('*').remove();
-    if (!labs.length) return;
+    if (!labs.length) {
+      if(box.classList.contains('expanded'))enlarge(false);
+      return;
+    }
     box.querySelector('.graph-all').hidden = !current;
-    status.textContent = labs.length+' labs · '+edges.length+(edges.length===1?' link':' links');
+    status.textContent = (current ? names.get(current)+'  ·  ' : '') + labs.length+' labs  /  '+edges.length+(edges.length===1?' link':' links');
+    box.classList.toggle('overview',labs.length>50);
+    for(const e of edges){
+      e.type=e.rows.some(r=>['Model','Data','Tokenizer'].includes(r.dataset.kind))?'research':
+        e.rows.some(r=>['Evaluation','Code'].includes(r.dataset.kind))?'tools':'support';
+    }
     const width = svg.node().clientWidth, height = svg.node().clientHeight;
     const mobile = width < 600;
     svg.attr('viewBox',[0,0,width,height]).call(zoom.transform,d3.zoomIdentity);
     const scale = Math.min(1, Math.sqrt(width*height/labs.length)/59);
     for (const n of labs) {
-      n.r = n.id===current ? 22 : Math.min(23, 8+Math.sqrt(n.neighbors.size)*3)*scale;
+      n.r = n.id===current ? 29 : labs.length<13 ? (mobile?16:21) : Math.min(29, 7+Math.sqrt(n.neighbors.size)*3.2)*scale;
       const name = short.get(n.id) || names.get(n.id);
       n.label = name.length>22 ? name.slice(0,20)+'…' : name;
     }
+    // Keep dense neighborhoods readable by shortening long edges around high-degree labs.
     if (current) Object.assign(nodes.get(current), {fx:width/2,fy:height/2});
     const distance = Math.min(170,Math.max(58,Math.sqrt(width*height/labs.length)*1.3));
     const sim = d3.forceSimulation(labs).stop()
@@ -92,6 +128,19 @@ function reuseGraph(form, groups) {
         });
       }
     }
+    if(current && labs.length>12){
+      const hub=nodes.get(current);
+      hub.x=width/2; hub.y=height/2;
+      const peers=labs.filter(n=>n!==hub);
+      const rings=Math.ceil(peers.length/(mobile?12:24));
+      peers.forEach((n,i)=>{
+        const ring=i%rings, total=Math.ceil((peers.length-ring)/rings);
+        const angle=2*Math.PI*(Math.floor(i/rings)+ring*.38)/total;
+        const radius=Math.sqrt((ring+1)/rings);
+        n.x=width/2+Math.cos(angle)*(width/2-(mobile?24:78))*radius;
+        n.y=height/2+Math.sin(angle)*(height/2-45)*radius;
+      });
+    }
     // For small neighborhoods, arrange incoming and outgoing arrows on opposite sides.
     if(current && labs.length<=12){
       const hub=nodes.get(current);
@@ -111,7 +160,7 @@ function reuseGraph(form, groups) {
     // A final collision pass keeps labels and endpoints legible after fitting.
     for(const n of labs) {n.fx=n.fy=null;n.vx=n.vy=0;}
     const settle = d3.forceSimulation(labs).stop()
-      .force('collision',d3.forceCollide(n=>n.r+6*scale).iterations(3));
+      .force('collision',d3.forceCollide(n=>n.r+(n.neighbors.size>=8 ? 24 : 6)*scale).iterations(3));
     for(let i=0;i<36;i++){
       settle.tick();
       for(const n of labs){
@@ -122,19 +171,28 @@ function reuseGraph(form, groups) {
     }
     function curve(e) {
       const a=e.source,b=e.target,dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;
-      const bend=links.has(b.id+'|'+a.id)?.29:.08;
+      const bend=links.has(b.id+'|'+a.id) ? .29 : .08;
       const x=(a.x+b.x)/2-bend*dy,y=(a.y+b.y)/2+bend*dx;
       const end=(p,r)=>[p.x+r*(x-p.x)/Math.hypot(x-p.x,y-p.y),p.y+r*(y-p.y)/Math.hypot(x-p.x,y-p.y)];
       return 'M'+end(a,a.r+1)+' Q'+x+','+y+' '+end(b,b.r+3);
     }
-    const paths=scene.append('g').selectAll('g').data(edges).join('g').attr('class','network-link');
-    paths.append('path').attr('d',curve).attr('marker-end','url(#direction)');
+    const defs=svg.select('defs');
+    defs.selectAll('.arrow').remove();
+    for(const [type,color] of [['research','#a56519'],['tools','#416588'],['support','#837b70']]){
+      defs.append('marker').attr('class','arrow').attr('id','arrow-'+type)
+        .attr('viewBox','0 0 8 8').attr('refX',7).attr('refY',4).attr('markerWidth',7)
+        .attr('markerHeight',7).attr('orient','auto').append('path').attr('fill',color)
+        .attr('d','M0,0 L8,4 L0,8 L2,4 Z');
+    }
+    const paths=scene.append('g').selectAll('g').data(edges).join('g').attr('class',e=>'network-link '+e.type);
+    paths.append('path').attr('d',curve).attr('marker-end',e=>'url(#arrow-'+e.type+')');
     paths.append('path').attr('d',curve).attr('class','hit');
-    paths.append('title').text(e=>names.get(e.source.id)+' → '+names.get(e.target.id));
+
     const dots=scene.append('g').selectAll('g').data(labs).join('g').attr('class','network-node')
       .attr('transform',n=>'translate('+n.x+','+n.y+')').classed('chosen',n=>n.id===current);
-    dots.append('title').text(n=>names.get(n.id)+' · '+n.neighbors.size+' connected labs');
-    dots.append('circle').attr('r',n=>n.r);
+    dots.filter(n=>n.neighbors.size>=6||n.id===current).append('circle').attr('class','halo').attr('r',n=>n.r+4);
+    dots.attr('data-id',n=>n.id);
+    dots.append('circle').attr('class','disc').attr('r',n=>n.r);
     dots.append('text').attr('class','monogram').attr('y',n=>n.r*.29).style('font-size',n=>n.r*.87+'px').text(n=>n.label[0]);
     // Keep transparent white logos readable on the Atlas paper background.
     dots.filter(n=>fields.lab.querySelector('option[value="'+n.id+'"]').dataset.logo==='1')
@@ -152,35 +210,71 @@ function reuseGraph(form, groups) {
           for(let i=0;i<pixels.length;i+=4){
             contrast+=pixels[i+3]/255*(255-(pixels[i]+pixels[i+1]+pixels[i+2])/3);
           }
-          if(contrast<2600)group.querySelector('circle').style.fill='#514b42';
+          if(contrast<2600)group.querySelector('.disc').style.fill='#514b42';
         };
         img.src=this.getAttribute('href');
       });
+    // Place labels in a separate layer so another circle never clips a name.
     const occupied=[];
-    const labels=dots.append('text').attr('class','node-name').text(n=>n.label);
+    const captionLayer=scene.append('g').attr('class','network-captions');
+
+    const labels=captionLayer.selectAll('text').data(labs).join('text')
+      .attr('class','node-name').text(n=>n.label);
     labels.each(function(n){
-      const w=this.getComputedTextLength()+8;
-      const x=Math.max(w/2+3,Math.min(width-w/2-3,n.x)),y=n.y+n.r+12;
-      const area={left:x-w/2,right:x+w/2,top:y-11,bottom:y+4};
-      n.hidden=occupied.some(r=>area.left<r.right && area.right>r.left && area.top<r.bottom && area.bottom>r.top)
-        || (n.neighbors.size<5 && labs.some(m=>m!==n && m.x+m.r>area.left && m.x-m.r<area.right && m.y+m.r>area.top && m.y-m.r<area.bottom));
-      if(!n.hidden) occupied.push(area);
-      d3.select(this).attr('x',x-n.x).attr('y',y-n.y).attr('opacity',n.hidden?0:1);
+      const w=this.getComputedTextLength()+6;
+      const gap=n.r+(n.neighbors.size>=6?7:4);
+      const offsets=[[0,gap+8],[0,-gap-7],[gap+w/2,0],[-gap-w/2,0]];
+      if(n.neighbors.size>=6){
+        for(const side of [-1,1])for(const direction of [-1,1]){
+          offsets.push([side*w*.32,direction*(gap+8)]);
+        }
+      }
+      const clamp=x=>Math.min(width-w/2-2,Math.max(w/2+2,x));
+      const possible=offsets.map(([dx,dy])=>{
+        const x=clamp(n.x+dx),y=n.y+dy;
+        const rect={left:x-w/2,right:x+w/2,top:y-8,bottom:y+8};
+        const overlap=occupied.some(r=>rect.left<r.right && rect.right>r.left &&
+          rect.top<r.bottom && rect.bottom>r.top);
+        const collisions=labs.filter(m=>{
+          const dx=Math.max(rect.left-m.x,m.x-rect.right,0);
+          const dy=Math.max(rect.top-m.y,m.y-rect.bottom,0);
+          return dx*dx+dy*dy<(m.r+1)**2;
+        }).length;
+        return {rect,x,y,cost:(overlap||rect.top<0||rect.bottom>height?100:0)+collisions};
+      });
+      const best=possible.sort((a,b)=>a.cost-b.cost)[0];
+      n.hidden=best.cost>0 || (labs.length>75 && n.neighbors.size<(mobile?6:3));
+      n.onZoom=!best.cost;
+      if(n.onZoom) occupied.push(best.rect);
+      d3.select(this).attr('x',best.x).attr('y',best.y+4).attr('opacity',n.hidden?0:1);
     });
+    let large=false;
+    zoomLabels=k=>{
+      if(large===(k>=1.55))return;
+      large=k>=1.55;
+      highlight(selected);
+    };
     let selected;
     function highlight(edge,node){
       paths.classed('active',e=>edge===e || node===e.source || node===e.target)
         .classed('faint',e=>!!(edge||node) && e!==edge && node!==e.source && node!==e.target);
       dots.classed('faint',n=>edge ? edge.source!==n && edge.target!==n : node && node!==n && !node.neighbors.has(n.id));
-      labels.attr('opacity',n=>!n.hidden||n===node||edge?.source===n||edge?.target===n?1:0);
+      labels.attr('opacity',n=>{
+        if(edge && edge.source!==n && edge.target!==n)return 0;
+        if(node && node!==n && !node.neighbors.has(n.id))return 0;
+        return !n.hidden || (large && n.onZoom) || n===node || edge?.source===n || edge?.target===n ? 1:0;
+      });
     }
-    paths.on('mouseenter',(_,e)=>highlight(e)).on('mouseleave',()=>highlight(selected))
-      .on('click',(_,e)=>{selected=e;highlight(e);show(e)});
-    dots.on('mouseenter',(_,n)=>highlight(null,n)).on('mouseleave',()=>highlight(selected))
+
+    paths.on('mousemove',(event,e)=>tooltip(event,names.get(e.source.id)+' → '+names.get(e.target.id),e.rows.map(r=>r.closest('section').querySelector('h2').textContent).join(' · ')))
+      .on('mouseenter',(_,e)=>highlight(e)).on('mouseleave',()=>{tip.hidden=true;highlight(selected)})
+      .on('click',(_,e)=>{tip.hidden=true;selected=e;highlight(e);show(e)});
+    dots.on('mousemove',(event,n)=>tooltip(event,names.get(n.id),edges.filter(e=>e.target===n).length+' upstream · '+edges.filter(e=>e.source===n).length+' downstream'))
+      .on('mouseenter',(_,n)=>highlight(null,n)).on('mouseleave',()=>{tip.hidden=true;highlight(selected)})
       .on('click',(_,n)=>focus(n.id));
     svg.on('click.reset',event=>{if(event.target===svg.node()){selected=null;highlight();hint()}});
     function hint(){
-      panel.textContent='Arrows point from the source to the lab using it. Select a lab to explore its neighbors or an arrow to read the evidence.';
+      panel.textContent=current?'Select an arrow for evidence. Select the same lab again to return to the network.':'Source → user of the work. Select a lab to focus, or an arrow to see the evidence. Larger circles have more neighbors.';
     }
     if(edges.length===1)show(edges[0]);else hint();
   }

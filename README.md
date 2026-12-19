@@ -122,3 +122,19 @@ outside this scan. Local results are under data/cache/reuse and ignored by Git.
 Keep cached texts and review files out of the public tree. Only approved records belong
 in data/relationships.json. Rebuild after review. Evidence fingerprints verify source
 passages, while domain and ownership judgments remain editorial.
+
+### Follow-up on unconnected labs
+
+Run `python3 tools/deep_reuse.py` after the initial scan. It selects only labs missing
+from both endpoints of the current reviewed file. Per account it samples up to 500
+model records, eight full model cards and ten non-fork public project READMEs from
+the most recently pushed 100 repositories. It also checks up to four top repositories
+for dependency declarations. Review leads are written to data/cache/reuse/deep/review.json.
+The scan reuses local files. CI starts clean and includes this queue in the review artifact.
+The original deeper review also inspected linked papers and selected Python imports.
+
+Classify a package listing as Dependency and an illustrative snippet as Usage example.
+Use Code for a direct implementation with a cited path or explicit description.
+Citations may also point to a pinned GitHub Python file or dependency manifest.
+Coverage counts for the follow-up are separate from the initial counts because the
+two scans overlap. Preserve the follow_up objects when refreshing the initial counts.
