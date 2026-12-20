@@ -2887,5 +2887,675 @@
     "source": "https://huggingface.co/TalTechNLP/whisper-medium-et/blob/6759493aaee22750e935b2c8cf4fb0eff00909d6/README.md",
     "locator": "L86",
     "sha256": "018ecb1312830674d688ea2764a5d27a5b4af431699b09722ef1effe69c4eb60"
+  },
+  {
+    "downstream": "apollo-research",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "Apollo’s deception-detection code loads the Gemma tokenizer through Transformers.",
+    "source": "https://github.com/ApolloResearch/deception-detection/blob/f8ec4010e74927394709dffa22b97bdf8cd5a62f/deception_detection/models.py",
+    "locator": "L145-L147",
+    "sha256": "1681ca65ea175f6bdd69d17fa36d4be6ad3d911da0af8690fbfd6b5bfb4832e3",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "audeering",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "audtorch computes the L1 component of its loss with PyTorch.",
+    "source": "https://github.com/audeering/audtorch/blob/d82ae7f7f8c7edb7b7180b83442224e9a68483bd/audtorch/metrics/losses.py",
+    "locator": "L67-L68",
+    "sha256": "232c2869ba73b2b1de379f06b82284b49dba5fcd19bb9ce982ae98da8acda5d3",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "browser-use",
+    "work": "Pillow",
+    "kind": "Code",
+    "claim": "Browser Harness reads image dimensions with Pillow.",
+    "source": "https://github.com/browser-use/browser-harness/blob/7e378be413d4d16eefd72b7592453b8d5cafea17/src/mcp_server.py",
+    "locator": "L220-L222",
+    "sha256": "7c7765ec178b503c704721c8f4a21d9d88ac676f88e0f52e74682a4b0f863afe",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "buet-cse-nlp-group",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "XL-Sum loads sequence-to-sequence model configurations through Transformers.",
+    "source": "https://github.com/csebuetnlp/xl-sum/blob/afcd803c8d7c98f3be60e9a7ce57fcbc3e729e8c/seq2seq/pipeline.py",
+    "locator": "L227-L229",
+    "sha256": "1f6228768fdf74dde2246b5180c8d2254ca27d46ce34eb7b375096fa0adff911",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "c4ai-usp",
+    "work": "scikit-learn",
+    "kind": "Code",
+    "claim": "Pira’s classifier combines TF-IDF features with a multinomial naive Bayes model in scikit-learn.",
+    "source": "https://github.com/C4AI/Pira/blob/4666d88f1ecec8c3662de3ffaa0d313d924529c2/Triggering/naive_bayes.py",
+    "locator": "L109-L111",
+    "sha256": "8743fc4c7808a9c0bc18fa9615d7ee40dd3a76784aa0ee0de04db6b85f70255b",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "ckip-lab",
+    "work": "TensorFlow",
+    "kind": "Code",
+    "claim": "CKIPtagger computes word segmentation probabilities with TensorFlow softmax.",
+    "source": "https://github.com/ckiplab/ckiptagger/blob/3a6ac400e69cb6b48944a0c118af886141a7d8e1/src/model_ws.py",
+    "locator": "L180-L182",
+    "sha256": "96edabaa44c46e2b6ebe207a644215af4222d7166a1850db7d2e4b70312bab14",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "clips",
+    "work": "NumPy",
+    "kind": "Code",
+    "claim": "The CliCR baseline indexes word vectors with NumPy arrays and sums them across context windows.",
+    "source": "https://github.com/clips/clicr/blob/8f1753bed7a1dc1fd054548f2aedd3733173d353/dataset-code/baselines.py",
+    "locator": "L208-L210",
+    "sha256": "20bfc4e071bce6929ab7173934c8e73376f523b4a99fc7f73487af2ea6c366df",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "data-science-for-social-impact",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The South African sign language project normalizes embeddings with PyTorch in its loss function.",
+    "source": "https://github.com/dsfsi/maswo-south-african-sign-language-dataset/blob/c5d88995c18d1d859918e73bfe89ea7c7cf4424f/src/Maswao_Training/SLT_Works/GloFE/models/loss.py",
+    "locator": "L41-L43",
+    "sha256": "f63478676e297a0ebc4b8bf9795423b750a8c8e9cf13ce5beb6aac5dbb990aa0",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "dtai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "RobBERT’s language model training script restores optimizer state with PyTorch.",
+    "source": "https://github.com/iPieter/RobBERT/blob/8f562fe3e79ec8c0ea04051277b6ae86e7e382e9/src/run_lm.py",
+    "locator": "L286-L288",
+    "sha256": "899761ced24fd166824c28f59b8483d1cc5668029ea08feef9a8a52de7f366e2",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "flowers",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The online reinforcement learning project builds a hidden layer with PyTorch.",
+    "source": "https://github.com/flowersteam/Grounding_LLMs_with_online_RL/blob/31847fb8c1db58bc8f595bea8f8cbaf26fb79dc2/experiments/agents/drrn/model.py",
+    "locator": "L26-L28",
+    "sha256": "7911f0e3810c6d8b4831bc7859dba301fec942b9a824be4ebee95ea70d368f20",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "gensyn",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "RL Swarm loads Google’s MBPP programming tasks through Hugging Face Datasets.",
+    "source": "https://github.com/gensyn-ai/rl-swarm/blob/286c17e5391fa3e9ebba64a8e683bb36e47376a8/code_gen_exp/src/solver_data.py",
+    "locator": "L67-L69",
+    "sha256": "9c6d199e26814347de2c52cf05aa13e8ed3f4b5c525f0c859cf062de4832cfa6",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "heidelberg-nlp",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "GraphLanguageModels implements its graph T5 classification head with a PyTorch linear layer.",
+    "source": "https://github.com/Heidelberg-NLP/GraphLanguageModels/blob/a7a47d6fc81787ec2b3cbfde2b29f9d495fa3221/models/graph_T5/classifier.py",
+    "locator": "L25-L27",
+    "sha256": "ad93b781603cf4c97779b71f5fb8990fddb71fd9b89b071c4062c2a7d23725c1",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "helsinki-nlp",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Opus-MT’s conversion script reads a model checkpoint with PyTorch.",
+    "source": "https://github.com/Helsinki-NLP/Opus-MT/blob/e3c69562854ec0429bf33b2ca57805e9725a70db/hf/convert_to_pytorch.py",
+    "locator": "L37-L39",
+    "sha256": "d7079845bcd2243447c979560c6e319203e8e598548b2e556ca0a873803e685b",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "hooshvare-research-lab",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "ParsBERT constructs training examples with the Transformers InputExample class.",
+    "source": "https://github.com/hooshvare/parsbert/blob/a99d91d1e16250a0122b0bb5a96dfb2c8f193060/scripts/utils.py",
+    "locator": "L31-L33",
+    "sha256": "eae1b300eb4acc22337468b506b85b996074d4a1eda9f6b5770a45eee7bd972b",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "illuin-technology",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "ColPali loads the training split with Hugging Face Datasets.",
+    "source": "https://github.com/illuin-tech/colpali/blob/97487f8871ff4d5d2284411fe61bdcd2cfe99894/colpali_engine/utils/dataset_transformation.py",
+    "locator": "L14-L16",
+    "sha256": "1bff7f9d90666010e48366348a3c1f53ed57a3ea26997551aa961b16cd88cf45",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "intron-health",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "AfriMed-QA loads the tokenizer for its Phi-3 evaluation through Transformers.",
+    "source": "https://github.com/intron-innovation/AfriMed-QA/blob/9bb0ffc03ef41a0568c3f47223a23997922afb52/src/models/phi3.py",
+    "locator": "L11-L13",
+    "sha256": "c5b7bfd968620a9b35394924695f6333effa89ac64393ff8583d2c7f585eb664",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "jerteh",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "BEaSTagger implements a classification layer with PyTorch.",
+    "source": "https://github.com/jerteh/BEaSTagger/blob/cbcbbbe309d3d8f137746a33bb036ae86a21077c/beast/scripts/torchworks.py",
+    "locator": "L18-L20",
+    "sha256": "46b9fa988288dfa6b6bb6301bb7f343777c4ac38f4c7159a48e1a5399c97c48d",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "kotoba-technologies",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "Kotoba Whisper’s speed benchmark builds a speech recognition pipeline with Transformers.",
+    "source": "https://github.com/kotoba-tech/kotoba-whisper/blob/649fe3d1427d9ad6027940e29e7651fd516ea590/run_speed_eval.py",
+    "locator": "L61-L69",
+    "sha256": "ef4f2db8358c27305f8bef2477c01782e101a0dd71d8e496746336c20bc36b35",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "lightly",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Lightly generates class indices with PyTorch for batched mask reduction.",
+    "source": "https://github.com/lightly-ai/lightly/blob/48dbd27601e75d218e8110bf412172fb50f1387a/lightly/models/utils.py",
+    "locator": "L67-L69",
+    "sha256": "e02ecdaf94579f5bc10ab023b50f39f8b27ef9748caaf3e4c619b36fd6570db1",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "mainlp",
+    "work": "scikit-learn",
+    "kind": "Code",
+    "claim": "CrossRE computes a classification report from reference and predicted relations using scikit-learn.",
+    "source": "https://github.com/mainlp/CrossRE/blob/a58885fa760559d2dc9e176e730fe731f020d6f3/evaluate.py",
+    "locator": "L47-L49",
+    "sha256": "08afa3e85f8286ba8804d71251305f1620e0b23e5f1e0d5cbd87b076b657a963",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "mit-media-lab",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "The medical hallucination evaluation loads a UMLS-BERT tokenizer through Transformers.",
+    "source": "https://github.com/mitmedialab/medical_hallucination/blob/9d696a626a02d1f5e152f810ca1ace899ca62056/evaluate_results.py",
+    "locator": "L36-L38",
+    "sha256": "e03328ef15832e7b9e0d3f1d73eb6ea17408df7a30878492c19daa4226eb0031",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "nous-research",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "Hermes Function Calling loads a causal language model through Transformers.",
+    "source": "https://github.com/NousResearch/Hermes-Function-Calling/blob/ea3c4723e4cefdac760d483ccac6c8a428c95ab8/functioncall.py",
+    "locator": "L35-L37",
+    "sha256": "a5e13140e4c1d26583f608ac5b0d2896ba6d6a613136ae58f65ef1ec40842841",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "oatml",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The Non-Parametric Transformers training loop uses PyTorch’s distributed sampler.",
+    "source": "https://github.com/OATML/non-parametric-transformers/blob/a399360c4ac953eac3149692918df12fafee66e0/npt/train.py",
+    "locator": "L108-L110",
+    "sha256": "aaeb50434795a9d092ad74e2ebd319e00b06a48058dfcd39419055c01c836e1f",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "physical-intelligence",
+    "work": "JAX",
+    "kind": "Code",
+    "claim": "The openpi training script splits its JAX random key for model initialization.",
+    "source": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/scripts/train.py",
+    "locator": "L91-L93",
+    "sha256": "118f5c4498ba650a942eb501221ea684af2ec224ede8029508a03feb849b1d2d",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "pluralis-research",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Node0 implements its learning rate schedule with PyTorch’s LambdaLR.",
+    "source": "https://github.com/PluralisResearch/node0/blob/32bd084de15dbdc8e30723ad66db7d01acf70c03/src/node0/models/lr_schedule.py",
+    "locator": "L49-L51",
+    "sha256": "7a5ed01828e315293e6fbe681b8dd5fcd02a1ed97260eb8616fdb03b55f00973",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "polymathic-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The Well benchmark wraps its model in PyTorch DistributedDataParallel.",
+    "source": "https://github.com/PolymathicAI/the_well/blob/aac88c0b5eb9cbe4b7b2797eaaa550a43706fb44/the_well/benchmark/train.py",
+    "locator": "L71-L73",
+    "sha256": "bfa413fb0cb5c5615fc1fdeadf90625605c097a6f7cd856ead8837083ac1e53c",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "prior-labs",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "TabPFN restores the best fine-tuning checkpoint with PyTorch.",
+    "source": "https://github.com/PriorLabs/TabPFN/blob/711dba400013ee4e4a8f5e850c4399f7191882e8/src/tabpfn/finetuning/train_util.py",
+    "locator": "L204-L206",
+    "sha256": "e864098010c08d332c6afbd7947f92ce665b1d3a9f2fdb009bb03d53f5074db3",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "qatar-computing-research-institute",
+    "work": "scikit-learn",
+    "kind": "Code",
+    "claim": "The dialect identification project projects features into three dimensions using scikit-learn discriminant analysis.",
+    "source": "https://github.com/qcri/dialectID/blob/3e38fb259a842c629643daf99a02073226527579/dialect_plots.py",
+    "locator": "L31-L33",
+    "sha256": "34b8c757aedf328a719e1709ab20497f4224e332f7a13557d11df0816e6d76af",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "sarvam-ai",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "Sarvam’s intent and entity extraction utilities load a Whisper processor through Transformers.",
+    "source": "https://github.com/sarvamai/llm_intent_entity/blob/6c2e3b4482ca230366bfaa3cc63a37029f51041c/src/llm_intent_entity/utilities.py",
+    "locator": "L35-L37",
+    "sha256": "113f4ec5ee2f868d490718e9fe4c216b0ef697522ca4b8032337dc339158d0ba",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "sesame",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "CSM computes log probabilities with PyTorch’s log-softmax function.",
+    "source": "https://github.com/SesameAILabs/csm/blob/daed31e6d42cf71873999075de204fa37d2acec3/models.py",
+    "locator": "L83-L85",
+    "sha256": "feabed16907847db6baeb31eb6c67d07ee0556b13ae0e2fbd86f06927ae6bb82",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "sprakbanken-text",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Sparv uses PyTorch to select the CUDA device for Stanza processing.",
+    "source": "https://github.com/spraakbanken/sparv/blob/7e8e8c763b560f56013e7dbf3d4e34c924a48567/sparv/modules/stanza/stanza.py",
+    "locator": "L89-L91",
+    "sha256": "a7fa1a33008ec603cbebae6c45f0fb7444b9587f0cfb3d9cedd073f03aae47fa",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "syv-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Plapre’s inference code builds a PyTorch layer to project speaker features.",
+    "source": "https://github.com/syv-ai/plapre/blob/b111239d3b099cfafcb54b3471a8e9e9ba71ae8b/plapre/inference.py",
+    "locator": "L624-L626",
+    "sha256": "089d73312084e68c9acef289e967a0ea57591fe63f90da3dbfbb9cbf22ff3bd2",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "taide",
+    "work": "Datasets",
+    "kind": "Code",
+    "claim": "TAIDE’s evaluation script loads its grounding dataset through Hugging Face Datasets.",
+    "source": "https://github.com/taide-taiwan/taide-bench-eval/blob/25466afbfa22a55ecd773ef7aa4f7e31dabf8ce4/evaluation/run_geval_ground.py",
+    "locator": "L135-L137",
+    "sha256": "5fb58f86d23f3042b606669e96386ad41b7fad9adb0b5695e1c69685d8a6db93",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "takelab",
+    "work": "spaCy",
+    "kind": "Code",
+    "claim": "The spaCy-UDPipe package registers its pipeline tokenizer in spaCy’s registry.",
+    "source": "https://github.com/TakeLab/spacy-udpipe/blob/a38cd1e1c8dc5e18def177cd21d12922da833d6f/spacy_udpipe/tokenizer.py",
+    "locator": "L13-L15",
+    "sha256": "a36de36b103f48bf0e34b1898f25f88a99c0d145d3b6c3ef83421b4ec36cb160",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "turing-inc",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "Heron constructs Transformers training arguments from its training configuration.",
+    "source": "https://github.com/turingmotors/heron/blob/883cd7c6e99d6d22343d6d62bb35520daf8ac92a/train.py",
+    "locator": "L59-L61",
+    "sha256": "eb80d52342eb7c142185244073b2648222e00f2683535fd9ffd547bc71fa895a",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "vita",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Stable Video Infinity computes its training loss with PyTorch mean squared error.",
+    "source": "https://github.com/vita-epfl/Stable-Video-Infinity/blob/557afca50d5766514c67ae39000b03e0dd66d6e5/train_svi.py",
+    "locator": "L1148-L1150",
+    "sha256": "0559f1ec8611ec0f29e893ad50ffaeee76fbbd4eb4167716f69df45414ae13f2",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "h-company",
+    "work": "Triton",
+    "kind": "Code",
+    "claim": "H Company’s late-interaction-kernels project implements MaxSim scoring with fused Triton kernels.",
+    "source": "https://github.com/hcompai/late-interaction-kernels/blob/4ea626dc035dc17a2b8cf5ec3a8b8c5673be8bc5/README.md",
+    "locator": "L46-L48",
+    "sha256": "15e4c5a48729c17124bd1e21b4cf54c3c69c375f75a87ddd2dbe24fbffd334d7",
+    "basis": "Project documentation"
+  },
+  {
+    "downstream": "machinekind",
+    "work": "JAX",
+    "kind": "Code",
+    "claim": "MachineKind’s reinforcement learning environment computes a contact-weighted cost with JAX NumPy.",
+    "source": "https://github.com/machinekind/w01-tek/blob/cccbf02323786efe39393de013cf090a2476f7be/training/wojtek_rl/env.py",
+    "locator": "L65-L68",
+    "sha256": "cfe7c5bc39228ace8487ae0292c8cdc0128e943ecc53bb707e8270d933480b7f",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "part-ai",
+    "work": "Stanza",
+    "kind": "Code",
+    "claim": "PartNLP runs a Stanza pipeline for tokenization, tagging and lemmatization.",
+    "source": "https://github.com/partdpai/PartNLP/blob/64d5f6a4f5837927907f45b9ef37471c5a9d54b2/PartNLP/models/pre_processors/stanza_preprocessor.py",
+    "locator": "L59-L65",
+    "sha256": "83b735a9055552c4550f7740d82cae7e7888f09999042d7ef0921f6808a088fc",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "pysentimiento",
+    "work": "Weights & Biases",
+    "kind": "Code",
+    "claim": "The pysentimiento training script starts a Weights & Biases run and logs metrics.",
+    "source": "https://github.com/pysentimiento/pysentimiento/blob/60822acfd805ad5d95437c695daa33c18dbda060/bin/train.py",
+    "locator": "L219-L238",
+    "sha256": "0bf04d68a7c272f31c550f93979b8c1371c4de6e83d309ffd9711b4686b32096",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "sprakbanken-text",
+    "work": "Stanza",
+    "kind": "Code",
+    "claim": "The Sparv annotation module constructs a Stanza processing pipeline.",
+    "source": "https://github.com/spraakbanken/sparv/blob/7e8e8c763b560f56013e7dbf3d4e34c924a48567/sparv/modules/stanza/stanza.py",
+    "locator": "L176-L180",
+    "sha256": "329a9137d3d84b643226c88c5a370989c83664229ece96c770e419cd20e73e46",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "buet-cse-nlp-group",
+    "work": "SentencePiece",
+    "kind": "Tokenizer",
+    "claim": "The BanglaT5 team trained a 32,000-unit SentencePiece vocabulary.",
+    "source": "https://arxiv.org/pdf/2205.11081v4",
+    "locator": "page=3",
+    "sha256": "a238d9751ef19bfbbc5d0488ef31bbf5fa45b941172722b58d6d737815e0a339",
+    "basis": "Training report"
+  },
+  {
+    "downstream": "helsinki-nlp",
+    "work": "SentencePiece",
+    "kind": "Tokenizer",
+    "claim": "The Tatoeba Translation Challenge uses SentencePiece to segment text into subwords.",
+    "source": "https://arxiv.org/pdf/2010.06354v1",
+    "locator": "page=6",
+    "sha256": "9a84fe9210c19d7e3d18e356c40e39f8657b243ae8b9860ef7107810584af841",
+    "basis": "Tokenization"
+  },
+  {
+    "downstream": "nlx-group",
+    "work": "SentencePiece",
+    "kind": "Tokenizer",
+    "claim": "The Gervásio paper describes byte pair encoding with SentencePiece.",
+    "source": "https://arxiv.org/pdf/2402.18766v2",
+    "locator": "page=5",
+    "sha256": "9141374e0563f67215ba93928a63669f3dc9d4cb46a9befe9e50cd008fb6a511",
+    "basis": "Tokenization"
+  },
+  {
+    "downstream": "oatml",
+    "work": "scikit-learn",
+    "kind": "Evaluation",
+    "claim": "The Non-Parametric Transformers study used scikit-learn for its nearest-neighbor comparison.",
+    "source": "https://arxiv.org/pdf/2106.02584v2",
+    "locator": "page=21",
+    "sha256": "bc63188af3d004e4449cc37624903e250bca8eb8402047fb92bef06587c92a2b",
+    "basis": "Evaluation"
+  },
+  {
+    "downstream": "pluralis-research",
+    "work": "FSDP",
+    "kind": "Code",
+    "claim": "The Subspace Networks paper reports training with eight FSDP workers.",
+    "source": "https://arxiv.org/pdf/2506.01260v3",
+    "locator": "page=13",
+    "sha256": "0b695e9f3ee72f4cadab5ca68a10a1e0557d03ea0b9c0b7ee9433a92f0743b00",
+    "basis": "Training report"
+  },
+  {
+    "downstream": "polymathic-ai",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The Well paper describes a common PyTorch interface for its physics datasets.",
+    "source": "https://arxiv.org/pdf/2412.00568v3",
+    "locator": "page=1",
+    "sha256": "581b2988f6d1fc0a623cb4fe1b46cdbb475474da2a3b3db3c2d5750f41656c24",
+    "basis": "Project documentation"
+  },
+  {
+    "downstream": "gpt-nl",
+    "work": "Common Crawl",
+    "kind": "Data",
+    "claim": "The GPT-NL Public Corpus includes selected portions of Common Crawl with permissive licensing.",
+    "source": "https://arxiv.org/pdf/2604.00920v1",
+    "locator": "page=4",
+    "sha256": "0bb8ea2237a51ec4983706fd40c6fd66cadcbabe356eb12d22c14bb7d8359860",
+    "basis": "Dataset use"
+  },
+  {
+    "downstream": "pllum",
+    "work": "DeepSpeed",
+    "kind": "Code",
+    "claim": "The PLLuM paper reports using DeepSpeed ZeRO Stage 3 except where models fit on a single device.",
+    "source": "https://arxiv.org/pdf/2511.03823v1",
+    "locator": "page=39",
+    "sha256": "9a438c57a7781f9861db0b60d5e5a72195f4a4b44e7d45cefceba62945122439",
+    "basis": "Training report"
+  },
+  {
+    "downstream": "bioptimus",
+    "work": "HEST-Benchmark",
+    "kind": "Evaluation",
+    "claim": "The joint Owkin and Bioptimus H0-mini study evaluated feature extractors on HEST-Benchmark.",
+    "source": "https://arxiv.org/pdf/2501.16239v3",
+    "locator": "page=4",
+    "sha256": "25c26f6b1bd7edbb083d678c48a7a93a987d29f980f491a537833891a73f40a7",
+    "basis": "Evaluation"
+  },
+  {
+    "downstream": "berget-ai",
+    "work": "Safetensors",
+    "kind": "Code",
+    "claim": "Berget’s bev-1 release stores the jointly trained schema head in joint_head.safetensors.",
+    "source": "https://huggingface.co/bergetai/bev-1/blob/82b7dda5c861dbbb418e0f7a9b415e8a724e98ba/README.md",
+    "locator": "L18-L21",
+    "sha256": "4ee6dd53e88a4d67aece04a6150f28db07a8c1e465c4179938b36ca3683bca10",
+    "basis": "Release artifact"
+  },
+  {
+    "downstream": "crane-ai-labs",
+    "work": "bitsandbytes",
+    "kind": "Evaluation",
+    "claim": "Crane AI Labs identifies bitsandbytes kernels in its NF4 inference benchmark.",
+    "source": "https://huggingface.co/CraneAILabs/medgemma-1.5-4b-it-nf4-blackwell/blob/33e2fc7f1481781a55c7bfdc5f24c70ae1f13d8b/README.md",
+    "locator": "L23-L34",
+    "sha256": "5baa01a186adc7898f72ac3d1c173d6447e2a027d7bb55e98115af17113b7d9e",
+    "basis": "Evaluation"
+  },
+  {
+    "downstream": "dcc-uchile",
+    "work": "Transformers",
+    "kind": "Code",
+    "claim": "The Patana training report lists Transformers 4.30.2 alongside epoch losses.",
+    "source": "https://huggingface.co/dccuchile/patana-chilean-spanish-bert/blob/c94e63e82b825b0dda194ab967b1b6efa25d0351/README.md",
+    "locator": "L42-L71",
+    "sha256": "ce39ac471d30b69167a93a00efb3e425a063566e45b2682b184eb66dd2e29849",
+    "basis": "Training report"
+  },
+  {
+    "downstream": "fabryka-ai",
+    "work": "FineWeb-Edu",
+    "kind": "Data",
+    "claim": "Slayer139’s ARC-MIX training pool includes FineWeb-Edu through its English base corpus.",
+    "source": "https://huggingface.co/SlayerLab/Slayer139-1.01/blob/6a572c5079e11cf1008a92b13aa74b475fcbd5c2/README.md",
+    "locator": "L53-L56",
+    "sha256": "0d0858a1d206df93e92a7701022da58d493c7d032f5c4986fae95fb0caa49211",
+    "basis": "Dataset use"
+  },
+  {
+    "downstream": "flag-lab-uniandes",
+    "work": "SentencePiece",
+    "kind": "Tokenizer",
+    "claim": "The translation team extended the NLLB SentencePiece tokenizer with Wayuunaiki vocabulary.",
+    "source": "https://huggingface.co/Flaglab/nllb-1.3B-wayuunaiki-esp-backtranslation/blob/1d77d982aa75841223188d442a48c9e2c39fcb35/README.md",
+    "locator": "L63",
+    "sha256": "be0c30c9b47753d1c1564996c89efcafbfbc0ea833a3cfdeec51a5102a77292b",
+    "basis": "Tokenization"
+  },
+  {
+    "downstream": "hausanlp",
+    "work": "AfriSenti",
+    "kind": "Data",
+    "claim": "HausaNLP trained AfriSentiLID on language-labeled tweets from the AfriSenti corpus.",
+    "source": "https://huggingface.co/HausaNLP/AfriSentiLID/blob/e88b868a526d5db2ac4a6c4907ec788b6c1376f6/README.md",
+    "locator": "L76-L84",
+    "sha256": "585c27cf440c124e35db935ee9410e982e76e52bc9decb7c34922a684dd09059",
+    "basis": "Dataset use"
+  },
+  {
+    "downstream": "language-and-voice-lab",
+    "work": "Sentence Transformers",
+    "kind": "Code",
+    "claim": "The sbert-ruquad training report specifies the Sentence Transformers multiple negatives ranking loss.",
+    "source": "https://huggingface.co/language-and-voice-lab/sbert-ruquad/blob/1d3ab49cbb660bc5d1e2bbb82d295a9feaf3b756/README.md",
+    "locator": "L93-L108",
+    "sha256": "b66ffde2c8186d3806eefd6d397bc35cd761f084fc21bd0082a0b5117e9418d3",
+    "basis": "Training report"
+  },
+  {
+    "downstream": "maincode",
+    "work": "Transformers",
+    "kind": "Evaluation",
+    "claim": "Maincode reports testing Matilda-Platypus with Transformers 4.56 and 5.x.",
+    "source": "https://huggingface.co/Maincode/Matilda-Platypus-5B-Base/blob/7601f5d743f6ea6737ab06f47dea3844bfd3550d/README.md",
+    "locator": "L92",
+    "sha256": "261ce466f72f3da21883b0f49f537b5b067bc1f88474ceb65131a42a56801b65",
+    "basis": "Evaluation"
+  },
+  {
+    "downstream": "makerere-ai-lab",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "Makerere’s mit-b0_corm training report lists PyTorch 2.6.0 CPU alongside its final segmentation metrics.",
+    "source": "https://huggingface.co/AI-Lab-Makerere/mit-b0_corm/blob/6b59769cac80f7ddd8bfc77359743e9cf8fa788d/README.md",
+    "locator": "L126-L134",
+    "sha256": "b337b17c92fb97d147350df25d5098ada7de01077a1cb5f852f702f9cb8f29d4",
+    "basis": "Training report"
+  },
+  {
+    "downstream": "nask",
+    "work": "COMET",
+    "kind": "Evaluation",
+    "claim": "NASK used reference-free COMET scores to remove low-quality translations from its multimodal training data.",
+    "source": "https://huggingface.co/NASK-PIB/LLaVA-PLLuM-12b-nc-instruct/blob/9888cd74cd95f5759450290b9439a29b4838849d/README.md",
+    "locator": "L97-L103",
+    "sha256": "01db40b62f4ef21fd7bb384f770fdde7117a83177f65f61b14f0de89642a22b1",
+    "basis": "Evaluation"
+  },
+  {
+    "downstream": "nilc-usp",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The Portuguese PSST training report identifies the torch AdamW optimizer and PyTorch version alongside validation results.",
+    "source": "https://huggingface.co/nilc-nlp/psst-portuguese-4epochs-1sec/blob/49e983acb1f71868143a97c2a299f0b5975347bd/README.md",
+    "locator": "L51-L74",
+    "sha256": "1e46010303636966b372801fb0e3cb741470a4c2a603fda17f5e5b67e46750c6",
+    "basis": "Training report"
+  },
+  {
+    "downstream": "nlx-group",
+    "work": "FSDP",
+    "kind": "Code",
+    "claim": "The Gervásio model card reports fully sharded training on ten L40S GPUs.",
+    "source": "https://huggingface.co/PORTULAN/gervasio-8b-portuguese-ptpt-decoder-quantized-4bit/blob/8fc6eaec01da0c743552d710095aa59f3e1a77f3/README.md",
+    "locator": "L83",
+    "sha256": "56500e7a9b018cf7fa269fbba0d85273ec79b8e39a118de44107d7dfb1822f2b",
+    "basis": "Training report"
+  },
+  {
+    "downstream": "ytu-cosmos-ai-research-group",
+    "work": "FineWeb-2",
+    "kind": "Data",
+    "claim": "The ModernBERT-TR team reports 41.2 billion Turkish FineWeb-2 tokens per training epoch.",
+    "source": "https://huggingface.co/ytu-ce-cosmos/modernbert-tr-base-1k/blob/c2e35f553101cce5b03fbb318ef8728473fd34dd/README.md",
+    "locator": "L103",
+    "sha256": "d60428eb89e198f51e89f7d44e68490a2db0f629ab7e867019d8dc97b8c811da",
+    "basis": "Dataset use"
+  },
+  {
+    "downstream": "boltz",
+    "work": "cuEquivariance",
+    "kind": "Code",
+    "claim": "The Boltz project credits NVIDIA’s cuEquivariance kernels for GPU acceleration.",
+    "source": "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/README.md",
+    "locator": "L79",
+    "sha256": "a0dd1713c9010511a8203183d50c0386831abfe7e331f807c2ebceacd650a279",
+    "basis": "Project documentation"
+  },
+  {
+    "downstream": "deep-cogito",
+    "work": "PyTorch",
+    "kind": "Code",
+    "claim": "The DeepSeek implementation distributed with Cogito v2.1 671B computes normalization with PyTorch tensor operations.",
+    "source": "https://huggingface.co/deepcogito/cogito-671b-v2.1/blob/556104cc940a69be9417d3579041ff0009a50382/modeling_deepseek.py",
+    "locator": "L100-L108",
+    "sha256": "eb8bdb6c0688a4b463240f02c183dfa08b1fd3aa6883b0fa187b70e13c2c87d3",
+    "basis": "Implementation"
+  },
+  {
+    "downstream": "pko-bank-polski",
+    "work": "Sentence Transformers",
+    "kind": "Code",
+    "claim": "PKO’s saved embed-modernbert-395m configuration records Sentence Transformers 5.1.0 and cosine similarity.",
+    "source": "https://huggingface.co/PKOBP/embed-modernbert-395m/blob/b8eb3112015eb0a61a0cecdc990ed0a9530e56ef/config_sentence_transformers.json",
+    "locator": "L1-L13",
+    "sha256": "1566fb55f340ceb9969695c703f910379a78ee44588a023d4bf5623a531b5e4e",
+    "basis": "Release artifact"
+  },
+  {
+    "downstream": "pko-bank-polski",
+    "work": "Sentence Transformers",
+    "kind": "Code",
+    "claim": "The released encoder connects the Sentence Transformers transformer and pooling modules.",
+    "source": "https://huggingface.co/PKOBP/embed-modernbert-395m/blob/b8eb3112015eb0a61a0cecdc990ed0a9530e56ef/modules.json",
+    "locator": "L1-L14",
+    "sha256": "b7f933efa7e45769261c3e7654dbce5f60394532061e25dc06c4f991fbe72a66",
+    "basis": "Release artifact"
   }
 ]

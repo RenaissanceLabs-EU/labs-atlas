@@ -15,6 +15,10 @@ ALIASES = {
 CATEGORIES = ('Training', 'Data preparation', 'Datasets', 'Model development',
               'Post-training', 'Inference', 'Evaluation', 'Experiment tracking', 'Infrastructure')
 MARKS = json.loads(DATA.with_name('stack-icons.json').read_text())
+BASES = {'Implementation', 'Release artifact', 'Dataset use', 'Evaluation',
+         'Project documentation', 'Tokenization', 'Training report'}
+
+
 def slug(name):
     return re.sub('[^a-z0-9]+', '-', name.lower()).strip('-')
 
@@ -27,6 +31,8 @@ def extra_rows(names):
         key = (r['downstream'], r['work'], r['source'], r['locator'])
         if key in seen or r['kind'] == 'Model':
             raise ValueError(f'Invalid or repeated Stack evidence: {key}')
+        if 'basis' in r and (r['basis'] not in BASES or r['kind'] in {'Usage example', 'Dependency'}):
+            raise ValueError(f'Invalid Stack evidence label: {key}')
         seen.add(key)
         validate([dict(r, upstream='@project')], set(names) | {'@project'})
     return rows
@@ -72,7 +78,7 @@ class Stack:
 
     def proof(self, name, lab):
         return ''.join(f"""<div class="reuse-line" data-kind="{esc(r['kind'])}">
-            <small>{esc(r['kind'])}</small><p>{esc(r['claim'])} {citation(r)}</p></div>"""
+            <small>{esc(r.get('basis', r['kind']))}</small><p>{esc(r['claim'])} {citation(r)}</p></div>"""
             for r in self.index[name][lab])
 
     def profile(self, lab):
@@ -132,5 +138,5 @@ class Stack:
           <button type="reset">Reset</button></form>
           <div class="stack-meta"><span role="status">{len(self.catalog)} technologies · {len(self.profiles)} labs</span>
           <details><summary>How to read the evidence</summary>
-          <p>Counts include labs with a cited project, paper, package dependency or example. A dependency lists a package. An example shows a possible setup. Neither proves training use. Each claim is limited to the work described in its source. Icons identify projects or their organizations. A code import shows a project reference, not necessarily execution. Coverage is selective.</p></details></div>
+          <p>Counts include labs with a cited project, paper, package dependency or example. A dependency lists a package. An example shows a possible setup. Neither proves training use. Each claim is limited to the work described in its source. Icons identify projects or their organizations. Implementation links show calls in project code. Release artifacts document the published model files. Neither establishes which software ran during training. An import alone shows a reference. Coverage is selective.</p></details></div>
           {''.join(sections)}</div></main>"""

@@ -106,9 +106,22 @@ class EvidenceTests(unittest.TestCase):
     def test_stack_supporting_evidence_is_visible_before_expansion(self):
         stack = Stack(self.graph, lambda lab, cls: '')
         self.assertIn('Example only</small>', stack.profile('bioptimus'))
-        self.assertIn('Dependency only</small>', stack.profile('sprakbanken-text'))
+        self.assertIn('Dependency only</small>', stack.profile('flowers'))
+        self.assertIn('Implementation</small>', stack.profile('sprakbanken-text'))
+        self.assertNotIn('Dependency only</small>', stack.profile('sprakbanken-text'))
         self.assertIn('href="/stack/#mlx"', stack.profile('naiss'))
         self.assertNotIn('href="/stack/#mlx"', stack.profile('renaissance-labs'))
+
+    def test_model_release_paths(self):
+        row = dict(self.graph.rows[0], kind='Code')
+        base = 'https://huggingface.co/lab/release/blob/' + 'a'*40 + '/'
+        for path in ('modeling_test.py', 'modules.json', 'config_sentence_transformers.json'):
+            validate([dict(row, source=base+path)], self.graph.names)
+            with self.assertRaises(ValueError):
+                validate([dict(row, kind='Dependency', source=base+path)], self.graph.names)
+        for path in ('../modules.json', 'train.py', 'other.json', 'models/modeling_test.py'):
+            with self.assertRaises(ValueError):
+                validate([dict(row, source=base+path)], self.graph.names)
 
     def test_stack_icons_are_local(self):
         stack = Stack(self.graph, lambda lab, cls: '')

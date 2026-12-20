@@ -65,7 +65,15 @@
   </div>
 <section class="wrap nearby peer-section" id="stack">
           <div class="peer-heading"><h2>Research stack</h2><a href="/stack/">Open Research Stack →</a></div>
-          <div class="nb-grid"><details class="peer" id="tech-transformers">
+          <div class="nb-grid"><details class="peer" id="tech-fsdp">
+              <summary class="nb"><span class="logo sm stack-initials" style="--tone:301" aria-hidden="true">FS</span><span><b>FSDP</b><small>Training</small></span></summary>
+              <div class="peer-body"><div class="reuse-line" data-kind="Code">
+            <small>Training report</small><p>The Subspace Networks paper reports training with eight FSDP workers. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2506.01260v3#page=13">Paper · p. 13 ↗</a></p></div>
+                <a href="/stack/#fsdp">Explore FSDP →</a></div></details><details class="peer" id="tech-pytorch">
+              <summary class="nb"><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/torch.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>PyTorch</b><small>Training</small></span></summary>
+              <div class="peer-body"><div class="reuse-line" data-kind="Code">
+            <small>Implementation</small><p>Node0 implements its learning rate schedule with PyTorch’s LambdaLR. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/PluralisResearch/node0/blob/32bd084de15dbdc8e30723ad66db7d01acf70c03/src/node0/models/lr_schedule.py?plain=1#L49-L51">GitHub · L49–51 ↗</a></p></div>
+                <a href="/stack/#pytorch">Explore PyTorch →</a></div></details><details class="peer" id="tech-transformers">
               <summary class="nb"><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/hf.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>Transformers</b><small>Model development · Dependency only</small></span></summary>
               <div class="peer-body"><div class="reuse-line" data-kind="Dependency">
             <small>Dependency</small><p>AsyncPP lists transformers in requirements.txt. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/PluralisResearch/AsyncPP/blob/584658e6769ad3e2058ef1b5a28b9ea7df51de17/requirements.txt?plain=1#L9">GitHub · L9 ↗</a></p></div>

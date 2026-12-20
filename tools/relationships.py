@@ -22,14 +22,20 @@ def validate(rows, ids):
         if r['kind'] not in KINDS or not r['claim'].strip() or not r['work'].strip():
             raise ValueError(f'Missing claim or category for {key}')
         paper = re.fullmatch(r'https://arxiv\.org/pdf/\d{4}\.\d{4,5}v[1-9]\d*', r['source'])
-        repo = re.fullmatch(r'https://(github\.com|huggingface\.co)/[\w.-]+/[\w.-]+/blob/[0-9a-f]{40}/((?:[\w-]+/)*README\.md|docs/[\w-]+\.md|pyproject\.toml|requirements\.txt|setup\.py|(?:[\w-]+/)*[\w-]+\.py)', r['source'])
-        if repo and repo[1] == 'huggingface.co' and repo[2] != 'README.md':
-            raise ValueError(f'Expected a root model card for {key}')
+        repo = re.fullmatch(r'https://(github\.com|huggingface\.co)/[\w.-]+/[\w.-]+/blob/[0-9a-f]{40}/(.+)', r['source'])
+        if repo:
+            host, path = repo.groups()
+            if host == 'huggingface.co':
+                if path != 'README.md' and not (r['kind'] == 'Code' and re.fullmatch(
+                        r'modeling_[\w-]+\.py|modules\.json|config_sentence_transformers\.json', path)):
+                    raise ValueError(f'Unsupported Hugging Face file for {key}')
+            elif not re.fullmatch(r'(?:[\w-]+/)*README\.md|docs/[\w-]+\.md|pyproject\.toml|requirements\.txt|setup\.py|(?:[\w-]+/)*[\w-]+\.py', path):
+                raise ValueError(f'Unsupported GitHub file for {key}')
         if r['kind']=='Dependency' and (not repo or repo[1]!='github.com' or r['source'].endswith('.md')):
             raise ValueError(f'Expected a pinned GitHub dependency file for {key}')
-        if repo and not r['source'].endswith('.md'):
+        if repo and host == 'github.com' and not path.endswith('.md'):
             manifest = r['source'].endswith(('/requirements.txt','/pyproject.toml','/setup.py'))
-            if repo[1]!='github.com' or r['kind'] != ('Dependency' if manifest else 'Code'):
+            if r['kind'] != ('Dependency' if manifest else 'Code'):
                 raise ValueError(f'File type does not support claim for {key}')
         loc = re.fullmatch(r'L([1-9]\d*)(?:-L([1-9]\d*))?', r['locator'])
         if not ((paper and re.fullmatch(r'page=[1-9]\d*', r['locator'])) or

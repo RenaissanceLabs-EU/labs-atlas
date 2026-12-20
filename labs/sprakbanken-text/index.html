@@ -66,10 +66,16 @@
 <section class="wrap nearby peer-section" id="stack">
           <div class="peer-heading"><h2>Research stack</h2><a href="/stack/">Open Research Stack →</a></div>
           <div class="nb-grid"><details class="peer" id="tech-pytorch">
-              <summary class="nb"><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/torch.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>PyTorch</b><small>Training · Dependency only</small></span></summary>
+              <summary class="nb"><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/torch.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>PyTorch</b><small>Training</small></span></summary>
               <div class="peer-body"><div class="reuse-line" data-kind="Dependency">
-            <small>Dependency</small><p>sparv lists torch in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/spraakbanken/sparv/blob/7e8e8c763b560f56013e7dbf3d4e34c924a48567/pyproject.toml?plain=1#L36">GitHub · L36 ↗</a></p></div>
-                <a href="/stack/#pytorch">Explore PyTorch →</a></div></details></div></section>
+            <small>Dependency</small><p>sparv lists torch in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/spraakbanken/sparv/blob/7e8e8c763b560f56013e7dbf3d4e34c924a48567/pyproject.toml?plain=1#L36">GitHub · L36 ↗</a></p></div><div class="reuse-line" data-kind="Code">
+            <small>Implementation</small><p>Sparv uses PyTorch to select the CUDA device for Stanza processing. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/spraakbanken/sparv/blob/7e8e8c763b560f56013e7dbf3d4e34c924a48567/sparv/modules/stanza/stanza.py?plain=1#L89-L91">GitHub · L89–91 ↗</a></p></div>
+                <a href="/stack/#pytorch">Explore PyTorch →</a></div></details><details class="peer" id="tech-stanza">
+              <summary class="nb"><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/logos/stanford-nlp-group.png" alt="" width="36" height="36" loading="lazy"></span><span><b>Stanza</b><small>Data preparation</small></span></summary>
+              <div class="peer-body"><div class="reuse-line" data-kind="Code">
+            <small>Code</small><p>Sparv imports Stanford’s Stanza in its language model module. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/spraakbanken/sparv/blob/a671e20207dc17ba89adf61a818c2b9252265d57/sparv/modules/stanza/models.py?plain=1#L95">GitHub · L95 ↗</a></p></div><div class="reuse-line" data-kind="Code">
+            <small>Implementation</small><p>The Sparv annotation module constructs a Stanza processing pipeline. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/spraakbanken/sparv/blob/7e8e8c763b560f56013e7dbf3d4e34c924a48567/sparv/modules/stanza/stanza.py?plain=1#L176-L180">GitHub · L176–180 ↗</a></p></div>
+                <a href="/stack/#stanza">Explore Stanza →</a></div></details></div></section>
   <section class="wrap nearby peer-section" id="relationships">
           <div class="peer-heading"><h2>Research connections</h2>
           <a href="/connections/?lab=sprakbanken-text">Explore graph →</a></div>

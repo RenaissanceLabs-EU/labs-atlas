@@ -3,6 +3,10 @@
     "path": "stack/hf.svg",
     "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
   },
+  "AfriSenti": {
+    "path": "logos/hausanlp.png",
+    "source": "Atlas lab logo"
+  },
   "Apache Spark": {
     "path": "stack/spark.ico",
     "source": "https://spark.apache.org/favicon.ico"
@@ -10,6 +14,10 @@
   "Arena-Hard-Auto": {
     "path": "logos/lmarena.png",
     "source": "Atlas lab logo"
+  },
+  "COMET": {
+    "path": "stack/Unbabel.png",
+    "source": "https://github.com/Unbabel.png?size=96"
   },
   "Common Crawl": {
     "path": "logos/common-crawl-foundation.png",
@@ -83,6 +91,10 @@
     "path": "stack/gradio.png",
     "source": "https://www.gradio.app/favicon.png"
   },
+  "HEST-Benchmark": {
+    "path": "stack/mahmoodlab.png",
+    "source": "https://github.com/mahmoodlab.png?size=96"
+  },
   "Haliax": {
     "path": "logos/marin.png",
     "source": "Atlas lab logo"
@@ -143,6 +155,10 @@
     "path": "logos/nvidia.png",
     "source": "Atlas lab logo"
   },
+  "NumPy": {
+    "path": "stack/numpy.ico",
+    "source": "https://numpy.org/images/favicon.ico"
+  },
   "ONNX Runtime": {
     "path": "stack/onnx.png",
     "source": "https://onnxruntime.ai/favicon.ico"
@@ -162,6 +178,10 @@
   "PEFT": {
     "path": "stack/hf.svg",
     "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "Pillow": {
+    "path": "stack/pillow.png",
+    "source": "https://github.com/python-pillow.png?size=96"
   },
   "Prime-RL": {
     "path": "logos/prime-intellect.png",
@@ -202,6 +222,10 @@
   "SentencePiece": {
     "path": "stack/google.png",
     "source": "https://github.com/google.png?size=96"
+  },
+  "Stanza": {
+    "path": "logos/stanford-nlp-group.png",
+    "source": "Atlas lab logo"
   },
   "StarCoderData": {
     "path": "logos/bigcode.png",
@@ -266,6 +290,10 @@
   "bitsandbytes": {
     "path": "stack/bitsandbytes-foundation.png",
     "source": "https://github.com/bitsandbytes-foundation.png?size=96"
+  },
+  "cuEquivariance": {
+    "path": "logos/nvidia.png",
+    "source": "Atlas lab logo"
   },
   "llama.cpp": {
     "path": "stack/llamacpp.png",

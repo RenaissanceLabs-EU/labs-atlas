@@ -65,11 +65,19 @@
   </div>
 <section class="wrap nearby peer-section" id="stack">
           <div class="peer-heading"><h2>Research stack</h2><a href="/stack/">Open Research Stack →</a></div>
-          <div class="nb-grid"><details class="peer" id="tech-datasets">
+          <div class="nb-grid"><details class="peer" id="tech-pytorch">
+              <summary class="nb"><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/torch.webp" alt="" width="36" height="36" loading="lazy"></span><span><b>PyTorch</b><small>Training</small></span></summary>
+              <div class="peer-body"><div class="reuse-line" data-kind="Code">
+            <small>Implementation</small><p>Opus-MT’s conversion script reads a model checkpoint with PyTorch. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/Helsinki-NLP/Opus-MT/blob/e3c69562854ec0429bf33b2ca57805e9725a70db/hf/convert_to_pytorch.py?plain=1#L37-L39">GitHub · L37–39 ↗</a></p></div>
+                <a href="/stack/#pytorch">Explore PyTorch →</a></div></details><details class="peer" id="tech-datasets">
               <summary class="nb"><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/hf.svg" alt="" width="36" height="36" loading="lazy"></span><span><b>Datasets</b><small>Data preparation · Dependency only</small></span></summary>
               <div class="peer-body"><div class="reuse-line" data-kind="Dependency">
             <small>Dependency</small><p>OpusFilter lists datasets in pyproject.toml. <a class="evidence" target="_blank" rel="noopener" href="https://github.com/Helsinki-NLP/OpusFilter/blob/6f896a006cb0c490d84a0e6c60341e23fbb20562/pyproject.toml?plain=1#L101">GitHub · L101 ↗</a></p></div>
-                <a href="/stack/#datasets">Explore Datasets →</a></div></details></div></section>
+                <a href="/stack/#datasets">Explore Datasets →</a></div></details><details class="peer" id="tech-sentencepiece">
+              <summary class="nb"><span class="logo sm stack-symbol" aria-hidden="true"><img src="/assets/stack/google.png" alt="" width="36" height="36" loading="lazy"></span><span><b>SentencePiece</b><small>Data preparation</small></span></summary>
+              <div class="peer-body"><div class="reuse-line" data-kind="Tokenizer">
+            <small>Tokenization</small><p>The Tatoeba Translation Challenge uses SentencePiece to segment text into subwords. <a class="evidence" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2010.06354v1#page=6">Paper · p. 6 ↗</a></p></div>
+                <a href="/stack/#sentencepiece">Explore SentencePiece →</a></div></details></div></section>
   <section class="wrap nearby peer-section" id="relationships">
           <div class="peer-heading"><h2>Research connections</h2>
           <a href="/connections/?lab=helsinki-nlp">Explore graph →</a></div>

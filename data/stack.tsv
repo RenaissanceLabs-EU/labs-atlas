@@ -73,3 +73,10 @@ Data preparation	Apache Spark	Process large datasets across a cluster with distr
 Training	MLX	Train and run models on Apple silicon.	https://github.com/ml-explore/mlx
 Post-training	Unsloth	Fine-tune language models with memory-efficient kernels.	https://github.com/unslothai/unsloth
 Evaluation	Inspect AI	Define evaluation tasks, agents and scoring functions.	https://github.com/UKGovernmentBEIS/inspect_ai
+Data preparation	NumPy	Compute with multidimensional arrays and vectorized operations.	https://numpy.org/
+Data preparation	Pillow	Read and process image files in Python.	https://python-pillow.org/
+Data preparation	Stanza	Tokenize, tag and parse text in many languages.	https://github.com/stanfordnlp/stanza
+Evaluation	HEST-Benchmark	Compare pathology representations on gene expression prediction tasks.	https://github.com/mahmoodlab/HEST
+Evaluation	COMET	Assess the quality of machine translations.	https://github.com/Unbabel/COMET
+Datasets	AfriSenti	A multilingual collection of African-language tweets for sentiment research.	https://arxiv.org/abs/2302.08956
+Infrastructure	cuEquivariance	GPU kernels for equivariant neural networks.	https://developer.nvidia.com/cuequivariance
